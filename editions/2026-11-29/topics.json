@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-11-29",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Meta rolls out its Muse AI agent in the UK as retailers and restaurants meet its bots",
+      "type": "company",
+      "summary": "Meta launched Muse in the UK on November 24, 2026: an agent powered by Muse Spark that works across partner shopping, travel and dining services from a cloud virtual machine. Guardian reports on November 27 and 28 describe retailers weighing liability on Black Friday and restaurants dealing with bot bookings.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+          "publisher": "The Guardian",
+          "published": "2026-11-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+          "publisher": "The Guardian",
+          "published": "2026-11-27",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.techradar.com/ai-platforms-assistants/meta-slides-muse-ai-into-instagram-direct-messages-to-help-you-catch-up-on-memes-create-a-travel-itinerary-and-prep-meals-for-the-week-and-it-will-all-be-based-on-your-activity",
+          "publisher": "TechRadar",
+          "published": "2026-11-25",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sber releases GigaChat 4 with a 708-billion-parameter open-weight model under the MIT license",
+      "type": "open_source",
+      "summary": "Sber published GigaChat 4 on November 26, 2026: a 708-billion-parameter mixture-of-experts model with 41 billion active parameters and a one-million-token context, released under the MIT license on Hugging Face, plus a smaller 37-billion-parameter model under a non-commercial license. A technical report accompanies the release.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://giga.chat/blog/en/posts/gigachat-4",
+          "publisher": "GigaChat blog",
+          "published": "2026-11-26",
+          "kind": "primary"
+        },
+        {
+          "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
+          "publisher": "GigaChat blog",
+          "published": "2026-11-26",
+          "kind": "primary"
+        },
+        {
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "publisher": "Hugging Face",
+          "published": null,
+          "kind": "listing"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Wallonia orders Google to halt a Belgian data center built without a permit",
+      "type": "company",
+      "summary": "Walloon inspectors ordered about 300 workers to stop building Google's data center near Charleroi on November 26, 2026, after Greenpeace showed construction continued following the August revocation of its amended permit. A report goes to prosecutors; Google has appealed to the Council of State.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+          "publisher": "The Guardian",
+          "published": "2026-11-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.greenpeace.org/belgium/fr/communique-de-presse/83017/la-region-wallonne-suspend-la-construction-du-data-center-de-google-a-la-suite-dune-enquete-de-greenpeace/",
+          "publisher": "Greenpeace Belgium",
+          "published": "2026-11-27",
+          "kind": "other"
+        }
+      ]
+    }
+  ]
+}
