@@ -18,6 +18,17 @@
         "text": "GigaChat 4 708B получила 69,66% на Terminal-Bench 2.1",
         "for": "The flagship's Terminal-Bench 2.1 reasoning score in Sber's evaluation.",
         "by": "writer"
+      },
+      {
+        "text": "26 Nov 2026",
+        "for": "Date of the announcement.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Для 37B готовим отдельный отчёт, в котором расскажем об особенностях её обучения и результатах экспериментов, он выйдет позже.",
+        "for": "The compact model technical report is promised later without a date.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +73,11 @@
         "text": "Use by any charitable organization, educational institution, public research organization",
         "for": "The license's section on noncommercial organizations lists banned institutional users.",
         "by": "writer"
+      },
+      {
+        "text": "Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects",
+        "for": "Examples of permitted personal uses.",
+        "by": "checker"
       }
     ]
   },
@@ -84,6 +100,11 @@
         "text": "на платформе для хранения кода GitHub в заявке на добавление поддержки в SGLang",
         "for": "The specifications appeared in a GitHub request to add SGLang support.",
         "by": "writer"
+      },
+      {
+        "text": "15 ноября характеристики разработки GigaChat 4 появились на платформе для хранения кода GitHub",
+        "for": "Date specifications appeared, as reported by Vedomosti.",
+        "by": "checker"
       }
     ]
   },
@@ -123,6 +144,16 @@
         "text": "deployed on two nodes with eight H100 80GB GPUs each (TP16)",
         "for": "The deployment example for the flagship's FP8 weights uses eight GPUs on each of two nodes.",
         "by": "writer"
+      },
+      {
+        "text": "GigaChat 4 is released under the MIT License.",
+        "for": "The flagship model card names its license.",
+        "by": "checker"
+      },
+      {
+        "text": "GigaChat 4 supports both modes within a single model, selectable per request.",
+        "for": "The flagship supports both response modes per request.",
+        "by": "checker"
       }
     ]
   },
@@ -172,6 +203,22 @@
         "text": "The corresponding GigaChat 3.5 scores are 30.30% and 12.94%.",
         "for": "Sber's Terminal-Bench 2.0 results for its previous flagship, by response mode.",
         "by": "writer"
+      },
+      {
+        "text": "Terminal-Bench 2.1a 69.66 — 78.65 88.70 87.64 57.30 83.33",
+        "for": "Reasoning table row; columns identify GigaChat 4 and GLM-5.3, respectively.",
+        "by": "checker"
+      },
+      {
+        "text": "For these benchmarks we set timeout to 7 hours.",
+        "for": "The table footnote establishes the terminal-test timeout.",
+        "by": "checker"
+      },
+      {
+        "text": "26 Nov 2026",
+        "for": "Date of the technical report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -194,6 +241,11 @@
         "text": "chat template enables reasoning by default when this argument is omitted.",
         "for": "Reasoning is enabled when the request omits mode selection.",
         "by": "reviser"
+      },
+      {
+        "text": "The serving measurements use 8192 input tokens and 1024 output tokens",
+        "for": "Serving measurements do not cover maximum-length requests.",
+        "by": "checker"
       }
     ]
   }

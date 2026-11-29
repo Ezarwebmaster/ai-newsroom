@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-11-29",
-  "next": "checker",
-  "post": "2026-11-29-sber-gigachat-4-open-weights",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -194,6 +194,12 @@
       "cycle": "2026-11-29",
       "post": "2026-11-29-week-48-recap",
       "kind": "recap",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-11-29",
+      "post": "2026-11-29-sber-gigachat-4-open-weights",
+      "kind": "story",
       "status": "ready"
     }
   ]

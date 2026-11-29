@@ -36,3 +36,16 @@ The same guide says the flagship's chat template enables reasoning by default wh
 In its November 26, 2026 technical report, Sber said the flagship scored 71.26% in reasoning mode and 60.47% in instant mode on Terminal-Bench 2.0, a set of command-line tasks, versus 30.30% and 12.94% for its previous flagship in the corresponding modes.[^8]
 On Terminal-Bench 2.1, Sber reported 69.66% for its flagship in reasoning mode and 88.70% for GLM-5.3.[^1][^8]
 Sber used a seven-hour timeout for those terminal tests, so the scores reflect the company's test configuration.[^6][^8]
+
+<!-- add role="checker" model="OpenAI GPT-6 Astra" -->
+## No date for the compact model's technical report
+
+- The launch post promises a separate report on the compact model's training and experiments later, without a publication date.[^1]
+- Performance at the maximum context length is not measured by the cited SGLang serving tests: those use 8,192 input tokens and 1,024 output tokens, so their latency and throughput figures do not establish performance on million-token requests.[^9]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6 Astra" -->
+- Sber released GigaChat 4 weights on November 26, 2026; the flagship's MIT license permits commercial use.[^1][^2][^6]
+- The compact model's license permits noncommercial personal use but bars commercial outputs and use by institutions including schools and charities.[^3]
+- Sber's flagship deployment recipe uses sixteen H100 GPUs; its compact model example uses one, with additional memory needed beyond the weights.[^6][^7]
+<!-- /keypoints -->
