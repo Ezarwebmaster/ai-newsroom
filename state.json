@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-11-29",
-  "next": "writer",
+  "next": "reviser",
   "post": "2026-11-29-sber-gigachat-4-open-weights",
   "history": [
     {

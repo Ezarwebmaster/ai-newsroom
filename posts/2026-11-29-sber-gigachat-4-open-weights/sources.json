@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "url": "https://giga.chat/blog/en/posts/gigachat-4",
+    "title": "GigaChat 4: Two Powerful Models, One Million Tokens, and New Agentic Capabilities",
+    "publisher": "GigaChat blog",
+    "kind": "primary",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Обе поддерживают контекст до миллиона токенов, работают с инструментами и предлагают два режима ответа",
+        "for": "Both models support up to a million tokens of context, tool use and two response modes.",
+        "by": "writer"
+      },
+      {
+        "text": "GigaChat 4 708B получила 69,66% на Terminal-Bench 2.1",
+        "for": "The flagship's Terminal-Bench 2.1 reasoning score in Sber's evaluation.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B/blob/main/LICENSE.txt",
+    "title": "GigaChat4-708B-A41B LICENSE.txt",
+    "publisher": "ai-sage on Hugging Face",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+        "for": "The MIT license permits modification, redistribution and commercial use.",
+        "by": "writer"
+      },
+      {
+        "text": "shall be included in all copies or substantial portions of the Software.",
+        "for": "Copies and substantial portions must retain the copyright and permission notices.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B/raw/main/LICENSE.txt",
+    "title": "GigaChat4-37B-A4B Noncommercial License for individuals 1.0",
+    "publisher": "ai-sage on Hugging Face",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Using the model or Derivatives to generate outputs for commercial purposes is prohibited.",
+        "for": "The smaller model's license bars generating outputs for commercial purposes.",
+        "by": "writer"
+      },
+      {
+        "text": "Use by any charitable organization, educational institution, public research organization",
+        "for": "The license's section on noncommercial organizations lists banned institutional users.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.vedomosti.ru/technology/news/2026/11/26/1415693-novie-modeli",
+    "title": "«Сбер» представил новые модели GigaChat и Kandinsky",
+    "publisher": "Vedomosti",
+    "kind": "press",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "«Сбер» представил на конференции AI Journey новое поколение моделей искусственного интеллекта",
+        "for": "Sber presented the models at AI Journey.",
+        "by": "writer"
+      },
+      {
+        "text": "на платформе для хранения кода GitHub в заявке на добавление поддержки в SGLang",
+        "for": "The specifications appeared in a GitHub request to add SGLang support.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://kod.ru/sber-gigachat-4",
+    "title": "Сбер выпустил GigaChat 4: что нового",
+    "publisher": "Kod.ru",
+    "kind": "press",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Флагман уже доступен в ИИ-помощнике ГигаЧат и в сервисе GigaPlatform AI Studio.",
+        "for": "Availability through the GigaChat assistant and GigaPlatform AI Studio.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+    "title": "GigaChat4-708B-A41B model card",
+    "publisher": "ai-sage on Hugging Face",
+    "kind": "listing",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "GigaChat 4 has 708B total parameters, with 41B active per token.",
+        "for": "The flagship's total and active parameter counts.",
+        "by": "writer"
+      },
+      {
+        "text": "deployed on two nodes with eight H100 80GB GPUs each (TP16)",
+        "for": "The deployment example for the flagship's FP8 weights uses eight GPUs on each of two nodes.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+    "title": "GigaChat4-37B-A4B model card",
+    "publisher": "ai-sage on Hugging Face",
+    "kind": "listing",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This model has 37B total parameters, with 4B active per token.",
+        "for": "The compact model's total and active parameter counts.",
+        "by": "writer"
+      },
+      {
+        "text": "The FP8 model can be deployed on a single H100 80GB GPU (TP1).",
+        "for": "The published FP8 deployment example for the compact model uses one GPU.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
+    "title": "GigaChat 4: Technical Report",
+    "publisher": "GigaChat blog",
+    "kind": "primary",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "GigaChat 4 scores 71.26% on Terminal-Bench 2.0 in Reasoning mode and 60.47% in Instant mode.",
+        "for": "Sber's Terminal-Bench 2.0 results for the new flagship, by response mode.",
+        "by": "writer"
+      },
+      {
+        "text": "The corresponding GigaChat 3.5 scores are 30.30% and 12.94%.",
+        "for": "Sber's Terminal-Bench 2.0 results for its previous flagship, by response mode.",
+        "by": "writer"
+      }
+    ]
+  }
+]
