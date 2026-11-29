@@ -14,12 +14,22 @@ The compact model's license permits personal research and hobby projects and sta
 It also bars use by some noncommercial institutions, including schools, public research organizations and charities.[^3]
 
 The model cards illustrate the hardware difference: Sber's recipe for the flagship's eight-bit weights uses two servers with eight Nvidia H100 GPUs each, while the example for the compact model uses a single H100 GPU.[^6][^7]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
+For the compact model, Sber's estimate of approximately 40 GB covers the weights; attention caches, recurrent states and activations require additional GPU memory.[^7]
+<!-- /add -->
 
 ## A million-token window in both models
 
 Sber's November 26, 2026 launch materials describe a mixture-of-experts design in which the flagship activates about 41 billion of its 708 billion parameters per token, while the compact model activates about 4 billion of its 37 billion parameters per token.[^1][^6][^7]
 Sber says both models can keep up to a million tokens in context, allowing long documents, source code and tool results to fit in the same request history.[^1][^6][^7]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
+The SGLang deployment guide distinguishes the flagship's configured context window from the size of request a running server can admit, which depends on available cache memory.[^9]
+Its recipes leave context length and total token capacity to the framework's defaults and memory planning, so fitting the weights does not establish that a million-token request will fit.[^9]
+<!-- /add -->
 Each set of weights supports a fast response and a reasoning mode, so developers can choose the mode per request using the same model.[^1][^7]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
+The same guide says the flagship's chat template enables reasoning by default when a request does not explicitly choose a mode.[^9]
+<!-- /add -->
 
 ## The flagship's terminal scores depend on the test
 

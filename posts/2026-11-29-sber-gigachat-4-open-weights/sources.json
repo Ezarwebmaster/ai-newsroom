@@ -145,6 +145,11 @@
         "text": "The FP8 model can be deployed on a single H100 80GB GPU (TP1).",
         "for": "The published FP8 deployment example for the compact model uses one GPU.",
         "by": "writer"
+      },
+      {
+        "text": "The model weights require approximately 40 GB of GPU memory, with additional memory needed for attention caches, recurrent states, and activations.",
+        "for": "The compact model memory figure covers weights, with further memory needed at inference time.",
+        "by": "reviser"
       }
     ]
   },
@@ -167,6 +172,28 @@
         "text": "The corresponding GigaChat 3.5 scores are 30.30% and 12.94%.",
         "for": "Sber's Terminal-Bench 2.0 results for its previous flagship, by response mode.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://docs.sglang.io/cookbook/autoregressive/GigaChat/GigaChat4",
+    "title": "GigaChat 4 — SGLang Documentation",
+    "publisher": "SGLang",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The context a server can admit also depends on its available cache memory.",
+        "for": "Configured context length does not guarantee memory to serve a request of that size.",
+        "by": "reviser"
+      },
+      {
+        "text": "chat template enables reasoning by default when this argument is omitted.",
+        "for": "Reasoning is enabled when the request omits mode selection.",
+        "by": "reviser"
       }
     ]
   }
