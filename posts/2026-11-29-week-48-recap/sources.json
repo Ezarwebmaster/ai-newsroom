@@ -1,0 +1,417 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+    "title": "Financial Stability Report - November 2026",
+    "publisher": "Bank of England",
+    "kind": "primary",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "hyperscalers’ total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion",
+        "for": "Estimated potential exposure of large cloud companies.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+    "title": "Financial Policy Committee Record – November 2026",
+    "publisher": "Bank of England",
+    "kind": "primary",
+    "published": "2026-11-26",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "circular financing arrangements can make it more difficult to identify concentrations of risk and where exposures ultimately sit",
+        "for": "Why investors may struggle to trace losses.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "publisher": "NVIDIA",
+    "kind": "primary",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The Board of Directors voted unanimously to reinstate Mr. Huang",
+        "for": "The board's vote.",
+        "by": "recap"
+      },
+      {
+        "text": "the Board is confident that Mr. Huang’s reinstatement poses no national security risk",
+        "for": "The board's assessment after hearing from US officials.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "November 23, 2026",
+        "for": "Public announcement date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "title": "NVIDIA Corporation Current Report on Form 8-K",
+    "publisher": "U.S. Securities and Exchange Commission",
+    "kind": "filing",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang",
+        "for": "Effective date and reinstatement.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "November 22, 2026",
+        "for": "Effective date of board action.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d56080ad-0d8b-401a-b284-e3308341659a.pdf",
+    "title": "NVIDIA Form 8-K, Exhibit 99.1",
+    "publisher": "NVIDIA",
+    "kind": "primary",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The Board reiterated that the committee’s investigation will proceed to conclusion. Mr. Huang fully supports the investigation and is committed to cooperating with it.",
+        "for": "The continuing inquiry and Huang's response.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
+    "title": "とりまとめ（案）（制度の在り方検討ワーキンググループ）",
+    "publisher": "Cabinet Office, Government of Japan",
+    "kind": "primary",
+    "published": "2026-11-27",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "対象事業者が、自らが任意に行う調査等により、そのサービス に関連する重大な悪影響の発生又は具体的なリスクを知った場合には、当該重大な悪影響に 係る内容について、国に報告することを義務付けるべきである。この際、報告の対象となる場 合や報告の期限は、諸外国の法制度の例も参考にしつつ、具体的に検討すべきである。 (3) 国からの報告の求めに応じる義務 (2)で述べたような対象事業者自らによる報告によらず、国が自ら行う情報収集によって重 大な悪影響の発生を認知した場合や、平時であっても安全確保措置の実施状況について国が",
+        "for": "Reporting duty and pending decisions on thresholds and deadlines.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.nippon.com/en/articles/-/58131",
+    "title": "Japan to Revise AI Law to Introduce Penalties",
+    "publisher": "Jiji Press via Nippon.com",
+    "kind": "press",
+    "published": "2026-11-27",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "finalize the bill early based on the outline and submit it to the Diet, the country's parliament",
+        "for": "The next legislative step.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://openai.com/index/perplexity-and-intelligence/",
+    "title": "Perplexity and Intelligence",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-11-22",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Perplexity measures how well a model predicts the next token on average",
+        "for": "Meaning of perplexity.",
+        "by": "recap"
+      },
+      {
+        "text": "common limits, based on perplexity and other measurements",
+        "for": "Proposed shared limits.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-11-22",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "until our ability to understand and monitor AI behavior achieves a certain concrete milestone",
+        "for": "When a proposed limit could be lifted.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://arxiv.org/abs/2611.32946",
+    "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
+    "publisher": "arXiv",
+    "kind": "paper",
+    "published": "2026-11-24",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "100 day-to-day tasks based on more than 10 million user requests",
+        "for": "Benchmark design.",
+        "by": "recap"
+      },
+      {
+        "text": "estimated token cost per attempt, while GPT-6 Astra led at 62.5%.",
+        "for": "Best overall result.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://claude.com/resources/articles/introducing-claude-ship",
+    "title": "Introducing Claude Ship",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "review pull requests, fix them, and approve the ones that a team's policy allows.",
+        "for": "Stages available to developers.",
+        "by": "recap"
+      },
+      {
+        "text": "and PR Steward and Claude Approvals are in beta.",
+        "for": "Beta status.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://code.claude.com/docs/en/claude-ship",
+    "title": "Claude Ship - Claude Code Docs",
+    "publisher": "Anthropic",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Your settings and GitHub branch rules determine what merges.",
+        "for": "Merge authority.",
+        "by": "recap"
+      },
+      {
+        "text": "Start in observe mode, where the Claude Approvals check reports what your policy would decide.",
+        "for": "How administrators can test an approval policy.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://sand.ai/blog/magi-2",
+    "title": "MAGI-2: A 480B Frontier Video Generation Model",
+    "publisher": "Sand.ai",
+    "kind": "primary",
+    "published": "2026-11-24",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "including dialogue with lip-sync, foley, ambient sound, and music.",
+        "for": "Types of audio generated with the image.",
+        "by": "recap"
+      },
+      {
+        "text": "generates up to 30 seconds at 1080p and 25 fps",
+        "for": "Maximum duration and resolution.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://higgsfield.ai/blog/higgsfield-magi-2",
+    "title": "Meet MAGI-2: Sand AI’s New Video Model With Built-In Sound, Exclusively on Higgsfield",
+    "publisher": "Higgsfield",
+    "kind": "primary",
+    "published": "2026-11-25",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "guided by image, video, and audio references or a start frame with an optional end frame",
+        "for": "Reference inputs and control over endpoints.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+    "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
+    "publisher": "Ars Technica",
+    "kind": "press",
+    "published": "2026-11-25",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "conditional authorization to deploy a constellation of up to 1 million Starmind satellites designed to serve as orbital data centers",
+        "for": "The FCC's conditional authorization.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-113A1.pdf",
+    "title": "Space Bureau Accepts for Filing SpaceX’s Application for Orbital Data Centers",
+    "publisher": "Federal Communications Commission",
+    "kind": "primary",
+    "published": "2026-02-04",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The proposed satellites will use high-bandwidth optical inter-satellite links",
+        "for": "Links between the proposed satellites.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+    "title": "FCC approves SpaceX plan to put AI data centers in space",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-11-25",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "seven years to get its first operational satellite into orbit and 14 years to deploy the entire constellation",
+        "for": "Deployment deadlines.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+    "title": "Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
+    "publisher": "Amazon",
+    "kind": "primary",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "signed an agreement to purchase the proprietary technology behind the Decart Optimization Stack",
+        "for": "Scope of the technology purchase.",
+        "by": "recap"
+      },
+      {
+        "text": "worked closely with Amazon to deliver strong performance results on Trainium",
+        "for": "The teams' earlier chip work.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "url": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/",
+    "title": "Amazon is buying Decart’s AI chip software for a reported $7.5B and bringing its founders aboard",
+    "publisher": "GeekWire",
+    "kind": "press",
+    "published": "2026-11-23",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "bring on the 3-year-old startup’s founders and team of AI researchers and engineers",
+        "for": "The personnel included in the agreement.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "url": "https://www.calcalistech.com/ctechnews/article/wz7karb1t",
+    "title": "Israel could collect nearly $2 billion in taxes from Amazon's Decart deal",
+    "publisher": "CTech",
+    "kind": "press",
+    "published": "2026-11-25",
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Amazon's reported $7.5 billion deal involving Israeli AI startup Decart",
+        "for": "Price as reported by CTech.",
+        "by": "recap"
+      },
+      {
+        "text": "shares and performance-based payments spread over five years",
+        "for": "Timing and form of the consideration.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+    "title": "AWS re:Invent 2026 Keynotes - Speakers & Schedule",
+    "publisher": "Amazon Web Services",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-11-29",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Get an under-the-hood look at AWS infrastructure, from silicon to storage",
+        "for": "The chip architect listed for the technical keynote.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Thursday, December 3 | 8:30 AM to 10:00 AM",
+        "for": "The slot in the 2026 program.",
+        "by": "recap"
+      }
+    ]
+  }
+]

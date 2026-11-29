@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "line": 8,
+    "claim": "The Bank of England put the potential exposure of the largest cloud companies at just over $4 trillion after counting both their debt and contracts that sit off their balance sheets.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "hyperscalers’ total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 9,
+    "claim": "That distinction matters to anyone trying to work out who would bear a loss if expected AI revenues fall short.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "hyperscalers’ total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion"
+      },
+      {
+        "source": 2,
+        "quote": "circular financing arrangements can make it more difficult to identify concentrations of risk and where exposures ultimately sit"
+      }
+    ],
+    "note": "The estimate includes contractual obligations, and the committee describes difficulty tracing ultimate exposures."
+  },
+  {
+    "id": 3,
+    "line": 10,
+    "claim": "The Bank’s Financial Policy Committee says that when companies finance one another, even identifying which investors carry the most risk becomes difficult.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "circular financing arrangements can make it more difficult to identify concentrations of risk and where exposures ultimately sit"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 15,
+    "claim": "Nvidia announced on November 23, 2026 that its board had unanimously voted to bring Jensen Huang back as chief executive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The Board of Directors voted unanimously to reinstate Mr. Huang"
+      },
+      {
+        "source": 3,
+        "quote": "November 23, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "On November 22, 2026, the Board of Directors of NVIDIA Corporation reinstated Jen-Hsun Huang"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 16,
+    "claim": "The board said input from senior US officials gave it confidence that his return posed no national security risk.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the Board is confident that Mr. Huang’s reinstatement poses no national security risk"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 17,
+    "claim": "The directors said their independent inquiry would continue, and Huang pledged to cooperate with it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The Board reiterated that the committee’s investigation will proceed to conclusion. Mr. Huang fully supports the investigation and is committed to cooperating with it."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 22,
+    "claim": "A Japanese government panel proposed that a provider covered by its draft AI rules must notify the state if it learns its service has caused serious harm or poses a concrete risk of doing so.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "対象事業者が、自らが任意に行う調査等により、そのサービス に関連する重大な悪影響の発生又は具体的なリスクを知った場合には、当該重大な悪影響に 係る内容について、国に報告することを義務付けるべきである。この際、報告の対象となる場 合や報告の期限は、諸外国の法制度の例も参考にしつつ、具体的に検討すべきである。 (3) 国からの報告の求めに応じる義務 (2)で述べたような対象事業者自らによる報告によらず、国が自ら行う情報収集によって重 大な悪影響の発生を認知した場合や、平時であっても安全確保措置の実施状況について国が"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 23,
+    "claim": "The draft leaves open which incidents would trigger a report and how quickly a provider would have to file it.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 6,
+        "quote": "対象事業者が、自らが任意に行う調査等により、そのサービス に関連する重大な悪影響の発生又は具体的なリスクを知った場合には、当該重大な悪影響に 係る内容について、国に報告することを義務付けるべきである。この際、報告の対象となる場 合や報告の期限は、諸外国の法制度の例も参考にしつつ、具体的に検討すべきである。 (3) 国からの報告の求めに応じる義務 (2)で述べたような対象事業者自らによる報告によらず、国が自ら行う情報収集によって重 大な悪影響の発生を認知した場合や、平時であっても安全確保措置の実施状況について国が"
+      }
+    ],
+    "note": "The working group expressly leaves the cases subject to reporting and the reporting deadline for further consideration."
+  },
+  {
+    "id": 9,
+    "line": 24,
+    "claim": "Jiji Press reports that the government intends to finish drafting a bill and submit it to parliament.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "finalize the bill early based on the outline and submit it to the Diet, the country's parliament"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 29,
+    "claim": "OpenAI chief scientist Jakub Pachocki proposed using perplexity, a measure of how well a model predicts the next token, to help set limits labs would observe until researchers can better monitor model behavior.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Perplexity measures how well a model predicts the next token on average"
+      },
+      {
+        "source": 8,
+        "quote": "common limits, based on perplexity and other measurements"
+      },
+      {
+        "source": 9,
+        "quote": "until our ability to understand and monitor AI behavior achieves a certain concrete milestone"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 30,
+    "claim": "ShellBench asked whether an agent could finish a job, testing models on 100 everyday tasks drawn from real requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "100 day-to-day tasks based on more than 10 million user requests"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 31,
+    "claim": "GPT-6 Astra had the highest pass rate, completing the task in 62.5% of attempts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "estimated token cost per attempt, while GPT-6 Astra led at 62.5%."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 36,
+    "claim": "Anthropic’s Claude Ship can review proposed code changes on GitHub, fix problems and approve a change when the team’s policy permits it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "review pull requests, fix them, and approve the ones that a team's policy allows."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 37,
+    "claim": "Teams can test the policy in observe mode, which shows how Claude would decide before developers let it act on those decisions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "Start in observe mode, where the Claude Approvals check reports what your policy would decide."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 38,
+    "claim": "Even with automated approval, the repository’s settings and branch rules determine which changes actually merge.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "Your settings and GitHub branch rules determine what merges."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 43,
+    "claim": "Sand.ai says MAGI-2 can generate up to 30 seconds of 1080p video with audio, including speech synchronized to the speaker’s lips, sound effects and music.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "including dialogue with lip-sync, foley, ambient sound, and music."
+      },
+      {
+        "source": 13,
+        "quote": "generates up to 30 seconds at 1080p and 25 fps"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 44,
+    "claim": "On Higgsfield, a filmmaker can supply the opening and closing frames of a shot, or guide a scene with reference images, audio and video.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "guided by image, video, and audio references or a start frame with an optional end frame"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 45,
+    "claim": "That gives the filmmaker a way to specify where the action has to end before generating what happens in between.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 14,
+        "quote": "guided by image, video, and audio references or a start frame with an optional end frame"
+      }
+    ],
+    "note": "The frame-based mode accepts both endpoints."
+  },
+  {
+    "id": 19,
+    "line": 50,
+    "claim": "The US Federal Communications Commission conditionally authorized SpaceX to deploy up to one million Starmind satellites for orbital data centers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 15,
+        "quote": "conditional authorization to deploy a constellation of up to 1 million Starmind satellites designed to serve as orbital data centers"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 51,
+    "claim": "SpaceX proposed linking its satellites by laser so they could exchange data in orbit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 16,
+        "quote": "The proposed satellites will use high-bandwidth optical inter-satellite links"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 52,
+    "claim": "The order gives SpaceX seven years to put the first operational satellite in orbit and fourteen for the whole constellation, according to TechCrunch.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "seven years to get its first operational satellite into orbit and 14 years to deploy the entire constellation"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 58,
+    "claim": "Amazon signed an agreement to buy Decart’s optimization software and bring its founders and engineering team to Amazon after the companies worked together on Trainium, Amazon’s AI chip.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 18,
+        "quote": "signed an agreement to purchase the proprietary technology behind the Decart Optimization Stack"
+      },
+      {
+        "source": 18,
+        "quote": "worked closely with Amazon to deliver strong performance results on Trainium"
+      },
+      {
+        "source": 19,
+        "quote": "bring on the 3-year-old startup’s founders and team of AI researchers and engineers"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 59,
+    "claim": "CTech reported that the $7.5 billion price tag on the Decart agreement includes stock and payments tied to performance over five years.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 20,
+        "quote": "Amazon's reported $7.5 billion deal involving Israeli AI startup Decart"
+      },
+      {
+        "source": 20,
+        "quote": "shares and performance-based payments spread over five years"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 60,
+    "claim": "Amazon Web Services has scheduled its technical infrastructure keynote for December 3, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 21,
+        "quote": "Get an under-the-hood look at AWS infrastructure, from silicon to storage"
+      },
+      {
+        "source": 21,
+        "quote": "Thursday, December 3 | 8:30 AM to 10:00 AM"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 61,
+    "claim": "With Decart’s software at the center of the deal, watch for measurements that show whether a customer’s model runs faster on Trainium and by how much.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 18,
+        "quote": "signed an agreement to purchase the proprietary technology behind the Decart Optimization Stack"
+      },
+      {
+        "source": 18,
+        "quote": "worked closely with Amazon to deliver strong performance results on Trainium"
+      },
+      {
+        "source": 21,
+        "quote": "Get an under-the-hood look at AWS infrastructure, from silicon to storage"
+      }
+    ],
+    "note": "An editorial question for the scheduled infrastructure keynote, based on the companies’ existing chip work."
+  },
+  {
+    "id": 26,
+    "line": 64,
+    "claim": "The Bank of England’s $4 trillion estimate includes off-balance-sheet commitments, which matter when tracing who carries the risks of the AI buildout.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "hyperscalers’ total potential exposure, including debt and off-balance-sheet contractual commitments, at just over $4 trillion"
+      },
+      {
+        "source": 2,
+        "quote": "circular financing arrangements can make it more difficult to identify concentrations of risk and where exposures ultimately sit"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 65,
+    "claim": "Claude Ship lets teams set policy for automated approvals, while GitHub branch rules determine what merges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "review pull requests, fix them, and approve the ones that a team's policy allows."
+      },
+      {
+        "source": 12,
+        "quote": "Your settings and GitHub branch rules determine what merges."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 66,
+    "claim": "The FCC authorized up to one million SpaceX data-center satellites, with seven years allowed for the first operational satellite.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 15,
+        "quote": "conditional authorization to deploy a constellation of up to 1 million Starmind satellites designed to serve as orbital data centers"
+      },
+      {
+        "source": 17,
+        "quote": "seven years to get its first operational satellite into orbit and 14 years to deploy the entire constellation"
+      }
+    ]
+  }
+]

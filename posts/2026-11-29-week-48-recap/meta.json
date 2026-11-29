@@ -1,0 +1,32 @@
+{
+  "contract": 1,
+  "id": "2026-11-29-week-48-recap",
+  "cycle": "2026-11-29",
+  "kind": "recap",
+  "type": "recap",
+  "category": "recap",
+  "tags": [
+    "data-centers",
+    "agents",
+    "chips",
+    "regulation"
+  ],
+  "primary_source": null,
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": [
+    "2026-11-23-openai-pachocki-perplexity-limits",
+    "2026-11-23-nvidia-reinstates-jensen-huang",
+    "2026-11-24-amazon-decart-ai-optimization-deal",
+    "2026-11-24-anthropic-claude-ship-beta",
+    "2026-11-25-openclaw-shellbench-agent-benchmark",
+    "2026-11-25-sand-ai-magi-2-video-launch",
+    "2026-11-26-fcc-spacex-starmind-orbital-data-centers",
+    "2026-11-27-japan-draft-ai-law-safety-penalties",
+    "2026-11-28-boe-ai-financing-cyber-risks"
+  ],
+  "status": "ready",
+  "issues": [],
+  "image_brief": null
+}

@@ -189,6 +189,12 @@
       "post": "2026-11-28-boe-ai-financing-cyber-risks",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-11-29",
+      "post": "2026-11-29-week-48-recap",
+      "kind": "recap",
+      "status": "ready"
     }
   ]
 }
