@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-11-29-sber-gigachat-4-open-weights",
+  "cycle": "2026-11-29",
+  "kind": "story",
+  "type": "open_source",
+  "category": "open-source",
+  "tags": [
+    "open-weights",
+    "agents",
+    "benchmarks"
+  ],
+  "primary_source": "https://giga.chat/blog/en/posts/gigachat-4",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

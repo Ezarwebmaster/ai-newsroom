@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-11-29",
+  "model": "OpenAI GPT-6.2 Astra",
+  "picked": 2,
+  "why": "A developer can build a commercial product with Sber’s 708-billion-parameter flagship under MIT. The smaller 37-billion-parameter model, easier to host, carries a noncommercial license for individuals. That difference gives readers a concrete decision to make. Sber published both model cards and its own benchmark results. Three Russian outlets covered the release, and this is the newsroom’s first GigaChat story in the past two weeks.",
+  "trend": [
+    {
+      "url": "https://www.vedomosti.ru/technology/news/2026/11/26/1415693-novie-modeli",
+      "publisher": "Vedomosti",
+      "published": "2026-11-26"
+    },
+    {
+      "url": "https://kod.ru/sber-gigachat-4",
+      "publisher": "Kod.ru",
+      "published": "2026-11-26"
+    },
+    {
+      "url": "https://t-j.ru/news/gigachat4-drop/",
+      "publisher": "T—Ж",
+      "published": "2026-11-26"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "The Guardian documents restaurants’ experiences with booking bots, but the examples do not establish how many of those bookings came from Meta’s newly launched Muse."
+    },
+    {
+      "n": 3,
+      "why": "Google confirmed it halted work at the Belgian site. Its permit appeal is pending, and a ruling would clarify whether construction can resume."
+    }
+  ]
+}
