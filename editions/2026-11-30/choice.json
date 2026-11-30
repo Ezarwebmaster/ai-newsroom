@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-11-30",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "Anthropic has moved the start of its next frontier model's pretraining from November to January and says it will extend the delay if safety and security work falls short. Amodei's essay also sets out a separate 14-day experiment that would limit when newly trained models can help improve their successors. The change gives developers tracking Claude's roadmap a concrete milestone to watch. Three additional outlets covered the decision, which is new since our reporting on Anthropic's IPO and Claude Ship.",
+  "trend": [
+    {
+      "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "publisher": "Axios",
+      "published": "2026-11-30"
+    },
+    {
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "publisher": "VentureBeat",
+      "published": "2026-11-30"
+    },
+    {
+      "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/",
+      "publisher": "R&D World",
+      "published": "2026-11-30"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Nvidia says GPUs will come online in phases through 2030. Globes reports electricity licensing remains suspended, making renewed permitting a milestone to watch."
+    },
+    {
+      "n": 3,
+      "why": "The UK outlined safeguards for the proposed Manchester Compact. The AI Security Institute's standards for discussion at the Miami meeting should clarify how labs would implement them."
+    }
+  ]
+}

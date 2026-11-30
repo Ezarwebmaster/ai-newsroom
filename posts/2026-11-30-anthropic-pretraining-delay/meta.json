@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-11-30-anthropic-pretraining-delay",
+  "cycle": "2026-11-30",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "anthropic",
+    "safety",
+    "regulation"
+  ],
+  "primary_source": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
