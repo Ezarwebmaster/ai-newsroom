@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "title": "We Must Pace the Frontier, Part 2",
+    "publisher": "Dario Amodei",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-11-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "by at least six weeks, from November to January",
+        "for": "The minimum duration and revised months of the pretraining delay.",
+        "by": "writer"
+      },
+      {
+        "text": "we undertook it proactively, to hold ourselves to a higher standard of safety.",
+        "for": "Amodei characterizes the delay as proactive.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+    "title": "Anthropic delays the training of its latest AI model over safety concerns",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-11-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The nonprofit’s researchers said they believed much of the reason for the faster development is the help of AI itself.",
+        "for": "METR attributes much of the research acceleration to AI assistance.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.rdworldonline.com/anthropic-delays-training-its-next-frontier-model-by-six-weeks/",
+    "title": "Anthropic delays next model training by six weeks",
+    "publisher": "R&D World",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-11-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Anthropic has also set up highly restricted computing clusters to make the weights of its most sensitive frontier models harder to steal",
+        "for": "Restricted computing clusters and their security purpose.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "title": "Anthropic delays AI model training to address safety, “self improvement” concerns",
+    "publisher": "Ars Technica",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-11-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "That waiting period falls short of the enforced 60- to 90-day timespan that Amodei is calling for",
+        "for": "The voluntary waiting period is shorter than the proposed statutory period.",
+        "by": "writer"
+      }
+    ]
+  }
+]
