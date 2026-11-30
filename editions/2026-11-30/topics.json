@@ -1,0 +1,99 @@
+{
+  "cycle": "2026-11-30",
+  "model": "OpenAI GPT-6.2 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Anthropic puts off training its next model by at least six weeks",
+      "type": "company",
+      "summary": "Anthropic moved the start of pretraining from November to January to give staff more time to secure model weights and improve alignment, CEO Dario Amodei said. He also announced an experiment in which Anthropic will wait 14 days before using a newly trained frontier model to help build its successors.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publisher": "Dario Amodei",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+          "publisher": "Associated Press",
+          "published": "2026-11-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "publisher": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "publisher": "Ars Technica",
+          "published": "2026-11-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nvidia and four cloud providers plan more than 200,000 GPUs for Israeli data centers",
+      "type": "company",
+      "summary": "Nvidia says Crusoe, Highrise AI, Nebius and SDS AI will bring Blackwell and Rubin chips online in stages through 2030 for customers training and running models in Israel. Globes reports that Israel’s electricity regulator has yet to resume issuing permits to data center developers after suspending them in July.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "publisher": "Nvidia",
+          "published": "2026-11-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-nvidia-to-fuel-massive-ai-infrastructure-expansion-in-israel-1001565656",
+          "publisher": "Globes",
+          "published": "2026-11-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+          "publisher": "Associated Press",
+          "published": "2026-11-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "UK seeks G20 agreement on independent AI checks and rapid incident reporting",
+      "type": "policy",
+      "summary": "UK Prime Minister Andy Burnham outlined four safeguards he wants G20 leaders to endorse in Manchester in November 2027. He told Parliament that the AI Security Institute would put technical standards up for discussion at the G20 handover in Miami. He also announced a Cabinet committee on AI that he will chair.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+          "publisher": "UK Prime Minister’s Office",
+          "published": "2026-11-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://committees.parliament.uk/oralevidence/18397/html/",
+          "publisher": "House of Commons Liaison Committee",
+          "published": "2026-11-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a",
+          "publisher": "Associated Press",
+          "published": "2026-11-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates?page=with%3Ablock-6b0d9b4d8f084848ddf27fc8",
+          "publisher": "The Guardian",
+          "published": "2026-11-30",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
