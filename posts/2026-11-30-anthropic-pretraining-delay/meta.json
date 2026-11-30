@@ -15,7 +15,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "The restart date and measurable restart thresholds are unspecified; the voluntary waiting-period policy is experimental.",
+    "METR’s acceleration estimate is uncertain and relies substantially on evidence Anthropic redacted."
+  ],
   "image_brief": null
 }

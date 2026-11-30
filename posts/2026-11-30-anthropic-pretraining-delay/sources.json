@@ -33,6 +33,96 @@
         "text": "The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public",
         "for": "Proposed government blocking authority.",
         "by": "reviser"
+      },
+      {
+        "text": "primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
+        "for": "The stated purpose of the delay.",
+        "by": "checker"
+      },
+      {
+        "text": "We will extend the delay if we are not satisfied with our safety and security progress by January.",
+        "for": "January is conditional on satisfactory progress.",
+        "by": "checker"
+      },
+      {
+        "text": "This delay was not due to any safety or security incidents or a credible concern that such an incident had occurred",
+        "for": "Amodei denies an incident prompted the delay.",
+        "by": "checker"
+      },
+      {
+        "text": "In recent months we moved dozens of technical employees, primarily from RL, pretraining, and inference (the key capability teams) to alignment, security, monitoring, and safeguards projects for the indefinite future, and we are now moving over 100 more.",
+        "for": "Staffing numbers, origin teams, destinations and indefinite duration.",
+        "by": "checker"
+      },
+      {
+        "text": "We are currently working to replace as many third-party dependencies as we can with internally built software",
+        "for": "Replacement of third-party software is an ongoing effort.",
+        "by": "checker"
+      },
+      {
+        "text": "For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models",
+        "for": "Scope and duration of the voluntary waiting period.",
+        "by": "checker"
+      },
+      {
+        "text": "Once we have determined a model is safe for any internal use, we do think it should be swiftly deployed for security, alignment, and other squarely safety-targeted work",
+        "for": "The safety-work exception is conditional on internal-use safety.",
+        "by": "checker"
+      },
+      {
+        "text": "give human researchers more time to study a new model before it contributes to the next one.",
+        "for": "The stated purpose of separating successive research generations.",
+        "by": "checker"
+      },
+      {
+        "text": "AI isn’t yet capable of this latter feat (which we might call “full RSI”)",
+        "for": "Amodei says fully autonomous recursive self-improvement is not currently possible.",
+        "by": "checker"
+      },
+      {
+        "text": "frontier AI models should go through rigorous, mandatory testing by government agencies and/or third-party organizations they license.",
+        "for": "Independent testing in the legislative proposal.",
+        "by": "checker"
+      },
+      {
+        "text": "Companies should be required to complete risk assessments (including for alignment, monitoring, and security risks) each time they commence training or internal deployment of a new frontier model",
+        "for": "Risk assessments for frontier training and internal deployment.",
+        "by": "checker"
+      },
+      {
+        "text": "All frontier AI companies should be required to grant roughly employee-like access to embedded evaluators who can independently assess whether the company’s safety practices and risk controls are adequate",
+        "for": "Embedded evaluators in the legislative proposal.",
+        "by": "checker"
+      },
+      {
+        "text": "blocking the training or deployment of models that reach certain capability thresholds without corresponding improvements in safety and security.",
+        "for": "Proposed coupling of capability thresholds and safety conditions.",
+        "by": "checker"
+      },
+      {
+        "text": "although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.",
+        "for": "Procedural constraint on the proposed government blocking power.",
+        "by": "checker"
+      },
+      {
+        "text": "To be clear, most of these steps are experiments or individual actions rather than permanent commitments",
+        "for": "Voluntary steps are not all permanent commitments.",
+        "by": "checker"
+      },
+      {
+        "text": "It is also our hope that prototyping them can be of use to policymakers in refining legislative proposals.",
+        "for": "Voluntary actions are intended to inform legislation.",
+        "by": "checker"
+      },
+      {
+        "text": "But no one should trust self-regulation by large tech companies as a complete solution.",
+        "for": "Amodei rejects self-regulation as a complete solution.",
+        "by": "checker"
+      },
+      {
+        "text": "We may increase the number of days over time. We will publish updates as we adjust the waiting period.",
+        "for": "The experimental waiting period can change; updates are promised.",
+        "by": "checker"
       }
     ]
   },
@@ -50,6 +140,22 @@
         "text": "The nonprofit’s researchers said they believed much of the reason for the faster development is the help of AI itself.",
         "for": "METR attributes much of the research acceleration to AI assistance.",
         "by": "writer"
+      },
+      {
+        "text": "Updated 10:00 PM GMT+0, November 30, 2026",
+        "for": "Publication update date for AP reporting.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards, company CEO Dario Amodei said Monday.",
+        "for": "Announcement date established by the dated AP report.",
+        "by": "checker"
+      },
+      {
+        "text": "METR estimated that Anthropic is improving the capabilities of its models to do “well specified tasks” around twice as fast as it was a year earlier.",
+        "for": "AP reporting of METR’s estimate.",
+        "by": "checker"
       }
     ]
   },
@@ -67,6 +173,12 @@
         "text": "Anthropic has also set up highly restricted computing clusters to make the weights of its most sensitive frontier models harder to steal",
         "for": "Restricted computing clusters and their security purpose.",
         "by": "writer"
+      },
+      {
+        "text": "November 30, 2026",
+        "for": "Publication date for the R&D World report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -84,6 +196,12 @@
         "text": "That waiting period falls short of the enforced 60- to 90-day timespan that Amodei is calling for",
         "for": "The voluntary waiting period is shorter than the proposed statutory period.",
         "by": "writer"
+      },
+      {
+        "text": "NOV 30, 2026 5:22 PM",
+        "for": "Publication date for the Ars Technica report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -111,6 +229,16 @@
         "text": "This makes it hard for the public to judge this evidence themselves, reconcile it with evidence from other sources, and come to their own conclusions",
         "for": "Effect of redactions on public scrutiny.",
         "by": "reviser"
+      },
+      {
+        "text": "As of October 2026, Anthropic is likely improving the capabilities of their models on well-specified tasks at around twice the rate they did between March 2024 and October 2025.",
+        "for": "Primary estimate and historical comparison period.",
+        "by": "checker"
+      },
+      {
+        "text": "A majority of this acceleration today is likely attributable to Anthropic’s extensive use of AI to do R&D, though there is significant uncertainty",
+        "for": "Primary assessment attributes acceleration to AI with uncertainty.",
+        "by": "checker"
       }
     ]
   }

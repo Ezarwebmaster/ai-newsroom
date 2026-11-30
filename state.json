@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-11-30",
-  "next": "checker",
-  "post": "2026-11-30-anthropic-pretraining-delay",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -199,6 +199,12 @@
     {
       "cycle": "2026-11-29",
       "post": "2026-11-29-sber-gigachat-4-open-weights",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-11-30",
+      "post": "2026-11-30-anthropic-pretraining-delay",
       "kind": "story",
       "status": "ready"
     }

@@ -43,3 +43,16 @@ Amodei's proposed legislation would require risk assessments, independent testin
 He also proposes that government be able to block commercial releases and internal training or deployments posing unacceptable public risk, subject to a defined administrative process.[^1]
 <!-- /add -->
 He presents Anthropic's voluntary actions as experiments to inform those rules, rather than treating company self-regulation as sufficient.[^1]
+
+<!-- add role="checker" model="OpenAI GPT-6 Astra" -->
+## No fixed restart date or published pass/fail thresholds
+
+- Amodei gives January as the next checkpoint, but no exact restart date, model name or measurable pass/fail thresholds for the alignment and weight-security improvements needed to resume pretraining.[^1]
+- The essay gives no end date for the experimental waiting-period policy; Amodei says its length may increase and promises updates, while describing most voluntary steps as experiments rather than permanent commitments.[^1]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6 Astra" -->
+- Anthropic delayed its next model’s pretraining by at least six weeks, to January 2027, and may extend the delay for safety and security work.[^1][^2]
+- A separate experiment bars newly trained frontier models from capability research for 14 days; Amodei proposes a longer, legally enforced waiting period.[^1][^4]
+- METR estimates roughly doubled progress on well-specified tasks, with substantial uncertainty; Anthropic redacted much of the evidence supporting that assessment.[^5]
+<!-- /keypoints -->
