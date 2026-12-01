@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-01",
-  "next": "writer",
+  "next": "reviser",
   "post": "2026-12-01-google-search-history-ai-training-opt-out",
   "history": [
     {

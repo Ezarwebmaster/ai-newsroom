@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "keep your Search Services History on and opt out",
+        "for": "Separating saved history from training permission.",
+        "by": "writer"
+      },
+      {
+        "text": "This new setting will be rolling out globally over the coming months.",
+        "for": "The announced global rollout period.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "title": "Google backtracks on controversial AI training policy",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "search history unless they turned off search history entirely.",
+        "for": "The previous condition for avoiding training.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/",
+    "title": "Google Search will let you opt out of AI training while keeping your history",
+    "publisher": "Android Authority",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "you may not see the update right away.",
+        "for": "The control may not yet be available.",
+        "by": "writer"
+      },
+      {
+        "text": "You’ll be able to review and manage your settings",
+        "for": "Where users will manage the setting.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://support.google.com/websearch/answer/17024959?hl=en",
+    "title": "Find & manage Search Services History",
+    "publisher": "Google Search Help",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "You can also resume a prior conversation with AI Mode, view your Google Lens history,",
+        "for": "Features supported by keeping history.",
+        "by": "writer"
+      },
+      {
+        "text": "Google will also still collect and use data",
+        "for": "Continuing collection under the history-off setting.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://support.google.com/websearch/answer/17025248?hl=en",
+    "title": "Get started with Search Services History & Personalized Recommendations",
+    "publisher": "Google Search Help",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This media includes your images, files, and audio/video recordings,",
+        "for": "History can contain media as well as typed queries.",
+        "by": "writer"
+      },
+      {
+        "text": "such as Chrome, Gemini Apps, Google Assistant, and YouTube.",
+        "for": "Services that save history under other settings.",
+        "by": "writer"
+      }
+    ]
+  }
+]
