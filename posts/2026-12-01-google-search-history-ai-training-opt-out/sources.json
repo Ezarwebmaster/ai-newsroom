@@ -79,6 +79,11 @@
         "text": "Google will also still collect and use data",
         "for": "Continuing collection under the history-off setting.",
         "by": "writer"
+      },
+      {
+        "text": "Your history is saved for the period of time you choose and then auto-deleted, unless you choose to keep it indefinitely.",
+        "for": "Retention and automatic deletion.",
+        "by": "reviser"
       }
     ]
   },
@@ -101,6 +106,33 @@
         "text": "such as Chrome, Gemini Apps, Google Assistant, and YouTube.",
         "for": "Services that save history under other settings.",
         "by": "writer"
+      },
+      {
+        "text": "When Search Services History is off, your future activity won't be used to train Google’s generative AI models, unless you provide feedback.",
+        "for": "Exception to the existing history-off training setting.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+    "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+    "publisher": "The Record",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-01",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The company faced a wave of criticism from everyday users and advocates when it announced via email over the summer",
+        "for": "Criticism of the earlier policy.",
+        "by": "reviser"
+      },
+      {
+        "text": "did not say why it has updated the policy or acknowledge the prior furor.",
+        "for": "The announcement did not explain the change.",
+        "by": "reviser"
       }
     ]
   }
