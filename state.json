@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-01",
-  "next": "checker",
-  "post": "2026-12-01-google-search-history-ai-training-opt-out",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -205,6 +205,12 @@
     {
       "cycle": "2026-11-30",
       "post": "2026-11-30-anthropic-pretraining-delay",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-01",
+      "post": "2026-12-01-google-search-history-ai-training-opt-out",
       "kind": "story",
       "status": "ready"
     }

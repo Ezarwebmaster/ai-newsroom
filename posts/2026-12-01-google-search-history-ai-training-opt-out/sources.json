@@ -18,6 +18,17 @@
         "text": "This new setting will be rolling out globally over the coming months.",
         "for": "The announced global rollout period.",
         "by": "writer"
+      },
+      {
+        "text": "Nov 30, 2026",
+        "for": "Announcement date.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+        "for": "Scope and direction of the new opt-out.",
+        "by": "checker"
       }
     ]
   },
@@ -35,6 +46,11 @@
         "text": "search history unless they turned off search history entirely.",
         "for": "The previous condition for avoiding training.",
         "by": "writer"
+      },
+      {
+        "text": "allowed the tech giant to train its AI models on users’ search history",
+        "for": "Earlier policy, read with the existing passage on switching history off.",
+        "by": "checker"
       }
     ]
   },
@@ -57,6 +73,11 @@
         "text": "You’ll be able to review and manage your settings",
         "for": "Where users will manage the setting.",
         "by": "writer"
+      },
+      {
+        "text": "from the My Activity page when the setting becomes available.",
+        "for": "Destination for the control.",
+        "by": "checker"
       }
     ]
   },
@@ -84,6 +105,21 @@
         "text": "Your history is saved for the period of time you choose and then auto-deleted, unless you choose to keep it indefinitely.",
         "for": "Retention and automatic deletion.",
         "by": "reviser"
+      },
+      {
+        "text": "personalized recommendations and ads, based on your personalization settings.",
+        "for": "Personalized recommendations and advertising.",
+        "by": "checker"
+      },
+      {
+        "text": "Search services are still controlled by Web & App Activity.",
+        "for": "Fallback for history and recommendations.",
+        "by": "checker"
+      },
+      {
+        "text": "Turn off or Turn off and delete activity.",
+        "for": "Choices for prior activity.",
+        "by": "checker"
       }
     ]
   },
@@ -111,6 +147,16 @@
         "text": "When Search Services History is off, your future activity won't be used to train Google’s generative AI models, unless you provide feedback.",
         "for": "Exception to the existing history-off training setting.",
         "by": "reviser"
+      },
+      {
+        "text": "Google does not use your Search Services History data to train generative AI models.",
+        "for": "Educational account exception, identified in the tip after the feedback policy.",
+        "by": "checker"
+      },
+      {
+        "text": "such as Search, Maps, Shopping, Flights, Hotels, Translate, and News.",
+        "for": "Products classified as Search services.",
+        "by": "checker"
       }
     ]
   },

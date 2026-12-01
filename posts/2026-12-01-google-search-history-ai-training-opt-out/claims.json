@@ -1,0 +1,432 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Google announced separate choices about saving Search history and using future activity for generative AI training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Google plans to roll out the independent training control worldwide over several months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      },
+      {
+        "source": 1,
+        "quote": "This new setting will be rolling out globally over the coming months."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Google announced the new control on November 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Nov 30, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The company says the opt-out covers future activity, including Search, Maps and Shopping, while history stays on.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "TechCrunch described turning off search history as the previous way to opt out of training on that history.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "allowed the tech giant to train its AI models on users’ search history"
+      },
+      {
+        "source": 2,
+        "quote": "search history unless they turned off search history entirely."
+      }
+    ],
+    "note": "TechCrunch describes the consumer policy. The following sentence documents Google’s existing exception for educational accounts."
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "Google says Search history from accounts provided by educational institutions is already excluded from generative AI training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Google does not use your Search Services History data to train generative AI models."
+      }
+    ],
+    "note": "The tip after the feedback paragraph identifies accounts obtained through an educational institution."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "The Record reported criticism from users and advocates following an email announcement and said Google gave no reason for the change.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The company faced a wave of criticism from everyday users and advocates when it announced via email over the summer"
+      },
+      {
+        "source": 6,
+        "quote": "did not say why it has updated the policy or acknowledge the prior furor."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 18,
+    "claim": "The new setting will allow an account to retain Search history and exclude future activity from generative AI training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 19,
+    "claim": "Saved history lets users revisit searches, resume AI Mode conversations and find cited sources in Search Live transcripts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "You can also resume a prior conversation with AI Mode, view your Google Lens history,"
+      }
+    ],
+    "note": "The examples under “How is my data used to tailor my experience” list all three uses, including the Search Live sources at the end of the AI Mode sentence."
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Google says saved history can inform recommendations and ads under its personalization settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "personalized recommendations and ads, based on your personalization settings."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "Google describes a phased worldwide rollout over several months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This new setting will be rolling out globally over the coming months."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Android Authority cautioned the setting may take time to appear and pointed readers to My Activity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "you may not see the update right away."
+      },
+      {
+        "source": 3,
+        "quote": "from the My Activity page when the setting becomes available."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Google points users to their Search Services History page to manage these settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "You’ll be able to review and manage your settings"
+      },
+      {
+        "source": 3,
+        "quote": "from the My Activity page when the setting becomes available."
+      }
+    ],
+    "note": "The last sentence of Google’s announcement names and links the Search Services History page on My Activity."
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "Web & App Activity still governs history and personalized recommendations for users awaiting the new Search settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Search services are still controlled by Web & App Activity."
+      }
+    ],
+    "note": "The advisory at the start of the help page addresses users who see different settings from those shown."
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "Search history can include media in addition to typed searches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "This media includes your images, files, and audio/video recordings,"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 32,
+    "claim": "Depending on settings, history can include uploaded files, Lens images and recordings from Search Live, Translate practice or voice searches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "This media includes your images, files, and audio/video recordings,"
+      }
+    ],
+    "note": "The media paragraph under “Understand how Search Services History works” lists these examples. The Save Media instructions explain when they are saved."
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Google classifies Flights, Hotels, Translate and News as Search services and names Gemini Apps and YouTube among services with separate history settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "such as Search, Maps, Shopping, Flights, Hotels, Translate, and News."
+      },
+      {
+        "source": 5,
+        "quote": "such as Chrome, Gemini Apps, Google Assistant, and YouTube."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "Google’s announced training control covers future activity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 38,
+    "claim": "Google makes no commitment in the announcement to remove data already used to train existing models.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ],
+    "note": "The two-paragraph post limits its promise to future activity and contains no retrospective commitment."
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Users may choose automatic deletion after a selected period, indefinite storage or manual deletion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Your history is saved for the period of time you choose and then auto-deleted, unless you choose to keep it indefinitely."
+      }
+    ],
+    "note": "The next sentence on the help page explicitly allows manual deletion at any time."
+  },
+  {
+    "id": 21,
+    "line": 41,
+    "claim": "Google’s existing history-off policy makes an exception for feedback.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "When Search Services History is off, your future activity won't be used to train Google’s generative AI models, unless you provide feedback."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "Google lets users turn history off alone or also delete past activity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Turn off or Turn off and delete activity."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "Google describes temporary use of recent activity to respond to queries and continued collection of data unassociated with an account for safety and operations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Google will also still collect and use data"
+      }
+    ],
+    "note": "Both items appear under “What happens to your activity” when history is off. Recent searches are its example of temporary use."
+  },
+  {
+    "id": 24,
+    "line": 46,
+    "claim": "The existing history-off rules and the new opt-out with history enabled govern different choices.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      },
+      {
+        "source": 4,
+        "quote": "Google will also still collect and use data"
+      }
+    ],
+    "note": "Compared the announcement with the help section on what happens when Search Services History is off."
+  },
+  {
+    "id": 25,
+    "line": 51,
+    "claim": "Google gives no account-specific or country-specific timetable for the new control.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This new setting will be rolling out globally over the coming months."
+      }
+    ],
+    "note": "The complete announcement gives only a worldwide rollout window."
+  },
+  {
+    "id": 26,
+    "line": 52,
+    "claim": "The announcement does not specify how feedback is handled when history is on and training is turned off.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      },
+      {
+        "source": 5,
+        "quote": "When Search Services History is off, your future activity won't be used to train Google’s generative AI models, unless you provide feedback."
+      }
+    ],
+    "note": "The announcement does not mention feedback. The explicit help-page exception applies when history is off."
+  },
+  {
+    "id": 27,
+    "line": 56,
+    "claim": "The training opt-out allows continued history and covers future activity in the named Search services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep your Search Services History on and opt out"
+      },
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 57,
+    "claim": "Google plans a global rollout over several months and points to Search Services History on My Activity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This new setting will be rolling out globally over the coming months."
+      },
+      {
+        "source": 3,
+        "quote": "from the My Activity page when the setting becomes available."
+      }
+    ],
+    "note": "The closing line of the announcement supplies the destination."
+  },
+  {
+    "id": 29,
+    "line": 58,
+    "claim": "Google promises an opt-out for future activity and does not promise retroactive removal from models.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models."
+      }
+    ],
+    "note": "The announcement identifies future activity as the scope and does not address existing model training."
+  }
+]

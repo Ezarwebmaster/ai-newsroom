@@ -14,7 +14,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Google gives no date by account or country and does not address feedback submitted with history on after a training opt-out."
+  ],
   "image_brief": null
 }
