@@ -39,6 +39,11 @@
         "text": "You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy.",
         "for": "Terms of the Amazon Ergo Open-Weights License.",
         "by": "writer"
+      },
+      {
+        "text": "Terminal-Bench Science 0.1 Ergo rank #4 pass@1 GPT-6 Astra : 67.9 Opus 5.5 : 61.2 Kimi K3.1 Pro : 35.7 Ergo : 21.3",
+        "for": "Terminal-Bench Science 0.1 pass@1 scores comparing Ergo with GPT-6 Astra, Opus 5.5, and Kimi K3.1 Pro.",
+        "by": "reviser"
       }
     ]
   },
@@ -61,6 +66,36 @@
         "text": "Your own hardware. SGLang and vLLM support Ergo from day one.",
         "for": "Day-one self-hosting support via SGLang and vLLM.",
         "by": "writer"
+      },
+      {
+        "text": "Turbo mode reaches 2,200 and is available in limited preview, with pricing to be announced later.",
+        "for": "Turbo mode limited preview status and unannounced pricing.",
+        "by": "reviser"
+      },
+      {
+        "text": "Precision Repository Download size MXFP4 Amazon-FMR/Ergo 626 GB MXFP8 Amazon-FMR/Ergo-mxfp8 1.17 TB BF16 Amazon-FMR/Ergo-bf16 2.22 TB",
+        "for": "Download sizes for MXFP4, MXFP8, and BF16 weight repositories.",
+        "by": "reviser"
+      },
+      {
+        "text": "256 routed (8 active per token) + 1 shared",
+        "for": "Mixture-of-experts layer breakdown of 256 routed experts and 1 shared expert.",
+        "by": "reviser"
+      },
+      {
+        "text": "Text only: Amazon Ergo cannot read images, screenshots, or diagrams in this release.",
+        "for": "Text-only limitation of Amazon Ergo.",
+        "by": "reviser"
+      },
+      {
+        "text": "Fixed reasoning effort: Amazon Ergo always reasons, which helps on hard tasks but uses more output tokens on simple ones.",
+        "for": "Fixed reasoning effort behavior and token usage tradeoff.",
+        "by": "reviser"
+      },
+      {
+        "text": "Narrower focus: We focused this release on coding and agentic work, so expect lower relative scores on general knowledge and scientific reasoning benchmarks.",
+        "for": "Narrower focus on coding and agentic work over general knowledge and science.",
+        "by": "reviser"
       }
     ]
   },
@@ -145,6 +180,85 @@
         "text": "Ergo is not quite as good as the latest generation of closed-weight models, but it’s close",
         "for": "Peter DeSantis quote comparing Ergo to closed-weight frontier models.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md",
+    "title": "Amazon Ergo Open-Weights License",
+    "publisher": "Amazon / Hugging Face",
+    "kind": "docs",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000 (or the equivalent in other currencies) during any consecutive 12 month period, Licensee must enter into a separate written agreement with Amazon",
+        "for": "Model-as-a-Service $20 million annual gross revenue threshold requiring a separate written agreement.",
+        "by": "reviser"
+      },
+      {
+        "text": "Licensee must not use, or facilitate others to use, Amazon Ergo to attempt to reverse engineer or reconstruct the data used to train Amazon Ergo",
+        "for": "Prohibition on reverse engineering or reconstructing Ergo's training data.",
+        "by": "reviser"
+      },
+      {
+        "text": "Amazon Ergo is not intended to be used for any prohibited practices under the EU AI Act or other applicable laws, and is not intended, designed, or validated for any use classified as high-risk under Article 6 of the EU AI Act.",
+        "for": "EU AI Act Article 6 high-risk exclusion in the Acceptable Use Policy.",
+        "by": "reviser"
+      },
+      {
+        "text": "Dated: December 1, 2026",
+        "for": "Date of the Amazon Ergo Acceptable Use Policy.",
+        "by": "reviser",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+    "publisher": "Amazon",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Trainium3 handles prefill, and the new chip takes over the decode step, speeding up token generation significantly.",
+        "for": "Trainium3SR split of prefill on Trainium3 and decode on the companion SRAM chip.",
+        "by": "reviser"
+      },
+      {
+        "text": "Published: December 01, 2026",
+        "for": "Publication date of Amazon's Trainium3SR announcement.",
+        "by": "reviser",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+    "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters",
+    "publisher": "Mashable",
+    "kind": "press",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "where it ranks second in intelligence for open-weight models but middle-of-the-pack in cost and overall performance.",
+        "for": "Mashable summary of Artificial Analysis independent evaluation of Ergo.",
+        "by": "reviser"
+      },
+      {
+        "text": "December 1, 2026",
+        "for": "Publication date of Mashable article.",
+        "by": "reviser",
+        "type": "date"
       }
     ]
   }
