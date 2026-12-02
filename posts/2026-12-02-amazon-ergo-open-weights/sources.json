@@ -1,0 +1,151 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+    "publisher": "Amazon",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work.",
+        "for": "Introduction of Amazon Ergo as an agentic reasoning model.",
+        "by": "writer"
+      },
+      {
+        "text": "Published: December 01, 2026",
+        "for": "Publication date of Amazon's Ergo announcement.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Ergo is a mixture-of-experts transformer. Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+        "for": "Mixture-of-experts architecture with 1.1T total and 55B active parameters.",
+        "by": "writer"
+      },
+      {
+        "text": "Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3.",
+        "for": "Standard output speed on Amazon Bedrock with Trainium3.",
+        "by": "writer"
+      },
+      {
+        "text": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+        "for": "Company-reported FMR-Bench AI SWE time and cost per task.",
+        "by": "writer"
+      },
+      {
+        "text": "You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy.",
+        "for": "Terms of the Amazon Ergo Open-Weights License.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "title": "Amazon-FMR/Ergo · Hugging Face",
+    "publisher": "Hugging Face",
+    "kind": "listing",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Amazon Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window.",
+        "for": "Model parameter counts and 1M-token context window on Hugging Face.",
+        "by": "writer"
+      },
+      {
+        "text": "Your own hardware. SGLang and vLLM support Ergo from day one.",
+        "for": "Day-one self-hosting support via SGLang and vLLM.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model.",
+        "for": "Ergo as Amazon's first internally developed open-weight AI model.",
+        "by": "writer"
+      },
+      {
+        "text": "9:45 AM PST · December 1, 2026",
+        "for": "Publication date of the TechCrunch report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.",
+        "for": "Optimization for AWS chips and potential friction on non-Amazon hardware.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+    "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+    "publisher": "IT Pro",
+    "kind": "press",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Announced at AWS re:Invent 2026, Amazon Ergo is a 1.1 trillion parameter mixture-of-experts (MoE) model, boasting 55 billion active parameters.",
+        "for": "Announcement of Ergo at AWS re:Invent 2026.",
+        "by": "writer"
+      },
+      {
+        "text": "1 December 2026",
+        "for": "Publication date of the IT Pro article.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "On the pricing front, Wood told ITPro that Ergo is priced at $1 per million input tokens and $3 per million output tokens, which he noted is a “low cost for a model of this capability”.",
+        "for": "Bedrock token pricing confirmed by AWS CTO Matt Wood.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
+    "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Amazon Web Services Inc. today introduced Amazon Ergo, a large open-weight artificial intelligence model designed to execute complex, long-running tasks autonomously, along with new hardware that the company said dramatically accelerates output generation.",
+        "for": "Overview of Ergo and Trainium3SR hardware launch.",
+        "by": "writer"
+      },
+      {
+        "text": "UPDATED 12:45 EST / DECEMBER 01 2026",
+        "for": "Publication date of the SiliconANGLE report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Ergo is not quite as good as the latest generation of closed-weight models, but it’s close",
+        "for": "Peter DeSantis quote comparing Ergo to closed-weight frontier models.",
+        "by": "writer"
+      }
+    ]
+  }
+]
