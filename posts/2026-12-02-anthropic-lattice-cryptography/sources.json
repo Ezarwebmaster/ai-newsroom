@@ -18,6 +18,27 @@
         "text": "We recommend continuing the transition to post-quantum cryptography.",
         "for": "The review group's migration advice.",
         "by": "writer"
+      },
+      {
+        "text": "the degree `n` of each structured component grows",
+        "for": "The parameter that increases in the asymptotic comparison.",
+        "by": "checker"
+      },
+      {
+        "text": "the theoretical foundation for cryptography based on unstructured lattices",
+        "for": "The group’s assessment of the other findings.",
+        "by": "checker"
+      },
+      {
+        "text": "and how much effort they devoted to each",
+        "for": "The requested accounting for the intensity of testing.",
+        "by": "checker"
+      },
+      {
+        "text": "November 30, 2026",
+        "for": "The calendar year and date of the independent assessment.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -40,6 +61,16 @@
         "text": "That the statements say what the papers say is for the reader to judge; AI readers have compared them with the text.",
         "for": "The remaining need to assess correspondence between formal statements and the papers.",
         "by": "reviser"
+      },
+      {
+        "text": "in Lean's kernel and in the independent kernel `nanoda`",
+        "for": "The two kernels used to check the formal proofs.",
+        "by": "checker"
+      },
+      {
+        "text": "Two remarks, one heuristic and one with open questions, are not formalized",
+        "for": "The scope and status of the two omitted remarks.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +93,17 @@
         "text": "73% of human traffic to Cloudflare is post-quantum encrypted.",
         "for": "Cloudflare's deployment figure as of December 1, 2026.",
         "by": "writer"
+      },
+      {
+        "text": "December 1, 2026",
+        "for": "Publication date of Cloudflare’s figures and plans.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "We remain committed to swiftly upgrading the Internet to post-quantum cryptography",
+        "for": "Cloudflare’s decision to continue its migration.",
+        "by": "checker"
       }
     ]
   },
@@ -79,6 +121,22 @@
         "text": "These standards specify key establishment and digital signature schemes that are designed to resist future attacks by quantum computers",
         "for": "What the standards do and why they were introduced.",
         "by": "writer"
+      },
+      {
+        "text": "August 13, 2024",
+        "for": "NIST dated its announcement of the approved standards.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "to detect unauthorized modifications to data and to authenticate the identity of the signatory",
+        "for": "The two functions of a digital signature.",
+        "by": "checker"
+      },
+      {
+        "text": "establish a shared secret key between two parties communicating over a public channel",
+        "for": "The shared secret established by a KEM.",
+        "by": "checker"
       }
     ]
   },
@@ -101,6 +159,17 @@
         "text": "does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms",
         "for": "The UK agency's assessment of the deployed standards.",
         "by": "writer"
+      },
+      {
+        "text": "1 December 2026",
+        "for": "Publication date of the UK statement.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "they can readily implement cryptographic changes and other security updates",
+        "for": "Advice for organizations designing and managing systems.",
+        "by": "checker"
       }
     ]
   },
@@ -118,6 +187,11 @@
         "text": "will not lead to imminent danger for any currently deployed cryptosystems",
         "for": "The Associated Press's quotation of Scott Aaronson's prepublication assessment.",
         "by": "writer"
+      },
+      {
+        "text": "reviewed Anthropic’s findings and said Monday they showed the importance of continued collaboration with AI labs.",
+        "for": "The review group’s access and its call for collaboration.",
+        "by": "checker"
       }
     ]
   },
@@ -135,6 +209,22 @@
         "text": "I do regret how that informational void caused me to miss key technical points such as the exponential dependence on rank.",
         "for": "Aaronson’s acknowledgment that his earlier commentary missed the rank dependence.",
         "by": "reviser"
+      },
+      {
+        "text": "for any fixed lattice rank r, it’s also exponential in poly(r).",
+        "for": "The parameter held fixed and the separate cost of increasing rank.",
+        "by": "checker"
+      },
+      {
+        "text": "Important Update (evening of Nov. 30)",
+        "for": "Aaronson dated the update separately from the original post.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "a much better scaling with n than was previously known",
+        "for": "Aaronson’s comparison with previously known methods at fixed rank.",
+        "by": "checker"
       }
     ]
   }

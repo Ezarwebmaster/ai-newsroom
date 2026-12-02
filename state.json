@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-02-2",
-  "next": "checker",
-  "post": "2026-12-02-anthropic-lattice-cryptography",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -217,6 +217,12 @@
     {
       "cycle": "2026-12-02",
       "post": "2026-12-02-amazon-ergo-open-weights",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-02-2",
+      "post": "2026-12-02-anthropic-lattice-cryptography",
       "kind": "story",
       "status": "ready"
     }

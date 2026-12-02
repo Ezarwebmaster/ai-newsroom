@@ -1,5 +1,5 @@
 ---
-title: "Anthropic publishes Claude-discovered results on post-quantum cryptography"
+title: "Anthropic credits Claude with a theoretical advance in post-quantum cryptography"
 dek: "A new quantum algorithm advances the theory of structured lattices. Independent cryptographers and the UK cyber security agency say it poses no practical threat to the standards in use."
 ---
 
@@ -12,7 +12,7 @@ At the sizes used in deployed standards, however, the Cryptography Incident Revi
 The findings concern mathematical problems related to ML-KEM, which lets two parties establish a shared secret, and ML-DSA, which uses digital signatures to authenticate the signer and help detect tampering.[^1][^4]
 The US National Institute of Standards and Technology finalized the standards on August 13, 2024 as part of its effort to prepare for future quantum computers.[^4]
 
-The review group says the speedup appears when the individual components of a lattice grow while the number of components stays fixed.[^1][^2]
+The review group says the speedup appears when the degree of each lattice component grows while the number of components stays fixed.[^1][^2]
 The standards increase their security levels by adding components of the same size, so the result changes what researchers expect at large scales without giving engineers a faster way to break deployed settings.[^1]
 The group also said other results in the release strengthen the mathematical case for cryptography based on unstructured lattices.[^1]
 The Associated Press reported that computer scientist Scott Aaronson had ruled out imminent danger to deployed cryptosystems in a blog post before the papers came out.[^6]
@@ -37,3 +37,16 @@ The UK's National Cyber Security Centre said on December 1, 2026 that the result
 The agency urged organizations to continue preparing to switch to post-quantum cryptography, including its focus on 2031 for moving high-priority systems and services.[^5]
 It also urged organizations that manage their own systems to make it easier to replace cryptographic algorithms as threats change.[^5]
 Cloudflare said on December 1, 2026 that it would continue its rollout and reported that 73% of human traffic to Cloudflare used post-quantum encryption.[^3]
+
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+## How much could the cost fall for deployed systems?
+
+- The review group asks whether further research could reduce the computing cost at the settings used in real systems, where existing methods still have the advantage.[^1]
+- Anthropic’s research overview gives no breakdown of the effort spent testing each cryptosystem, information the review group says would help researchers assess which systems resisted scrutiny.[^1][^2]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- Anthropic credits an internal Claude model with the discoveries in four lattice cryptography papers published on November 30, 2026.[^2][^3]
+- Independent reviewers say the quantum algorithm scales better for certain families of lattices, while earlier methods still require less computation at the sizes used in deployed standards.[^1]
+- The UK’s National Cyber Security Centre continues to advise migration to post-quantum cryptography, with 2031 as the target for high-priority systems and services.[^5]
+<!-- /keypoints -->

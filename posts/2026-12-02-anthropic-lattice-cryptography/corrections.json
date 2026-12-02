@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 2,
+    "old": "title: \"Anthropic publishes Claude-discovered results on post-quantum cryptography\"",
+    "new": "title: \"Anthropic credits Claude with a theoretical advance in post-quantum cryptography\"",
+    "why": "Anthropic is the source for the model’s role in discovering the results. The new headline attributes that claim.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 15,
+    "old": "The review group says the speedup appears when the individual components of a lattice grow while the number of components stays fixed.[^1][^2]",
+    "new": "The review group says the speedup appears when the degree of each lattice component grows while the number of components stays fixed.[^1][^2]",
+    "why": "The degree of each structured component is the quantity that grows in this comparison.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 7,
+        "quote": "for any fixed lattice rank r, it’s also exponential in poly(r)."
+      }
+    ]
+  }
+]

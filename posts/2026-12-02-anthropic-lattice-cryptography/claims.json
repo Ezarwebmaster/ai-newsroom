@@ -1,0 +1,437 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Anthropic credits the discoveries to an internal Claude research model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The quantum algorithm improves asymptotic performance on certain structured lattices, while independent reviewers and the UK agency find no practical threat to deployed standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 1,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      },
+      {
+        "source": 5,
+        "quote": "does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms"
+      }
+    ],
+    "note": "The CIRG assessment describes the asymptotic gain in its section on NIST structured-lattice standards."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Anthropic released four papers on November 30, 2026 and names an internal Claude model as the discoverer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "On November 30, Anthropic published four math papers about lattice-based cryptography"
+      },
+      {
+        "source": 1,
+        "quote": "November 30, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Previously known methods scale worse in the specific family of structured-lattice problems studied.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 7,
+        "quote": "for any fixed lattice rank r, it’s also exponential in poly(r)."
+      },
+      {
+        "source": 7,
+        "quote": "a much better scaling with n than was previously known"
+      }
+    ],
+    "note": "CIRG’s paragraph on asymptotic significance and footnote 3 identify increasing component degree. Aaronson explains the improved scaling for fixed rank."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "The review group judges that the method costs far more than earlier methods for the deployed parameters.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "ML-KEM establishes a shared secret and ML-DSA authenticates signers and detects changes to signed data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "establish a shared secret key between two parties communicating over a public channel"
+      },
+      {
+        "source": 4,
+        "quote": "to detect unauthorized modifications to data and to authenticate the identity of the signatory"
+      },
+      {
+        "source": 5,
+        "quote": "does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms"
+      }
+    ],
+    "note": "NIST describes the two functions under FIPS 203 and 204. CIRG identifies the relation between these schemes and module lattices."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "NIST announced the final standards on August 13, 2024 under its post-quantum standardization project.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "August 13, 2024"
+      },
+      {
+        "source": 4,
+        "quote": "These standards specify key establishment and digital signature schemes that are designed to resist future attacks by quantum computers"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "The improved scaling applies as the degree of each component increases with the rank held fixed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 7,
+        "quote": "for any fixed lattice rank r, it’s also exponential in poly(r)."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "The standardized schemes instead raise the rank at fixed degree, and the new method is more expensive for deployed parameters.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 1,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      }
+    ],
+    "note": "Footnote 3 in CIRG explicitly contrasts increasing the degree with increasing the component count at fixed degree in ML-KEM and ML-DSA."
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "CIRG says other results in the release strengthen the case for unstructured-lattice cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the theoretical foundation for cryptography based on unstructured lattices"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "AP reported that Scott Aaronson publicly ruled out imminent danger for currently deployed cryptosystems before the publication.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "will not lead to imminent danger for any currently deployed cryptosystems"
+      }
+    ],
+    "note": "The AP paragraph expressly places the blog post before Anthropic’s announcement."
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "Aaronson’s November 30 update acknowledged the exponential dependence on rank that he had missed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "I do regret how that informational void caused me to miss key technical points such as the exponential dependence on rank."
+      },
+      {
+        "source": 7,
+        "quote": "for any fixed lattice rank r, it’s also exponential in poly(r)."
+      },
+      {
+        "source": 7,
+        "quote": "Important Update (evening of Nov. 30)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "Anthropic says AI models wrote the Lean formalization.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      },
+      {
+        "source": 2,
+        "quote": "in Lean's kernel and in the independent kernel `nanoda`"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "Anthropic lists 132 main statements checked by Comparator.",
+    "status": "derived",
+    "note": "The research README’s paper-by-paper table lists 81, 24, 19 and 8 main statements, which sum to 132. Its verification table explicitly names Comparator for the main theorems."
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "Anthropic distinguishes correspondence with the written papers from formal proof verification and documents differences.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "That the statements say what the papers say is for the reader to judge; AI readers have compared them with the text."
+      },
+      {
+        "source": 2,
+        "quote": "Two remarks, one heuristic and one with open questions, are not formalized"
+      }
+    ],
+    "note": "The README points to its departures document and summarizes differences in the section on the scope of formalization."
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "Comparator replays the proofs in the Lean kernel and the independent nanoda kernel.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "in Lean's kernel and in the independent kernel `nanoda`"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 29,
+    "claim": "Anthropic says readers still need to assess whether the formal statements express the printed claims.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "That the statements say what the papers say is for the reader to judge; AI readers have compared them with the text."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 30,
+    "claim": "Two remarks were omitted from formalization and some running-time bounds differ by logarithmic factors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Two remarks, one heuristic and one with open questions, are not formalized"
+      }
+    ],
+    "note": "In the same paragraph as the quoted passage, Anthropic explains that counting machine steps changes some printed bounds by logarithmic factors."
+  },
+  {
+    "id": 19,
+    "line": 32,
+    "claim": "Several CIRG members saw the findings in advance, and the group urges labs to report resistant systems as well as discoveries.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "reviewed Anthropic’s findings and said Monday they showed the importance of continued collaboration with AI labs."
+      },
+      {
+        "source": 1,
+        "quote": "and how much effort they devoted to each"
+      }
+    ],
+    "note": "The group dates its advance briefing to November 16, 2026 in the opening paragraph. Its closing paragraph explicitly requests successful and unsuccessful investigations."
+  },
+  {
+    "id": 20,
+    "line": 36,
+    "claim": "On December 1, 2026 the UK NCSC assessed that the results pose no threat to deployed ML-KEM and ML-DSA.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "1 December 2026"
+      },
+      {
+        "source": 5,
+        "quote": "does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 37,
+    "claim": "The UK agency still encourages migration to post-quantum cryptography, with a 2031 focus for high-priority services and systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "including a focus on 2031 for migrating high-priority systems and services."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 38,
+    "claim": "The NCSC advises organizations designing and managing their own systems to allow cryptographic updates as threats change.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "they can readily implement cryptographic changes and other security updates"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 39,
+    "claim": "On December 1, 2026 Cloudflare reaffirmed its rollout and reported post-quantum encryption for 73% of its human traffic.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "December 1, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "We remain committed to swiftly upgrading the Internet to post-quantum cryptography"
+      },
+      {
+        "source": 3,
+        "quote": "73% of human traffic to Cloudflare is post-quantum encrypted."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "CIRG identifies future reductions in cost for practical systems as an open research question.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      }
+    ],
+    "note": "The assessment’s final sentence before its recommendations explicitly asks whether the cost at deployed parameters could be reduced by improvements."
+  },
+  {
+    "id": 25,
+    "line": 45,
+    "claim": "Anthropic’s README gives no system-by-system breakdown of the research effort spent on testing.",
+    "status": "absence",
+    "note": "Read the entire research overview. It gives proof-checking runtime and hardware figures, but no breakdown of research effort by tested cryptosystem."
+  },
+  {
+    "id": 26,
+    "line": 45,
+    "claim": "The review group requests testing-effort data and results for cryptosystems that resisted attack.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "and how much effort they devoted to each"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 49,
+    "claim": "Anthropic attributes the four papers’ discoveries to an internal Claude model and released them on November 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      },
+      {
+        "source": 3,
+        "quote": "On November 30, Anthropic published four math papers about lattice-based cryptography"
+      },
+      {
+        "source": 1,
+        "quote": "November 30, 2026"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 50,
+    "claim": "The new quantum scaling advantage does not give the best cost at deployed parameter sets, according to CIRG.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the degree `n` of each structured component grows"
+      },
+      {
+        "source": 1,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 51,
+    "claim": "The NCSC continues to encourage migration and identifies 2031 for high-priority systems and services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "including a focus on 2031 for migrating high-priority systems and services."
+      }
+    ]
+  }
+]
