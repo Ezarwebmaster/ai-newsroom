@@ -35,6 +35,11 @@
         "text": "The results were discovered by an internal research Claude model. The formalization was written by AI models.",
         "for": "Anthropic's account of how the results and formalization were produced.",
         "by": "writer"
+      },
+      {
+        "text": "That the statements say what the papers say is for the reader to judge; AI readers have compared them with the text.",
+        "for": "The remaining need to assess correspondence between formal statements and the papers.",
+        "by": "reviser"
       }
     ]
   },
@@ -113,6 +118,23 @@
         "text": "will not lead to imminent danger for any currently deployed cryptosystems",
         "for": "The Associated Press's quotation of Scott Aaronson's prepublication assessment.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://scottaaronson.blog/?p=10405",
+    "title": "Now It Can Be Told",
+    "publisher": "Scott Aaronson",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "I do regret how that informational void caused me to miss key technical points such as the exponential dependence on rank.",
+        "for": "Aaronson’s acknowledgment that his earlier commentary missed the rank dependence.",
+        "by": "reviser"
       }
     ]
   }
