@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-02-2",
+  "model": "OpenAI GPT-6 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Anthropic publishes Claude-found lattice cryptography results; experts see no practical threat",
+      "type": "research",
+      "summary": "Anthropic released four lattice-cryptography papers and Lean formalizations, attributing the discoveries to an internal Claude model. One gives an asymptotically faster quantum attack on certain structured-lattice problems. Independent cryptographers and the UK NCSC say it poses no practical threat to deployed ML-KEM and ML-DSA standards and recommend continuing the post-quantum transition.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+          "publisher": "Anthropic",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://cirg.org/statements/1/",
+          "publisher": "Cryptography Incident Review Group",
+          "published": "2026-11-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf",
+          "publisher": "UK National Cyber Security Centre",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/01/ai-anthropic-encryption-quantum-agility",
+          "publisher": "Axios",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nvidia and Cerebras partner to split AI inference between GPUs and wafer-scale systems",
+      "type": "product",
+      "summary": "Nvidia and Cerebras announced a multiyear inference collaboration pairing GB300 NVL72 racks for prompt processing with CS-3 systems for token generation, coordinated by Nvidia Dynamo. They say customer deployments have begun and Cerebras Cloud availability is expected in 2026. The announcement describes a 2027 hardware roadmap but provides no comparative performance measurements or pricing.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "publisher": "Nvidia",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "publisher": "Cerebras",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai/",
+          "publisher": "ServeTheHome",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Eon raises $250 million at a $7 billion valuation to expand AI data infrastructure",
+      "type": "funding",
+      "summary": "Eon announced a Georgian-led $250 million round at a $7 billion valuation to develop products, expand geographically and pursue acquisitions. Its platform combines data protection, fresh data for AI and synthetic environments for testing agents. Eon reports more than tenfold annual recurring revenue growth without disclosing revenue, and says more than 500 companies use its Era testing product.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+          "publisher": "Eon",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-01",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
