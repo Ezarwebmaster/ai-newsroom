@@ -44,6 +44,71 @@
         "text": "Terminal-Bench Science 0.1 Ergo rank #4 pass@1 GPT-6 Astra : 67.9 Opus 5.5 : 61.2 Kimi K3.1 Pro : 35.7 Ergo : 21.3",
         "for": "Terminal-Bench Science 0.1 pass@1 scores comparing Ergo with GPT-6 Astra, Opus 5.5, and Kimi K3.1 Pro.",
         "by": "reviser"
+      },
+      {
+        "text": "In your coding tools. Works with Claude Code, Codex, OpenCode, and Kiro.",
+        "for": "Ergo availability in Kiro and other coding tools.",
+        "by": "checker"
+      },
+      {
+        "text": "On Amazon SageMaker AI. Fine-tune and host Ergo on AWS.",
+        "for": "Fine-tuning and hosting Ergo on Amazon SageMaker AI.",
+        "by": "checker"
+      },
+      {
+        "text": "We built the infrastructure behind Ergo from scratch in 11 months, allowing us to scale pretraining, data, and post-training. Ergo was pretrained on large GPU clusters on AWS and post-trained on a mix of accelerators, including Trainium.",
+        "for": "Eleven-month pretraining infrastructure build, AWS GPU pretraining, and Trainium post-training.",
+        "by": "checker"
+      },
+      {
+        "text": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining.",
+        "for": "Company-reported 96% goodput during pretraining.",
+        "by": "checker"
+      },
+      {
+        "text": "It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities.",
+        "for": "Amazon Bedrock input and output token prices in the announcement.",
+        "by": "checker"
+      },
+      {
+        "text": "Zero data retention. Amazon does not store your prompts or outputs, and never uses them to train models. Ergo runs on the AWS Nitro System with zero operator access.",
+        "for": "Zero data retention and AWS Nitro System isolation on Amazon Bedrock.",
+        "by": "checker"
+      },
+      {
+        "text": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed.",
+        "for": "Turbo mode output speed of 2,200 tokens per second on Trainium3 and Trainium3SR.",
+        "by": "checker"
+      },
+      {
+        "text": "Ergo performs strongly on common agentic benchmarks, such as DeepSWE, AutomationBench-AA, and Terminal-Bench Science 0.1. It ranks first among U.S. open-weights models on all seven coding benchmarks we report, and first or second among all the open-weights models we compare against.",
+        "for": "Amazon's benchmark summary and U.S. open-weight ranking claim.",
+        "by": "checker"
+      },
+      {
+        "text": "Best open-weights score. Score 65.4 Score 58.6 Score 44.3 Score 39.4 Score 28.1 Score 26.4 Score 51.3 Score 4.1 Score 78.7 Score 85.3 Score 80.8",
+        "for": "FMR-Bench AI SWE pass@1 scores for Ergo (65.4), Kimi K3.1 Pro (58.6), Opus 5.5 (85.3), and GPT-6 Astra (80.8).",
+        "by": "checker"
+      },
+      {
+        "text": "In addition, we worked with specialized firms to evaluate Ergo under Amazon’s Frontier Model Safety Framework, including on Offensive Cyberoperations, Chemical, Biological, Radiological and Nuclear (CBRN) capabilities, Loss of Control, and Harmful Manipulation.",
+        "for": "External safety evaluations across offensive cyber, CBRN, loss of control, and manipulation.",
+        "by": "checker"
+      },
+      {
+        "text": "You can read more about our approach to evaluations in Ergo’s AI Service Card and our upcoming Frontier Model Safety Report.",
+        "for": "Reference to an upcoming, undated Frontier Model Safety Report.",
+        "by": "checker"
+      },
+      {
+        "text": "We measure loss on two held-out datasets: code, from a snapshot that predates widespread use of AI coding agents, and documents. Neither is publicly available, and both were deduplicated against Ergo’s training data.",
+        "for": "Amazon's held-out evaluation datasets are not publicly available.",
+        "by": "checker"
+      },
+      {
+        "text": "The chart gives no numeric training compute, so the second column gives each model's order along the compute axis.",
+        "for": "Amazon's scaling chart discloses no numeric training compute.",
+        "by": "checker"
       }
     ]
   },
@@ -60,7 +125,11 @@
       {
         "text": "Amazon Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window.",
         "for": "Model parameter counts and 1M-token context window on Hugging Face.",
-        "by": "writer"
+        "by": "writer",
+        "withdrawn": {
+          "by": "checker",
+          "why": "The sentence on the Hugging Face model card begins 'Ergo is a 1.1 trillion parameter…' without 'Amazon'."
+        }
       },
       {
         "text": "Your own hardware. SGLang and vLLM support Ergo from day one.",
@@ -96,6 +165,31 @@
         "text": "Narrower focus: We focused this release on coding and agentic work, so expect lower relative scores on general knowledge and scientific reasoning benchmarks.",
         "for": "Narrower focus on coding and agentic work over general knowledge and science.",
         "by": "reviser"
+      },
+      {
+        "text": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window.",
+        "for": "Exact Hugging Face model card sentence giving parameter counts and 1M-token context window.",
+        "by": "checker"
+      },
+      {
+        "text": "Precision MXFP4 Context window 1M tokens Maximum output 128K tokens Knowledge cutoff June 2026",
+        "for": "MXFP4 precision, 1M context window, 128K max output, and June 2026 knowledge cutoff on Hugging Face.",
+        "by": "checker"
+      },
+      {
+        "text": "Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second.",
+        "for": "Bedrock input, cached input, and output token prices on the model card.",
+        "by": "checker"
+      },
+      {
+        "text": "Software engineering: 74.2% on DeepSWE, 31.5% on FrontierSWE v2, 46.2% on Terminal-Bench 4.0, and 65.4% on FMR-Bench AI SWE, our internal benchmark of real engineering tasks.",
+        "for": "Benchmark scores on DeepSWE, FrontierSWE v2, Terminal-Bench 4.0, and FMR-Bench AI SWE.",
+        "by": "checker"
+      },
+      {
+        "text": "Evaluated for release under Amazon's Frontier Model Safety Framework. For more information, refer to the forthcoming Ergo Frontier Model Safety Report.",
+        "for": "Forthcoming status of the Ergo Frontier Model Safety Report.",
+        "by": "checker"
       }
     ]
   },
@@ -124,6 +218,21 @@
         "text": "Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems.",
         "for": "Optimization for AWS chips and potential friction on non-Amazon hardware.",
         "by": "writer"
+      },
+      {
+        "text": "More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”",
+        "for": "TechCrunch framing of protecting enterprise prompt and data context exhaust.",
+        "by": "checker"
+      },
+      {
+        "text": "“Customers want two things in particular. One is they they want to make sure that their prompts are private and no one sees their prompts,” Diamant said. Secondly, he adds, they want to control costs.",
+        "for": "Ron Diamant on enterprise demand for private prompts and cost control.",
+        "by": "checker"
+      },
+      {
+        "text": "The new leader launched an initiative in which the chip teams and the AI model teams had to work closely together, even to the point where each team had to shlep to the other’s offices and work there once a week.",
+        "for": "Close collaboration between Amazon's chip and AI model teams.",
+        "by": "checker"
       }
     ]
   },
@@ -152,6 +261,16 @@
         "text": "On the pricing front, Wood told ITPro that Ergo is priced at $1 per million input tokens and $3 per million output tokens, which he noted is a “low cost for a model of this capability”.",
         "for": "Bedrock token pricing confirmed by AWS CTO Matt Wood.",
         "by": "writer"
+      },
+      {
+        "text": "With Trainium3SR, the chip essentially “puts those weights right next to the compute” – streamlining the process and speeding up inference capabilities.",
+        "for": "IT Pro description of Trainium3SR placing model weights next to compute.",
+        "by": "checker"
+      },
+      {
+        "text": "Indeed, AWS said Trainium3SR uses high levels of static random-access memory (SRAM), ensuring that a group of chips can hold an entire model on-chip, rather than in external memory.",
+        "for": "Trainium3SR use of high-capacity on-chip SRAM memory.",
+        "by": "checker"
       }
     ]
   },
@@ -180,6 +299,16 @@
         "text": "Ergo is not quite as good as the latest generation of closed-weight models, but it’s close",
         "for": "Peter DeSantis quote comparing Ergo to closed-weight frontier models.",
         "by": "writer"
+      },
+      {
+        "text": "When running on AWS infrastructure, Ergo costs $1 per million input tokens and $3 per million output tokens. “That’s a fraction of the cost of models of similar capabilities,” DeSantis said, “and this isn’t a promotion. This is our price until we find a way to reduce your AI cost even further.”",
+        "for": "Peter DeSantis stating that Bedrock pricing is not a promotion and holds until AWS reduces costs further.",
+        "by": "checker"
+      },
+      {
+        "text": "Not long ago, open-weight capabilities were widely regarded as being far inferior to commercial “frontier” models, but “now they have gotten really, really close on quality,” said David DeSanto, chief executive of AI development platform maker Anaconda Inc.",
+        "for": "Anaconda CEO David DeSanto quote on open-weight model quality.",
+        "by": "checker"
       }
     ]
   },
@@ -236,6 +365,11 @@
         "for": "Publication date of Amazon's Trainium3SR announcement.",
         "by": "reviser",
         "type": "date"
+      },
+      {
+        "text": "Trainium3SR is available today in limited preview, with more capacity to be added over the next few months.",
+        "for": "Trainium3SR limited preview status and lack of general-availability date.",
+        "by": "checker"
       }
     ]
   },
@@ -259,6 +393,81 @@
         "for": "Publication date of Mashable article.",
         "by": "reviser",
         "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "title": "Amazon Ergo-1.0 - Amazon Bedrock",
+    "publisher": "Amazon Web Services",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-02",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Max output tokens: 128K tokens (131,072) Knowledge cutoff: May 2026 End User License Agreements and Terms of Use: Amazon Ergo Open-Weights License",
+        "for": "AWS Bedrock model card listing a May 2026 knowledge cutoff and 128K (131,072) max output tokens.",
+        "by": "checker"
+      },
+      {
+        "text": "Global CRIS (Standard tier) $1.00 $3.00 $0.03 $1.25 US CRIS (Standard tier) $1.10 $3.30 $0.033 $1.375",
+        "for": "Global vs. US cross-Region inference pricing on Amazon Bedrock, including 30-minute cache write rates.",
+        "by": "checker"
+      },
+      {
+        "text": "Amazon Ergo-1.0 is available through US Geo and Global cross-Region inference only. In-Region inference is not supported.",
+        "for": "Bedrock access limited to US Geo and Global cross-Region inference, with single-Region inference unsupported.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://recipes.vllm.ai/Amazon-FMR/Ergo",
+    "title": "Amazon-FMR/Ergo | vLLM Recipes",
+    "publisher": "vLLM",
+    "kind": "docs",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Updated 2026-12-01",
+        "for": "Date of the vLLM Ergo deployment recipe.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Use the dedicated Ergo image vllm/vllm-openai:amazon-fmr-ergo until Ergo support is in a vLLM release. The tag is multi-arch: x86_64 (B300, H200) and arm64 (GB300, GB200).",
+        "for": "Dedicated vLLM container image and qualified Nvidia B300, H200, GB300, and GB200 hardware families.",
+        "by": "checker"
+      },
+      {
+        "text": "The DSpark draft is released separately as Amazon-FMR/Ergo-dspark",
+        "for": "Separate release of the Amazon-FMR/Ergo-dspark speculative-decoding draft model.",
+        "by": "checker"
+      },
+      {
+        "text": "One engine on one 8 x H200 node: attention TP4 and DP2, routed experts EP8 on Marlin (MXFP4 weights), all-gather / reduce-scatter dispatch, one API server per DP rank behind vllm-router, DSpark draft with 8 tokens.",
+        "for": "Single-node eight-GPU H200 preset for MXFP4 weights with DSpark draft.",
+        "by": "checker"
+      },
+      {
+        "text": "One engine on one 8 x B300 node: attention TP8, routed experts EP8 on DeepGEMM MegaMoE with the BF16 shared expert fused into the same launch, DSpark draft with 8 tokens",
+        "for": "Single-node eight-GPU B300 preset.",
+        "by": "checker"
+      },
+      {
+        "text": "The engine, router setup and session keys of gb300_dep2_tp4 on two GB200 trays (8 GPUs) in one NVL72 domain",
+        "for": "Dual four-GPU GB200 tray preset.",
+        "by": "checker"
+      },
+      {
+        "text": "One engine over two 4-GPU GB300 trays: attention TP4 per tray and DP2 across trays, routed experts EP8 on DeepGEMM MegaMoE with the BF16 shared expert fused into the same launch, DSpark draft with 8 tokens",
+        "for": "Dual four-GPU GB300 tray preset.",
+        "by": "checker"
       }
     ]
   }

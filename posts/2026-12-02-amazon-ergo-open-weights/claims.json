@@ -1,0 +1,613 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Amazon released Ergo, a 1.1-trillion-parameter open-weight model built for coding and agentic tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work."
+      },
+      {
+        "source": 1,
+        "quote": "the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
+      },
+      {
+        "source": 2,
+        "quote": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The 55-billion-active-parameter model launched on December 1, 2026 on Hugging Face and Amazon Bedrock alongside AWS's Trainium3SR hardware.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published: December 01, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+      },
+      {
+        "source": 5,
+        "quote": "Amazon Web Services Inc. today introduced Amazon Ergo, a large open-weight artificial intelligence model designed to execute complex, long-running tasks autonomously, along with new hardware that the company said dramatically accelerates output generation."
+      },
+      {
+        "source": 7,
+        "quote": "Published: December 01, 2026"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Amazon introduced Ergo on December 1, 2026 at AWS re:Invent, and TechCrunch described it as Amazon's first internally developed open-weight AI model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published: December 01, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model."
+      },
+      {
+        "source": 4,
+        "quote": "Announced at AWS re:Invent 2026, Amazon Ergo is a 1.1 trillion parameter mixture-of-experts (MoE) model, boasting 55 billion active parameters."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Ergo is a mixture-of-experts transformer with 1.1 trillion total parameters, 55 billion active per token, a 1-million-token context window, and up to 128,000 output tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ergo is a mixture-of-experts transformer. Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
+      },
+      {
+        "source": 2,
+        "quote": "Precision MXFP4 Context window 1M tokens Maximum output 128K tokens Knowledge cutoff June 2026"
+      }
+    ],
+    "note": "Amazon's architecture panel on the announcement page also lists 1.1T total parameters, 55B active per token, 1M context window tokens, and 128K maximum output tokens."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Amazon released the weights on Hugging Face under the Amazon Ergo Open-Weights License and opened managed access on Amazon Bedrock and in Kiro on December 1, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published: December 01, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "In your coding tools. Works with Claude Code, Codex, OpenCode, and Kiro."
+      },
+      {
+        "source": 2,
+        "quote": "Precision Repository Download size MXFP4 Amazon-FMR/Ergo 626 GB MXFP8 Amazon-FMR/Ergo-mxfp8 1.17 TB BF16 Amazon-FMR/Ergo-bf16 2.22 TB"
+      },
+      {
+        "source": 6,
+        "quote": "Dated: December 1, 2026"
+      }
+    ],
+    "note": "The closing paragraph of Amazon's announcement states that users can get started on Amazon Bedrock and that Ergo is available in Kiro on the launch day."
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "The free-of-charge Amazon Ergo Open-Weights License permits running, fine-tuning, modifying, redistributing, and building Ergo into commercial products under an acceptable use policy.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy."
+      }
+    ],
+    "note": "The preceding sentence of Amazon's License section states that the Amazon Ergo Open-Weights License is free of charge."
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "Companies operating a Model-as-a-Service business whose aggregate annual gross revenue exceeds $20 million must sign a separate written agreement with Amazon before offering Ergo via hosted API or fine-tuning.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000 (or the equivalent in other currencies) during any consecutive 12 month period, Licensee must enter into a separate written agreement with Amazon"
+      }
+    ],
+    "note": "Section 3 of LICENSE.md defines a Model-as-a-Service business as providing third parties with model inference or fine-tuning via API or hosted endpoint."
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "The license prohibits reverse-engineering or reconstructing Ergo's training data, and the acceptable use policy excludes high-risk uses under Article 6 of the EU AI Act.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Licensee must not use, or facilitate others to use, Amazon Ergo to attempt to reverse engineer or reconstruct the data used to train Amazon Ergo"
+      },
+      {
+        "source": 6,
+        "quote": "Amazon Ergo is not intended to be used for any prohibited practices under the EU AI Act or other applicable laws, and is not intended, designed, or validated for any use classified as high-risk under Article 6 of the EU AI Act."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "Developers can self-host the MXFP4 weights via vLLM or SGLang, or fine-tune and host Ergo on Amazon SageMaker AI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On Amazon SageMaker AI. Fine-tune and host Ergo on AWS."
+      },
+      {
+        "source": 2,
+        "quote": "Your own hardware. SGLang and vLLM support Ergo from day one."
+      },
+      {
+        "source": 2,
+        "quote": "Precision MXFP4 Context window 1M tokens Maximum output 128K tokens Knowledge cutoff June 2026"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "Hugging Face lists MXFP4 (626 GB), MXFP8 (1.17 TB), and BF16 (2.22 TB) weight repositories, 256 routed experts (8 active per token) plus 1 shared expert, and a June 2026 knowledge cutoff.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Precision Repository Download size MXFP4 Amazon-FMR/Ergo 626 GB MXFP8 Amazon-FMR/Ergo-mxfp8 1.17 TB BF16 Amazon-FMR/Ergo-bf16 2.22 TB"
+      },
+      {
+        "source": 2,
+        "quote": "256 routed (8 active per token) + 1 shared"
+      },
+      {
+        "source": 2,
+        "quote": "Precision MXFP4 Context window 1M tokens Maximum output 128K tokens Knowledge cutoff June 2026"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "Amazon's Bedrock model card lists a May 2026 knowledge cutoff.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Knowledge cutoff: May 2026"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 24,
+    "claim": "Amazon reported that its Frontier Model Research team built the pretraining infrastructure in 11 months, achieved 96% goodput on AWS GPU clusters, and post-trained on accelerators including Trainium.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We built the infrastructure behind Ergo from scratch in 11 months, allowing us to scale pretraining, data, and post-training. Ergo was pretrained on large GPU clusters on AWS and post-trained on a mix of accelerators, including Trainium."
+      },
+      {
+        "source": 1,
+        "quote": "Our pretraining infrastructure is fault-tolerant and bitwise deterministic, achieving 96% goodput throughout pretraining."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "TechCrunch noted that Ergo was optimized for AWS chips and questioned how easily external users can run it on non-Amazon hardware at first.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Ergo has, perhaps unsurprisingly, been optimized to run on Amazon’s homegrown chips and AI systems."
+      }
+    ],
+    "note": "The preceding sentence in TechCrunch notes that 'it’s a little unclear how easy that will be to do at first' on external infrastructure."
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "Official vLLM recipes qualify MXFP4 self-hosting on 8-GPU Nvidia H200 or B300 nodes and dual 4-GPU GB200 or GB300 trays using a dedicated container image and the separate Ergo-dspark draft model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "Use the dedicated Ergo image vllm/vllm-openai:amazon-fmr-ergo until Ergo support is in a vLLM release. The tag is multi-arch: x86_64 (B300, H200) and arm64 (GB300, GB200)."
+      },
+      {
+        "source": 10,
+        "quote": "The DSpark draft is released separately as Amazon-FMR/Ergo-dspark"
+      },
+      {
+        "source": 10,
+        "quote": "One engine on one 8 x H200 node: attention TP4 and DP2, routed experts EP8 on Marlin (MXFP4 weights)"
+      },
+      {
+        "source": 10,
+        "quote": "One engine on one 8 x B300 node: attention TP8, routed experts EP8 on DeepGEMM MegaMoE"
+      },
+      {
+        "source": 10,
+        "quote": "The engine, router setup and session keys of gb300_dep2_tp4 on two GB200 trays (8 GPUs) in one NVL72 domain"
+      },
+      {
+        "source": 10,
+        "quote": "One engine over two 4-GPU GB300 trays: attention TP4 per tray and DP2 across trays"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 32,
+    "claim": "On Amazon Bedrock, Ergo is advertised at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, with zero data retention and AWS Nitro System isolation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities."
+      },
+      {
+        "source": 1,
+        "quote": "Zero data retention. Amazon does not store your prompts or outputs, and never uses them to train models. Ergo runs on the AWS Nitro System with zero operator access."
+      },
+      {
+        "source": 2,
+        "quote": "Ergo is available on Amazon Bedrock at $1 per million input tokens, $0.03 per million cached input tokens, and $3 per million output tokens, at over 400 output tokens per second."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 34,
+    "claim": "AWS Bedrock documentation prices global cross-region inference at $1.00 input, $0.03 cache read, $1.25 30-minute cache write, and $3.00 output per million tokens, prices U.S. cross-region routing at $1.10 input and $3.30 output, and states that in-region inference is unsupported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Global CRIS (Standard tier) $1.00 $3.00 $0.03 $1.25 US CRIS (Standard tier) $1.10 $3.30 $0.033 $1.375"
+      },
+      {
+        "source": 9,
+        "quote": "Amazon Ergo-1.0 is available through US Geo and Global cross-Region inference only. In-Region inference is not supported."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 36,
+    "claim": "Peter DeSantis said at re:Invent on December 1, 2026 that the Bedrock rate isn't a promotion and holds until AWS reduces costs further.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "UPDATED 12:45 EST / DECEMBER 01 2026"
+      },
+      {
+        "source": 5,
+        "quote": "this isn’t a promotion. This is our price until we find a way to reduce your AI cost even further."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "Amazon reported over 400 output tokens per second on standard Trainium3 Bedrock deployments and 2,200 output tokens per second in limited-preview Turbo mode on Trainium3SR.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3."
+      },
+      {
+        "source": 1,
+        "quote": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "The Hugging Face model card states that pricing for limited-preview Turbo mode has not yet been announced.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Turbo mode reaches 2,200 and is available in limited preview, with pricing to be announced later."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Amazon said Trainium3SR splits inference by running prefill on Trainium3 and decode on the companion SRAM-based chip.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Trainium3 handles prefill, and the new chip takes over the decode step, speeding up token generation significantly."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "IT Pro reported that Trainium3SR pairs Trainium3 with high-capacity SRAM memory to keep model weights next to compute.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "With Trainium3SR, the chip essentially “puts those weights right next to the compute” – streamlining the process and speeding up inference capabilities."
+      },
+      {
+        "source": 4,
+        "quote": "Indeed, AWS said Trainium3SR uses high levels of static random-access memory (SRAM), ensuring that a group of chips can hold an entire model on-chip, rather than in external memory."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "TechCrunch wrote that Ergo helps enterprises protect prompt context exhaust, while Ron Diamant said customers want private prompts and lower costs and described close chip-and-model team collaboration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”"
+      },
+      {
+        "source": 3,
+        "quote": "they want to make sure that their prompts are private and no one sees their prompts,” Diamant said. Secondly, he adds, they want to control costs."
+      },
+      {
+        "source": 3,
+        "quote": "The new leader launched an initiative in which the chip teams and the AI model teams had to work closely together"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 47,
+    "claim": "Amazon reported 74.2% pass@1 on DeepSWE, 31.5% on FrontierSWE v2, and 46.2% pass@1 on Terminal-Bench 4.0, ranking first among U.S. open-weight models it compared.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It ranks first among U.S. open-weights models on all seven coding benchmarks we report, and first or second among all the open-weights models we compare against."
+      },
+      {
+        "source": 2,
+        "quote": "Software engineering: 74.2% on DeepSWE, 31.5% on FrontierSWE v2, 46.2% on Terminal-Bench 4.0, and 65.4% on FMR-Bench AI SWE, our internal benchmark of real engineering tasks."
+      }
+    ],
+    "note": "Amazon's announcement highlights bar and benchmark table report identical scores (74.2, 31.5, and 46.2)."
+  },
+  {
+    "id": 24,
+    "line": 48,
+    "claim": "On the public AutomationBench-AA leaderboard cited by Amazon, Ergo scored 70.0, behind Kimi K3.1 Pro at 73.3 and ahead of Opus 5.5 at 69.5 and GPT-6 Astra at 68.5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ergo performs strongly on common agentic benchmarks, such as DeepSWE, AutomationBench-AA, and Terminal-Bench Science 0.1."
+      }
+    ],
+    "note": "Verified in Amazon's AutomationBench-AA chart and table (Kimi K3.1 Pro 73.3, Ergo 70.0, Opus 5.5 69.5, GPT-6 Astra 68.5; reference table also lists closed model Fable 5.2 at 76.4)."
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "On Amazon's internal FMR-Bench AI SWE suite, Amazon reported 65.4% for Ergo at 14.3 minutes and $1.41 per task, versus 58.6% at 21.7 minutes and $1.58 for Kimi K3.1 Pro, 85.3% for Opus 5.5, and 80.8% for GPT-6 Astra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost."
+      },
+      {
+        "source": 1,
+        "quote": "Best open-weights score. Score 65.4 Score 58.6 Score 44.3 Score 39.4 Score 28.1 Score 26.4 Score 51.3 Score 4.1 Score 78.7 Score 85.3 Score 80.8"
+      }
+    ],
+    "note": "Kimi K3.1 Pro's 21.7 minutes and $1.58 per task appear in the AI SWE time-and-cost chart right below the cited sentence in Amazon's announcement."
+  },
+  {
+    "id": 26,
+    "line": 51,
+    "claim": "Mashable reported that Artificial Analysis ranked Ergo second in intelligence among open-weight models and middle-of-the-pack on cost and overall performance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "where it ranks second in intelligence for open-weight models but middle-of-the-pack in cost and overall performance."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 52,
+    "claim": "The Hugging Face model card notes that Ergo is text-only, uses fixed reasoning effort, and focuses on coding and agentic tasks rather than general knowledge or science.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Text only: Amazon Ergo cannot read images, screenshots, or diagrams in this release."
+      },
+      {
+        "source": 2,
+        "quote": "Fixed reasoning effort: Amazon Ergo always reasons, which helps on hard tasks but uses more output tokens on simple ones."
+      },
+      {
+        "source": 2,
+        "quote": "Narrower focus: We focused this release on coding and agentic work, so expect lower relative scores on general knowledge and scientific reasoning benchmarks."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 53,
+    "claim": "On Terminal-Bench Science 0.1, Amazon reported 21.3% pass@1 for Ergo, behind GPT-6 Astra at 67.9%, Opus 5.5 at 61.2%, and Kimi K3.1 Pro at 35.7%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Terminal-Bench Science 0.1 Ergo rank #4 pass@1 GPT-6 Astra : 67.9 Opus 5.5 : 61.2 Kimi K3.1 Pro : 35.7 Ergo : 21.3"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 55,
+    "claim": "DeSantis said Ergo is close to but not quite as good as the latest closed-weight models, and Anaconda CEO David DeSanto said open-weight models have gotten very close on quality.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Ergo is not quite as good as the latest generation of closed-weight models, but it’s close"
+      },
+      {
+        "source": 5,
+        "quote": "now they have gotten really, really close on quality,” said David DeSanto, chief executive of AI development platform maker Anaconda Inc."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 60,
+    "claim": "Amazon evaluated Ergo with external firms on offensive cyber, CBRN, loss-of-control, and manipulation risks, and gives no publication date for the forthcoming Frontier Model Safety Report.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In addition, we worked with specialized firms to evaluate Ergo under Amazon’s Frontier Model Safety Framework, including on Offensive Cyberoperations, Chemical, Biological, Radiological and Nuclear (CBRN) capabilities, Loss of Control, and Harmful Manipulation."
+      },
+      {
+        "source": 1,
+        "quote": "You can read more about our approach to evaluations in Ergo’s AI Service Card and our upcoming Frontier Model Safety Report."
+      },
+      {
+        "source": 2,
+        "quote": "Evaluated for release under Amazon's Frontier Model Safety Framework. For more information, refer to the forthcoming Ergo Frontier Model Safety Report."
+      }
+    ],
+    "note": "Checked the announcement and Hugging Face model card in full; both call the safety report upcoming/forthcoming without a date."
+  },
+  {
+    "id": 31,
+    "line": 61,
+    "claim": "AWS says Trainium3SR will gain preview capacity over the coming months and gives no general-availability date.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Trainium3SR is available today in limited preview, with more capacity to be added over the next few months."
+      }
+    ],
+    "note": "Read the full Trainium3SR announcement; unlike Trainium4 (slated for the second half of 2027), Trainium3SR has no general-availability date."
+  },
+  {
+    "id": 32,
+    "line": 62,
+    "claim": "Amazon does not disclose numeric pretraining compute, total training tokens, or its private FMR-Bench and held-out loss datasets.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We measure loss on two held-out datasets: code, from a snapshot that predates widespread use of AI coding agents, and documents. Neither is publicly available, and both were deduplicated against Ergo’s training data."
+      },
+      {
+        "source": 1,
+        "quote": "The chart gives no numeric training compute, so the second column gives each model's order along the compute axis."
+      }
+    ],
+    "note": "Checked the full announcement and Hugging Face model card; neither gives total training compute or token count, and FMR-Bench tasks are held out internally."
+  },
+  {
+    "id": 33,
+    "line": 66,
+    "claim": "Amazon released Ergo on December 1, 2026 as a 1.1-trillion-parameter (55-billion-active) open-weight coding and agent model with a 1-million-token context window on Hugging Face and Bedrock.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published: December 01, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
+      },
+      {
+        "source": 2,
+        "quote": "Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 67,
+    "claim": "Ergo's license permits free commercial use except for hosted-API providers above $20 million in annual revenue, and Bedrock global routing costs $1 input and $3 output per million tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "You can run, fine-tune, modify, and redistribute Ergo, and build it into commercial products, as long as you follow the acceptable use policy."
+      },
+      {
+        "source": 6,
+        "quote": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000 (or the equivalent in other currencies) during any consecutive 12 month period, Licensee must enter into a separate written agreement with Amazon"
+      },
+      {
+        "source": 9,
+        "quote": "Global CRIS (Standard tier) $1.00 $3.00 $0.03 $1.25 US CRIS (Standard tier) $1.10 $3.30 $0.033 $1.375"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 68,
+    "claim": "Amazon reports 400+ output tokens per second on Trainium3 and 2,200 in Trainium3SR preview, while independent evaluations place Ergo among leading open-weight coding models behind frontier closed rivals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3."
+      },
+      {
+        "source": 1,
+        "quote": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed."
+      },
+      {
+        "source": 5,
+        "quote": "Ergo is not quite as good as the latest generation of closed-weight models, but it’s close"
+      },
+      {
+        "source": 8,
+        "quote": "where it ranks second in intelligence for open-weight models but middle-of-the-pack in cost and overall performance."
+      }
+    ]
+  }
+]

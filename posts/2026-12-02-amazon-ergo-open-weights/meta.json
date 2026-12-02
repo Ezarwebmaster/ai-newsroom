@@ -17,7 +17,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Hugging Face lists a June 2026 cutoff while AWS Bedrock says May 2026; neither Trainium3SR general availability nor the safety report has a date."
+  ],
   "image_brief": null
 }

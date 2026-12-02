@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 6,
+    "old": "Amazon introduced Ergo on December 1, 2026 at AWS re:Invent, marking the company's first internally developed open-weight AI model.[^1][^4]",
+    "new": "Amazon introduced Ergo on December 1, 2026 at AWS re:Invent, marking what TechCrunch called the company's first internally developed open-weight AI model.[^1][^3][^4]",
+    "why": "Neither Amazon's announcement nor IT Pro calls Ergo Amazon's first internally developed open-weight AI model; TechCrunch reports that characterization.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 17,
+    "old": "Developers can serve the 8-bit `mxfp4` weights on their own hardware through `vLLM` or `SGLang`, or fine-tune and host the model on Amazon SageMaker AI.[^1][^2]",
+    "new": "Developers can serve the `MXFP4` weights on their own hardware through `vLLM` or `SGLang`, or fine-tune and host the model on Amazon SageMaker AI.[^1][^2]",
+    "why": "Neither cited source describes MXFP4 as 8-bit; MXFP4 is a 4-bit format, distinct from the separate MXFP8 repository.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Precision MXFP4 Context window 1M tokens Maximum output 128K tokens Knowledge cutoff June 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Your own hardware. SGLang and vLLM support Ergo from day one."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 27,
+    "old": "AWS Senior Vice President Peter DeSantis said at re:Invent on December 1, 2026 that the pricing is permanent rather than promotional.[^5]",
+    "new": "AWS Senior Vice President Peter DeSantis said at re:Invent on December 1, 2026 that the rate \"isn't a promotion\" and holds until AWS reduces costs further.[^5]",
+    "why": "DeSantis did not call the pricing permanent; he said it is not a promotion and remains the price until AWS finds a way to reduce AI costs further.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "this isn’t a promotion. This is our price until we find a way to reduce your AI cost even further."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 34,
+    "old": "AWS chips vice president Ron Diamant told TechCrunch that closer collaboration between chip and model teams was aimed at cutting inference costs and protecting enterprise \"context exhaust\" from third-party model providers.[^3]",
+    "new": "TechCrunch wrote that Ergo helps enterprises protect prompt \"context exhaust,\" while AWS chips vice president Ron Diamant said customers want private prompts and lower costs, spurring chip-and-model team collaboration.[^3]",
+    "why": "TechCrunch, not Diamant, used the phrase 'context exhaust'; Diamant attributed chip-and-model team collaboration to fixing model shapes for hardware and lowering costs.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”"
+      },
+      {
+        "source": 3,
+        "quote": "they want to make sure that their prompts are private and no one sees their prompts,” Diamant said. Secondly, he adds, they want to control costs."
+      }
+    ]
+  }
+]
