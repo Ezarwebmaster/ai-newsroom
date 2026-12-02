@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-02",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Amazon releases Ergo, its first internally developed open-weight frontier model",
+      "type": "open_source",
+      "summary": "Amazon released Ergo, its first internally developed open-weight model, with 1.1 trillion total parameters for software engineering and agent workflows. Weights are available on Hugging Face for self-hosting via vLLM and SGLang alongside managed access on Amazon Bedrock. Amazon reports over 400 output tokens per second on Trainium3; benchmark and speed claims are company measurements.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "publisher": "Amazon",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "publisher": "Hugging Face",
+          "published": "2026-12-01",
+          "kind": "listing"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "UK AI Security Institute says OpenAI’s GPT-6 and GPT-6.2 Astra solved its hardest cyber range",
+      "type": "research",
+      "summary": "The UK AI Security Institute reported that OpenAI’s GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest simulated corporate cyber range, in every completed run, while GPT-5.6 Sol failed every attempt. Built with the National Cyber Security Centre, the range had no deliberately planted attack path. AISI tested the models with cyber safeguards disabled.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "publisher": "UK AI Security Institute",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test",
+          "publisher": "Al Jazeera",
+          "published": "2026-12-02",
+          "kind": "press"
+        },
+        {
+          "url": "https://aa.com.tr/en/world/openais-gpt-62-astra-cracks-uks-toughest-cyber-test-in-just-5-hours/4144660",
+          "publisher": "Anadolu Agency",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "AI data infrastructure startup Eon raises $250 million at a $7 billion valuation",
+      "type": "funding",
+      "summary": "Cloud data backup and AI infrastructure startup Eon announced a $250 million funding round at a $7 billion valuation, led by Georgian with Sequoia Capital, Lightspeed Venture Partners, Greenoaks and Elad Gil participating. The valuation rises from $4 billion a year earlier; Eon reports 500 enterprise customers and 10x annualized run-rate revenue growth without disclosing dollar figures.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era",
+          "publisher": "Eon",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-01",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
