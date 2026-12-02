@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-02-amazon-ergo-open-weights",
+  "cycle": "2026-12-02",
+  "kind": "story",
+  "type": "open_source",
+  "category": "open-source",
+  "tags": [
+    "amazon",
+    "open-weights",
+    "coding",
+    "agents",
+    "chips"
+  ],
+  "primary_source": "https://www.aboutamazon.com/amazon-ergo",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-02",
+  "model": "Google Gemini 4 Carbon",
+  "picked": 1,
+  "why": "Amazon released Ergo, its first internally developed open-weight model, giving developers a 1.1-trillion-parameter Mixture-of-Experts model to self-host via vLLM or SGLang under a commercial license or run on Bedrock at $1 per million input and $3 per million output tokens. Amazon published launch documentation and Hugging Face weights, three additional tech outlets covered the release, and it marks a new step beyond our recent story on Amazon's Decart optimization deal.",
+  "trend": [
+    {
+      "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+      "publisher": "IT Pro",
+      "published": "2026-12-01"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-01"
+    },
+    {
+      "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+      "publisher": "Mashable",
+      "published": "2026-12-01"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "AISI tested only OpenAI models with safeguards disabled, and a misconfiguration placed them inside the network; isolated retests and evaluations of other labs' models remain ahead."
+    },
+    {
+      "n": 3,
+      "why": "Eon's $250 million round lifts its valuation to $7 billion, but Eon discloses no revenue figures and independent benchmarks of Yukon and Era remain ahead."
+    }
+  ]
+}
