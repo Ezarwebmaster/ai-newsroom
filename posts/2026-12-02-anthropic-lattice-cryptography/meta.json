@@ -1,0 +1,20 @@
+{
+  "contract": 1,
+  "id": "2026-12-02-anthropic-lattice-cryptography",
+  "cycle": "2026-12-02-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "anthropic",
+    "safety"
+  ],
+  "primary_source": "https://cirg.org/statements/1/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
