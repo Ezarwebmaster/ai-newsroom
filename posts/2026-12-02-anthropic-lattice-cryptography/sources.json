@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "url": "https://cirg.org/statements/1/",
+    "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+    "publisher": "Cryptography Incident Review Group",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "requires vastly more computation than the best previously known attacks",
+        "for": "The new method's cost at the standardized parameters.",
+        "by": "writer"
+      },
+      {
+        "text": "We recommend continuing the transition to post-quantum cryptography.",
+        "for": "The review group's migration advice.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+    "title": "Four papers on lattices: a Lean 4 formalization",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The results were discovered by an internal research Claude model. The formalization was written by AI models.",
+        "for": "Anthropic's account of how the results and formalization were produced.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://blog.cloudflare.com/pq-is-still-safe",
+    "title": "Post-quantum cryptography is still safe",
+    "publisher": "Cloudflare",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "On November 30, Anthropic published four math papers about lattice-based cryptography",
+        "for": "Release date and scope of Anthropic's package.",
+        "by": "writer"
+      },
+      {
+        "text": "73% of human traffic to Cloudflare is post-quantum encrypted.",
+        "for": "Cloudflare's deployment figure as of December 1, 2026.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/",
+    "title": "Announcing Approval of Three Federal Information Processing Standards (FIPS) for Post-Quantum Cryptography",
+    "publisher": "National Institute of Standards and Technology",
+    "kind": "primary",
+    "published": "2024-08-13",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "These standards specify key establishment and digital signature schemes that are designed to resist future attacks by quantum computers",
+        "for": "What the standards do and why they were introduced.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "title": "NCSC statement on recent post-quantum cryptography research",
+    "publisher": "National Cyber Security Centre",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "including a focus on 2031 for migrating high-priority systems and services.",
+        "for": "The UK agency's target for high-priority migrations.",
+        "by": "writer"
+      },
+      {
+        "text": "does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms",
+        "for": "The UK agency's assessment of the deployed standards.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+    "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "will not lead to imminent danger for any currently deployed cryptosystems",
+        "for": "The Associated Press's quotation of Scott Aaronson's prepublication assessment.",
+        "by": "writer"
+      }
+    ]
+  }
+]
