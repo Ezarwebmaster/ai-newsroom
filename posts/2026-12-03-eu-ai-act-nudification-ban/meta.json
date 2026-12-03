@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-03-eu-ai-act-nudification-ban",
+  "cycle": "2026-12-03",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "regulation",
+    "safety",
+    "apple",
+    "google",
+    "meta"
+  ],
+  "primary_source": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

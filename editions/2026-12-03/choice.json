@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-03",
+  "model": "Anthropic Claude Opus 5.5",
+  "picked": 2,
+  "why": "From December 2, 2026, the AI Act bans AI systems that generate non-consensual intimate images or child sexual abuse material in the EU, with fines up to €35 million or 7% of turnover. The Commission also sent Digital Services Act requests to Google Play, Apple's App Store, Google Search and Meta. It is binding law affecting app stores, platforms and model providers, with an official text and coverage from Euronews, Eunews and Brussels Signal.",
+  "trend": [
+    {
+      "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+      "publisher": "Euronews",
+      "published": "2026-12-02"
+    },
+    {
+      "url": "https://www.eunews.it/en/2026/12/02/the-eu-cracks-down-on-sexual-deepfakes-and-requests-information-from-big-tech/",
+      "publisher": "Eunews",
+      "published": "2026-12-02"
+    },
+    {
+      "url": "https://brusselssignal.eu/2026/12/eu-ban-on-ai-nudifier-apps-takes-effect-with-fines-up-to-7-per-cent-of-turnover/",
+      "publisher": "Brussels Signal",
+      "published": "2026-12-02"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Discovery Loop announced its $1.2 billion seed round itself, but it has shared early results only with a few companies, and its 10x productivity claim is unverified."
+    },
+    {
+      "n": 3,
+      "why": "Google's Gemini 4 Live benchmarks are company measurements, and we covered Gemini 4 Neon on November 20; independent tests of the audio models can feed the recap."
+    }
+  ]
+}
