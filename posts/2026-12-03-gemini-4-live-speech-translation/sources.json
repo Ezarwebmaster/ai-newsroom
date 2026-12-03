@@ -18,6 +18,16 @@
         "text": "custom voice replication is also available to Tier 3 projects",
         "for": "Restriction on custom voice replication.",
         "by": "writer"
+      },
+      {
+        "text": "routine steps. High-impact actions, meanwhile, still require a click.",
+        "for": "Limit to hands-free Antigravity approvals.",
+        "by": "reviser"
+      },
+      {
+        "text": "an imperceptible SynthID watermark so AI-generated speech stays detectable.",
+        "for": "SynthID watermark on generated audio.",
+        "by": "reviser"
       }
     ]
   },
@@ -86,6 +96,28 @@
         "text": "Real-time multimodal audio model with fast default responses, optional configurable thinking levels, over 2,000 preset voices, and Proactive Video.",
         "for": "Description in the Gemini 4 Live pricing section.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf",
+    "title": "Gemini 4 Live Translate Evaluation Report",
+    "publisher": "Google DeepMind",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Each realtime translation model was evaluated on 1,500 speech segments",
+        "for": "Evaluation sample; methodology also lists the 12 tested language pairs.",
+        "by": "reviser"
+      },
+      {
+        "text": "and ongoing streaming lag behind the speaker (S2S YAAL).",
+        "for": "Separate measurement of ongoing translation lag and initial wait.",
+        "by": "reviser"
       }
     ]
   }

@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6 Astra",
+    "kind": "style",
+    "line": 27,
+    "old": "The release also extends beyond translation: 9to5Google reports that Search Live is getting visual responses alongside spoken answers, rolling out globally over the coming weeks.[^4]",
+    "new": "The release also extends beyond translation: 9to5Google reports that Search Live is getting visual responses alongside spoken answers, rolling out globally in the weeks following Google's December 2, 2026 announcement.[^4]",
+    "why": "Anchor the relative rollout window to the announcement date without inventing a completion deadline."
+  }
+]
