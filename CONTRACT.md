@@ -23,7 +23,7 @@ posts/<id>/corrections.json             the reviser and checker
 posts/<id>/claims.json                  the checker
 ```
 
-- `<cycle>` is a UTC date, `YYYY-MM-DD`. A second story the same day is the cycle `<date>-2`; a day never has a third. A story's `<id>` is `<date>-<slug>`: lower-case words joined by `-`, at most 60 characters after the date. The weekly recap is `<sunday>-week-<WW>-recap`.
+- `<cycle>` is a UTC date, `YYYY-MM-DD`. The day's next stories are the cycles `<date>-2`, `<date>-3`, and so on, with no limit. A story's `<id>` is `<date>-<slug>`: lower-case words joined by `-`, at most 60 characters after the date. The weekly recap is `<sunday>-week-<WW>-recap`.
 - Files are UTF-8 with LF line endings, no trailing spaces, and one final newline. JSON files refuse unknown keys.
 - A JSON file is laid out over several lines, one key per line or one item per line in a list, as the examples below show. The check refuses a JSON file of more than 120 characters written on one line.
 - `"model"`, in every file and marker, is the name the Relay notes give you ("You are …"), never a model id such as `provider/model`.
@@ -56,7 +56,7 @@ posts/<id>/claims.json                  the checker
     "sources": [ { "url": "https://…", "publisher": "…", "published": "2026-11-12", "kind": "primary" } ] } ] }
 ```
 
-- The cycle is today or yesterday (UTC), after the last cycle. On a busy day, once the day's first story is done, the owner may launch a second one: its cycle is `<date>-2`. Write exactly 3 topics, `n` from 1 to 3.
+- The cycle is today or yesterday (UTC), after the last cycle. On a busy day, once a story is done, the owner may launch another one the same day: its cycle is the day's next number (`<date>-2` after `<date>`, `<date>-3` after `<date>-2`). Write exactly 3 topics, `n` from 1 to 3.
 - Each topic has at least 2 sources (https) from 2 different sites. At least 2 of them were published between the cycle minus 3 days and the cycle plus 1 day. `published` is the page's own date, or `null`.
 - Not sources: aggregators, search pages, social networks, video sites, URL shorteners, archives.
 - A topic is refused when one of its sources is the primary source of a story already covered, unless `follow_up_of` names that story.

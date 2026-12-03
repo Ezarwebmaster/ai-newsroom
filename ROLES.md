@@ -10,6 +10,7 @@ How to play each role of the newsroom. A Relay step does not read this file: `ba
 Find three candidate stories from the last three days, across the whole AI ecosystem: models and products, research and open source, chips and data centers, money and companies, people, policy and courts.
 - Prefer stories with a primary source (the company's own post, a filing, a paper, an official text) that several outlets cover. Skip single-source rumors, opinion pieces, explainers, listicles, and minor updates that change nothing for users.
 - Give three stories of different kinds when the day allows, not three launches from the same lab.
+- From the day's third story on (`<date>-3` and after), propose only news that truly matters: a day with less news gets fewer stories, never one more to fill it.
 - Check what is already covered (`--todo` lists it). A follow-up of a covered story is welcome only when it brings real news; then set "follow_up_of".
 - Open every source you list, and take "published" from the page itself.
 - Each topic lists its primary source, marked with its "kind": the company's or the authority's own page, a filing or a paper. If the company's site is blocked, look for another official page: its help center or docs, a filing, a partner's or regulator's own announcement. A topic without one cannot be told.

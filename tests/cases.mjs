@@ -119,7 +119,7 @@ add('scout: a follow-up of an unknown story', { parent: '05-checker', step: '06-
   expect: /"follow_up_of" is null, or the id of a finished story/ })
 add('scout: the cycle is not after the last one', { parent: '05-checker', step: '06-scout', today: '2026-11-13',
   edit: t => { const v = t.get('editions/2026-11-13/topics.json'); t.delete('editions/2026-11-13/topics.json'); t.set('editions/2026-11-12/topics.json', v.replace('"cycle": "2026-11-13"', '"cycle": "2026-11-12"')); json(t, 'state.json', s => { s.cycle = '2026-11-12' }) },
-  expect: /the cycle comes after the last one/ })
+  expect: /the last cycle is 2026-11-12: the next story of 2026-11-12 is the cycle 2026-11-12-2/ })
 
 // ── the recap's calendar ──
 const sundayScout = (date, published) => t => {
@@ -134,6 +134,8 @@ add('calendar: a new cycle on Sunday before the recap', { parent: '10-checker', 
 add('calendar: a new cycle on Monday before the recap', { parent: '10-checker', step: null, today: '2026-11-16', edit: sundayScout('2026-11-16', '2026-11-15'), expect: /recap of week 46/ })
 add('calendar: a new cycle on Monday after the recap', { parent: '11-recap', step: null, today: '2026-11-16', edit: sundayScout('2026-11-16', '2026-11-15'), expect: 'OK' })
 add('calendar: a new cycle on Tuesday without a recap', { parent: '10-checker', step: null, today: '2026-11-17', edit: sundayScout('2026-11-17', '2026-11-16'), expect: 'OK' })
+add('scout: the cycle is before the last one', { parent: '10-checker', step: null, today: '2026-11-13', edit: sundayScout('2026-11-12-2', '2026-11-12'),
+  expect: /the cycle comes after the last one \(2026-11-13\)/ })
 add('calendar: the recap checked on Tuesday', { parent: '10-checker', step: '11-recap', today: '2026-11-17', expect: 'OK' })
 add('calendar: the recap on Wednesday', { parent: '10-checker', step: '11-recap', today: '2026-11-18', expect: /no weekly recap is due now/ })
 add('calendar: --todo on Sunday asks for the recap', { parent: '10-checker', step: null, today: '2026-11-15', args: ['--todo'], expect: (out, pass) => pass && /YOUR ROLE: RECAP/.test(out) && /2026-11-15-week-46-recap/.test(out) })
@@ -299,11 +301,11 @@ add('done: --todo after the week', { parent: '11-recap', step: null, today: '202
 add('done: nothing changed after the recap', { parent: '11-recap', step: null, today: '2026-11-16', expect: 'OK' })
 
 // ── A second story the same day: the Gemini cycle replayed as 2026-11-12-2 ──
-function sameDay(tree) {
+function sameDay(tree, cycle = '2026-11-12-2') {
   const out = new Map()
   for (const [p, v] of tree) {
-    out.set(p.replace('editions/2026-11-13/', 'editions/2026-11-12-2/').replace('posts/2026-11-13-google-gemini-decision-1/', 'posts/2026-11-12-google-gemini-decision-1/'),
-      v.split('"cycle": "2026-11-13"').join('"cycle": "2026-11-12-2"').split('2026-11-13-google-gemini-decision-1').join('2026-11-12-google-gemini-decision-1'))
+    out.set(p.replace('editions/2026-11-13/', `editions/${cycle}/`).replace('posts/2026-11-13-google-gemini-decision-1/', 'posts/2026-11-12-google-gemini-decision-1/'),
+      v.split('"cycle": "2026-11-13"').join(`"cycle": "${cycle}"`).split('2026-11-13-google-gemini-decision-1').join('2026-11-12-google-gemini-decision-1'))
   }
   return out
 }
@@ -311,6 +313,18 @@ const second = (name, parent, step, today, expect, extra = {}) => {
   const parentTree = sameDay(treeAt(W, parent))
   CASES.push({ name: `second story: ${name}`, parents: [parentTree], child: step === null ? new Map(parentTree) : sameDay(treeAt(W, step)), today, expect, ...extra })
 }
+// No limit a day since v1.4.0: the steps after the scout take any rank.
+const third = (name, parent, step, today, expect, extra = {}) => {
+  const parentTree = sameDay(treeAt(W, parent), '2026-11-12-3')
+  CASES.push({ name: `third story: ${name}`, parents: [parentTree], child: step === null ? new Map(parentTree) : sameDay(treeAt(W, step), '2026-11-12-3'), today, expect, ...extra })
+}
+third('editor', '06-scout', '07-editor', '2026-11-12', 'OK')
+third('writer', '07-editor', '08-writer', '2026-11-12', 'OK')
+third('reviser', '08-writer', '09-reviser', '2026-11-12', 'OK')
+third('checker', '09-reviser', '10-checker', '2026-11-13', 'OK')
+second('--todo offers <date>-3 once the day has two stories', '10-checker', null, '2026-11-12', (out, pass) => pass && /<cycle> = 2026-11-12-3 \(a third story today: only news that truly matters/.test(out), { args: ['--todo'] })
+third('--todo offers <date>-4 once the day has three', '10-checker', null, '2026-11-12', (out, pass) => pass && /<cycle> = 2026-11-12-4 \(a fourth story today/.test(out), { args: ['--todo'] })
+third('--todo the next day offers the date alone', '10-checker', null, '2026-11-14', (out, pass) => pass && /<cycle> = 2026-11-14 \(or 2026-11-13/.test(out), { args: ['--todo'] })
 second('--todo offers <date>-2', '05-checker', null, '2026-11-12', (out, pass) => pass && /<cycle> = 2026-11-12-2 \(a second story today/.test(out), { args: ['--todo'] })
 second('scout', '05-checker', '06-scout', '2026-11-12', 'OK')
 second('editor', '06-scout', '07-editor', '2026-11-12', 'OK')
@@ -324,9 +338,15 @@ const scoutOn = (parent, date, today, expect, name) => {
   sundayScout(date, today)(child)
   CASES.push({ name: `second story: ${name}`, parents: [parentTree], child, today, expect })
 }
-scoutOn('10-checker', '2026-11-12', '2026-11-12', /2026-11-12 already has two stories, the most a day can have/, 'a third the same day')
-scoutOn('05-checker', '2026-11-13-2', '2026-11-13', /2026-11-13-2 is the second story of 2026-11-13: the first one is the cycle 2026-11-13/, '<date>-2 without a first story that day')
-scoutOn('05-checker', '2026-11-12', '2026-11-12', /a second story the same day is the cycle 2026-11-12-2/, 'the same date twice')
+scoutOn('10-checker', '2026-11-12-3', '2026-11-12', 'OK', 'a third the same day')
+scoutOn('10-checker', '2026-11-12', '2026-11-12', /the last cycle is 2026-11-12-2: the next story of 2026-11-12 is the cycle 2026-11-12-3/, 'the date alone after two stories')
+scoutOn('10-checker', '2026-11-12-2', '2026-11-12', /the next story of 2026-11-12 is the cycle 2026-11-12-3/, '<date>-2 twice')
+scoutOn('10-checker', '2026-11-12-4', '2026-11-12', /the next story of 2026-11-12 is the cycle 2026-11-12-3/, 'a rank skipped')
+scoutOn('05-checker', '2026-11-13-2', '2026-11-13', /2026-11-13-2 would be the second story of 2026-11-13, which has none yet: its first story is the cycle 2026-11-13/, '<date>-2 without a first story that day')
+scoutOn('05-checker', '2026-11-13-3', '2026-11-13', /2026-11-13-3 would be the third story of 2026-11-13, which has none yet/, '<date>-3 without a story that day')
+scoutOn('05-checker', '2026-11-12', '2026-11-12', /the next story of 2026-11-12 is the cycle 2026-11-12-2/, 'the same date twice')
+scoutOn('05-checker', '2026-11-12-1', '2026-11-12', /the folder is named after the cycle/, '<date>-1 is not a cycle')
+scoutOn('05-checker', '2026-11-12-02', '2026-11-12', /the folder is named after the cycle/, '<date>-02 is not a cycle')
 
 // ── Stories that do not all look alike (warnings, not failures) ──
 const warns = re => (out, pass) => pass && re.test(out)

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// AI Newsroom · the check of a step (check v1.3.1, contract 1).
+// AI Newsroom · the check of a step (check v1.4.0, contract 1).
 //
 //   node check.mjs              checks what your step changed: prints OK, or what to fix
 //   node check.mjs --todo       prints whose turn it is, how to play that role, the files to write and the rules
@@ -19,7 +19,7 @@ import { execFileSync } from 'node:child_process'
 import { existsSync, lstatSync, readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 
-const VERSION = '1.3.1'
+const VERSION = '1.4.0'
 const CONTRACT = 1
 const RELAY_EMAIL = 'relay@llmtimemachine.com' // committer of every step the platform replays or pushes
 
@@ -93,8 +93,9 @@ const GENERIC_HEADING = /^(?:why (?:it|this) matters|background|context|what hap
 // The checker's closing section was headed the same way in every story of the
 // first week ("What Nvidia has not said", "… leaves open", "… remains unanswered").
 const OPEN_QUESTIONS = /\b(?:(?:has|have|had|did|does|do)(?: not|n['’]t) (?:said|say|answered|disclosed|explained)|leaves? (?:\S+ )?(?:open|unanswered|unresolved)|left (?:open|unanswered|unresolved)|remains? (?:unanswered|unknown|unresolved|open)|(?:is|are) still unknown|(?:does|do) not answer|we (?:still )?don['’]t know)\b/i
-// A cycle is a UTC date; a second story the same day is <date>-2 (at most two a day).
-const CYCLE = /^(\d{4}-\d{2}-\d{2})(?:-2)?$/
+// A cycle is a UTC date; the day's next stories are <date>-2, <date>-3, and so
+// on (no limit since v1.4.0; at most two a day before).
+const CYCLE = /^(\d{4}-\d{2}-\d{2})(?:-(?:[2-9]|[1-9]\d+))?$/
 const RECAP_SECTIONS = [5, 7]
 const RECAP_SECTION_WORDS = [40, 120]
 
@@ -229,7 +230,11 @@ function isoWeek(d) {
 }
 const cycleDate = c => String(c).slice(0, 10)
 const isCycle = c => typeof c === 'string' && CYCLE.test(c) && isDate(c.slice(0, 10))
-const cycleKey = c => c.length === 10 ? `${c}-1` : c // orders 2026-11-13 < 2026-11-13-2 < 2026-11-14
+const cycleNo = c => c.length === 10 ? 1 : Number(c.slice(11)) // the story's rank in its day
+const cycleKey = c => `${cycleDate(c)}-${String(cycleNo(c)).padStart(6, '0')}` // orders 2026-11-13 < 2026-11-13-2 < 2026-11-13-10 < 2026-11-14
+const nextCycleOf = c => `${cycleDate(c)}-${cycleNo(c) + 1}` // the day's next story
+const ORDINAL = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth']
+const nth = n => ORDINAL[n] ?? `${n}th`
 const windowOf = cycle => [addDays(cycleDate(cycle), FRESH[0]), addDays(cycleDate(cycle), FRESH[1])]
 const inWindow = (d, cycle) => isDate(d) && d >= windowOf(cycle)[0] && d <= windowOf(cycle)[1]
 
@@ -727,7 +732,7 @@ function checkMeta(file, m) {
   if (m.contract !== CONTRACT) fail(file, `"contract" is ${CONTRACT}`)
   const id = typeof m.id === 'string' ? m.id.match(ID) : null
   if (!id || !isDate(id[1]) || id[2].length > SLUG_MAX) fail(file, `"id" is YYYY-MM-DD-<slug>: lower-case words joined by "-", at most ${SLUG_MAX} characters after the date`)
-  if (!isCycle(m.cycle)) fail(file, '"cycle" is the cycle: a date (YYYY-MM-DD), or <date>-2 for the second story of a day')
+  if (!isCycle(m.cycle)) fail(file, '"cycle" is the cycle: a date (YYYY-MM-DD), or <date>-2, <date>-3 … for the day\'s next stories')
   else if (id && id[1] !== cycleDate(m.cycle)) fail(file, '"id" starts with the cycle date')
   if (!['story', 'recap'].includes(m.kind)) fail(file, '"kind" is "story" or "recap"')
   if (!CATEGORIES.includes(m.category)) fail(file, `"category" is one of ${CATEGORIES.join(', ')}`)
@@ -856,10 +861,15 @@ function recentStories(base, S, ref) {
   return S.history.filter(h => h.kind === 'story' && h.status !== 'abandoned' && cycleDate(h.cycle) >= addDays(cycleDate(ref), -RECENT_DAYS))
     .map(h => ({ id: h.post, title: titleAt(base, h.post) || '(no title)', primary: jsonAtBase(base, `posts/${h.post}/meta.json`)?.primary_source }))
 }
-// The cycle a scout opens today: the date, or <date>-2 once today's first story is done.
+// The cycle a scout opens today: the date, or the day's next number once
+// today's first story is done (<date>-2, <date>-3 …).
 function scoutCycle(S) {
-  if (S.cycle === `${TODAY}-2`) return `${addDays(TODAY, 1)} (tomorrow: today already has two stories, the most a day can have)`
-  if (S.cycle === TODAY) return `${TODAY}-2 (a second story today; at most two a day)`
+  if (S.cycle && cycleDate(S.cycle) === TODAY) {
+    const next = nextCycleOf(S.cycle)
+    const n = cycleNo(next)
+    return n === 2 ? `${next} (a second story today)`
+      : `${next} (a ${nth(n)} story today: only news that truly matters, not one more story to fill the day)`
+  }
   return `${TODAY} (or ${addDays(TODAY, -1)} when yesterday has no story yet)`
 }
 // How the last stories open and what their headings say, so a new one does not copy them.
@@ -1032,19 +1042,20 @@ function storySources(file, articleFile, art, sources, meta) {
 function scoutStep(base, S, changes) {
   const paths = [...changes.keys()].filter(p => /^editions\/[^/]+\/topics\.json$/.test(p))
   if (paths.length !== 1) {
-    fail('editions/', `the scout writes one file, editions/<cycle>/topics.json, with <cycle> today's date (${TODAY}) or yesterday's, UTC (<date>-2 for a second story the same day)`)
+    fail('editions/', `the scout writes one file, editions/<cycle>/topics.json, with <cycle> today's date (${TODAY}) or yesterday's, UTC (<date>-2, <date>-3 … for the day's next stories)`)
     expectFiles('scout', new Map([['state.json', 'M']]), new Map(paths.map(p => [p, 'A'])), changes)
     return
   }
   const path = paths[0]
   const cycle = path.split('/')[1]
   expectFiles('scout', new Map([[path, 'A'], ['state.json', 'M']]), new Map(), changes)
-  if (!isCycle(cycle)) { fail(path, 'the folder is named after the cycle: its date (YYYY-MM-DD), or <date>-2 for a second story the same day'); return }
+  if (!isCycle(cycle)) { fail(path, 'the folder is named after the cycle: its date (YYYY-MM-DD), or <date>-2, <date>-3 … for the day\'s next stories'); return }
   const day = cycleDate(cycle)
   if (day !== TODAY && day !== addDays(TODAY, -1)) fail(path, `the cycle is today (${TODAY}) or yesterday (${addDays(TODAY, -1)}), UTC`)
-  if (S.cycle && cycleDate(S.cycle) === day && S.cycle.endsWith('-2')) fail(path, `${day} already has two stories, the most a day can have`)
-  else if (cycle.endsWith('-2') && (!S.cycle || cycleDate(S.cycle) !== day)) fail(path, `${cycle} is the second story of ${day}: the first one is the cycle ${day}`)
-  else if (S.cycle && cycleKey(cycle) <= cycleKey(S.cycle)) fail(path, `the cycle comes after the last one (${S.cycle})${cycleDate(S.cycle) === day ? `; a second story the same day is the cycle ${day}-2` : ''}`)
+  const sameDay = !!S.cycle && cycleDate(S.cycle) === day
+  if (sameDay && cycle !== nextCycleOf(S.cycle)) fail(path, `the last cycle is ${S.cycle}: the next story of ${day} is the cycle ${nextCycleOf(S.cycle)}`)
+  else if (S.cycle && cycleKey(cycle) <= cycleKey(S.cycle)) fail(path, `the cycle comes after the last one (${S.cycle})`)
+  else if (!sameDay && cycleNo(cycle) > 1) fail(path, `${cycle} would be the ${nth(cycleNo(cycle))} story of ${day}, which has none yet: its first story is the cycle ${day}`)
   const posts = postsAt(base).filter(p => p.meta.kind === 'story')
   const primaries = new Map(posts.filter(p => p.meta.status !== 'abandoned').map(p => [normUrl(p.meta.primary_source), p.id]))
   const followable = new Set(posts.filter(p => ['ready', 'not_ready'].includes(p.meta.status)).map(p => p.id))
