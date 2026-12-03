@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "publisher": "European Commission",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+        "for": "Scope and start date of the ban.",
+        "by": "writer"
+      },
+      {
+        "text": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.",
+        "for": "Prohibition on placing on the market, putting into service, or using.",
+        "by": "writer"
+      },
+      {
+        "text": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services",
+        "for": "Digital Services Act requests to Apple, Google, and Meta.",
+        "by": "writer"
+      },
+      {
+        "text": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover.",
+        "for": "Maximum financial penalties.",
+        "by": "writer"
+      },
+      {
+        "text": "Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough.",
+        "for": "Executive Vice-President Virkkunen statement.",
+        "by": "writer"
+      },
+      {
+        "text": "To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027.",
+        "for": "Draft guidelines consultation deadline.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://brusselssignal.eu/2026/12/eu-ban-on-ai-nudifier-apps-takes-effect-with-fines-up-to-7-per-cent-of-turnover/",
+    "title": "EU ban on AI ‘nudifier’ apps takes effect with fines up to 7 per cent of turnover",
+    "publisher": "Brussels Signal",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "exposing non-compliant tech firms to penalties of up to €35 million or 7 per cent of their global annual turnover, whichever is higher.",
+        "for": "Penalty cap whichever is higher.",
+        "by": "writer"
+      },
+      {
+        "text": "The nudifier ban was fast-tracked into the EU’s AI “omnibus” simplification package, approved by MEPs on June 16 by 423 votes to 57, with 174 abstentions.",
+        "for": "Parliament approval vote on June 16.",
+        "by": "writer"
+      },
+      {
+        "text": "The December 2 deadline also ends a transition period for older generative AI models placed on the EU market before August 2, 2026.",
+        "for": "Transition period end for older generative AI models.",
+        "by": "writer"
+      },
+      {
+        "text": "Providers of those systems are now legally required to label synthetic outputs in a machine-readable format so they can be identified as artificially generated or manipulated.",
+        "for": "Machine-readable synthetic output labelling requirement.",
+        "by": "writer"
+      },
+      {
+        "text": "generated an estimated three million sexualised images in 11 days, many of them altered photographs of real people.",
+        "for": "CCDH estimate on Grok sexualised images.",
+        "by": "writer"
+      },
+      {
+        "text": "81 MEPs warned that several EU countries still lack a proper legal framework or designated national authority to enforce the rules.",
+        "for": "Warning from 81 MEPs on national enforcement readiness.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect",
+    "title": "EU ban on sexualised AI deepfake apps takes effect",
+    "publisher": "Euronews",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "A request for information can lead to probes and even fines but does not in itself suggest the law has been broken, nor is it a move towards punishment.",
+        "for": "Legal status of a DSA request for information.",
+        "by": "writer"
+      },
+      {
+        "text": "Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough",
+        "for": "Attribution of Henna Virkkunen quote.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.eunews.it/en/2026/12/02/the-eu-cracks-down-on-sexual-deepfakes-and-requests-information-from-big-tech/",
+    "title": "The EU cracks down on sexual deepfakes and requests information from Big Tech",
+    "publisher": "Eunews",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Under the AI Act, it will be the responsibility of the national authorities in Member States and the Artificial Intelligence Office (AI Office) to enforce the prohibitions",
+        "for": "Enforcement responsibility of national authorities and AI Office.",
+        "by": "writer"
+      },
+      {
+        "text": "Individuals and organisations may lodge complaints with the competent authorities or take direct legal action.",
+        "for": "Individual and organisational complaint and legal action rights.",
+        "by": "writer"
+      }
+    ]
+  }
+]
