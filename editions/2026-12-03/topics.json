@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-03",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Jeff Dean’s AI startup Discovery Loop raises $1.2 billion seed round",
+      "type": "funding",
+      "summary": "Discovery Loop, founded by former Google researchers Jeff Dean, Sanjay Ghemawat, Quoc Le and Oriol Vinyals, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, with Alphabet participating. The public benefit corporation employs 43 people to automate science and engineering experiments and has not disclosed its valuation or products.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "EU AI Act ban on nudification apps takes effect as Commission questions Apple, Google and Meta",
+      "type": "policy",
+      "summary": "The EU AI Act ban on systems generating non-consensual intimate images, including nudification apps, and child sexual abuse material took effect on December 2, 2026, carrying fines up to €35 million or 7% of global turnover. The European Commission also sent Digital Services Act information requests to Apple, Google and Meta over platform safeguards.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "publisher": "European Commission",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+          "publisher": "European Commission",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
+          "publisher": "The Hindu",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Google releases Gemini 4 Live and Gemini 4 Live Translate for real-time audio",
+      "type": "model_launch",
+      "summary": "Google released Gemini 4 Live and Gemini 4 Live Translate for real-time audio and speech translation across over 70 languages. Google reports 0.39-second time to first audio, adjustable thinking levels and a 79.6% Tau Voice v2 score, all company measurements. The models roll out to the Gemini app, Search, Translate, Meet and Google AI Studio.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+          "publisher": "Google DeepMind",
+          "published": "2026-12-02",
+          "kind": "docs"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+          "publisher": "9to5Google",
+          "published": "2026-12-02",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
