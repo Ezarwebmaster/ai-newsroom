@@ -17,7 +17,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Agora study cited at the PDF level could not be text-extracted by curl; its figures match the Greens/EFA press release."
+  ],
   "image_brief": null
 }

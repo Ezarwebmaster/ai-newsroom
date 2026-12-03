@@ -53,3 +53,18 @@ To support implementation, the European Commission published draft guidelines fo
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
 Open until 22:00 CET on January 8, 2027, the consultation covers a draft addendum clarifying provider and deployer responsibilities, scope boundaries, and appropriate mitigation measures.[^6]
 <!-- /add -->
+
+<!-- add role="checker" model="Anthropic Claude Sonnet 5.5" -->
+## No reply date for the Commission's information requests
+
+The Commission's announcement does not say when Google Play, the Apple App Store, Google Search and Meta must answer the Digital Services Act requests.[^1]
+It also does not say what the Commission will do with the answers, and Euronews notes that such a request does not in itself suggest the law has been broken.[^1][^3]
+The 81 MEPs' warning does not name the EU countries that still lack a legal framework or a designated national authority.[^2]
+Only Austria is named in the sources, by MEP Lena Schilling.[^9]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Sonnet 5.5" -->
+- The EU AI Act ban on systems generating non-consensual intimate material and child sexual abuse material began applying on December 2, 2026; fines reach €35 million or 7% of turnover.[^1][^2]
+- The Commission sent Digital Services Act information requests to Google Play, the Apple App Store, Google Search and Meta; such requests do not by themselves mean a breach.[^1][^3]
+- Greens/EFA and a study found nine of the ten most popular EU nudification sites still online on December 2, 2026, and 81 MEPs warned some states lack enforcement authorities.[^2][^9]
+<!-- /keypoints -->

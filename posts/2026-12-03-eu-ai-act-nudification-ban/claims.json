@@ -1,0 +1,385 @@
+[
+  {
+    "id": 1,
+    "line": 3,
+    "claim": "Prohibitions began applying on December 2, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 6,
+    "claim": "Ban began applying December 2, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 9,
+    "claim": "Articles 5(1)(ba) and 5(bb) cover generating or manipulating intimate material.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts"
+      },
+      {
+        "source": 6,
+        "quote": "(Article 5(1)(ba) of the AI Act)"
+      },
+      {
+        "source": 6,
+        "quote": "(Article 5(bb) of the AI Act)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 11,
+    "claim": "Fines up to €35 million or 7% of worldwide turnover, whichever is higher.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover."
+      },
+      {
+        "source": 2,
+        "quote": "whichever is higher."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 15,
+    "claim": "Requests for information to Google Play, App Store, Google Search and Meta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 21,
+    "claim": "Study: nine of ten sites online; 6.3 million EU visits and over 38 million worldwide in October 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "remains accessible, alongside the eight other non-EU-based sites"
+      },
+      {
+        "source": 9,
+        "quote": "The ten sites drew 6.3 million visits from the EU in October 2026 alone, and more than 38 million worldwide."
+      },
+      {
+        "source": 9,
+        "quote": "nine were still online on 2 December 2026"
+      }
+    ],
+    "note": "Combines several quotations."
+  },
+  {
+    "id": 7,
+    "line": 22,
+    "claim": "Test results of the ten sites.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "None rejected our test photo, eight started undressing it without payment, and five showed us a nude result for free."
+      },
+      {
+        "source": 8,
+        "quote": "Nine of ten sites mention consent in their terms of use."
+      }
+    ],
+    "note": "Combines several quotations."
+  },
+  {
+    "id": 8,
+    "line": 23,
+    "claim": "Google sign-in, Cloudflare, payment logos, 291 Meta ads.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Eight of ten sites let users sign in with their Google account"
+      },
+      {
+        "source": 8,
+        "quote": "All ten rely on Cloudflare"
+      },
+      {
+        "source": 8,
+        "quote": "One site ran 291 ads on Meta."
+      }
+    ],
+    "note": "Combines several quotations."
+  },
+  {
+    "id": 9,
+    "line": 28,
+    "claim": "Parliament approved the omnibus on June 16, 2026 by 423 to 57 with 174 abstentions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "approved by MEPs on June 16 by 423 votes to 57, with 174 abstentions."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 30,
+    "claim": "Omnibus proposed November 19, 2025, in force July 27, 2026; delays to December 2, 2027 and August 2, 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "On 27 July 2026, the AI Omnibus enters into force across the EU"
+      },
+      {
+        "source": 7,
+        "quote": "proposed as part of the digital omnibus package on 19 November 2025"
+      },
+      {
+        "source": 7,
+        "quote": "Rules apply starting 2 December 2027"
+      },
+      {
+        "source": 7,
+        "quote": "Rules apply starting 2 August 2028"
+      }
+    ],
+    "note": "Combines several quotations."
+  },
+  {
+    "id": 11,
+    "line": 32,
+    "claim": "Earlier bans took effect February 2, 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "banned since February 2, 2025."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 33,
+    "claim": "CCDH estimate of three million images in 11 days, 23,000 apparently of children.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "generated an estimated three million sexualised images in 11 days"
+      },
+      {
+        "source": 2,
+        "quote": "included some 23,000 images that appeared to depict children."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 34,
+    "claim": "Commission opened DSA proceedings against X on January 26, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The European Commission opened formal proceedings against X over Grok under the Digital Services Act (DSA) on January 26."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 36,
+    "claim": "Metsola on October 5 said 60 MEPs were targeted.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "On October 5, European Parliament President Roberta Metsola also revealed that 60 MEPs from across political groups had been targeted by deepfake pornography websites."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 38,
+    "claim": "Transition period ended for models placed before August 2, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The December 2 deadline also ends a transition period for older generative AI models placed on the EU market before August 2, 2026."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 48,
+    "claim": "81 MEPs warned several countries lack a framework or authority.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "81 MEPs warned that several EU countries still lack a proper legal framework or designated national authority to enforce the rules."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 50,
+    "claim": "Schilling said Austria has no authority and compared an unenforced ban to a speed limit without cameras.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "I am Austrian, and there is still no authority in my country I can turn to."
+      },
+      {
+        "source": 9,
+        "quote": "A ban that nobody enforces is like a speed limit without speed cameras."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 52,
+    "claim": "Draft guidelines feedback until January 8, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 54,
+    "claim": "Consultation open until 22:00 CET on January 8, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The consultation is open until 8 January 2027 22:00 (CET)."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 60,
+    "claim": "The announcement states no answer deadline for the requests.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta"
+      }
+    ],
+    "note": "Checked the cited page: no date or list is given."
+  },
+  {
+    "id": 21,
+    "line": 61,
+    "claim": "No stated follow-up; request does not itself suggest breach.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "A request for information can lead to probes and even fines but does not in itself suggest the law has been broken"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 62,
+    "claim": "Countries not named in the warning.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "81 MEPs warned that several EU countries still lack a proper legal framework or designated national authority to enforce the rules."
+      }
+    ],
+    "note": "Checked the cited page: no date or list is given."
+  },
+  {
+    "id": 23,
+    "line": 63,
+    "claim": "Only Austria named in the sources.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 9,
+        "quote": "I am Austrian, and there is still no authority in my country I can turn to."
+      }
+    ],
+    "note": "Checked the cited page: no date or list is given."
+  },
+  {
+    "id": 24,
+    "line": 67,
+    "claim": "Ban began December 2, 2026; fines up to €35 million or 7%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit"
+      },
+      {
+        "source": 1,
+        "quote": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 68,
+    "claim": "DSA requests to four services; Euronews caveat.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta"
+      },
+      {
+        "source": 3,
+        "quote": "A request for information can lead to probes and even fines but does not in itself suggest the law has been broken"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 69,
+    "claim": "Nine of ten sites online; 81 MEPs warning.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "nine were still online on 2 December 2026"
+      },
+      {
+        "source": 2,
+        "quote": "81 MEPs warned that several EU countries still lack a proper legal framework or designated national authority to enforce the rules."
+      }
+    ]
+  }
+]
