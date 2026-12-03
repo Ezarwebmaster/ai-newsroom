@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Cuts initial live translation start time nearly in half",
+        "for": "Initial translation latency.",
+        "by": "writer"
+      },
+      {
+        "text": "custom voice replication is also available to Tier 3 projects",
+        "for": "Restriction on custom voice replication.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "publisher": "Ars Technica",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "the model will acknowledge the user immediately to kill a little time while the task runs in parallel.",
+        "for": "Early acknowledgement versus task completion.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
+    "title": "Google rolls out Gemini 4 Live, cutting voice response times by over 3x",
+    "publisher": "Android Authority",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Live Translate is getting better accuracy and automatic echo reduction for clearer playback on speakers and wearables.",
+        "for": "Echo reduction and playback.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+    "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+    "publisher": "9to5Google",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This is rolling out globally over the coming weeks.",
+        "for": "Timing of the Search Live visual-response rollout.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://aistudio.google.com/docs/pricing",
+    "title": "Gemini Developer API pricing",
+    "publisher": "Google AI Studio",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-03",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Real-time multimodal audio model with fast default responses, optional configurable thinking levels, over 2,000 preset voices, and Proactive Video.",
+        "for": "Description in the Gemini 4 Live pricing section.",
+        "by": "writer"
+      }
+    ]
+  }
+]
