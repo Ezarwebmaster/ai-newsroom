@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-03-2",
-  "next": "checker",
-  "post": "2026-12-03-gemini-4-live-speech-translation",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -229,6 +229,12 @@
     {
       "cycle": "2026-12-03",
       "post": "2026-12-03-eu-ai-act-nudification-ban",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-03-2",
+      "post": "2026-12-03-gemini-4-live-speech-translation",
       "kind": "story",
       "status": "ready"
     }

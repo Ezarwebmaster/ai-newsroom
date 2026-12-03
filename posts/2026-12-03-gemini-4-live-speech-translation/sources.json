@@ -28,6 +28,92 @@
         "text": "an imperceptible SynthID watermark so AI-generated speech stays detectable.",
         "for": "SynthID watermark on generated audio.",
         "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "Dec 02, 2026",
+        "for": "Date on the Google announcement.",
+        "by": "checker"
+      },
+      {
+        "text": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate.",
+        "for": "Names of the two announced models.",
+        "by": "checker"
+      },
+      {
+        "text": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds",
+        "for": "Time to first audio for the conversational model.",
+        "by": "checker"
+      },
+      {
+        "text": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages",
+        "for": "Headphone support, app platforms, global availability and language count.",
+        "by": "checker"
+      },
+      {
+        "text": "Both models are rolling out in Google AI Studio and the Gemini Live API.",
+        "for": "Rollout to the developer tools.",
+        "by": "checker"
+      },
+      {
+        "text": "the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel.",
+        "for": "Acknowledgement can precede completion.",
+        "by": "checker"
+      },
+      {
+        "text": "Improved echo handling helps keep the model from picking up and re-translating its own speaker audio",
+        "for": "What echo handling prevents.",
+        "by": "checker"
+      },
+      {
+        "text": "in Google Meet speech translation for eligible Google AI subscribers.",
+        "for": "Initial Meet rollout.",
+        "by": "checker"
+      },
+      {
+        "text": "and in Google Meet speech translation for eligible Workspace subscribers.",
+        "for": "Workspace eligibility in the coming-soon list.",
+        "by": "checker"
+      },
+      {
+        "text": "intelligent eyewear with Gemini built-in, launching December 10.",
+        "for": "The eyewear launch date in the December announcement.",
+        "by": "checker"
+      },
+      {
+        "text": "on intelligent eyewear (launching initially in the U.S. and Korea)",
+        "for": "The initial markets for translation on the eyewear.",
+        "by": "checker"
+      },
+      {
+        "text": "With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes.",
+        "for": "What the proactive video feature does.",
+        "by": "checker"
+      },
+      {
+        "text": "and in preview in the Gemini Live API, it lets developers build real-time assistants",
+        "for": "API preview for proactive video.",
+        "by": "checker"
+      },
+      {
+        "text": "For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to Tier 3 projects",
+        "for": "The Tier 3 restriction refers to Gemini 4 Live.",
+        "by": "checker"
+      },
+      {
+        "text": "projects in the Gemini API, backed by verbal consent verification and safety guardrails.",
+        "for": "Verbal consent and safeguards for voice replication.",
+        "by": "checker"
+      },
+      {
+        "text": "Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible",
+        "for": "Both models are subject to the watermarking claim.",
+        "by": "checker"
+      },
+      {
+        "text": "Gemini 4 Live is already available in Antigravity and the Gemini app, and is rolling out in Search.",
+        "for": "Google confirms availability in the Gemini app at launch.",
+        "by": "checker"
       }
     ]
   },
@@ -45,6 +131,16 @@
         "text": "the model will acknowledge the user immediately to kill a little time while the task runs in parallel.",
         "for": "Early acknowledgement versus task completion.",
         "by": "writer"
+      },
+      {
+        "text": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4.",
+        "for": "Initial translation latency on both Gemini versions.",
+        "by": "checker"
+      },
+      {
+        "text": "Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency.",
+        "for": "Ars Technica’s account of the Qwen comparison.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +158,27 @@
         "text": "Live Translate is getting better accuracy and automatic echo reduction for clearer playback on speakers and wearables.",
         "for": "Echo reduction and playback.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Dec 2, 2026",
+        "for": "Android Authority’s publication date.",
+        "by": "checker"
+      },
+      {
+        "text": "Google is rolling out Gemini 4 Live and Live Translate.",
+        "for": "The launch of the two audio models.",
+        "by": "checker"
+      },
+      {
+        "text": "For both models, Google is adding over 2,000 preset voices for developers in Google AI Studio and the Gemini Live API.",
+        "for": "Preset voice availability and count.",
+        "by": "checker"
+      },
+      {
+        "text": "It will also offer new voices with local accents from the US, UK, India, Indonesia, South Korea, and Brazil in the Gemini app.",
+        "for": "The six local accents and where they are offered.",
+        "by": "checker"
       }
     ]
   },
@@ -79,6 +196,32 @@
         "text": "This is rolling out globally over the coming weeks.",
         "for": "Timing of the Search Live visual-response rollout.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Dec 2 2026",
+        "for": "Date of the Search Live rollout report.",
+        "by": "checker"
+      },
+      {
+        "text": "There are adjustable thinking levels, with “high” improving multi-step reasoning for “more reliable task completion.”",
+        "for": "Adjustable thinking level.",
+        "by": "checker"
+      },
+      {
+        "text": "It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live)",
+        "for": "High-thinking Tau Voice v2 scores.",
+        "by": "checker"
+      },
+      {
+        "text": "glanceable visual responses generated in real time alongside the audio response.",
+        "for": "On-screen material alongside spoken answers.",
+        "by": "checker"
+      },
+      {
+        "text": "brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free.",
+        "for": "The tasks Antigravity’s voice mode can handle.",
+        "by": "checker"
       }
     ]
   },
@@ -96,6 +239,11 @@
         "text": "Real-time multimodal audio model with fast default responses, optional configurable thinking levels, over 2,000 preset voices, and Proactive Video.",
         "for": "Description in the Gemini 4 Live pricing section.",
         "by": "writer"
+      },
+      {
+        "text": "Start building free of charge with generous limits",
+        "for": "Google’s general description of its API free tier.",
+        "by": "checker"
       }
     ]
   },
@@ -118,6 +266,58 @@
         "text": "and ongoing streaming lag behind the speaker (S2S YAAL).",
         "for": "Separate measurement of ongoing translation lag and initial wait.",
         "by": "reviser"
+      },
+      {
+        "text": "Gemini 4 Live Translate was evaluated using internal implementations of open-source benchmarks",
+        "for": "Google implemented the automatic evaluation itself.",
+        "by": "checker"
+      },
+      {
+        "text": "12 language pairs (English→Arabic, English→Czech, English→Hindi, English→Japanese, English→Korean, English→Portuguese, Chinese→English, French→English, German→English, Indonesian→English, Russian→English, and Spanish→English)",
+        "for": "All 12 language pairs, each involving English.",
+        "by": "checker"
+      },
+      {
+        "text": "the time between the start of speech in the input stream and the start of speech in the translated output stream.",
+        "for": "The start-offset definition.",
+        "by": "checker"
+      },
+      {
+        "text": "measure the average time between the end of a source word and the start of its corresponding translated word.",
+        "for": "The word-level-latency definition.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "publisher": "The Decoder",
+    "kind": "press",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "It trails Qwen 3.8 LiveTranslate slightly in translation quality (0.64 vs. 0.66)",
+        "for": "The full Qwen model name and quality scores.",
+        "by": "checker"
+      },
+      {
+        "text": "Its latency during translation (4.81 seconds) is higher than its predecessor's (4.00)",
+        "for": "The benchmark’s results for translation lag after speech starts.",
+        "by": "checker"
+      },
+      {
+        "text": "Audio input for Gemini 4 Live costs $3 per million tokens and audio output costs $12 per million tokens",
+        "for": "Paid audio input and output rates for Gemini 4 Live.",
+        "by": "checker"
+      },
+      {
+        "text": "Audio input costs $3.50 per million tokens, and audio output costs $21 per million tokens.",
+        "for": "Paid audio input and output rates for Gemini 4 Live Translate.",
+        "by": "checker"
       }
     ]
   }

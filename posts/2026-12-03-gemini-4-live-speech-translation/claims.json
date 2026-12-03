@@ -1,0 +1,540 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Google released two audio models with shorter times to first speech.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Today we're announcing Gemini 4 Live and Gemini 4 Live Translate."
+      },
+      {
+        "source": 1,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      },
+      {
+        "source": 2,
+        "quote": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4."
+      },
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Google claims faster starts, translation support for more than 70 languages, and app and developer rollouts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      },
+      {
+        "source": 2,
+        "quote": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4."
+      },
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      },
+      {
+        "source": 1,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      },
+      {
+        "source": 1,
+        "quote": "Both models are rolling out in Google AI Studio and the Gemini Live API."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Google announced both models on December 2, 2026, and reported lower initial audio waits for both.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 02, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "Dec 2, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "Google is rolling out Gemini 4 Live and Live Translate."
+      },
+      {
+        "source": 1,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      },
+      {
+        "source": 2,
+        "quote": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4."
+      },
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The updated model is rolling out in Google Translate globally on Android and iOS, with audio playback through any headphones.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 11,
+    "claim": "Google reports 0.39 seconds to first audio, more than three times as fast as Gemini 3.8 Live.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Developers can set thinking levels. Google reports 79.6% on Tau Voice v2 at high thinking compared with 65.1% for Gemini 3.8 Live.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "There are adjustable thinking levels, with “high” improving multi-step reasoning for “more reliable task completion.”"
+      },
+      {
+        "source": 4,
+        "quote": "It reaches a 79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live)"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "Ars Technica describes acknowledgement while longer processing or tool calls continue.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the model will acknowledge the user immediately to kill a little time while the task runs in parallel."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Google says conversational acknowledgement can happen while multi-step work continues.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the model acknowledges the user right away and keeps the conversation moving more naturally while completing the work in parallel."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 19,
+    "claim": "The reported initial translation wait fell from 3.2 seconds on Gemini 3.5 Live Translate to 1.83 seconds on Gemini 4 Live Translate.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4."
+      },
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Qwen 3.8 LiveTranslate scored 0.66 to Gemini 4 Live Translate’s 0.64 on translation quality, but Gemini started translating sooner.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency."
+      },
+      {
+        "source": 7,
+        "quote": "It trails Qwen 3.8 LiveTranslate slightly in translation quality (0.64 vs. 0.66)"
+      }
+    ],
+    "note": "Figure 1 of the DeepMind report gives start offsets of 1.83 seconds for Gemini and 3.41 seconds for Qwen."
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "The translation comparisons come from Google’s internal benchmark implementations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Gemini 4 Live Translate was evaluated using internal implementations of open-source benchmarks"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Google evaluated each system on 1,500 speech segments drawn from 12 language pairs, a subset of the advertised language support.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Each realtime translation model was evaluated on 1,500 speech segments"
+      },
+      {
+        "source": 6,
+        "quote": "12 language pairs (English→Arabic, English→Czech, English→Hindi, English→Japanese, English→Korean, English→Portuguese, Chinese→English, French→English, German→English, Indonesian→English, Russian→English, and Spanish→English)"
+      },
+      {
+        "source": 1,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Every pair Google tested included English as a source or target language.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 6,
+        "quote": "12 language pairs (English→Arabic, English→Czech, English→Hindi, English→Japanese, English→Korean, English→Portuguese, Chinese→English, French→English, German→English, Indonesian→English, Russian→English, and Spanish→English)"
+      }
+    ],
+    "note": "Read the 12 directed pairs in the methodology: six start in English and six end in English."
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "The report defines initial wait and average word-level lag as different metrics.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      },
+      {
+        "source": 6,
+        "quote": "measure the average time between the end of a source word and the start of its corresponding translated word."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "In the same benchmark, Gemini 4 Live Translate posted 4.81 seconds of word-level lag compared with 4.00 for Gemini 3.5 Live Translate.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "measure the average time between the end of a source word and the start of its corresponding translated word."
+      },
+      {
+        "source": 7,
+        "quote": "Its latency during translation (4.81 seconds) is higher than its predecessor's (4.00)"
+      }
+    ],
+    "note": "Verified against the S2S YAAL row and the second chart in the DeepMind report."
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "Automatic echo reduction helps prevent the model from retranslating its own audio.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Improved echo handling helps keep the model from picking up and re-translating its own speaker audio"
+      },
+      {
+        "source": 3,
+        "quote": "automatic echo reduction for clearer playback"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "Google lists more than 70 languages for Gemini 4 Live Translate.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 33,
+    "claim": "The initial Meet rollout covers eligible Google AI subscribers. Eligible Workspace subscribers are in the coming-soon list.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "speech translation for eligible Google AI subscribers."
+      },
+      {
+        "source": 1,
+        "quote": "speech translation for eligible Workspace subscribers."
+      }
+    ],
+    "note": "Google separates these groups in the rollout list at the end of the announcement."
+  },
+  {
+    "id": 19,
+    "line": 35,
+    "claim": "Search Live gains on-screen responses alongside spoken audio, with a global rollout in the weeks following December 2, 2026.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "glanceable visual responses generated in real time alongside the audio response."
+      },
+      {
+        "source": 4,
+        "quote": "This is rolling out globally over the coming weeks."
+      },
+      {
+        "source": 4,
+        "quote": "Dec 2 2026"
+      }
+    ],
+    "note": "9to5Google’s December 2 report gives a window of weeks rather than a specific completion date."
+  },
+  {
+    "id": 20,
+    "line": 36,
+    "claim": "Antigravity supports voice mode for brainstorming, launching tasks across files and debugging.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "brainstorm ideas, kick off multi-file tasks, and debug issues entirely hands free."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 38,
+    "claim": "Antigravity can take spoken approval for routine steps and requires a click for high-impact actions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "routine steps. High-impact actions, meanwhile, still require a click."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 40,
+    "claim": "The eyewear launches December 10, 2026 with both models, and eyewear translation starts in the US and South Korea.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "intelligent eyewear with Gemini built-in, launching December 10."
+      },
+      {
+        "source": 1,
+        "quote": "on intelligent eyewear (launching initially in the U.S. and Korea)"
+      },
+      {
+        "source": 1,
+        "quote": "Dec 02, 2026"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "More than 2,000 presets are available in AI Studio and the Gemini Live API.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "For both models, Google is adding over 2,000 preset voices for developers in Google AI Studio and the Gemini Live API."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 45,
+    "claim": "The Gemini app offers new local accents for the US, UK, India, Indonesia, South Korea and Brazil.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It will also offer new voices with local accents from the US, UK, India, Indonesia, South Korea, and Brazil in the Gemini app."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 46,
+    "claim": "Proactive video responds to camera or screen changes, is available through an AI Studio toggle, and is in API preview.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With proactive video, Gemini 4 Live can analyze a live camera or screen feed and speak up when the scene changes."
+      },
+      {
+        "source": 1,
+        "quote": "and in preview in the Gemini Live API, it lets developers build real-time assistants"
+      }
+    ],
+    "note": "The launch post identifies the toggle immediately before the preview language."
+  },
+  {
+    "id": 26,
+    "line": 47,
+    "claim": "Gemini 4 Live custom voice replication is available to Tier 3 API projects with verbal consent checks and safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to Tier 3 projects"
+      },
+      {
+        "source": 1,
+        "quote": "projects in the Gemini API, backed by verbal consent verification and safety guardrails."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 49,
+    "claim": "Google says it watermarks all audio streams from the two models with SynthID.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible"
+      },
+      {
+        "source": 1,
+        "quote": "an imperceptible SynthID watermark so AI-generated speech stays detectable."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 52,
+    "claim": "Gemini 4 Live paid audio costs $3 per million input tokens and $12 per million output tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Audio input for Gemini 4 Live costs $3 per million tokens and audio output costs $12 per million tokens"
+      }
+    ],
+    "note": "Confirmed December 3, 2026 in source 5 under the model’s input/output rows, in the paid column denominated in USD per million tokens."
+  },
+  {
+    "id": 29,
+    "line": 53,
+    "claim": "Gemini 4 Live Translate paid audio costs $3.50 per million input tokens and $21 per million output tokens. Both models have free-tier access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Audio input costs $3.50 per million tokens, and audio output costs $21 per million tokens."
+      },
+      {
+        "source": 5,
+        "quote": "Start building free of charge with generous limits"
+      }
+    ],
+    "note": "Source 5 lists free-of-charge input and output in the free-tier column of both tables and confirms the paid audio prices."
+  },
+  {
+    "id": 30,
+    "line": 58,
+    "claim": "The launch announcement gives no date for the Workspace rollout in Meet.",
+    "status": "absence",
+    "note": "The announcement’s enterprise availability list names eligible Workspace subscribers without a date."
+  },
+  {
+    "id": 31,
+    "line": 59,
+    "claim": "The evaluation report does not show language-pair-level results for quality or latency.",
+    "status": "absence",
+    "note": "The report’s result table and charts give aggregate figures only. The methodology names the individual pairs."
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Gemini 4 Live is available in the Gemini app, and Google reports 0.39 seconds to first audio in its benchmark.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      },
+      {
+        "source": 1,
+        "quote": "Gemini 4 Live is already available in Antigravity and the Gemini app, and is rolling out in Search."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 64,
+    "claim": "Translation startup fell from 3.2 to 1.83 seconds, while ongoing word-level lag rose from 4.00 to 4.81 seconds.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The initial wait time for translation has dropped from 3.2 seconds with the last-gen model to 1.83 seconds with Gemini 4."
+      },
+      {
+        "source": 6,
+        "quote": "the time between the start of speech in the input stream and the start of speech in the translated output stream."
+      },
+      {
+        "source": 6,
+        "quote": "measure the average time between the end of a source word and the start of its corresponding translated word."
+      },
+      {
+        "source": 7,
+        "quote": "Its latency during translation (4.81 seconds) is higher than its predecessor's (4.00)"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 65,
+    "claim": "Google Translate is rolling out the model globally for Android and iOS, with more than 70 languages and any headphones.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      }
+    ]
+  }
+]

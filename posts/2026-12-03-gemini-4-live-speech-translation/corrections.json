@@ -8,5 +8,89 @@
     "old": "The release also extends beyond translation: 9to5Google reports that Search Live is getting visual responses alongside spoken answers, rolling out globally over the coming weeks.[^4]",
     "new": "The release also extends beyond translation: 9to5Google reports that Search Live is getting visual responses alongside spoken answers, rolling out globally in the weeks following Google's December 2, 2026 announcement.[^4]",
     "why": "Anchor the relative rollout window to the announcement date without inventing a completion deadline."
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 20,
+    "old": "Google's tests put translation quality slightly below Qwen 3.8, but with substantially lower latency, the outlet reports.[^2]",
+    "new": "Google's tests gave Gemini 4 Live Translate a slightly lower quality score than Qwen 3.8 LiveTranslate, while Gemini started translating sooner, Ars Technica reports.[^2][^7]",
+    "why": "Name the Qwen model and specify that the latency comparison is for the start of translation.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency."
+      },
+      {
+        "source": 7,
+        "quote": "It trails Qwen 3.8 LiveTranslate slightly in translation quality (0.64 vs. 0.66)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 28,
+    "old": "Android Authority reports that Live Translate also improves automatic echo reduction, helping prevent spoken output from interfering with listening on speakers and wearables.[^3]",
+    "new": "Android Authority reports that Live Translate improves automatic echo reduction, which Google says helps keep the model from picking up and retranslating its own audio.[^3][^1]",
+    "why": "Specify the mechanism that the launch post describes for echo reduction.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Improved echo handling helps keep the model from picking up and re-translating its own speaker audio"
+      },
+      {
+        "source": 3,
+        "quote": "automatic echo reduction for clearer playback"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 37,
+    "old": "Google says both audio models will power its intelligent eyewear launching on December 10, 2026.[^1]",
+    "new": "Google says both audio models will power its intelligent eyewear launching on December 10, 2026, with Live Translate on the eyewear initially available in the US and South Korea.[^1]",
+    "why": "Distinguish the initial eyewear markets from the worldwide rollout in the Translate app.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "intelligent eyewear with Gemini built-in, launching December 10."
+      },
+      {
+        "source": 1,
+        "quote": "on intelligent eyewear (launching initially in the U.S. and Korea)"
+      },
+      {
+        "source": 1,
+        "quote": "Dec 02, 2026"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 44,
+    "old": "Custom voice replication is limited to Tier 3 API projects, with verbal consent verification and safety safeguards, Google says.[^1]",
+    "new": "For Gemini 4 Live, custom voice replication is limited to Tier 3 API projects, with verbal consent verification and safety safeguards, Google says.[^1]",
+    "why": "Identify the specific model for which Google announced Tier 3 custom voice replication.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For teams building with Gemini 4 Live who have a signature brand voice, custom voice replication is also available to Tier 3 projects"
+      },
+      {
+        "source": 1,
+        "quote": "projects in the Gemini API, backed by verbal consent verification and safety guardrails."
+      }
+    ]
   }
 ]
