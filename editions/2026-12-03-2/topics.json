@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-03-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Ora raises $75 million to make websites usable by AI agents",
+      "type": "funding",
+      "summary": "Ora says it raised $75 million across seed and Series A rounds to build infrastructure for AI agents to interact with businesses. TechCrunch reports the company has paying customers and is generating revenue.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://ora.ai/blog/we-raised-75m",
+          "publisher": "Ora",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Google releases Gemini 4 Live and Live Translate for real-time audio",
+      "type": "model_launch",
+      "summary": "Google says its new voice and translation models reduce initial latency, with Live Translate supporting over 70 languages. The models are rolling out through its apps and developer tools.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publisher": "Google",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "publisher": "Ars Technica",
+          "published": "2026-12-02",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Nvidia previews Nemotron 4 open model family for 2027",
+      "type": "open_source",
+      "summary": "Nvidia announced its Nemotron 4 open model family, with Super planned for early 2027 and Ultra and Lightning to follow. A separate Nemotron 3.5 Decision model is planned for December; the announced models were not released at GTC.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/",
+          "publisher": "Nvidia",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://bytefwd.com/nvidia-nemotron-4-super-release-early-2027/",
+          "publisher": "ByteForward",
+          "published": "2026-12-01",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
