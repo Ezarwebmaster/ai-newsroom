@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-03-2",
+  "model": "OpenAI GPT-6.2 Astra",
+  "picked": 2,
+  "why": "Google says translated speech now starts in under two seconds across more than 70 languages. Listeners can try the rollout in Google Translate with headphones they already own, and developers can test both audio models through the Live API. That gives readers a way to judge Google's speed claims in their own conversations. Android Authority, 9to5Google and Frandroid covered the launch. Our November 20 Gemini story covered Neon's coding and reasoning capabilities.",
+  "trend": [
+    {
+      "url": "https://www.androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/",
+      "publisher": "Android Authority",
+      "published": "2026-12-02"
+    },
+    {
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+      "publisher": "9to5Google",
+      "published": "2026-12-02"
+    },
+    {
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3351065_fini-les-blancs-genants-avec-gemini-live-google-fait-chuter-la-latence-vocale-a-039-seconde",
+      "publisher": "Frandroid",
+      "published": "2026-12-02"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Ora confirms $75 million across its seed and Series A rounds. Its performance figures come from partners and customers, making the immediate story narrower than Google's consumer rollout."
+    },
+    {
+      "n": 3,
+      "why": "Nvidia expects Nemotron 4 Super in early 2027. Its release will give developers a chance to test the throughput gains Nvidia described at the preview."
+    }
+  ]
+}

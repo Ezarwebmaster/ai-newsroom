@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-03-2",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-03-gemini-4-live-speech-translation",
   "history": [
     {
       "cycle": "2026-11-12",
