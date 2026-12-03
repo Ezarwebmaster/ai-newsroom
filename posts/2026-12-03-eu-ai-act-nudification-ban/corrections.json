@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"Prohibitions on AI systems generating non-consensual intimate images and child sexual abuse material began applying on December 2, 2026, alongside Digital Services Act information requests to major app stores and platforms.\"",
+    "new": "dek: \"Prohibitions on AI systems generating or manipulating non-consensual intimate material and child sexual abuse material began applying on December 2, 2026, alongside Digital Services Act information requests to major app stores and platforms.\"",
+    "why": "The AI Act prohibitions cover generating or manipulating non-consensual intimate material across images, video, and audio, not only generating images.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts"
+      },
+      {
+        "source": 6,
+        "quote": "AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 24,
+    "old": "Developers and providers must also incorporate technical safeguards, such as safe prompt design and abuse-detection mechanisms, before placing AI systems on the EU market.[^2]",
+    "new": "Providers of systems that could enable nudification must incorporate technical safeguards, such as safe prompt design and abuse-detection mechanisms, to prevent non-consensual intimate or child sexual abuse material before placing them on the EU market.[^2][^5]",
+    "why": "The safeguard requirement targets preventing non-consensual intimate content or child sexual abuse material in systems capable of producing it, rather than all AI systems.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "incorporate technical safeguards, such as safe prompt design and abuse-detection mechanisms, to prevent the generation of non-consensual intimate material"
+      },
+      {
+        "source": 5,
+        "quote": "those who provided the apps that made nudification possible are no longer allowed to place these systems on the EU market unless they include adequate technical safeguards"
+      }
+    ]
+  }
+]

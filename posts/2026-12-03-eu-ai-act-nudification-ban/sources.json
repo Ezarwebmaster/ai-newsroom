@@ -38,6 +38,16 @@
         "text": "To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027.",
         "for": "Draft guidelines consultation deadline.",
         "by": "writer"
+      },
+      {
+        "text": "The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services.",
+        "for": "Scope of Digital Services Act questions on gender-based violence and minors.",
+        "by": "reviser"
+      },
+      {
+        "text": "A dedicated complaint tool is available for AI systems that fall within the AI Office's remit.",
+        "for": "Dedicated complaint tool for AI Office systems.",
+        "by": "reviser"
       }
     ]
   },
@@ -80,6 +90,36 @@
         "text": "81 MEPs warned that several EU countries still lack a proper legal framework or designated national authority to enforce the rules.",
         "for": "Warning from 81 MEPs on national enforcement readiness.",
         "by": "writer"
+      },
+      {
+        "text": "Under the new framework, AI developers and providers are barred from placing systems on the EU market unless they incorporate technical safeguards, such as safe prompt design and abuse-detection mechanisms, to prevent the generation of non-consensual intimate material.",
+        "for": "Safeguard obligation to prevent non-consensual intimate material.",
+        "by": "reviser"
+      },
+      {
+        "text": "It joins previously prohibited practices such as social scoring and real-time remote biometric identification in publicly accessible spaces, banned since February 2, 2025.",
+        "for": "Earlier AI Act prohibitions effective February 2, 2025.",
+        "by": "reviser"
+      },
+      {
+        "text": "Political momentum behind the crackdown accelerated in January after users of Grok, the AI assistant integrated into Elon Musk’s social media platform X, generated an estimated three million sexualised images in 11 days",
+        "for": "January 2026 Grok image generation on X.",
+        "by": "reviser"
+      },
+      {
+        "text": "That figure, from the Center for Countering Digital Hate (CCDH), included some 23,000 images that appeared to depict children.",
+        "for": "CCDH estimate of 23,000 images appearing to depict children.",
+        "by": "reviser"
+      },
+      {
+        "text": "The European Commission opened formal proceedings against X over Grok under the Digital Services Act (DSA) on January 26.",
+        "for": "Commission opening formal DSA proceedings against X on January 26.",
+        "by": "reviser"
+      },
+      {
+        "text": "On October 5, European Parliament President Roberta Metsola also revealed that 60 MEPs from across political groups had been targeted by deepfake pornography websites. According to Parliament figures, roughly 99 per cent of deepfake pornography targets women.",
+        "for": "Roberta Metsola October 5 disclosure on 60 MEPs and 99 percent Parliament figure.",
+        "by": "reviser"
       }
     ]
   },
@@ -124,6 +164,176 @@
         "text": "Individuals and organisations may lodge complaints with the competent authorities or take direct legal action.",
         "for": "Individual and organisational complaint and legal action rights.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+    "title": "AI Act ban on nudification apps starts applying",
+    "publisher": "European Commission",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "From 2 December 2026, the ban on nudification apps starts applying. It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or depicting them in sexually explicit activities without their consent.",
+        "for": "Modalities covered (images, videos, audio) and identifiable-person consent requirement.",
+        "by": "reviser"
+      },
+      {
+        "text": "From now on, those who provided the apps that made nudification possible are no longer allowed to place these systems on the EU market unless they include adequate technical safeguards to prevent the creation of non-consensual sexual and intimate content or child sexual abuse material.",
+        "for": "Technical safeguard duty for providers of systems that make nudification possible.",
+        "by": "reviser"
+      },
+      {
+        "text": "The prohibition also applies to anyone who runs or uses these apps for this purpose.",
+        "for": "Application of prohibition to operators and users.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+    "publisher": "European Commission",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act)",
+        "for": "Article 5(1)(ba) scope on generating or manipulating non-consensual intimate material.",
+        "by": "reviser"
+      },
+      {
+        "text": "AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act).",
+        "for": "Article 5(bb) scope referencing Directive 2011/93/EU.",
+        "by": "reviser"
+      },
+      {
+        "text": "This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures.",
+        "for": "Contents of the draft addendum to the prohibited-practices guidelines.",
+        "by": "reviser"
+      },
+      {
+        "text": "The consultation is open until 8 January 2027 22:00 (CET).",
+        "for": "Exact consultation closing timestamp.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+    "title": "AI Omnibus enters into force",
+    "publisher": "European Commission",
+    "kind": "primary",
+    "published": "2026-07-27",
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "On 27 July 2026, the AI Omnibus enters into force across the EU, bringing extended timelines to administrative simplification.",
+        "for": "AI Omnibus entry-into-force date on July 27, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "The AI Omnibus, proposed as part of the digital omnibus package on 19 November 2025, delivers a targeted simplification of the AI rulebook while preserving strong safeguards for people’s safety and fundamental rights.",
+        "for": "Commission proposal date of November 19, 2025.",
+        "by": "reviser"
+      },
+      {
+        "text": "High-risk AI systems in Annex III: Rules apply starting 2 December 2027",
+        "for": "Delayed application date of December 2, 2027 for Annex III high-risk AI systems.",
+        "by": "reviser"
+      },
+      {
+        "text": "High-risk AI embedded in physical products (machinery, toys, lifts, etc.) in Annex I: Rules apply starting 2 August 2028",
+        "for": "Delayed application date of August 2, 2028 for Annex I product-embedded high-risk AI.",
+        "by": "reviser"
+      },
+      {
+        "text": "Extended enforcement powers: The AI Office will have extended oversight of certain AI systems, including those built on general-purpose models and embedded in large online platforms and search engines",
+        "for": "AI Office extended oversight over general-purpose and platform-embedded AI systems.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://agoradigital.de/wp-content/uploads/2026/12/ADT_Analyse_Still-up-and-running.pdf",
+    "title": "The EU banned nudification sites. They’re still up and running.",
+    "publisher": "Agora Digitale Transformation and Indicator Media",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "One site naming Estonian law as its governing law was no longer accessible on 2 December 2026. Another site redirecting a nudification platform registered in Cyprus remains accessible, alongside the eight other non-EU-based sites.",
+        "for": "Nine of ten sites still accessible on December 2, 2026 after one Estonian-law site went offline.",
+        "by": "reviser"
+      },
+      {
+        "text": "Nine of ten sites mention consent in their terms of use. However, the only physical friction that references consent on these sites is a check box users mark.",
+        "for": "Nine of ten sites relying only on a terms-of-use checkbox for consent.",
+        "by": "reviser"
+      },
+      {
+        "text": "We attempted to test the ten sites with a photorealistic AI-generated image. None rejected our test photo, eight started undressing it without payment, and five showed us a nude result for free.",
+        "for": "Test results across the ten most popular nudification websites.",
+        "by": "reviser"
+      },
+      {
+        "text": "Eight of ten sites let users sign in with their Google account, and some store uploads on Google Cloud. All ten rely on Cloudflare for either content delivery or web routing.",
+        "for": "Reliance on Google sign-in and Cloudflare across the tested sites.",
+        "by": "reviser"
+      },
+      {
+        "text": "At least five sites show Visa, Mastercard, Revolut, PayPal or Apple Pay at checkout. At least two sites appear to run on Alibaba’s Qwen models, and two more on its Wan 2.2 video model. One site ran 291 ads on Meta.",
+        "for": "Checkout payment methods and 291 Meta ads.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.greens-efa.eu/en/article/press/9-out-of-10-largest-nudifier-platforms-still-online-greens-efa-urge-to-enforce",
+    "title": "9 out of 10 largest ‘nudifier’ platforms still online – Greens/EFA urge to enforce",
+    "publisher": "Greens/EFA",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-03",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Of ten most popular nudifier websites in the EU, nine were still online on 2 December 2026, and none showed meaningful safeguards against creating non-consensual intimate images.",
+        "for": "Nine of the ten largest EU nudifier sites still online on December 2, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "The ten sites drew 6.3 million visits from the EU in October 2026 alone, and more than 38 million worldwide.",
+        "for": "October 2026 traffic figures of 6.3 million EU visits and over 38 million worldwide.",
+        "by": "reviser"
+      },
+      {
+        "text": "A ban that nobody enforces is like a speed limit without speed cameras. Everyone knows the rule, and nobody follows it.",
+        "for": "MEP Lena Schilling quotation on enforcement.",
+        "by": "reviser"
+      },
+      {
+        "text": "I am Austrian, and there is still no authority in my country I can turn to.",
+        "for": "MEP Lena Schilling statement that Austria still lacked a designated authority.",
+        "by": "reviser"
+      },
+      {
+        "text": "MEP Lena Schilling, Greens/EFA Member and among the affected by the Deepfakes scandal, comments:",
+        "for": "Identification of Greens/EFA MEP Lena Schilling as affected by the deepfakes scandal.",
+        "by": "reviser"
       }
     ]
   }
