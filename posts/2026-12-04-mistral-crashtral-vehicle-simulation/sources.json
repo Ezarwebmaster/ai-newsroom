@@ -35,6 +35,16 @@
         "text": "Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles",
         "for": "The number of vehicle designs used for pretraining.",
         "by": "writer"
+      },
+      {
+        "text": "Conventional simulation, physical testing, and engineering sign-off remain the basis",
+        "for": "Mistral’s statement about the methods used for validation and certification.",
+        "by": "reviser"
+      },
+      {
+        "text": "help our teams test more solutions, earlier, and focus",
+        "for": "The Stellantis validation executive’s aim for the evaluation.",
+        "by": "reviser"
       }
     ]
   },
@@ -79,6 +89,16 @@
         "text": "with only 10 simulations, the smallest budget we test",
         "for": "Number of fine-mesh simulations needed for the displacement threshold.",
         "by": "writer"
+      },
+      {
+        "text": "shortening of the toe pan below the pedals",
+        "for": "The structural measure below the pedals.",
+        "by": "reviser"
+      },
+      {
+        "text": "Time for one model pass (one predicted frame) of the M model",
+        "for": "The model size for the timing benchmark.",
+        "by": "reviser"
       }
     ]
   },
@@ -96,6 +116,23 @@
         "text": "deeply sensitive about its IP and its data, also very sensitive about safety and performance",
         "for": "Neil Ashton on the concerns of engineering companies.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.iihs.org/ratings/about-our-tests/small-overlap-front",
+    "title": "Small overlap front",
+    "publisher": "Insurance Institute for Highway Safety",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-04",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "A vehicle travels at 40 mph into a rigid barrier with 25% of the vehicle’s front overlapping.",
+        "for": "The different impact configuration used in the institute’s small-overlap test.",
+        "by": "reviser"
       }
     ]
   }

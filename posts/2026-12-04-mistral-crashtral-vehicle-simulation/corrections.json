@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 14,
+    "old": "That lets an engineer inspect how far a steering column moves back toward the driver or how much the metal below the pedals buckles.[^4]",
+    "new": "That lets an engineer inspect how far a steering column moves back toward the driver or how much the panel below the pedals shortens.[^4]",
+    "why": "The paper measures a change in the length of the toe pan below the pedals.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "shortening of the toe pan below the pedals"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 17,
+    "old": "In their December 2, 2026, paper, the researchers report that one frame on a mesh of 20 million nodes took nine seconds on one Nvidia H200 GPU.[^4]",
+    "new": "In their December 2, 2026, paper, the researchers report that the midsize model took nine seconds to predict one frame on a mesh of 20 million nodes using one Nvidia H200 GPU.[^4]",
+    "why": "Figure 12 identifies the M model as the version used in the timing benchmark.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Time for one model pass (one predicted frame) of the M model"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 27,
+    "old": "Reuters reported that Stellantis was testing Crashtral against its own crash data and that conventional simulation and physical testing remain the basis for certification.[^3]",
+    "new": "Stellantis is testing Crashtral against its own crash data, Reuters reported, while Mistral says conventional simulation and physical testing remain the basis for certification.[^2][^3]",
+    "why": "Reuters attributes the statement about certification to Mistral, which also says this in its own announcement.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Conventional simulation, physical testing, and engineering sign-off remain the basis"
+      }
+    ]
+  }
+]

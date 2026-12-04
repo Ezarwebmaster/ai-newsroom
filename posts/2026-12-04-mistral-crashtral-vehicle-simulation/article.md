@@ -11,10 +11,10 @@ Mistral plans to release the model weights on Hugging Face in January 2027.[^2]
 
 Conventional crash software calculates how forces travel through a vehicle in a succession of tiny time steps.[^4]
 Crashtral takes a digital mesh describing the vehicle and its connections, along with the impact speed and distance to the barrier, and predicts the vehicle’s condition at a time the engineer specifies.[^2][^4]
-That lets an engineer inspect how far a steering column moves back toward the driver or how much the metal below the pedals buckles.[^4]
+That lets an engineer inspect how far a steering column moves back toward the driver or how much the panel below the pedals shortens.[^4]
 
 The time saved depends on the detail engineers need.[^4]
-In their December 2, 2026, paper, the researchers report that one frame on a mesh of 20 million nodes took nine seconds on one Nvidia H200 GPU.[^4]
+In their December 2, 2026, paper, the researchers report that the midsize model took nine seconds to predict one frame on a mesh of 20 million nodes using one Nvidia H200 GPU.[^4]
 At that resolution, a sequence covering 200 milliseconds of impact took about six minutes, compared with hours or days for a conventional simulation, the authors write.[^4]
 
 ## What one vehicle teaches the model about another
@@ -23,8 +23,25 @@ The researchers assembled 55,000 simulated crashes, of which 40,000 across eight
 With the same total computing budget, the smallest shared model trailed specialists trained separately for each vehicle.[^4]
 At 1.5 billion parameters, the shared model predicted movement and permanent deformation more accurately and matched the specialists on stress.[^2][^4]
 When the team adapted the model to a finer mesh of a familiar car, ten new simulations were enough to reach 3% relative error on displacement, a target the researchers estimated would take about 180 simulations starting from scratch.[^4]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
+The finer mesh subdivided the same car’s structure while keeping its underlying geometry fixed.[^4]
+For a pickup and a small car absent from pretraining, the researchers estimated that fine-tuning took 44 and 21 simulations, respectively, to reach 4% relative error on displacement.[^4]
+<!-- /add -->
 
-Reuters reported that Stellantis was testing Crashtral against its own crash data and that conventional simulation and physical testing remain the basis for certification.[^3]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
+## From frontal impacts to vehicle validation
+
+For the research dataset, every simulated vehicle struck a rigid wall head-on at 35 mph.[^4]
+
+<!-- /add -->
+Stellantis is testing Crashtral against its own crash data, Reuters reported, while Mistral says conventional simulation and physical testing remain the basis for certification.[^2][^3]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
+Stellantis vehicle validation executive Guglielmo Caviasso said the company was exploring whether the model could help it test more designs earlier in development.[^2]
+<!-- /add -->
 The published crash comparisons used simulated vehicle structures without crash-test dummies, and measured effects such as intrusion into the cabin.[^4]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
+The Insurance Institute for Highway Safety’s small-overlap test uses instrumented dummies to assess injury risk when a vehicle hits a barrier at 40 mph with a quarter of its front end.[^6]
+
+<!-- /add -->
 Mistral intends to let automakers run the model on their own infrastructure, SiliconANGLE reported, a provision that would let them keep unreleased designs private.[^5]
 Mistral executive Neil Ashton told SiliconANGLE that the engineering sector is “deeply sensitive about its IP and its data”.[^5]
