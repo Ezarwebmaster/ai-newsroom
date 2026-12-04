@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    "publisher": "CISA",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.",
+        "for": "The disclosures by AI companies.",
+        "by": "writer"
+      },
+      {
+        "text": "recent SI advances do not present an immediate and widespread threat to that cryptography",
+        "for": "The agencies' threat assessment.",
+        "by": "writer"
+      },
+      {
+        "text": "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics",
+        "for": "The mathematical capability of frontier models.",
+        "by": "writer"
+      },
+      {
+        "text": "In June, President Trump signed Executive Order 14412",
+        "for": "The executive order on post-quantum readiness.",
+        "by": "writer"
+      },
+      {
+        "text": "December 02, 2026",
+        "for": "The release date of the joint statement.",
+        "by": "writer",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+    "publisher": "The Record",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption",
+        "for": "The NSA's call to national security systems.",
+        "by": "writer"
+      },
+      {
+        "text": "already collecting encrypted information to decrypt once the capabilities become available",
+        "for": "The NSA's harvest-now, decrypt-later warning.",
+        "by": "writer"
+      },
+      {
+        "text": "larger versions of established algorithms — such as 3,072-bit RSA — may serve as a stopgap for systems that cannot yet be upgraded",
+        "for": "The stopgap in the NSA guidance.",
+        "by": "writer"
+      },
+      {
+        "text": "The guidance does not say those algorithms have been broken or weakened",
+        "for": "What the guidance does not say.",
+        "by": "writer"
+      },
+      {
+        "text": "gave agencies until 2035 to finish their PQC migration",
+        "for": "The executive order's final deadline.",
+        "by": "writer"
+      },
+      {
+        "text": "high-impact systems to PQC for key by 2030 and for digital signatures by 2031",
+        "for": "The executive order's interim deadlines.",
+        "by": "writer"
+      },
+      {
+        "text": "The companies did not say which of them had made the disclosures the agencies referred to",
+        "for": "The undisclosed source of the discoveries.",
+        "by": "writer"
+      },
+      {
+        "text": "new methods a future quantum computer could theoretically use to attack lattice cryptography",
+        "for": "Anthropic's earlier lattice research.",
+        "by": "writer"
+      },
+      {
+        "text": "do not have practical, real-world consequences for today’s security systems",
+        "for": "Anthropic's assessment of its own results.",
+        "by": "writer"
+      },
+      {
+        "text": "It was not clear whether the agencies’ Wednesday warning referred to Anthropic’s research.",
+        "for": "The unclear link to Anthropic's work.",
+        "by": "writer"
+      },
+      {
+        "text": "had disclosed discoveries — and its guidance leaves the lattice-based standards unchanged",
+        "for": "The NSA's treatment of lattice standards.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+    "title": "Amazon, Apple, OpenAI, Anthropic, and other top AI and tech companies urge moving to stronger encryption ‘as soon as possible’ in rare joint statement",
+    "publisher": "Fortune",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle",
+        "for": "The eight companies named in coverage.",
+        "by": "writer"
+      },
+      {
+        "text": "But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards",
+        "for": "Matthew Prince's post on X.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "publisher": "Anthropic",
+    "kind": "other",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
+        "for": "The signatories listed on Anthropic's page.",
+        "by": "writer"
+      },
+      {
+        "text": "move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible",
+        "for": "The companies' call to migrate.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103",
+    "title": "Major US tech firms back government push for post-quantum encryption",
+    "publisher": "Anadolu Agency",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle said in a joint statement issued late Wednesday",
+        "for": "The timing and signatories of the statement.",
+        "by": "writer"
+      },
+      {
+        "text": "We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.",
+        "for": "Matthew Prince's follow-up remark.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+    "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+    "publisher": "Al Jazeera",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Without knowing what specific nonpublic briefings prompted today’s statements, it is hard to say exactly what sits behind them",
+        "for": "Daniele Micciancio's reaction.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
+    "title": "What the NSA’s Post-Quantum Encryption Warning Really Means",
+    "publisher": "Council on Foreign Relations",
+    "kind": "other",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The price of bitcoin dropped as people worried whether these assets would be secure.",
+        "for": "The market reaction Segal describes.",
+        "by": "writer"
+      },
+      {
+        "text": "The communication and coordination between the AI labs and the government is a positive sign",
+        "for": "Segal's assessment of the coordination.",
+        "by": "writer"
+      }
+    ]
+  }
+]
