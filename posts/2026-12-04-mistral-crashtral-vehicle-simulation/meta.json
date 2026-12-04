@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-04-mistral-crashtral-vehicle-simulation",
+  "cycle": "2026-12-04-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "mistral",
+    "enterprise",
+    "safety"
+  ],
+  "primary_source": "https://arxiv.org/abs/2612.04257",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

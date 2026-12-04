@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-04-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "picked": 3,
+  "why": "Crashtral brings foundation-model research into a safety-critical engineering workflow, with a full paper and reporting by Reuters and SiliconANGLE. Its reported transfer across vehicles and planned weights offer a distinct story from recent general-purpose model launches. The preview remains limited to frontal impacts, and simulation and physical testing remain essential.",
+  "trend": [
+    {
+      "url": "https://live.euronext.com/en/financial-news/mistral-unveils-new-ai-model-car-crash-simulation",
+      "publisher": "Reuters via Euronext",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-03"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "M4 is available through the API, but weights are still promised; Amazon Ergo recently covered another open-weight coding model."
+    },
+    {
+      "n": 2,
+      "why": "Cognition confirmed the large round, but its revenue and usage figures are company-reported; the research story adds a different application."
+    }
+  ]
+}
