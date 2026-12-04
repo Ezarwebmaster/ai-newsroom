@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-04-2",
-  "next": "checker",
-  "post": "2026-12-04-mistral-crashtral-vehicle-simulation",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -241,6 +241,12 @@
     {
       "cycle": "2026-12-04",
       "post": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-04-2",
+      "post": "2026-12-04-mistral-crashtral-vehicle-simulation",
       "kind": "story",
       "status": "ready"
     }

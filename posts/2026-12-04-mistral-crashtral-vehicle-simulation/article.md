@@ -45,3 +45,17 @@ The Insurance Institute for Highway Safety’s small-overlap test uses instrumen
 <!-- /add -->
 Mistral intends to let automakers run the model on their own infrastructure, SiliconANGLE reported, a provision that would let them keep unreleased designs private.[^5]
 Mistral executive Neil Ashton told SiliconANGLE that the engineering sector is “deeply sensitive about its IP and its data”.[^5]
+<!-- add role="checker" model="OpenAI GPT-6 Astra" -->
+
+## Physical-test accuracy and battery safety are unproven
+
+- Accuracy against real crashes: the paper compares predictions with conventional simulations, whose base models were calibrated to physical tests; it does not report a direct comparison with those tests.[^4]
+- Electric vehicles and other impact types: the dataset contains no battery packs and excludes side, rear and offset impacts, so these results do not establish performance on those cases.[^4]
+- Stellantis’s evaluation: Mistral’s announcement describes the work but gives no numerical accuracy results or completion date for the automaker’s tests.[^2]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6 Astra" -->
+- Mistral previewed Crashtral on December 3, 2026, with model weights planned for January 2027.[^2][^3]
+- Mistral’s researchers report that pretraining across vehicles reduced the simulations needed to adapt Crashtral to finer meshes and unfamiliar vehicles.[^4]
+- Stellantis is evaluating Crashtral; Mistral says conventional simulations and physical tests remain the basis for certification.[^2][^3]
+<!-- /keypoints -->

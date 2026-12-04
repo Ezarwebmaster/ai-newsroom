@@ -1,0 +1,447 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Mistral previews Crashtral, a model that predicts how vehicles deform in frontal crashes",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It is available as an early preview to partners and customers"
+      },
+      {
+        "source": 4,
+        "quote": "All simulations are frontal impacts into a rigid wall at 56.3 km/h (35 mph)"
+      }
+    ],
+    "note": "Reuters reports the preview; paper section 3.1 defines prediction of the crashed state. Title describes intended function, not safety certification."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Mistral’s researchers found that training on several vehicle designs reduced the number of simulations needed to adapt the model. Stellantis is testing it against its own crash data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "and needs about 180 to reach the threshold"
+      },
+      {
+        "source": 4,
+        "quote": "To reach a relative displacement error of 4%, it needs 44 and 21 simulations"
+      },
+      {
+        "source": 3,
+        "quote": "Stellantis is testing the model against its own crash data"
+      }
+    ],
+    "note": "Paper section 6.3 tests increasingly diverse pretraining and reports improved data efficiency; Reuters confirms the evaluation."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Mistral gave customers and partners an early look on December 3, 2026, at Crashtral, an AI model that predicts how a vehicle crumples when it hits a rigid barrier head-on.[^2][^3][^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It is available as an early preview to partners and customers"
+      },
+      {
+        "source": 3,
+        "quote": "Thu 03/12/2026 - 15:42"
+      },
+      {
+        "source": 4,
+        "quote": "All simulations are frontal impacts into a rigid wall at 56.3 km/h (35 mph)"
+      }
+    ],
+    "note": "Reuters dated December 3, 2026 describes the announcement; full-frontal rigid-barrier scope is in paper sections 3.1 and 4."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "An engineer changing the thickness of a metal part could use it to screen designs before choosing which ones merit a detailed simulation or a physical prototype.[^1][^2]",
+    "status": "derived",
+    "note": "Mistral announcement paragraphs on early design screening and paper section 3.1 identify part thickness as an input property. This is an illustrative possible workflow, not an observed commercial outcome."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Mistral plans to release the model weights on Hugging Face in January 2027.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "This model preview will be released with open weights on Hugging Face in January 2027."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Conventional crash software calculates how forces travel through a vehicle in a succession of tiny time steps.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the industry currently relies on explicit time-integration solvers"
+      }
+    ],
+    "note": "Paper section 2 describes force balance and the stability constraint that requires small explicit time steps."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "Crashtral takes a digital mesh describing the vehicle and its connections, along with the impact speed and distance to the barrier, and predicts the vehicle’s condition at a time the engineer specifies.[^2][^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Vehicle mesh with parts and connectors, impact speed, initial barrier distance, and query time"
+      }
+    ],
+    "note": "Mistral specification table and paper section 3.1 describe a time-conditioned prediction of displacement, stress and strain."
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "That lets an engineer inspect how far a steering column moves back toward the driver or how much the panel below the pedals shortens.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "shortening of the toe pan below the pedals"
+      }
+    ],
+    "note": "Paper section 7, Cabin intrusion, names rearward steering-column displacement and toe-pan shortening; these are structural measures."
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "The time saved depends on the detail engineers need.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "making mesh refinement to these scales prohibitively expensive"
+      },
+      {
+        "source": 4,
+        "quote": "one frame of a 20M-node mesh takes 9 s"
+      }
+    ],
+    "note": "Paper section 2 relates finer elements to increased solver cost; section 5.3.1 gives mesh-dependent inference timing."
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "In their December 2, 2026, paper, the researchers report that the midsize model took nine seconds to predict one frame on a mesh of 20 million nodes using one Nvidia H200 GPU.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Time for one model pass (one predicted frame) of the M model"
+      },
+      {
+        "source": 4,
+        "quote": "one frame of a 20M-node mesh takes 9 s"
+      },
+      {
+        "source": 4,
+        "quote": "On one H200, a forward pass that predicts one frame"
+      }
+    ],
+    "note": "Figure 12 identifies M; section 5.3.1 gives 20M nodes, nine seconds and one H200. The arXiv submission date is December 2, 2026."
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "At that resolution, a sequence covering 200 milliseconds of impact took about six minutes, compared with hours or days for a conventional simulation, the authors write.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "A full 200 ms crash, which is 40 frames, therefore takes about 6 min on 20M nodes"
+      }
+    ],
+    "note": "Paper section 5.3.1 compares this sequence with hours to days for the FE solver at these mesh sizes; 40 frames × 9 seconds = 360 seconds."
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "The researchers assembled 55,000 simulated crashes, of which 40,000 across eight vehicle designs went into pretraining.[^1][^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the largest crash dataset to date, with 55k simulations (40k for pretraining)"
+      },
+      {
+        "source": 2,
+        "quote": "Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "With the same total computing budget, the smallest shared model trailed specialists trained separately for each vehicle.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the generalist trained on all eight vehicles trails the specialists at size S"
+      }
+    ],
+    "note": "Paper sections 6.2 and Figure 14 compare shared and specialist training at equal total computing cost."
+  },
+  {
+    "id": 14,
+    "line": 24,
+    "claim": "At 1.5 billion parameters, the shared model predicted movement and permanent deformation more accurately and matched the specialists on stress.[^2][^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "2.7% for displacement and 4.8% for plastic strain, and on par for stress."
+      }
+    ],
+    "note": "The preceding sentence in the Mistral announcement identifies the 1.5-billion-parameter model; displacement and plastic strain map to movement and permanent deformation."
+  },
+  {
+    "id": 15,
+    "line": 25,
+    "claim": "When the team adapted the model to a finer mesh of a familiar car, ten new simulations were enough to reach 3% relative error on displacement, a target the researchers estimated would take about 180 simulations starting from scratch.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "with only 10 simulations, the smallest budget we test"
+      },
+      {
+        "source": 4,
+        "quote": "and needs about 180 to reach the threshold"
+      }
+    ],
+    "note": "Paper section 5.3.1 specifies the 3% relative displacement target and the ten-simulation minimum tested; about 180 is read from a fitted curve."
+  },
+  {
+    "id": 16,
+    "line": 27,
+    "claim": "The finer mesh subdivided the same car’s structure while keeping its underlying geometry fixed.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the one seen in pretraining, while keeping the vehicle itself unchanged"
+      }
+    ],
+    "note": "Paper section 5.3.1 and appendix C.4: this refines the existing Large 2 mesh, not a new CAD geometry. Appendix also discloses windshield and duration differences, so the sentence does not claim the entire solver setup is identical."
+  },
+  {
+    "id": 17,
+    "line": 28,
+    "claim": "For a pickup and a small car absent from pretraining, the researchers estimated that fine-tuning took 44 and 21 simulations, respectively, to reach 4% relative error on displacement.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "To reach a relative displacement error of 4%, it needs 44 and 21 simulations"
+      }
+    ],
+    "note": "Section 5.3.2 identifies Pickup 3 and Small 2 as absent from pretraining, in that order. Figure 11 identifies estimates read from fitted trends."
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "For the research dataset, every simulated vehicle struck a rigid wall head-on at 35 mph.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "All simulations are frontal impacts into a rigid wall at 56.3 km/h (35 mph)"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "Stellantis is testing Crashtral against its own crash data, Reuters reported, while Mistral says conventional simulation and physical testing remain the basis for certification.[^2][^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Stellantis is testing the model against its own crash data"
+      },
+      {
+        "source": 2,
+        "quote": "Conventional simulation, physical testing, and engineering sign-off remain the basis"
+      }
+    ],
+    "note": "Mistral announcement explicitly includes validation and certification after the captured excerpt."
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "Stellantis vehicle validation executive Guglielmo Caviasso said the company was exploring whether the model could help it test more designs earlier in development.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "help our teams test more solutions, earlier, and focus"
+      }
+    ],
+    "note": "Mistral attributes the statement to Guglielmo Caviasso, VP, Global Head of Digital Integration and Vehicle Validation, Stellantis."
+  },
+  {
+    "id": 21,
+    "line": 41,
+    "claim": "The published crash comparisons used simulated vehicle structures without crash-test dummies, and measured effects such as intrusion into the cabin.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Our simulations contain no dummy models, so we use measurements on the vehicle structure"
+      },
+      {
+        "source": 4,
+        "quote": "shortening of the toe pan below the pedals"
+      }
+    ],
+    "note": "Paper section 7 says the simulations include no dummy models and uses vehicle-structure measurements instead."
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "The Insurance Institute for Highway Safety’s small-overlap test uses instrumented dummies to assess injury risk when a vehicle hits a barrier at 40 mph with a quarter of its front end.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "A vehicle travels at 40 mph into a rigid barrier with 25% of the vehicle’s front overlapping."
+      },
+      {
+        "source": 6,
+        "quote": "Sensors in the head, neck, chest, legs and feet of the dummy record injury risk."
+      }
+    ],
+    "note": "IIHS specifies 25% overlap, equivalent to one quarter, and describes injury-risk sensors in the dummies."
+  },
+  {
+    "id": 23,
+    "line": 46,
+    "claim": "Mistral intends to let automakers run the model on their own infrastructure, SiliconANGLE reported, a provision that would let them keep unreleased designs private.[^5]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "let automotive manufacturers deploy the model within their own infrastructure"
+      }
+    ],
+    "note": "SiliconANGLE describes deployment within company infrastructure and optimization without exposing proprietary information to an outside provider. This is an announced intention."
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "Mistral executive Neil Ashton told SiliconANGLE that the engineering sector is “deeply sensitive about its IP and its data”.[^5]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "deeply sensitive about its IP and its data, also very sensitive about safety and performance"
+      }
+    ],
+    "note": "The article’s shorter direct quotation occurs exactly within the attributed SiliconANGLE quotation."
+  },
+  {
+    "id": 25,
+    "line": 52,
+    "claim": "- Accuracy against real crashes: the paper compares predictions with conventional simulations, whose base models were calibrated to physical tests; it does not report a direct comparison with those tests.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "whose base models were tuned to match physical tests, rather than against the tests themselves"
+      }
+    ],
+    "note": "Section 7 states the FE base models were tuned to physical tests and that predictions are compared against the simulations, not the tests themselves."
+  },
+  {
+    "id": 26,
+    "line": 53,
+    "claim": "- Electric vehicles and other impact types: the dataset contains no battery packs and excludes side, rear and offset impacts, so these results do not establish performance on those cases.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "No model contains a battery pack, so loads on a battery case are not covered."
+      },
+      {
+        "source": 4,
+        "quote": "Offset, oblique, side, rear, pole and vehicle-to-vehicle impacts, which rating programs also test, are not covered."
+      }
+    ],
+    "note": "Appendix C.6 lists these dataset limits; the inference is explicitly limited to what these results establish."
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "- Stellantis’s evaluation: Mistral’s announcement describes the work but gives no numerical accuracy results or completion date for the automaker’s tests.[^2]",
+    "status": "absence",
+    "note": "Read the Mistral announcement, including Industrial validation with customers and partners: it describes ongoing evaluation but supplies no numerical Stellantis results or completion date."
+  },
+  {
+    "id": 28,
+    "line": 58,
+    "claim": "- Mistral previewed Crashtral on December 3, 2026, with model weights planned for January 2027.[^2][^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It is available as an early preview to partners and customers"
+      },
+      {
+        "source": 3,
+        "quote": "Thu 03/12/2026 - 15:42"
+      },
+      {
+        "source": 2,
+        "quote": "This model preview will be released with open weights on Hugging Face in January 2027."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 59,
+    "claim": "- Mistral’s researchers report that pretraining across vehicles reduced the simulations needed to adapt Crashtral to finer meshes and unfamiliar vehicles.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "and needs about 180 to reach the threshold"
+      },
+      {
+        "source": 4,
+        "quote": "To reach a relative displacement error of 4%, it needs 44 and 21 simulations"
+      }
+    ],
+    "note": "Paper sections 5.3 and 6.3 compare fine-tuning with training from scratch; the result is attributed to the researchers."
+  },
+  {
+    "id": 30,
+    "line": 60,
+    "claim": "- Stellantis is evaluating Crashtral; Mistral says conventional simulations and physical tests remain the basis for certification.[^2][^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Stellantis is testing the model against its own crash data"
+      },
+      {
+        "source": 2,
+        "quote": "Conventional simulation, physical testing, and engineering sign-off remain the basis"
+      }
+    ]
+  }
+]

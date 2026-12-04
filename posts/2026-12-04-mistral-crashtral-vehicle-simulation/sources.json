@@ -45,6 +45,16 @@
         "text": "help our teams test more solutions, earlier, and focus",
         "for": "The Stellantis validation executive’s aim for the evaluation.",
         "by": "reviser"
+      },
+      {
+        "text": "Vehicle mesh with parts and connectors, impact speed, initial barrier distance, and query time",
+        "for": "The model inputs.",
+        "by": "checker"
+      },
+      {
+        "text": "2.7% for displacement and 4.8% for plastic strain, and on par for stress.",
+        "for": "The comparison with specialist models.",
+        "by": "checker"
       }
     ]
   },
@@ -67,6 +77,17 @@
         "text": "conventional simulation and physical testing, which remain the basis for safety certification",
         "for": "The role of existing validation methods.",
         "by": "writer"
+      },
+      {
+        "text": "It is available as an early preview to partners and customers",
+        "for": "Who can evaluate the preview.",
+        "by": "checker"
+      },
+      {
+        "text": "Thu 03/12/2026 - 15:42",
+        "for": "Publication date of the announcement report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -99,6 +120,71 @@
         "text": "Time for one model pass (one predicted frame) of the M model",
         "for": "The model size for the timing benchmark.",
         "by": "reviser"
+      },
+      {
+        "text": "the industry currently relies on explicit time-integration solvers",
+        "for": "How conventional software advances the crash calculation.",
+        "by": "checker"
+      },
+      {
+        "text": "making mesh refinement to these scales prohibitively expensive",
+        "for": "Why resolution affects conventional simulation cost.",
+        "by": "checker"
+      },
+      {
+        "text": "On one H200, a forward pass that predicts one frame",
+        "for": "The GPU used for the single-frame timing.",
+        "by": "checker"
+      },
+      {
+        "text": "A full 200 ms crash, which is 40 frames, therefore takes about 6 min on 20M nodes",
+        "for": "The full-sequence time.",
+        "by": "checker"
+      },
+      {
+        "text": "the generalist trained on all eight vehicles trails the specialists at size S",
+        "for": "The smallest shared model trails vehicle specialists.",
+        "by": "checker"
+      },
+      {
+        "text": "and needs about 180 to reach the threshold",
+        "for": "Estimated scratch-training requirement for the finer mesh.",
+        "by": "checker"
+      },
+      {
+        "text": "the one seen in pretraining, while keeping the vehicle itself unchanged",
+        "for": "Refinement preserves the vehicle design.",
+        "by": "checker"
+      },
+      {
+        "text": "To reach a relative displacement error of 4%, it needs 44 and 21 simulations",
+        "for": "The two unseen-vehicle adaptation estimates.",
+        "by": "checker"
+      },
+      {
+        "text": "All simulations are frontal impacts into a rigid wall at 56.3 km/h (35 mph)",
+        "for": "The single impact configuration.",
+        "by": "checker"
+      },
+      {
+        "text": "Our simulations contain no dummy models, so we use measurements on the vehicle structure",
+        "for": "The reported measures are structural, not dummy injury criteria.",
+        "by": "checker"
+      },
+      {
+        "text": "whose base models were tuned to match physical tests, rather than against the tests themselves",
+        "for": "The model is compared with simulation, not directly with physical tests.",
+        "by": "checker"
+      },
+      {
+        "text": "No model contains a battery pack, so loads on a battery case are not covered.",
+        "for": "The dataset cannot establish performance on battery-case loads.",
+        "by": "checker"
+      },
+      {
+        "text": "Offset, oblique, side, rear, pole and vehicle-to-vehicle impacts, which rating programs also test, are not covered.",
+        "for": "Other crash configurations are outside the study.",
+        "by": "checker"
       }
     ]
   },
@@ -116,6 +202,11 @@
         "text": "deeply sensitive about its IP and its data, also very sensitive about safety and performance",
         "for": "Neil Ashton on the concerns of engineering companies.",
         "by": "writer"
+      },
+      {
+        "text": "let automotive manufacturers deploy the model within their own infrastructure",
+        "for": "Planned deployment on automakers’ own infrastructure.",
+        "by": "checker"
       }
     ]
   },
@@ -133,6 +224,11 @@
         "text": "A vehicle travels at 40 mph into a rigid barrier with 25% of the vehicle’s front overlapping.",
         "for": "The different impact configuration used in the institute’s small-overlap test.",
         "by": "reviser"
+      },
+      {
+        "text": "Sensors in the head, neck, chest, legs and feet of the dummy record injury risk.",
+        "for": "The injury measures collected with instrumented dummies.",
+        "by": "checker"
       }
     ]
   }
