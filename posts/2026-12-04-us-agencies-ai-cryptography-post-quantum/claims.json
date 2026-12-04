@@ -1,0 +1,633 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "US agencies said AI firms disclosed cryptography discoveries while major tech companies urged faster post-quantum migration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use."
+      },
+      {
+        "source": 2,
+        "quote": "U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,”"
+      },
+      {
+        "source": 4,
+        "quote": "move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "On December 2, 2026, the NSA, CISA and ONCD said the findings pose no immediate, widespread threat, while the NSA urged military and classified networks to accelerate migration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 02, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency"
+      },
+      {
+        "source": 1,
+        "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography"
+      },
+      {
+        "source": 2,
+        "quote": "separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Three US agencies said on December 2, 2026 that 'American SI companies' ('Super Intelligence', identified in press coverage as AI firms) disclosed discoveries affecting some cryptography in use, without naming the firms or describing the findings.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 02, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency"
+      },
+      {
+        "source": 1,
+        "quote": "Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation"
+      },
+      {
+        "source": 1,
+        "quote": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use."
+      },
+      {
+        "source": 2,
+        "quote": "U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,”"
+      }
+    ],
+    "note": "Counted the three co-signing agencies (ONCD, NSA, CISA) and verified across the whole CISA statement that neither the companies nor the specific findings are named."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The ONCD, NSA and CISA joint statement said recent advances do not present an immediate and widespread threat to that cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency"
+      },
+      {
+        "source": 1,
+        "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "The joint statement said frontier models had shown the capability to solve complex and previously unsolved problems in mathematics.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "The agencies linked their response to Executive Order 14412, signed by President Trump in June 2026 to accelerate post-quantum cryptography readiness.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 02, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture."
+      }
+    ],
+    "note": "'In June' in the December 2, 2026 joint statement refers to June 2026."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "On December 2, 2026, the NSA separately urged national security system owners, operators and vendors to immediately accelerate their move to quantum-resistant encryption.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 2nd, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "The NSA warned that adversaries are already collecting encrypted information to decrypt once capabilities become available.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "already collecting encrypted information to decrypt once the capabilities become available"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 15,
+    "claim": "The NSA guidance suggests larger versions of established algorithms such as 3,072-bit RSA as a stopgap for systems that cannot yet be upgraded.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "larger versions of established algorithms — such as 3,072-bit RSA — may serve as a stopgap for systems that cannot yet be upgraded"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "The NSA guidance tells operators to find and remove unapproved encryption methods used to secure websites, sign software and in cryptocurrencies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "telling operators to find and remove several encryption methods not approved for government use — including some widely used to secure websites and sign software, and in cryptocurrencies"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "The guidance does not state that those unapproved algorithms have been broken or weakened.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The guidance does not say those algorithms have been broken or weakened"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "The June 2026 executive order gave agencies until 2035 to finish migrating, with 2030 key-establishment and 2031 digital-signature deadlines for high-value assets and high-impact systems.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 02, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "In June, President Trump signed Executive Order 14412"
+      },
+      {
+        "source": 2,
+        "quote": "gave agencies until 2035 to finish their PQC migration"
+      },
+      {
+        "source": 2,
+        "quote": "requiring organizations to move all high-value assets and high-impact systems to PQC for key by 2030 and for digital signatures by 2031"
+      }
+    ],
+    "note": "June 2026 is derived from 'In June' in the December 2, 2026 CISA statement; 2035, 2030 and 2031 deadlines come directly from The Record."
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Late on December 2, 2026, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement saying they strongly support the US government's guidance.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "December 3, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "The joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle"
+      },
+      {
+        "source": 5,
+        "quote": "03 December 2026"
+      },
+      {
+        "source": 5,
+        "quote": "We strongly support the guidance issued by the US government urging organizations to move to the algorithms"
+      },
+      {
+        "source": 5,
+        "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle said in a joint statement issued late Wednesday"
+      }
+    ],
+    "note": "'Late Wednesday' in December 3, 2026 articles corresponds to late on December 2, 2026."
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "The joint statement calls for accelerating migration as soon as possible to the algorithms in NIST's post-quantum cryptography standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "Anthropic's version of the joint statement includes Meta among the signatories, making nine companies.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:"
+      }
+    ],
+    "note": "Counting the named signatories on Anthropic's page gives nine companies including Meta."
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "OpenAI's December 2, 2026 post lists eight companies without Meta and pledges support for implementing the transition across the internet.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 8,
+        "quote": "December 2, 2026"
+      },
+      {
+        "source": 8,
+        "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle."
+      },
+      {
+        "source": 8,
+        "quote": "We are working to support organizations and governments in implementing this change across the internet."
+      }
+    ],
+    "note": "Counting the signatories on OpenAI's page gives eight companies and confirms Meta is absent."
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "Google's December 3, 2026 post lists the same eight companies without Meta and states that Google accelerated its own post-quantum timeline to 2029.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 10,
+        "quote": "Dec 03, 2026"
+      },
+      {
+        "source": 10,
+        "quote": "That's why we've signed on to the following statement, alongside Amazon, Anthropic, Apple, Cloudflare, Microsoft, OpenAI, and Oracle on the transition to post-quantum cryptography:"
+      },
+      {
+        "source": 10,
+        "quote": "We’ve been championing this transition since 2015 — and we accelerated our timeline to 2029."
+      }
+    ],
+    "note": "Google plus the seven named co-signatories equals eight companies, with Meta absent."
+  },
+  {
+    "id": 18,
+    "line": 33,
+    "claim": "The companies did not say which of them had made the disclosures.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The companies did not say which of them had made the disclosures the agencies referred to"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "The warnings followed Anthropic's November 30, 2026 research on theoretical quantum attacks on lattice cryptography underpinning federal post-quantum standards.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "new methods a future quantum computer could theoretically use to attack lattice cryptography"
+      },
+      {
+        "source": 12,
+        "quote": "December 1, 2026"
+      },
+      {
+        "source": 12,
+        "quote": "On November 30, Anthropic published four math papers about lattice-based cryptography"
+      }
+    ],
+    "note": "'On November 30' in Cloudflare's December 1, 2026 post refers to November 30, 2026."
+  },
+  {
+    "id": 20,
+    "line": 38,
+    "claim": "Anthropic said its results have no practical, real-world consequences for today's security systems, and The Record found it unclear whether the agencies' warning referred to that research.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "do not have practical, real-world consequences for today’s security systems"
+      },
+      {
+        "source": 2,
+        "quote": "It was not clear whether the agencies’ Wednesday warning referred to Anthropic’s research."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 39,
+    "claim": "Lattice-based algorithms remain in the NIST standards endorsed by the companies, and the NSA guidance leaves them unchanged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The NIST standards the technology companies backed also include those lattice-based algorithms"
+      },
+      {
+        "source": 2,
+        "quote": "had disclosed discoveries — and its guidance leaves the lattice-based standards unchanged"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "Cloudflare CEO Matthew Prince wrote on X that companies had been briefed and urged moving encrypted systems to post-quantum ('post-AI') standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet."
+      },
+      {
+        "source": 3,
+        "quote": "But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "Prince added that researchers had been responsible and there was time before any potential techniques were released, while calling it 'no longer a drill'.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 45,
+    "claim": "UC San Diego cryptographer Daniele Micciancio told Al Jazeera it is hard to say what sits behind the statements without knowing which nonpublic briefings prompted them.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Without knowing what specific nonpublic briefings prompted today’s statements, it is hard to say exactly what sits behind them"
+      },
+      {
+        "source": 6,
+        "quote": "Daniele Micciancio, a cryptography researcher at the University of California, San Diego, told Al Jazeera."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 47,
+    "claim": "Sophos senior director Rafe Pilling said the statements suggest AI research may make classical attacks on encryption algorithms feasible.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "It suggests that there is AI research undermining traditional encryption and may make it feasible to attack algorithms through classical – or non-quantum – computing methods"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 49,
+    "claim": "CFR's Adam Segal wrote that bitcoin's price dropped as people worried about asset security.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The price of bitcoin dropped as people worried whether these assets would be secure."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 51,
+    "claim": "The Guardian reported that bitcoin fell nearly 14% at one stage, its biggest daily fall in four years, before trading 10.9% lower at $52,702.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Bitcoin fell nearly 14% at one stage, its biggest daily fall in four years, and was later trading at 10.9% down, at $52,702."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 53,
+    "claim": "Segal called the communication and coordination between AI labs and the government a positive sign.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The communication and coordination between the AI labs and the government is a positive sign"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 58,
+    "claim": "NCSC CTO Ollie Whitehouse said the discovery was shared through classified channels to the UK and compared the required upgrade effort to Y2K.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Ollie Whitehouse, said the new discovery had been communicated through classified channels to the UK and said the required upgrade process would be almost as significant as the Y2K drive"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 59,
+    "claim": "Whitehouse said 70% of UK internet traffic was already protected, bank account security was not at worry, and bespoke infrastructure systems would need a much more invasive overhaul.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "He said 70% of UK internet traffic was already protected and “people should not worry about their bank account security”."
+      },
+      {
+        "source": 9,
+        "quote": "Bigger organisations such as national infrastructure providers with bespoke systems would need a “much more invasive” overhaul."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 60,
+    "claim": "NCSC CEO Richard Horne pointed to completing highest-priority actions by January 1, 2031, and neither the NCSC nor the NSA brought forward their end-of-2030 deadlines.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "with a particular focus on completing the highest-priority actions by 1 January 2031"
+      },
+      {
+        "source": 9,
+        "quote": "The NCSC and the NSA have not brought forward their end-of-2030 deadlines for adopting post-quantum cryptography"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Cloudflare announced on December 3, 2026 that it moved its full post-quantum target from 2029 to 2027 and plans to launch its post-quantum certificate authority in early 2027 because connections still use classical certificates.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 11,
+        "quote": "December 3, 2026"
+      },
+      {
+        "source": 11,
+        "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027."
+      },
+      {
+        "source": 11,
+        "quote": "from the National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director, have led us to bring the date forward."
+      },
+      {
+        "source": 11,
+        "quote": "But those connections still use classical certificates to prove who’s on the other end. We’ve also been working on fixing that."
+      },
+      {
+        "source": 11,
+        "quote": "Post-quantum encryption is already widely deployed throughout our network, we’re actively deploying post-quantum authentication (certificates and tokens) across our platform, and we will launch our post-quantum certificate authority early next year."
+      }
+    ],
+    "note": "'Early next year' in Cloudflare's December 3, 2026 post refers to early 2027."
+  },
+  {
+    "id": 33,
+    "line": 67,
+    "claim": "Neither the three US agencies nor the signatory companies have named which AI labs made the disclosures or which specific cryptographic systems are affected.",
+    "status": "absence",
+    "note": "Checked the full CISA joint statement and company statements, and verified with The Record and Al Jazeera that neither the labs nor the specific cryptographic systems are identified."
+  },
+  {
+    "id": 34,
+    "line": 68,
+    "claim": "Neither Anthropic nor the other signatories have explained why Anthropic's page includes Meta as a ninth signatory while OpenAI's and Google's posts list eight companies.",
+    "status": "absence",
+    "note": "Read Anthropic's, OpenAI's and Google's joint-statement pages in full; none explains the discrepancy over Meta."
+  },
+  {
+    "id": 35,
+    "line": 69,
+    "claim": "Prince gave no timetable or publication plan for any withheld technical details.",
+    "status": "absence",
+    "note": "Checked Prince's quoted remarks in Fortune, Anadolu Agency, Al Jazeera and The Guardian; none gives a release date or disclosure schedule."
+  },
+  {
+    "id": 36,
+    "line": 73,
+    "claim": "On December 2, 2026, ONCD, the NSA and CISA said frontier AI firms disclosed cryptography discoveries posing no immediate widespread threat, while the NSA urged faster national-security upgrades.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 02, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency"
+      },
+      {
+        "source": 1,
+        "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography"
+      },
+      {
+        "source": 2,
+        "quote": "U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,”"
+      },
+      {
+        "source": 2,
+        "quote": "separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 74,
+    "claim": "Eight major tech companies, or nine including Meta on Anthropic's page, backed faster migration to NIST post-quantum standards without saying which labs disclosed the findings.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The companies did not say which of them had made the disclosures the agencies referred to"
+      },
+      {
+        "source": 4,
+        "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:"
+      },
+      {
+        "source": 4,
+        "quote": "move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible"
+      },
+      {
+        "source": 8,
+        "quote": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle."
+      },
+      {
+        "source": 10,
+        "quote": "That's why we've signed on to the following statement, alongside Amazon, Anthropic, Apple, Cloudflare, Microsoft, OpenAI, and Oracle on the transition to post-quantum cryptography:"
+      }
+    ],
+    "note": "Counted eight signatories on OpenAI's and Google's pages and nine (with Meta) on Anthropic's page."
+  },
+  {
+    "id": 38,
+    "line": 75,
+    "claim": "While the NSA and Britain's NCSC kept their end-of-2030 post-quantum deadlines, Cloudflare moved its full migration target forward from 2029 to 2027 on December 3, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "The NCSC and the NSA have not brought forward their end-of-2030 deadlines for adopting post-quantum cryptography"
+      },
+      {
+        "source": 11,
+        "quote": "December 3, 2026"
+      },
+      {
+        "source": 11,
+        "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027."
+      }
+    ]
+  }
+]

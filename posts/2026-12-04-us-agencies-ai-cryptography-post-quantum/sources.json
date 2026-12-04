@@ -34,6 +34,21 @@
         "for": "The release date of the joint statement.",
         "by": "writer",
         "type": "date"
+      },
+      {
+        "text": "Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation",
+        "for": "CISA's definition of SI as Super Intelligence.",
+        "by": "checker"
+      },
+      {
+        "text": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency",
+        "for": "The three US agencies issuing the joint statement.",
+        "by": "checker"
+      },
+      {
+        "text": "In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation’s transition to a post-quantum cryptography readiness posture.",
+        "for": "Executive Order 14412's post-quantum readiness purpose.",
+        "by": "checker"
       }
     ]
   },
@@ -106,6 +121,27 @@
         "text": "telling operators to find and remove several encryption methods not approved for government use — including some widely used to secure websites and sign software, and in cryptocurrencies",
         "for": "Unapproved encryption methods targeted by the NSA guidance.",
         "by": "reviser"
+      },
+      {
+        "text": "December 2nd, 2026",
+        "for": "Initial publication date of The Record's report.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclosed “recent discoveries that impact the security of some cryptographic systems currently in use,”",
+        "for": "The Record's identification of the disclosing firms as AI companies.",
+        "by": "checker"
+      },
+      {
+        "text": "requiring organizations to move all high-value assets and high-impact systems to PQC for key by 2030 and for digital signatures by 2031",
+        "for": "The 2030 key and 2031 digital signature deadlines for high-value assets and high-impact systems.",
+        "by": "checker"
+      },
+      {
+        "text": "The NIST standards the technology companies backed also include those lattice-based algorithms",
+        "for": "Continued inclusion of lattice-based algorithms in the endorsed NIST standards.",
+        "by": "checker"
       }
     ]
   },
@@ -128,6 +164,17 @@
         "text": "But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards",
         "for": "Matthew Prince's post on X.",
         "by": "writer"
+      },
+      {
+        "text": "December 3, 2026",
+        "for": "Publication date of Fortune's report.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.",
+        "for": "Matthew Prince's statement on X that companies had been briefed.",
+        "by": "checker"
       }
     ]
   },
@@ -150,6 +197,12 @@
         "text": "move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible",
         "for": "The companies' call to migrate.",
         "by": "writer"
+      },
+      {
+        "text": "Dec 2, 2026",
+        "for": "Publication date on Anthropic's joint statement page.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -172,6 +225,17 @@
         "text": "We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.",
         "for": "Matthew Prince's follow-up remark.",
         "by": "writer"
+      },
+      {
+        "text": "03 December 2026",
+        "for": "Publication date of Anadolu Agency's report.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "We strongly support the guidance issued by the US government urging organizations to move to the algorithms in the National Institute of Standards and Technology",
+        "for": "Anadolu Agency's quotation of the companies' 'strongly support' statement.",
+        "by": "checker"
       }
     ]
   },
@@ -189,6 +253,17 @@
         "text": "Without knowing what specific nonpublic briefings prompted today’s statements, it is hard to say exactly what sits behind them",
         "for": "Daniele Micciancio's reaction.",
         "by": "writer"
+      },
+      {
+        "text": "3 Dec 2026",
+        "for": "Publication date of Al Jazeera's report.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Daniele Micciancio, a cryptography researcher at the University of California, San Diego, told Al Jazeera.",
+        "for": "Micciancio's affiliation and interview with Al Jazeera.",
+        "by": "checker"
       }
     ]
   },
@@ -286,6 +361,101 @@
         "text": "with a particular focus on completing the highest-priority actions by 1 January 2031",
         "for": "NCSC chief executive Richard Horne's January 1, 2031 target.",
         "by": "reviser"
+      },
+      {
+        "text": "Thu 3 Dec 2026",
+        "for": "Publication date of The Guardian's report.",
+        "by": "checker",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+    "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+    "publisher": "Google",
+    "kind": "other",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Dec 03, 2026",
+        "for": "Publication date of Google's post.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "We’ve been championing this transition since 2015 — and we accelerated our timeline to 2029.",
+        "for": "Google's accelerated 2029 post-quantum transition target.",
+        "by": "checker"
+      },
+      {
+        "text": "That's why we've signed on to the following statement, alongside Amazon, Anthropic, Apple, Cloudflare, Microsoft, OpenAI, and Oracle on the transition to post-quantum cryptography:",
+        "for": "Google's eight-company signatory list without Meta.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "publisher": "Cloudflare",
+    "kind": "other",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "December 3, 2026",
+        "for": "Publication date of Cloudflare's Project Quantum Leap announcement.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027.",
+        "for": "Cloudflare bringing its full post-quantum target forward from 2029 to 2027.",
+        "by": "checker"
+      },
+      {
+        "text": "from the National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the Office of the National Cyber Director, have led us to bring the date forward.",
+        "for": "Role of the US agencies' statement and Cloudflare's risk analysis in accelerating the target.",
+        "by": "checker"
+      },
+      {
+        "text": "But those connections still use classical certificates to prove who’s on the other end. We’ve also been working on fixing that.",
+        "for": "Continued reliance on classical certificates for authentication on encrypted connections.",
+        "by": "checker"
+      },
+      {
+        "text": "Post-quantum encryption is already widely deployed throughout our network, we’re actively deploying post-quantum authentication (certificates and tokens) across our platform, and we will launch our post-quantum certificate authority early next year.",
+        "for": "Cloudflare's plan to launch its post-quantum certificate authority in early 2027.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "title": "Post-quantum cryptography is still safe",
+    "publisher": "Cloudflare",
+    "kind": "other",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-04",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "December 1, 2026",
+        "for": "Publication date of Cloudflare's assessment of Anthropic's lattice papers.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "On November 30, Anthropic published four math papers about lattice-based cryptography",
+        "for": "The November 30, 2026 publication date of Anthropic's lattice cryptography research.",
+        "by": "checker"
       }
     ]
   }
