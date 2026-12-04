@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-04",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "US agencies cite AI cryptography discoveries as eight tech firms back post-quantum switch",
+      "type": "policy",
+      "summary": "On December 2, 2026, the NSA, CISA and the Office of the National Cyber Director said AI companies had disclosed recent discoveries affecting some cryptographic systems, though not an immediate widespread threat. The NSA urged national security systems to accelerate post-quantum migration, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a supporting joint statement.",
+      "follow_up_of": "2026-12-02-anthropic-lattice-cryptography",
+      "sources": [
+        {
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+          "publisher": "CISA",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+          "publisher": "The Record",
+          "published": "2026-12-02",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publisher": "Anthropic",
+          "published": "2026-12-02",
+          "kind": "other"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Mistral unveils Crashtral, a foundation model that predicts full-vehicle crashes in seconds",
+      "type": "model_launch",
+      "summary": "Mistral AI announced Mistral Crash Dynamics, called Crashtral, a physics foundation model for frontal full-vehicle crash simulation, with an early preview and open weights promised on Hugging Face in January 2027. Its accompanying paper reports training on 55,000 simulations and an 18-fold cut in fine-tuning simulations at near-industrial mesh fidelity.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publisher": "Mistral AI",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.04257",
+          "publisher": "arXiv",
+          "published": "2026-12-02",
+          "kind": "paper"
+        },
+        {
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+          "publisher": "The Decoder",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Nvidia previews Nemotron 4 open models, led by Nemotron 4 Super in early 2027",
+      "type": "open_source",
+      "summary": "At GTC Washington on December 1, 2026, Nvidia announced the Nemotron 4 family, starting with Nemotron 4 Super in early 2027, which it says generates tokens up to 5 times faster. It also announced Nemotron 3.5 Decision for December 15 and the Model Risk Bench evaluation framework built with Microsoft and partners.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "publisher": "NVIDIA Newsroom",
+          "published": "2026-12-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+          "publisher": "Tom's Hardware",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
