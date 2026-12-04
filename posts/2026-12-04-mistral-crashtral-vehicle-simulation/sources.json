@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "url": "https://arxiv.org/abs/2612.04257",
+    "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+    "publisher": "arXiv",
+    "kind": "paper",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "the largest crash dataset to date, with 55k simulations (40k for pretraining)",
+        "for": "The size of the simulation corpus and the subset used for pretraining.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "title": "Introducing Mistral Crash Dynamics.",
+    "publisher": "Mistral AI",
+    "kind": "primary",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This model preview will be released with open weights on Hugging Face in January 2027.",
+        "for": "The planned public release.",
+        "by": "writer"
+      },
+      {
+        "text": "Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles",
+        "for": "The number of vehicle designs used for pretraining.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://live.euronext.com/en/financial-news/mistral-unveils-new-ai-model-car-crash-simulation",
+    "title": "Mistral unveils new AI model for car crash simulation",
+    "publisher": "Reuters via Euronext",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Stellantis is testing the model against its own crash data",
+        "for": "Stellantis is evaluating Crashtral.",
+        "by": "writer"
+      },
+      {
+        "text": "conventional simulation and physical testing, which remain the basis for safety certification",
+        "for": "The role of existing validation methods.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://arxiv.org/html/2612.04257v1",
+    "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation (full text)",
+    "publisher": "arXiv",
+    "kind": "paper",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "one frame of a 20M-node mesh takes 9 s",
+        "for": "Measured time per frame at a specified mesh size.",
+        "by": "writer"
+      },
+      {
+        "text": "with only 10 simulations, the smallest budget we test",
+        "for": "Number of fine-mesh simulations needed for the displacement threshold.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+    "title": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "deeply sensitive about its IP and its data, also very sensitive about safety and performance",
+        "for": "Neil Ashton on the concerns of engineering companies.",
+        "by": "writer"
+      }
+    ]
+  }
+]
