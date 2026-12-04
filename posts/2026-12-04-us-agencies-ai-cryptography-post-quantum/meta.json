@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+  "cycle": "2026-12-04",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "safety",
+    "regulation",
+    "enterprise"
+  ],
+  "primary_source": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "follow_up_of": "2026-12-02-anthropic-lattice-cryptography",
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

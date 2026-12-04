@@ -1,0 +1,38 @@
+{
+  "cycle": "2026-12-04",
+  "model": "Google Gemini 4 Neon",
+  "picked": 1,
+  "why": "ONCD, NSA and CISA disclosed that frontier AI models made mathematical discoveries affecting some deployed cryptography, and urged faster upgrades to digital infrastructure while major tech firms endorsed accelerating NIST post-quantum migration. Unlike a research preview, this guidance directly affects organizations managing encryption today and extends our December 2 coverage of Anthropic's lattice-cryptography advance into federal cybersecurity policy. Fortune, Al Jazeera, Anadolu Agency and the Council on Foreign Relations covered the coordinated warnings.",
+  "trend": [
+    {
+      "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/",
+      "publisher": "Fortune",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://www.aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103",
+      "publisher": "Anadolu Agency",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
+      "publisher": "Council on Foreign Relations",
+      "published": "2026-12-03"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Mistral's Crashtral is an early preview for frontal vehicle crash simulation, with open weights scheduled for January 2027, making it narrower and less immediate than federal cryptography guidance."
+    },
+    {
+      "n": 3,
+      "why": "Nvidia previewed Nemotron 4 Super for early 2027 and Nemotron 3.5 Decision for December 15, so developers cannot yet test the claimed speedups on released weights."
+    }
+  ]
+}
