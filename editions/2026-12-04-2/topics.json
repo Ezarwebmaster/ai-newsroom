@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-04-2",
+  "model": "OpenAI GPT-6.1 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "MiniMax launches M4 with a million-token context and promises weights after safety evaluations",
+      "type": "model_launch",
+      "summary": "MiniMax released M4 on December 3, 2026. The company describes a multimodal model with 2.74 trillion total parameters, 66 billion active per token and a million-token context, designed around constrained compute and diverse chips. It says weights will follow internal and third-party safety evaluations, hoping to finish within weeks; API and coding-plan access precede them.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.minimax.io/blog/m4",
+          "publisher": "MiniMax",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://platform.minimax.io/docs/release-notes/models",
+          "publisher": "MiniMax API Docs",
+          "published": "2026-12-03",
+          "kind": "changelog"
+        },
+        {
+          "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+          "publisher": "VentureBeat",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Cognition raises more than $3 billion at a $78 billion valuation for coding and security agents",
+      "type": "funding",
+      "summary": "Cognition announced on December 3, 2026 that it raised more than $3 billion at a $78 billion valuation. The Devin developer says its revenue run-rate rose from nearly $900 million to over $1.4 billion since September. It plans to invest in agents that work as teams and in software security; the operating figures are company-reported.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "publisher": "Cognition",
+          "published": "2026-12-03",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+          "publisher": "Reuters (via Investing.com)",
+          "published": "2026-12-03",
+          "kind": "press"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Mistral previews Crashtral and reports scaling laws for full-vehicle crash simulation",
+      "type": "research",
+      "summary": "Mistral unveiled Crashtral, an early-preview physics model for frontal vehicle crashes, with weights planned for January 2027. Its December 2 paper reports 55,000 simulations, including 40,000 for pretraining, and better generalization as models scale. Mistral says predictions take seconds; the intended use complements detailed simulation and physical validation rather than replacing crash certification.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "publisher": "Mistral AI",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.04257",
+          "publisher": "arXiv",
+          "published": "2026-12-02",
+          "kind": "paper"
+        },
+        {
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+          "publisher": "The Decoder",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
