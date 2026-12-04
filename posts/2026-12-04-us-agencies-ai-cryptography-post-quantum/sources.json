@@ -101,6 +101,11 @@
         "text": "had disclosed discoveries — and its guidance leaves the lattice-based standards unchanged",
         "for": "The NSA's treatment of lattice standards.",
         "by": "writer"
+      },
+      {
+        "text": "telling operators to find and remove several encryption methods not approved for government use — including some widely used to secure websites and sign software, and in cryptocurrencies",
+        "for": "Unapproved encryption methods targeted by the NSA guidance.",
+        "by": "reviser"
       }
     ]
   },
@@ -206,6 +211,81 @@
         "text": "The communication and coordination between the AI labs and the government is a positive sign",
         "for": "Segal's assessment of the coordination.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "publisher": "OpenAI",
+    "kind": "other",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-04",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.",
+        "for": "The eight signatories listed on OpenAI's page.",
+        "by": "reviser"
+      },
+      {
+        "text": "We are working to support organizations and governments in implementing this change across the internet.",
+        "for": "The companies' stated commitment to support implementation.",
+        "by": "reviser"
+      },
+      {
+        "text": "December 2, 2026",
+        "for": "Publication date of OpenAI's post.",
+        "by": "reviser",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "publisher": "The Guardian",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-04",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "It suggests that there is AI research undermining traditional encryption and may make it feasible to attack algorithms through classical – or non-quantum – computing methods",
+        "for": "Sophos director Rafe Pilling's assessment of the statements.",
+        "by": "reviser"
+      },
+      {
+        "text": "Bitcoin fell nearly 14% at one stage, its biggest daily fall in four years, and was later trading at 10.9% down, at $52,702.",
+        "for": "The size of bitcoin's price drop.",
+        "by": "reviser"
+      },
+      {
+        "text": "Ollie Whitehouse, said the new discovery had been communicated through classified channels to the UK and said the required upgrade process would be almost as significant as the Y2K drive",
+        "for": "The NCSC's classified briefing and Y2K comparison.",
+        "by": "reviser"
+      },
+      {
+        "text": "He said 70% of UK internet traffic was already protected and “people should not worry about their bank account security”.",
+        "for": "Whitehouse's reassurance on UK internet traffic and bank accounts.",
+        "by": "reviser"
+      },
+      {
+        "text": "Bigger organisations such as national infrastructure providers with bespoke systems would need a “much more invasive” overhaul.",
+        "for": "Whitehouse's warning on bespoke infrastructure systems.",
+        "by": "reviser"
+      },
+      {
+        "text": "The NCSC and the NSA have not brought forward their end-of-2030 deadlines for adopting post-quantum cryptography",
+        "for": "Unchanged NCSC and NSA end-of-2030 deadlines.",
+        "by": "reviser"
+      },
+      {
+        "text": "with a particular focus on completing the highest-priority actions by 1 January 2031",
+        "for": "NCSC chief executive Richard Horne's January 1, 2031 target.",
+        "by": "reviser"
       }
     ]
   }

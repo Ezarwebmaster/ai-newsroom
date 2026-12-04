@@ -13,6 +13,9 @@ The agencies tied their response to Executive Order 14412, which President Trump
 The same day, the NSA separately urged owners, operators and vendors of national security systems to "immediately accelerate" their move to quantum-resistant encryption, The Record reported.[^2]
 The agency warned that adversaries are "already collecting encrypted information to decrypt once the capabilities become available," according to The Record.[^2]
 Its guidance suggests larger versions of established algorithms, such as 3,072-bit RSA, as a stopgap for systems that cannot yet be upgraded.[^2]
+<!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
+The agency's accompanying guidance also tells operators to find and remove unapproved encryption methods used to secure websites, sign software and in cryptocurrencies, The Record reported.[^2]
+<!-- /add -->
 The guidance does not say those algorithms have been broken or weakened.[^2]
 The June executive order gave agencies until 2035 to finish their migration, with 2030 and 2031 deadlines for high-value assets and high-impact systems, The Record reported.[^2]
 
@@ -21,6 +24,9 @@ The June executive order gave agencies until 2035 to finish their migration, wit
 Late on December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that they "strongly support" the government's guidance, Fortune and Anadolu Agency reported.[^3][^5]
 The statement asks organizations "to accelerate the migration as soon as possible" to the algorithms in the post-quantum standards of the National Institute of Standards and Technology.[^4]
 The version published on Anthropic's website also lists Meta among the signatories, making nine companies.[^4]
+<!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
+OpenAI's December 2, 2026 post also lists eight companies without Meta and says the signatories "are working to support organizations and governments in implementing this change across the internet".[^8]
+<!-- /add -->
 The companies did not say which of them had made the disclosures, The Record reported.[^2]
 
 ## Days after a lattice paper
@@ -34,5 +40,19 @@ The lattice-based algorithms remain part of the NIST standards the companies end
 Cloudflare chief executive Matthew Prince wrote on X that the companies had been briefed and that "it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards," Fortune reported.[^3]
 He added, according to Anadolu Agency: "We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill."[^5]
 Daniele Micciancio, a cryptographer at the University of California, San Diego, told Al Jazeera that "it is hard to say exactly what sits behind them" without knowing which nonpublic briefings prompted the statements.[^6]
+<!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
+Rafe Pilling, a senior director at cybersecurity firm Sophos, told The Guardian that the statements suggest AI research "may make it feasible to attack algorithms through classical – or non-quantum – computing methods".[^9]
+<!-- /add -->
 Adam Segal of the Council on Foreign Relations wrote that bitcoin's price fell as people worried about its security.[^7]
+<!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
+The Guardian reported that bitcoin fell nearly 14% at one stage, its biggest daily fall in four years, before trading 10.9% lower at $52,702.[^9]
+<!-- /add -->
 He wrote: "The communication and coordination between the AI labs and the government is a positive sign."[^7]
+
+<!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
+## Britain's cyber agency compares the upgrade to Y2K
+
+The UK's National Cyber Security Centre said the discovery had been shared through classified channels, and its chief technology officer, Ollie Whitehouse, compared the needed overhaul to the Y2K effort, The Guardian reported.[^9]
+Whitehouse said 70% of UK internet traffic was already protected and "people should not worry about their bank account security", though bespoke systems at national infrastructure operators would need a "much more invasive" upgrade.[^9]
+NCSC chief executive Richard Horne pointed to existing guidance to finish the highest-priority post-quantum actions by January 1, 2031, and neither the NCSC nor the NSA brought forward their end-of-2030 deadlines, The Guardian reported.[^9]
+<!-- /add -->

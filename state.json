@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-04",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
   "history": [
     {
