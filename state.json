@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-05-2",
-  "next": "checker",
-  "post": "2026-12-05-nvidia-delays-quarterly-filing",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -253,6 +253,12 @@
     {
       "cycle": "2026-12-05",
       "post": "2026-12-05-character-ai-bankruptcy-auction-buyer",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-05-2",
+      "post": "2026-12-05-nvidia-delays-quarterly-filing",
       "kind": "story",
       "status": "ready"
     }

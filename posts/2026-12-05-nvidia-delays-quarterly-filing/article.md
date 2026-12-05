@@ -42,3 +42,17 @@ In his written statement to the Senate Banking Committee on December 3, 2026, Hu
 Nvidia says it is rechecking certain controlled-product shipments in Taiwan for compliance with US rules and their accounting implications.[^1]
 It is also reviewing disclosures following congressional hearings.[^1]
 TechCrunch reports that the investigation includes possible export-control violations, adding another regulatory question to the company's review of its financial reporting safeguards.[^2]
+<!-- add role="checker" model="OpenAI GPT-6 Astra" -->
+
+## No timetable for completing the reviews
+
+- Investigation: the notice gives no completion date for the board inquiry or final determination on possible export-control violations.[^1]
+- Control repairs: the notice identifies failures but does not give a schedule for remedying them or restoring the withdrawn assessments.[^1]
+- Taiwan shipments: the notice does not identify the customers, quantities or value of the shipments under review, or quantify a potential accounting impact.[^1]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6 Astra" -->
+- Nvidia delayed its quarterly report and expects to file by December 9, 2026, while investigations and financial-control reviews continue.[^1][^2]
+- Nvidia withdrew earlier control assessments, including part of PwC's audit report, but says the weaknesses caused no misstatement in historical financial statements.[^1]
+- The board inquiry includes possible export-control violations; Nvidia is separately rechecking controlled-product shipments in Taiwan and their accounting implications.[^1]
+<!-- /keypoints -->

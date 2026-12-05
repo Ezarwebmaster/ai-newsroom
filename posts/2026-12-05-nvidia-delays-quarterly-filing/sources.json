@@ -18,6 +18,102 @@
         "text": "the outcomes of prior reports involving the former executive officer were not escalated to the appropriate personnel",
         "for": "What the company says failed to reach the appropriate personnel.",
         "by": "reviser"
+      },
+      {
+        "text": "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below.",
+        "for": "Quarter and late filing.",
+        "by": "checker"
+      },
+      {
+        "text": "December 4, 2026",
+        "for": "Signature date of the notice.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "In connection with the above matters, NVIDIA identified material weaknesses in its internal control over financial reporting, or ICFR, relating to the following:",
+        "for": "Identified control weaknesses.",
+        "by": "checker"
+      },
+      {
+        "text": "Senior management failed to report their relationships as required by NVIDIA’s Code of Conduct and Conflict of Interest Policy.",
+        "for": "Required disclosures were not made.",
+        "by": "checker"
+      },
+      {
+        "text": "These policies require individuals to self-report and disclose relationships that could give rise to the appearance of, or an actual, conflict of interest.",
+        "for": "Conflict-of-interest disclosure requirement.",
+        "by": "checker"
+      },
+      {
+        "text": "NVIDIA’s policy did not specify when such matters must be escalated, including matters involving executive officers or matters relating to accounting, internal controls, or disclosures.",
+        "for": "Missing escalation instructions.",
+        "by": "checker"
+      },
+      {
+        "text": "including its senior financial and accounting executives and personnel and its Disclosure Committee, on a timely basis for such personnel to evaluate the potential accounting and disclosure implications, if any, including whether related party disclosures may be required.",
+        "for": "Who needed information and why.",
+        "by": "checker"
+      },
+      {
+        "text": "These material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements.",
+        "for": "Company statement on historical accounts.",
+        "by": "checker"
+      },
+      {
+        "text": "However, these material weaknesses could result in a material misstatement to NVIDIA’s annual or interim consolidated financial statements that would not be prevented or detected on a timely basis.",
+        "for": "Future misstatement risk.",
+        "by": "checker"
+      },
+      {
+        "text": "As a result of the above material weaknesses, following discussions with the Audit Committee of the Board, NVIDIA determined on December 3, 2026, that:",
+        "for": "Date of non-reliance determination.",
+        "by": "checker"
+      },
+      {
+        "text": "Management’s conclusion with respect to the effectiveness of ICFR as of January 25, 2026, included in Item 9A of NVIDIA’s Annual Report on Form 10-K for the fiscal year ended January 25, 2026, or the 2026 10-K, should no longer be relied upon.",
+        "for": "Management control assessment withdrawn.",
+        "by": "checker"
+      },
+      {
+        "text": "PricewaterhouseCoopers LLP’s report included in the 2026 10-K (insofar as it relates to the effectiveness of NVIDIA’s ICFR as of January 25, 2026) should no longer be relied upon.",
+        "for": "Scope of auditor non-reliance.",
+        "by": "checker"
+      },
+      {
+        "text": "included in Item 9A of the 2026 10-K and Item 4 of its Quarterly Reports on Form 10-Q for the quarterly periods ended April 26, 2026 and July 26, 2026, should no longer be relied upon.",
+        "for": "Periods covered by disclosure-control non-reliance.",
+        "by": "checker"
+      },
+      {
+        "text": "The independent members of the Board have retained outside counsel to conduct the investigation under their oversight.",
+        "for": "Oversight and outside counsel.",
+        "by": "checker"
+      },
+      {
+        "text": "In addition, the investigation is reviewing whether there have been violations of export control rules.",
+        "for": "Export violations under investigation, not established findings.",
+        "by": "checker"
+      },
+      {
+        "text": "NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+        "for": "Taiwan shipment review.",
+        "by": "checker"
+      },
+      {
+        "text": "NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.",
+        "for": "Review of disclosures after hearings.",
+        "by": "checker"
+      },
+      {
+        "text": "Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof?",
+        "for": "Year-over-year comparison in form question.",
+        "by": "checker"
+      },
+      {
+        "text": "Please see Exhibits 99.1, 99.2 and 99.3 to NVIDIA’s Current Report on Form 8-K, furnished to the SEC on November 17, 2026, for a comparison of the results of operations for the fiscal quarter ended October 25, 2026 to the fiscal quarter ended October 26, 2025.",
+        "for": "Reference to November earnings release.",
+        "by": "checker"
       }
     ]
   },
@@ -35,6 +131,16 @@
         "text": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec. 9.",
         "for": "The expected filing deadline.",
         "by": "writer"
+      },
+      {
+        "text": "relationship with a former sales leader at Super Micro Computer, Inc.",
+        "for": "TechCrunch corroboration of inquiry scope.",
+        "by": "checker"
+      },
+      {
+        "text": "According to the notice, senior management didn’t report relationships as company policies require.",
+        "for": "TechCrunch account of management conduct.",
+        "by": "checker"
       }
     ]
   },
@@ -57,6 +163,16 @@
         "text": "his relationship with a former sales leader at San Jose, California-based Super Micro Computer.",
         "for": "The Super Micro sales leader had left that role.",
         "by": "reviser"
+      },
+      {
+        "text": "Nvidia said in a filing with the Securities and Exchange Commission that it is still investigating whether that affair violated U.S. laws or company policies, including its code of conduct and conflict of interest policy.",
+        "for": "AP account of scope of investigation.",
+        "by": "checker"
+      },
+      {
+        "text": "The recently reinstated Nvidia CEO said he did not disclose the affair with Alice Huang to the board",
+        "for": "AP account of the admission to the Senate.",
+        "by": "checker"
       }
     ]
   },
@@ -113,6 +229,12 @@
         "text": "I did not believe Megaspeed was diverting chips to China.",
         "for": "Huang’s stated understanding of the customer’s conduct.",
         "by": "reviser"
+      },
+      {
+        "text": "December 3, 2026",
+        "for": "Date of Senate statement.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   }
