@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-05-nvidia-delays-quarterly-filing",
+  "cycle": "2026-12-05-2",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "nvidia",
+    "leadership",
+    "chips"
+  ],
+  "primary_source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+  "follow_up_of": "2026-11-23-nvidia-reinstates-jensen-huang",
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

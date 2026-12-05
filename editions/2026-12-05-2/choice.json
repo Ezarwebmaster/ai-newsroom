@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-05-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 2,
+  "why": "Nvidia’s December 4 SEC notice adds a concrete consequence to our November 23 coverage of Jensen Huang’s reinstatement. Investors are waiting for the quarterly report, and Nvidia says they should stop relying on certain past assessments of its reporting controls, including part of PwC’s annual audit report. Nvidia says those weaknesses caused no misstatement in its previously issued financial statements. The filing also discloses a review of certain controlled-product shipments in Taiwan.",
+  "trend": [
+    {
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+      "publisher": "Axios",
+      "published": "2026-12-04"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-04"
+    },
+    {
+      "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+      "publisher": "El País",
+      "published": "2026-12-05"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "MiniMax has opened API access. Revisit when it releases the weights and readers can evaluate the terms and requirements for running M4 themselves."
+    },
+    {
+      "n": 3,
+      "why": "Ditchley describes a framework to guide decisions. Revisit when participants announce how they will put the principles into practice."
+    }
+  ]
+}
