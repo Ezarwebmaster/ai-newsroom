@@ -1,0 +1,75 @@
+{
+  "cycle": "2026-12-05-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "MiniMax launches M4 through API while its weights await release",
+      "type": "model_launch",
+      "summary": "MiniMax introduced M4, a multimodal model with a one-million-token context window, and made it available through paid services. The company says weights will follow safety reviews; reporting says they are not yet downloadable. MiniMax describes work to run the model efficiently on Chinese accelerators.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.minimax.io/blog/m4",
+          "publisher": "MiniMax",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+          "publisher": "VentureBeat",
+          "published": "2026-12-03",
+          "kind": "press"
+        },
+        {
+          "url": "https://betanews.com/article/minimax-m4-model-api-launch/",
+          "publisher": "BetaNews",
+          "published": "2026-12-04",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nvidia delays quarterly filing after identifying material weaknesses in financial controls",
+      "type": "company",
+      "summary": "Nvidia told the SEC it could not file its quarterly report on time while a board-led investigation and related reviews continue. It identified material weaknesses in financial reporting controls, but said they did not cause a misstatement in previously issued financial statements. The filing also describes a review of controlled-product shipments in Taiwan.",
+      "follow_up_of": "2026-11-23-nvidia-reinstates-jensen-huang",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "publisher": "Nvidia via SEC",
+          "published": "2026-12-04",
+          "kind": "filing"
+        },
+        {
+          "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+          "publisher": "Associated Press",
+          "published": "2026-12-04",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ditchley publishes Dumfries House principles for AI development",
+      "type": "policy",
+      "summary": "The Ditchley Foundation published principles developed after King Charles III convened AI leaders in September. They call for human accountability and caution at the frontier, but do not prescribe a regulatory system. Representatives from major AI companies attended the December 4 reception.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "publisher": "The Ditchley Foundation",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625",
+          "publisher": "Associated Press",
+          "published": "2026-12-04",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
