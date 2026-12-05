@@ -1,0 +1,33 @@
+---
+title: "Nvidia delays quarterly report and withdraws assurances about financial controls"
+dek: "The chipmaker says its control failures caused no errors in past financial statements. Its board investigation and a review of shipments in Taiwan continue."
+---
+
+Nvidia notified the SEC on December 4, 2026 that its quarterly report would be late as it identified weaknesses in financial reporting controls and continued a board investigation.[^1]
+The report covers the quarter ended October 25, 2026.[^1]
+TechCrunch reports that Nvidia expects to file within a five-day extension, by December 9, 2026.[^2]
+Axios reports that Nvidia had already released earnings on November 17, 2026.[^4]
+
+## Assurances about controls withdrawn
+
+Nvidia said senior managers "failed to set an appropriate tone at the top".[^1]
+According to TechCrunch, managers did not disclose relationships as company policies required, while internal hotline reports involving a former executive were not passed to the appropriate personnel.[^2]
+Those policies require disclosure of relationships that could create an actual or apparent conflict of interest, TechCrunch reports.[^2]
+
+Nvidia determined on December 3, 2026 that investors should no longer rely on management's assessment of financial reporting controls or the corresponding part of PwC's audit report for January 25, 2026.[^1]
+It also withdrew reliance on management's disclosure-control conclusions for that annual report and the quarters ended April 26 and July 26, 2026.[^1]
+
+TechCrunch reports that Nvidia says the weaknesses have caused no errors in previously published financial statements, while warning that significant errors could escape detection in future reports.[^2]
+The withdrawal concerns assurances about the controls used to produce financial information; the company is not reporting a correction to its historical financial results.[^2]
+
+## Outside lawyers and the Taiwan review
+
+The Associated Press reports that outside counsel is conducting the board's investigation into CEO Jensen Huang's relationships and whether company policies or US law were violated.[^3][^2]
+AP and TechCrunch also report that the inquiry covers a former executive's relationship with a sales leader at customer Super Micro Computer.[^3][^2]
+These are matters under investigation, rather than announced findings of legal violations.[^1][^3]
+
+AP reports that the disclosure followed Huang's appearance before a Senate committee, where he acknowledged that he had not disclosed an affair to the board.[^3]
+
+Nvidia says it is rechecking certain controlled-product shipments in Taiwan for compliance with US rules and their accounting implications.[^1]
+It is also reviewing disclosures following congressional hearings.[^1]
+TechCrunch reports that the investigation includes possible export-control violations, adding another regulatory question to the company's review of its financial reporting safeguards.[^2]

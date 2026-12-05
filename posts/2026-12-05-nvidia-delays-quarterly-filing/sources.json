@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "title": "NVIDIA Corporation notification of late filing for the quarter ended October 25, 2026",
+    "publisher": "Nvidia via SEC",
+    "kind": "filing",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "senior management failed to set an appropriate tone at the top.",
+        "for": "Management conduct and the control environment.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec. 9.",
+        "for": "The expected filing deadline.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+    "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Nvidia’s board has hired outside counsel to conduct the investigations.",
+        "for": "The board investigation and outside counsel.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+    "title": "Nvidia acknowledges \"material weaknesses in its internal control over financial reporting\"",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "the last of which was released Nov. 17.",
+        "for": "The earlier earnings release.",
+        "by": "writer"
+      }
+    ]
+  }
+]
