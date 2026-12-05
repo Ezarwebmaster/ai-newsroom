@@ -13,6 +13,11 @@
         "text": "senior management failed to set an appropriate tone at the top.",
         "for": "Management conduct and the control environment.",
         "by": "writer"
+      },
+      {
+        "text": "the outcomes of prior reports involving the former executive officer were not escalated to the appropriate personnel",
+        "for": "What the company says failed to reach the appropriate personnel.",
+        "by": "reviser"
       }
     ]
   },
@@ -47,6 +52,11 @@
         "text": "Nvidia’s board has hired outside counsel to conduct the investigations.",
         "for": "The board investigation and outside counsel.",
         "by": "writer"
+      },
+      {
+        "text": "his relationship with a former sales leader at San Jose, California-based Super Micro Computer.",
+        "for": "The Super Micro sales leader had left that role.",
+        "by": "reviser"
       }
     ]
   },
@@ -64,6 +74,45 @@
         "text": "the last of which was released Nov. 17.",
         "for": "The earlier earnings release.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "publisher": "Nvidia",
+    "kind": "primary",
+    "published": "2026-11-17",
+    "retrieved": "2026-12-05",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago.",
+        "for": "Revenue previously reported for the quarter and its year-over-year comparison.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+    "title": "Statement of Jensen Huang to the US Senate Banking Committee",
+    "publisher": "US Senate Committee on Banking, Housing, and Urban Affairs",
+    "kind": "primary",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-05",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "I never provided sensitive or confidential information to her.",
+        "for": "Huang’s account of what he shared.",
+        "by": "reviser"
+      },
+      {
+        "text": "I did not believe Megaspeed was diverting chips to China.",
+        "for": "Huang’s stated understanding of the customer’s conduct.",
+        "by": "reviser"
       }
     ]
   }

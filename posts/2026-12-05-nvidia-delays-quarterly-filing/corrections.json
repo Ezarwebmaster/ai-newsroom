@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 14,
+    "old": "According to TechCrunch, managers did not disclose relationships as company policies required, while internal hotline reports involving a former executive were not passed to the appropriate personnel.[^2]",
+    "new": "TechCrunch reports that managers did not disclose relationships as company policies required, and Nvidia says the outcomes of hotline reports involving a former executive failed to reach the appropriate personnel.[^1][^2]",
+    "why": "The filing specifically identifies the outcomes of earlier reports as the information that failed to reach the appropriate personnel.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the outcomes of prior reports involving the former executive officer were not escalated to the appropriate personnel"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 26,
+    "old": "AP and TechCrunch also report that the inquiry covers a former executive's relationship with a sales leader at customer Super Micro Computer.[^3][^2]",
+    "new": "AP and TechCrunch also report that the inquiry covers a former executive's relationship with a former sales leader at customer Super Micro Computer.[^3][^2]",
+    "why": "AP identifies the Super Micro employee as a former sales leader.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "his relationship with a former sales leader at San Jose, California-based Super Micro Computer."
+      }
+    ]
+  }
+]
