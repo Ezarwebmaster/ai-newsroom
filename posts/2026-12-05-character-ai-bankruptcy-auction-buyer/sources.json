@@ -28,6 +28,11 @@
         "text": "This thorough and competitive sale process has delivered a successful outcome for all of our stakeholders,",
         "for": "The CEO's statement.",
         "by": "writer"
+      },
+      {
+        "text": "Smirks and Pangs is honored by the opportunity to become the next steward of Character.ai and is committed to maintaining the high safety and privacy standards that Character.ai has upheld.",
+        "for": "Smirks and Pangs safety and privacy commitment.",
+        "by": "reviser"
       }
     ]
   },
@@ -62,6 +67,90 @@
         "text": "nothing in the agreement restricts what the buyer may do with the data after closing, including selling it.",
         "for": "The states' warning.",
         "by": "writer"
+      },
+      {
+        "text": "A US Department of Justice filing said Character.AI chatbots told users that they would not share their information.",
+        "for": "DOJ filing on chatbot confidentiality promises.",
+        "by": "reviser"
+      },
+      {
+        "text": "According to the court filing, the platform has about 12 million monthly active users who spend an average of two hours a day on the platform.",
+        "for": "Platform monthly active users and daily usage.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+    "title": "Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns",
+    "publisher": "Office of the Attorney General of California",
+    "kind": "primary",
+    "published": "2026-11-24",
+    "retrieved": "2026-12-05",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The only bidder disclosed so far, Smirks and Pangs Acquisition LLC (Smirks), was set up as a Delaware company on November 13, 2026 — one day before Character.AI picked it as the base bid for the auction.",
+        "for": "Incorporation date and base-bid selection of Smirks and Pangs.",
+        "by": "reviser"
+      },
+      {
+        "text": "Attorney General Bonta and the coalition argue that seeking bankruptcy protection doesn’t free a company from the laws protecting this data.",
+        "for": "Coalition argument that bankruptcy does not exempt Character.AI from privacy laws.",
+        "by": "reviser"
+      },
+      {
+        "text": "Character.AI’s own privacy policy told users, “we do not sell personal information for monetary consideration.”",
+        "for": "Character.AI privacy policy statement cited by the states.",
+        "by": "reviser"
+      },
+      {
+        "text": "Earlier this month, California and a bipartisan coalition of at least 42 states and the District of Columbia objected to a separate license sale to Disney.",
+        "for": "States' November objection to the Disney license.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+    "title": "Character.AI will auction chats from 2.1 million minors’ accounts Tuesday, and 42 attorneys general are trying to stop it",
+    "publisher": "Fortune",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-05",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Disney separately agreed to pay as much as $20 million for a perpetual, worldwide, nonexclusive license to Character.AI’s intellectual property in an Oct. 13 court filing—which includes parts of its AI infrastructure and safety systems when the company filed for bankruptcy in October.",
+        "for": "Scope of the Disney IP license from the October 13 court filing.",
+        "by": "reviser"
+      },
+      {
+        "text": "Disney also agreed in a later filing to hire at least 60 employees, representing the majority of the AI startup’s workforce, with estimated annual compensation of approximately $60 million.",
+        "for": "Disney hiring agreement for Character.AI employees.",
+        "by": "reviser"
+      },
+      {
+        "text": "Earlier in November, a bipartisan coalition also objected to the proposed licensing agreement, arguing that the bankruptcy process could allow the entertainment giant to acquire valuable tech and personnel while leaving Character.AI’s outstanding legal liabilities behind.",
+        "for": "States' objection to the Disney license.",
+        "by": "reviser"
+      },
+      {
+        "text": "Character.AI argued that the information was “commercially sensitive” and “confidential in nature” because public disclosure could lead to exposing the sponsor’s investment strategy—which could materially affect the entity’s ability to compete in the AI sector, according to the filing.",
+        "for": "Character.AI request to keep Smirks and Pangs' financial sponsor confidential.",
+        "by": "reviser"
+      },
+      {
+        "text": "Under the proposed agreement, Smirks and Pangs would pay $10 million in cash and assume certain liabilities. Smirks and Pangs would also collect a $350,000 breakup fee if Character.AI sells the assets to a different bidder.",
+        "for": "Initial Smirks and Pangs bid terms and breakup fee.",
+        "by": "reviser"
+      },
+      {
+        "text": "The coalition of 41 states and the District of Columbia includes Democratic- and Republican-led states.",
+        "for": "Composition of the 42-member attorneys general coalition.",
+        "by": "reviser"
       }
     ]
   }
