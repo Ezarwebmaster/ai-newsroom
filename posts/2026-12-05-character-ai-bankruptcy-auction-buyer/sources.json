@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+    "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
+    "publisher": "Character.AI",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "with a bid of over $32 million in cash and other valuable consideration.",
+        "for": "The winning bid for the platform.",
+        "by": "writer"
+      },
+      {
+        "text": "Contrary to some public reports, this transaction is not a sale of user data to a data buyer.",
+        "for": "Character.AI's reply on user data.",
+        "by": "writer"
+      },
+      {
+        "text": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction.",
+        "for": "Under-18 exclusion.",
+        "by": "writer"
+      },
+      {
+        "text": "This thorough and competitive sale process has delivered a successful outcome for all of our stakeholders,",
+        "for": "The CEO's statement.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/characterai-to-sell-app-and-ongoing-business-for-247-million-cash",
+    "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
+    "publisher": "The Star (Reuters)",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Character.ai to sell app and ongoing business for $24.7 million cash",
+        "for": "Reuters headline on the cash price.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+    "title": "Private chats could be part of this AI company’s bankruptcy sale",
+    "publisher": "Malwarebytes",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-05",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "nothing in the agreement restricts what the buyer may do with the data after closing, including selling it.",
+        "for": "The states' warning.",
+        "by": "writer"
+      }
+    ]
+  }
+]
