@@ -57,3 +57,17 @@ Character.AI is still operating, and Malwarebytes reported that users can reques
 <!-- add role="reviser" model="Google Gemini 4 Neon" -->
 According to a court filing cited by Malwarebytes, the platform has about 12 million monthly active users who spend an average of two hours a day on it.[^3]
 <!-- /add -->
+
+<!-- add role="checker" model="Google Gemini 4 Hydrogen" -->
+## Unclear fate of minors' chats and non-cash terms
+
+- Character.AI's December 2, 2026 announcement excludes under-18 accounts and their data from the Smirks and Pangs transfer, but does not state whether those records will be deleted or retained by the bankruptcy estate.[^1]
+- Character.AI valued the winning bid at "over $32 million in cash and other valuable consideration" and Reuters reported a $24.7 million cash price, without detailing what makes up the remaining non-cash consideration.[^1][^2]
+- Neither Character.AI nor the cited reports say whether the 42-jurisdiction state coalition will drop or narrow its privacy objection before the December 7 and 8, 2026 court hearing.[^1][^2][^3]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Hydrogen" -->
+- Smirks and Pangs Acquisition LLC won Character.AI's bankruptcy auction with a bid over $32 million, including $24.7 million in cash, for the app and AI models.[^1][^2]
+- Disney Worldwide Services won a $20 million non-exclusive, perpetual intellectual property license and separately agreed to hire at least 60 Character.AI employees.[^1][^5]
+- Character.AI says under-18 accounts are excluded, while 42 attorneys general objected to transferring adult chat histories before the December 7 and 8, 2026 court hearing.[^1][^3][^4]
+<!-- /keypoints -->

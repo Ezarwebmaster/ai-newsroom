@@ -1,0 +1,315 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Character.AI picked Smirks and Pangs as platform buyer, with a $20 million Disney license.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has been selected as the successful bidder for the Character.ai consumer platform"
+      },
+      {
+        "source": 1,
+        "quote": "for $20 million."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Character.AI said on December 2, 2026 that a new company won its bankruptcy auction, a Disney affiliate won a license, and a Delaware court hears the sales on December 7 and 8.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A hearing on the sales is currently scheduled for December 7 and 8, 2026"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Smirks and Pangs Acquisition LLC won the consumer platform auction with a bid of over $32 million in cash and other valuable consideration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "with a bid of over $32 million in cash and other valuable consideration."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "Disney Worldwide Services, Inc. won a non-exclusive, perpetual license of certain Company intellectual property for $20 million.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has been selected as the successful bidder for certain Company assets, including a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims, for $20 million."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "October 13, 2026 filings show Disney's license covers AI infrastructure and safety systems, and Disney agreed to hire at least 60 employees with about $60 million in annual compensation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Disney separately agreed to pay as much as $20 million for a perpetual, worldwide, nonexclusive license to Character.AI’s intellectual property in an Oct. 13 court filing—which includes parts of its AI infrastructure and safety systems"
+      },
+      {
+        "source": 5,
+        "quote": "Disney also agreed in a later filing to hire at least 60 employees, representing the majority of the AI startup’s workforce, with estimated annual compensation of approximately $60 million."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "In November 2026, a bipartisan coalition of state attorneys general objected to the Disney license.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Earlier this month, California and a bipartisan coalition of at least 42 states and the District of Columbia objected to a separate license sale to Disney."
+      },
+      {
+        "source": 5,
+        "quote": "Earlier in November, a bipartisan coalition also objected to the proposed licensing agreement"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 17,
+    "claim": "Reuters reported on December 2, 2026 that court documents put the cash price of the app and business at $24.7 million.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Character.ai to sell app and ongoing business for $24.7 million cash"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 18,
+    "claim": "Non-cash considerations in the bid bring the overall value to $32 million.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "bring the overall value to $32 million"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 20,
+    "claim": "Smirks and Pangs was incorporated one day before Character.AI selected its initial $10 million bid.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Smirks and Pangs Acquisition LLC was incorporated one day before Character.AI selected its initial $10 million bid"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 22,
+    "claim": "Smirks and Pangs was formed in Delaware on November 13, 2026, per Bonta's November 24, 2026 release.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The only bidder disclosed so far, Smirks and Pangs Acquisition LLC (Smirks), was set up as a Delaware company on November 13, 2026"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 23,
+    "claim": "The initial $10 million cash bid included assumed liabilities and a $350,000 breakup fee.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Under the proposed agreement, Smirks and Pangs would pay $10 million in cash and assume certain liabilities. Smirks and Pangs would also collect a $350,000 breakup fee if Character.AI sells the assets to a different bidder."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 31,
+    "claim": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 37,
+    "claim": "42 attorneys general objected to an earlier version covering chat histories from more than 21 million US accounts, including more than 2.1 million registered to minors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "That proposal covered chat histories from more than 21 million US accounts, including more than 2.1 million registered to minors."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 42,
+    "claim": "The coalition of 41 states and the District of Columbia argued bankruptcy does not exempt Character.AI from privacy laws.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The coalition of 41 states and the District of Columbia includes Democratic- and Republican-led states."
+      },
+      {
+        "source": 4,
+        "quote": "Attorney General Bonta and the coalition argue that seeking bankruptcy protection doesn’t free a company from the laws protecting this data."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 49,
+    "claim": "A hearing on the sales is scheduled for December 7 and 8, 2026, with closing expected on or about December 31, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A hearing on the sales is currently scheduled for December 7 and 8, 2026, and the Company anticipates closing the transactions on or about December 31, 2026."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 51,
+    "claim": "Character.AI filed for bankruptcy in October 2026, saying it was losing $8 million to $9 million per month.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "losing $8 million to $9 million per month."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 56,
+    "claim": "Users can request a copy of their data and delete their accounts, with exports taking three to four weeks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Exports can take three to four weeks"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 58,
+    "claim": "The platform has about 12 million monthly active users who spend an average of two hours a day on it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "According to the court filing, the platform has about 12 million monthly active users who spend an average of two hours a day on the platform."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 64,
+    "claim": "Character.AI's December 2, 2026 announcement does not state whether excluded under-18 records will be deleted or retained by the bankruptcy estate.",
+    "status": "absence",
+    "note": "Read Character.AI's December 2, 2026 announcement; it states under-18 accounts and data will not transfer without specifying deletion or estate retention."
+  },
+  {
+    "id": 20,
+    "line": 65,
+    "claim": "Neither Character.AI nor Reuters details what makes up the remaining non-cash consideration above $24.7 million.",
+    "status": "absence",
+    "note": "Read Character.AI's announcement and The Star (Reuters); neither breaks down the non-cash components."
+  },
+  {
+    "id": 21,
+    "line": 66,
+    "claim": "Neither Character.AI nor the cited reports say whether the 42-jurisdiction state coalition will drop or narrow its objection before December 7 and 8, 2026.",
+    "status": "absence",
+    "note": "Read all five cited sources; none report any withdrawal or narrowing of the states' objection."
+  },
+  {
+    "id": 22,
+    "line": 70,
+    "claim": "Smirks and Pangs Acquisition LLC won Character.AI's bankruptcy auction with a bid over $32 million, including $24.7 million in cash, for the app and AI models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "with a bid of over $32 million in cash and other valuable consideration."
+      },
+      {
+        "source": 1,
+        "quote": "has been selected as the successful bidder for the Character.ai consumer platform, including the Character.ai brand, website and mobile applications, AI models and certain other Company assets"
+      },
+      {
+        "source": 2,
+        "quote": "Character.ai to sell app and ongoing business for $24.7 million cash"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 71,
+    "claim": "Disney Worldwide Services won a $20 million non-exclusive, perpetual intellectual property license and separately agreed to hire at least 60 Character.AI employees.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has been selected as the successful bidder for certain Company assets, including a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims, for $20 million."
+      },
+      {
+        "source": 5,
+        "quote": "Disney also agreed in a later filing to hire at least 60 employees, representing the majority of the AI startup’s workforce, with estimated annual compensation of approximately $60 million."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 72,
+    "claim": "Character.AI says under-18 accounts are excluded, while 42 attorneys general objected to transferring adult chat histories before the December 7 and 8, 2026 court hearing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction."
+      },
+      {
+        "source": 1,
+        "quote": "A hearing on the sales is currently scheduled for December 7 and 8, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "nothing in the agreement restricts what the buyer may do with the data after closing, including selling it."
+      },
+      {
+        "source": 4,
+        "quote": "Earlier this month, California and a bipartisan coalition of at least 42 states and the District of Columbia objected to a separate license sale to Disney."
+      }
+    ]
+  }
+]

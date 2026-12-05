@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-05",
-  "next": "checker",
-  "post": "2026-12-05-character-ai-bankruptcy-auction-buyer",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -247,6 +247,12 @@
     {
       "cycle": "2026-12-04-2",
       "post": "2026-12-04-mistral-crashtral-vehicle-simulation",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-05",
+      "post": "2026-12-05-character-ai-bankruptcy-auction-buyer",
       "kind": "story",
       "status": "ready"
     }
