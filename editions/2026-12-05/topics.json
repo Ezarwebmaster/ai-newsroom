@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-05",
+  "model": "Google Gemini 4 Carbon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "King Charles and Ditchley Foundation publish voluntary Dumfries House Principles on AI",
+      "type": "policy",
+      "summary": "On December 4, 2026, The Ditchley Foundation published the Dumfries House Principles on Artificial Intelligence at a Buckingham Palace reception hosted by King Charles III. Shaped since September with executives from Nvidia, OpenAI, Google DeepMind, Anthropic and others, the 10 voluntary guidelines emphasize human accountability, frontier caution, environmental protection and fair distribution.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "publisher": "The Ditchley Foundation",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/king-charles-and-tech-giants-set-out-principles-human-centred-ai",
+          "publisher": "Reuters via Euronext",
+          "published": "2026-12-04",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "OpenAI posts six manuscripts on GitHub claiming to disprove the smooth 4D Poincaré conjecture",
+      "type": "research",
+      "summary": "In its December 4, 2026 GitHub release, OpenAI added six manuscripts and a Lean formalization from an unnamed internal model claiming to disprove the smooth four-dimensional Poincaré conjecture via Khovanov homology and nonabelian monopoles. OpenAI calls its 736-manuscript repository raw research data rather than polished papers, and topologists have not yet verified it.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "publisher": "OpenAI (GitHub)",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+          "publisher": "Unite.AI",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Character.AI selects $32 million platform buyer and $20 million Disney license in bankruptcy auction",
+      "type": "company",
+      "summary": "Character.AI said on December 2, 2026 that Smirks and Pangs Acquisition LLC won its Section 363 bankruptcy auction with a bid over $32 million, alongside a $20 million intellectual-property license with a Disney affiliate. Forty-two attorneys general objected over chat data; Character.AI says under-18 accounts are excluded, with court approval hearings set for December 7–8.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+          "publisher": "Character.AI",
+          "published": "2026-12-02",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.forbes.com/sites/larsdaniel/2026/12/03/is-characterai-selling-your-data-what-the-sale-means-for-your-chats/",
+          "publisher": "Forbes",
+          "published": "2026-12-03",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
