@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-05-character-ai-bankruptcy-auction-buyer",
+  "cycle": "2026-12-05",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "privacy",
+    "startups",
+    "safety"
+  ],
+  "primary_source": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

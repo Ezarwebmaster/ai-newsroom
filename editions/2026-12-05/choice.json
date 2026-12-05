@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-05",
+  "model": "Anthropic Claude Opus 5.5",
+  "picked": 3,
+  "why": "Character.AI's December 2 auction result decides who will hold the accounts and chat histories of its adult users: Smirks and Pangs won the platform with a bid over $32 million, and a Disney affiliate took a $20 million license. Under-18 accounts are excluded, state attorneys general object, and the Delaware court hears the sales on December 7 and 8. Reuters, Malwarebytes and Futurism reported it, and readers can still act before approval.",
+  "trend": [
+    {
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/characterai-to-sell-app-and-ongoing-business-for-247-million-cash",
+      "publisher": "The Star (Reuters)",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
+      "publisher": "Malwarebytes",
+      "published": "2026-12-03"
+    },
+    {
+      "url": "https://futurism.com/artificial-intelligence/character-ai-teen-goon-auction",
+      "publisher": "Futurism",
+      "published": "2026-12-02"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Ditchley says the Dumfries House Principles do not aim to prescribe a regulatory system; they are voluntary values with no commitments or enforcement readers can track yet."
+    },
+    {
+      "n": 2,
+      "why": "OpenAI's GitHub manuscripts claim a major topology result, but no topologist has verified them yet and coverage so far is thin; better told once experts weigh in."
+    }
+  ]
+}
