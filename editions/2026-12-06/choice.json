@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-06",
+  "model": "Anthropic Claude Opus 5.5",
+  "picked": 1,
+  "why": "The December 5 joint statement answers the question our December 4 story left open: Anthropic and OpenAI say they are the companies whose model-found cryptography weaknesses prompted the US agencies' warning. They add facts readers can act on: NIST post-quantum standards are unaffected, both labs move their own migrations to the first half of 2027, and methods stay withheld. Fortune, The Verge and Business Insider reported it, and both companies published the statement themselves.",
+  "trend": [
+    {
+      "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+      "publisher": "Fortune",
+      "published": "2026-12-05"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "publisher": "The Verge",
+      "published": "2026-12-05"
+    },
+    {
+      "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+      "publisher": "Business Insider",
+      "published": "2026-12-05"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The MI6 speech is on record, but it sets out proposals, such as China crisis hotlines and pre-release testing, with no agreement or measure yet; good recap material."
+    },
+    {
+      "n": 3,
+      "why": "Qwen4-35B-A3B has a model card, but the scout found only TechNode and vLLM coverage; it can wait for independent tests or feed the weekly recap."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-06-anthropic-openai-cryptography-weaknesses",
+  "cycle": "2026-12-06",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "anthropic",
+    "openai",
+    "safety"
+  ],
+  "primary_source": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "follow_up_of": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
