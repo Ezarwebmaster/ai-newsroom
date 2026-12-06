@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-06-2",
+  "model": "OpenAI GPT-6 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "OpenAI publishes claimed disproof of the smooth four-dimensional Poincaré conjecture",
+      "type": "research",
+      "summary": "On December 4, 2026, OpenAI added six manuscripts claiming exotic four-spheres and a disproof of the smooth four-dimensional Poincaré conjecture, with an accompanying Lean proof of the headline result. The repository attributes the work to an unnamed internal model and warns that some unformalized results could have issues. The release warrants scrutiny, not treatment as an independently established mathematical result.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "publisher": "OpenAI (GitHub)",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+          "publisher": "OpenAI (GitHub)",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/openai/math",
+          "publisher": "OpenAI (GitHub)",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "publisher": "Nature",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "MI6 chief urges pre-release AI testing and crisis communication with China",
+      "type": "policy",
+      "summary": "In her December 5, 2026 Doha Forum speech, MI6 chief Blaise Metreweli called for independent evaluation before frontier model releases, including open-weight models, and human accountability for consequential decisions. She urged engagement with China on crisis hotlines, incident reporting and evaluation while warning of cyber disruption. These are proposals and risk assessments, not newly enacted requirements.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "UK Secret Intelligence Service",
+          "published": "2026-12-05",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "publisher": "The Guardian",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Alibaba releases Apache-licensed Qwen4-35B-A3B with million-token context and local serving support",
+      "type": "open_source",
+      "summary": "Alibaba released Qwen4-35B-A3B on December 4, 2026 under Apache 2.0, accepting text, images and video with a native million-token context. Its language model activates 3 billion of 35 billion parameters, with additional embedding and prediction components. vLLM announced immediate serving support and says its memory optimizations let a full million-token context fit on one GPU.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "Qwen (Hugging Face)",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+          "publisher": "vLLM",
+          "published": "2026-12-04",
+          "kind": "docs"
+        },
+        {
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+          "publisher": "TechNode",
+          "published": "2026-12-04",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
