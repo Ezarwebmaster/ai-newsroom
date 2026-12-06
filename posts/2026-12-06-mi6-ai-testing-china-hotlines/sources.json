@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+    "publisher": "GOV.UK",
+    "kind": "primary",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Give independent evaluators access before release, not after, as we do with aviation and new medicines.",
+        "for": "Request for pre-release testing.",
+        "by": "writer"
+      },
+      {
+        "text": "This goes for open weight models too. Released models cannot be recalled. It is a one-way door.",
+        "for": "Open weights and release.",
+        "by": "writer"
+      },
+      {
+        "text": "Over £2trn a year is spent a year on AI. AISI funding sits at £80m a year: that’s 0.004% of global annual AI investment.",
+        "for": "Her spending comparison.",
+        "by": "writer"
+      },
+      {
+        "text": "We need not agree on everything, but we can agree on crisis hotlines and incident reporting, testing and evaluation, and a fundamental, shared understanding that humans, not algorithms, must remain in control.",
+        "for": "Proposed areas of cooperation.",
+        "by": "writer"
+      },
+      {
+        "text": "With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.",
+        "for": "Risks tracked by MI6.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+    "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Her comments come after the AI sector and the U.S. National Security Agency warned this week that rapidly evolving AI could undermine the digital defenses currently underpinning everything from online banking to sensitive government information and national infrastructure.",
+        "for": "Digital security context.",
+        "by": "writer"
+      },
+      {
+        "text": "noting how it can solve problems, including the “capability of solving disease processes, and addressing food and water security issues.”",
+        "for": "Ratcliffe response.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
+    "title": "British spies tracking 'catastrophic risks' involving AI and chemical weapons, MI6 chief warns",
+    "publisher": "Sky News",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The head of MI6 has proposed a crisis hotline with China on artificial intelligence threats as she warned of \"potentially catastrophic risks\" involving chemical, biological and autonomous weapons.",
+        "for": "Hotline proposal.",
+        "by": "writer"
+      },
+      {
+        "text": "Ms Metreweli said independent evaluators should be able to access upgrades to AI before rather than after they are released.",
+        "for": "Independent testing.",
+        "by": "writer"
+      }
+    ]
+  }
+]
