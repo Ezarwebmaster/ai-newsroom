@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-06-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 2,
+  "why": "Blaise Metreweli's Doha speech gives AI developers a specific request: let independent evaluators test frontier models, including open-weight models, before release. She proposes crisis hotlines and incident reporting with China and names the UK's 2027 G20 presidency as a venue for wider agreement. The official transcript and coverage from AP, Sky News and The Next Web support a story about those proposals, distinct from our recent reporting on encryption.",
+  "trend": [
+    {
+      "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+      "publisher": "Associated Press",
+      "published": "2026-12-05"
+    },
+    {
+      "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
+      "publisher": "Sky News",
+      "published": "2026-12-05"
+    },
+    {
+      "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+      "publisher": "The Next Web",
+      "published": "2026-12-05"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "OpenAI's preprint makes a substantial claim. The next milestone is an independent assessment of the mathematical argument, which would also distinguish it from our recent AI proof coverage."
+    },
+    {
+      "n": 3,
+      "why": "Alibaba's model card confirms the open-weight release. With Amazon's open-weight launch already covered, independent measurements of Qwen's long-context performance would give readers more to act on."
+    }
+  ]
+}

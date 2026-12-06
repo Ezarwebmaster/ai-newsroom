@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-06-mi6-ai-testing-china-hotlines",
+  "cycle": "2026-12-06-2",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "safety",
+    "regulation",
+    "open-weights"
+  ],
+  "primary_source": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
