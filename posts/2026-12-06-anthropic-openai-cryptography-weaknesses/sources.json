@@ -33,6 +33,11 @@
         "text": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
         "for": "Safeguards added to commercial and internal models.",
         "by": "writer"
+      },
+      {
+        "text": "This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them.",
+        "for": "Rationale for pre-release cryptographic testing.",
+        "by": "reviser"
       }
     ]
   },
@@ -99,6 +104,97 @@
         "text": "He also said organizations should “assume anything that uses RSA or Elliptic Curve cryptography” could be at risk.",
         "for": "Cloudflare CEO Matthew Prince warning on RSA and Elliptic Curve cryptography.",
         "by": "writer"
+      },
+      {
+        "text": "Governments and businesses have been working on the shift to PQC for years in anticipation of quantum computers that could one day crack existing encryption.",
+        "for": "Long-running preparation for post-quantum cryptography.",
+        "by": "reviser"
+      },
+      {
+        "text": "Those two methods are what keep web traffic, online banking, and card payments secure.",
+        "for": "Role of RSA and Elliptic Curve cryptography.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+        "for": "OpenAI publication of the December 5 joint statement.",
+        "by": "reviser"
+      },
+      {
+        "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
+        "for": "Pre-release cryptographic testing rationale.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/",
+    "title": "In the age of AI and quantum computing, we need more cryptography, not less",
+    "publisher": "Fortune",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-06",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "She is the Leighton Professor of Mathematics at MIT and received the 2012 A.M. Turing Award for work that laid the complexity-theoretic foundations of the science of cryptography.",
+        "for": "Shafi Goldwasser's MIT affiliation and 2012 Turing Award.",
+        "by": "reviser"
+      },
+      {
+        "text": "At this time, the newly proposed quantum attack on certain structured lattices would require quantum abilities and computational resources of astronomical proportions to threaten today’s deployed systems.",
+        "for": "Scope of Anthropic's November 30 lattice research.",
+        "by": "reviser"
+      },
+      {
+        "text": "The research has not improved known classical attacks on mainstream lattice-based cryptography, and it does not weaken the security of cryptographic systems based on unstructured lattices.",
+        "for": "Lattice research did not improve classical attacks on mainstream lattice cryptography.",
+        "by": "reviser"
+      },
+      {
+        "text": "However, we must distinguish between exercising caution in the disclosure of scientific discoveries and slowing down scientific discovery itself.",
+        "for": "Goldwasser's argument on caution versus slowing research.",
+        "by": "reviser"
+      },
+      {
+        "text": "Independent initiatives such as the Cryptography Incident Review Group represent an important step toward bringing together deep scientific expertise, independent assessment and responsible disclosure.",
+        "for": "Reference to the Cryptography Incident Review Group.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    "publisher": "CISA",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency",
+        "for": "The three US agencies issuing the December 2 joint statement.",
+        "by": "reviser"
+      },
+      {
+        "text": "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics",
+        "for": "US agencies' description of frontier model mathematical capabilities.",
+        "by": "reviser"
       }
     ]
   }
