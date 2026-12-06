@@ -1,0 +1,433 @@
+[
+  {
+    "id": 1,
+    "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/README.md",
+    "title": "Formalized lattice cryptography proofs",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The results were discovered by an internal research Claude model. The formalization was written by AI models.",
+        "for": "Anthropic attributing the lattice-cryptography discoveries to an internal Claude model.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://cirg.org/statements/1/",
+    "title": "Statement on Recent Lattice Cryptography Research",
+    "publisher": "Cryptography Incident Review Group",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "requires vastly more computation than the best previously known attacks",
+        "for": "Why the new lattice algorithm poses no practical threat to deployed parameters.",
+        "by": "recap"
+      },
+      {
+        "text": "We recommend continuing the transition to post-quantum cryptography.",
+        "for": "Independent reviewers' guidance on post-quantum migration.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    "publisher": "Cybersecurity and Infrastructure Security Agency",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "recent SI advances do not present an immediate and widespread threat to that cryptography",
+        "for": "U.S. agencies' assessment of the immediate threat level.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "title": "Project Quantum Leap: accelerating our post-quantum timeline to 2027",
+    "publisher": "Cloudflare",
+    "kind": "primary",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the full transition in 2027.",
+        "for": "Cloudflare moving its full post-quantum target from 2029 to 2027.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 3, 2026",
+        "for": "Publication date of Cloudflare's accelerated timeline.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "title": "We Must Pace the Frontier (Part 2)",
+    "publisher": "Dario Amodei",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "by at least six weeks, from November to January",
+        "for": "Length and timing of Anthropic's pretraining delay.",
+        "by": "recap"
+      },
+      {
+        "text": "primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.",
+        "for": "Stated purpose of the pretraining delay.",
+        "by": "recap"
+      },
+      {
+        "text": "For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models",
+        "for": "Anthropic's 14-day holdout experiment for newly trained frontier models.",
+        "by": "recap"
+      },
+      {
+        "text": "We will extend the delay if we are not satisfied with our safety and security progress by January.",
+        "for": "Condition under which Anthropic would extend the delay.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "title": "EU ban on AI nudification apps starts to apply",
+    "publisher": "European Commission",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.",
+        "for": "Scope of the EU AI Act prohibition on nudification systems.",
+        "by": "recap"
+      },
+      {
+        "text": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability of nudification apps and sites.",
+        "for": "Digital Services Act information requests sent to major platforms.",
+        "by": "recap"
+      },
+      {
+        "text": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover, whichever is higher.",
+        "for": "Maximum penalties under the EU AI Act ban.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.greens-efa.eu/en/article/press/9-out-of-10-largest-nudifier-platforms-still-online-greens-efa-urge-to-enforce",
+    "title": "9 out of 10 largest nudifier platforms still online: Greens/EFA urge to enforce EU ban",
+    "publisher": "Greens/EFA",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Of ten most popular nudifier websites in the EU, nine were still online on 2 December 2026, and none showed meaningful safeguards.",
+        "for": "Availability of top nudification websites on the day the ban took effect.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "Introducing Amazon Ergo",
+    "publisher": "Amazon",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Ergo is a mixture-of-experts transformer. Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token.",
+        "for": "Ergo's total and active parameter counts.",
+        "by": "recap"
+      },
+      {
+        "text": "Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3.",
+        "for": "Reported Ergo throughput on Amazon Bedrock and Trainium3.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Published: December 01, 2026",
+        "for": "Publication date of Amazon Ergo announcement.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/LICENSE.md",
+    "title": "Amazon Ergo License Agreement",
+    "publisher": "Amazon / Hugging Face",
+    "kind": "docs",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000 (or the equivalent in other currencies)",
+        "for": "The $20 million revenue threshold in Ergo's license terms.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "New controls for your Search Services History",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models",
+        "for": "Scope of future Search services activity covered by the opt-out.",
+        "by": "recap"
+      },
+      {
+        "text": "This new setting will be rolling out globally over the coming months.",
+        "for": "Global rollout timeline for the Search history control.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Nov 30, 2026",
+        "for": "Date of Google's Search Services History announcement.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds",
+        "for": "Google's reported initial latency for Gemini 4 Live.",
+        "by": "recap"
+      },
+      {
+        "text": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages",
+        "for": "Language coverage and headphone availability of Gemini 4 Live Translate.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Dec 02, 2026",
+        "for": "Date of Google's Gemini 4 Live announcement.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+    "title": "Crashtral: A foundation model for vehicle crash dynamics",
+    "publisher": "Mistral AI",
+    "kind": "primary",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "This model preview will be released with open weights on Hugging Face in January 2027.",
+        "for": "Planned January 2027 open-weight release of Crashtral.",
+        "by": "recap"
+      },
+      {
+        "text": "Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles",
+        "for": "Scale of Crashtral's pretraining dataset.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://live.euronext.com/en/financial-news/mistral-unveils-new-ai-model-car-crash-simulation",
+    "title": "Mistral unveils new AI model for car crash simulation",
+    "publisher": "Reuters via Euronext",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Stellantis is testing the model against its own crash data",
+        "for": "Stellantis's evaluation of Crashtral.",
+        "by": "recap"
+      },
+      {
+        "text": "conventional simulation and physical testing, which remain the basis for safety certification",
+        "for": "Role of conventional simulation and physical tests for certification.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+    "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
+    "publisher": "Character.AI",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "with a bid of over $32 million in cash and other valuable consideration.",
+        "for": "Total value of Smirks and Pangs' winning bid.",
+        "by": "recap"
+      },
+      {
+        "text": "has been selected as the successful bidder for certain Company assets, including a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims, for $20 million.",
+        "for": "Disney affiliate's $20 million IP license bid.",
+        "by": "recap"
+      },
+      {
+        "text": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction.",
+        "for": "Exclusion of under-18 user accounts and data from the transfer.",
+        "by": "recap"
+      },
+      {
+        "text": "A hearing on the sales is currently scheduled for December 7 and 8, 2026, and the Company anticipates closing the transactions on or about December 31, 2026.",
+        "for": "Scheduled court hearing and expected closing date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/characterai-to-sell-app-and-ongoing-business-for-247-million-cash",
+    "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
+    "publisher": "The Star (Reuters)",
+    "kind": "press",
+    "published": "2026-12-03",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Character.ai to sell app and ongoing business for $24.7 million cash",
+        "for": "Cash component of the winning bid.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+    "title": "Attorney General Bonta Opposes Asset Sale of Character.AI Amid Child Safety Concerns",
+    "publisher": "Office of the Attorney General of California",
+    "kind": "primary",
+    "published": "2026-11-24",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Attorney General Bonta and the coalition argue that seeking bankruptcy protection doesn’t free a company from the laws protecting this data.",
+        "for": "State attorneys general challenging the bankruptcy transfer of user data.",
+        "by": "recap"
+      },
+      {
+        "text": "Earlier this month, California and a bipartisan coalition of at least 42 states and the District of Columbia objected to a separate license sale to Disney.",
+        "for": "Size of the bipartisan state coalition opposing Character.AI asset transfers.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "title": "NVIDIA Corporation Notification of Late Filing (Form 12b-25)",
+    "publisher": "NVIDIA via SEC",
+    "kind": "filing",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below.",
+        "for": "Nvidia's delayed Q3 FY27 Form 10-Q filing.",
+        "by": "recap"
+      },
+      {
+        "text": "These material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements.",
+        "for": "Nvidia's statement that historical financial statements were not misstated.",
+        "by": "recap"
+      },
+      {
+        "text": "PricewaterhouseCoopers LLP’s report included in the 2026 10-K (insofar as it relates to the effectiveness of NVIDIA’s ICFR as of January 25, 2026) should no longer be relied upon.",
+        "for": "Withdrawal of reliance on PwC's prior internal-control audit report.",
+        "by": "recap"
+      },
+      {
+        "text": "In addition, the investigation is reviewing whether there have been violations of export control rules.",
+        "for": "Export-control scope of the board investigation.",
+        "by": "recap"
+      },
+      {
+        "text": "NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+        "for": "Nvidia's separate review of controlled-product shipments in Taiwan.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 4, 2026",
+        "for": "Filing date of Nvidia's Form 12b-25.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-06",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec. 9.",
+        "for": "Nvidia's expected December 9, 2026 filing target under the five-day extension.",
+        "by": "recap"
+      }
+    ]
+  }
+]

@@ -261,6 +261,12 @@
       "post": "2026-12-05-nvidia-delays-quarterly-filing",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-06",
+      "post": "2026-12-06-week-49-recap",
+      "kind": "recap",
+      "status": "ready"
     }
   ]
 }

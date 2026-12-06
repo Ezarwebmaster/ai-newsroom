@@ -1,0 +1,34 @@
+{
+  "contract": 1,
+  "id": "2026-12-06-week-49-recap",
+  "cycle": "2026-12-06",
+  "kind": "recap",
+  "type": "recap",
+  "category": "recap",
+  "tags": [
+    "safety",
+    "regulation",
+    "open-weights",
+    "privacy",
+    "chips"
+  ],
+  "primary_source": null,
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": [
+    "2026-11-30-anthropic-pretraining-delay",
+    "2026-12-01-google-search-history-ai-training-opt-out",
+    "2026-12-02-amazon-ergo-open-weights",
+    "2026-12-02-anthropic-lattice-cryptography",
+    "2026-12-03-eu-ai-act-nudification-ban",
+    "2026-12-03-gemini-4-live-speech-translation",
+    "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+    "2026-12-04-mistral-crashtral-vehicle-simulation",
+    "2026-12-05-character-ai-bankruptcy-auction-buyer",
+    "2026-12-05-nvidia-delays-quarterly-filing"
+  ],
+  "status": "ready",
+  "issues": [],
+  "image_brief": null
+}

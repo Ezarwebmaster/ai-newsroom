@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Nvidia delayed its Form 10-Q quarterly filing, post-quantum deadlines tightened, and Europe banned nudification apps.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the full transition in 2027."
+      },
+      {
+        "source": 6,
+        "quote": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU."
+      },
+      {
+        "source": 17,
+        "quote": "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 8,
+    "claim": "Anthropic credited an internal Claude model with theoretical discoveries in lattice cryptography, though independent reviewers at the Cryptography Incident Review Group said the new algorithm requires vastly more computation than existing attacks at deployed sizes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The results were discovered by an internal research Claude model. The formalization was written by AI models."
+      },
+      {
+        "source": 2,
+        "quote": "requires vastly more computation than the best previously known attacks"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 9,
+    "claim": "On December 2, 2026, U.S. cyber agencies said AI companies had disclosed separate cryptography findings that pose no immediate, widespread threat while still advising continued migration to post-quantum standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We recommend continuing the transition to post-quantum cryptography."
+      },
+      {
+        "source": 3,
+        "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 10,
+    "claim": "On December 3, 2026, Cloudflare moved its full post-quantum target forward from 2029 to 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the full transition in 2027."
+      },
+      {
+        "source": 4,
+        "quote": "December 3, 2026"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 15,
+    "claim": "Anthropic chief executive Dario Amodei said the company delayed pretraining its next model by at least six weeks, from November to January, to improve alignment and the security protecting model weights.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "by at least six weeks, from November to January"
+      },
+      {
+        "source": 5,
+        "quote": "primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 16,
+    "claim": "Amodei said Anthropic will extend the pause if it is not satisfied with its safety and security progress by January.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "We will extend the delay if we are not satisfied with our safety and security progress by January."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 17,
+    "claim": "In a separate experiment, Anthropic will hold newly trained frontier models out of capability-improving research for 14 days after training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 22,
+    "claim": "The European Union’s AI Act ban on systems that generate non-consensual intimate material and child sexual abuse material began applying on December 2, 2026, carrying fines of up to €35 million or 7% of global annual turnover.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU."
+      },
+      {
+        "source": 6,
+        "quote": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover, whichever is higher."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 23,
+    "claim": "The European Commission sent Digital Services Act information requests to Google Play, the Apple App Store, Google Search and Meta about whether nudification apps and sites remain available.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability of nudification apps and sites."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 24,
+    "claim": "On December 2, 2026, Greens/EFA reported that nine of the ten most popular nudifier websites in the EU stayed online without meaningful safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Of ten most popular nudifier websites in the EU, nine were still online on 2 December 2026, and none showed meaningful safeguards."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 29,
+    "claim": "On December 1, 2026, Amazon introduced Ergo, a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active parameters per token.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Ergo is a mixture-of-experts transformer. Each token passes through only a small part of the network, so the model has 1.1 trillion parameters in total but uses only 55 billion of them for each token."
+      },
+      {
+        "source": 8,
+        "quote": "Published: December 01, 2026"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 30,
+    "claim": "Amazon says Ergo runs at more than 400 output tokens per second on Amazon Bedrock using AWS Trainium3 hardware.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Ergo runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 31,
+    "claim": "Ergo’s license imposes restrictions when a licensee and its affiliates exceed $20 million in aggregate gross revenue.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "the aggregate gross revenue of Licensee and its affiliates exceeds US$20,000,000 (or the equivalent in other currencies)"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 36,
+    "claim": "On November 30, 2026, Google announced a control rolling out globally over the coming months so users can keep Search Services History on while opting future Search, Maps and Shopping activity out of generative AI training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models"
+      },
+      {
+        "source": 10,
+        "quote": "This new setting will be rolling out globally over the coming months."
+      },
+      {
+        "source": 10,
+        "quote": "Nov 30, 2026"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 37,
+    "claim": "On December 2, 2026, Google launched Gemini 4 Live and Gemini 4 Live Translate.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Dec 02, 2026"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 38,
+    "claim": "Google says Gemini 4 Live cuts initial latency to 0.39 seconds, while Google Translate lets Android and iOS listeners hear live speech translated across more than 70 languages through any headphones.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "It is more than 3x faster than Gemini 3.8 Live, cutting initial latency down to 0.39 seconds"
+      },
+      {
+        "source": 11,
+        "quote": "In the Google Translate app on Android and iOS worldwide, listeners can pair any headphones to hear live speech translated across more than 70 languages"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 43,
+    "claim": "Mistral previewed Crashtral, a model pre-trained on 40,000 full-vehicle crash simulations across eight vehicles, with open weights planned for Hugging Face in January 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "Pre-trained on 40,000 full-vehicle crash simulations across eight vehicles"
+      },
+      {
+        "source": 12,
+        "quote": "This model preview will be released with open weights on Hugging Face in January 2027."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 44,
+    "claim": "Reuters reported on December 3, 2026 that automaker Stellantis is testing Crashtral against its own crash data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Stellantis is testing the model against its own crash data"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 45,
+    "claim": "Mistral says conventional simulation and physical testing remain the basis for safety certification.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "conventional simulation and physical testing, which remain the basis for safety certification"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 50,
+    "claim": "Character.AI said on December 2, 2026 that Smirks and Pangs Acquisition LLC won its bankruptcy auction with a bid of over $32 million, including $24.7 million in cash, while a Disney affiliate won a $20 million intellectual property license.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "with a bid of over $32 million in cash and other valuable consideration."
+      },
+      {
+        "source": 14,
+        "quote": "has been selected as the successful bidder for certain Company assets, including a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims, for $20 million."
+      },
+      {
+        "source": 15,
+        "quote": "Character.ai to sell app and ongoing business for $24.7 million cash"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 51,
+    "claim": "Character.AI says no accounts or data of under-18 users will transfer to Smirks and Pangs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "No accounts of under-18 users, or their associated data, will be transferred to Smirks and Pangs under the terms of the transaction."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 52,
+    "claim": "A bipartisan coalition of at least 42 states and the District of Columbia has argued that bankruptcy does not free a company from data-protection laws ahead of a December 7 and 8, 2026 court hearing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "A hearing on the sales is currently scheduled for December 7 and 8, 2026, and the Company anticipates closing the transactions on or about December 31, 2026."
+      },
+      {
+        "source": 16,
+        "quote": "Attorney General Bonta and the coalition argue that seeking bankruptcy protection doesn’t free a company from the laws protecting this data."
+      },
+      {
+        "source": 16,
+        "quote": "Earlier this month, California and a bipartisan coalition of at least 42 states and the District of Columbia objected to a separate license sale to Disney."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 58,
+    "claim": "On December 4, 2026, Nvidia notified the SEC that it could not file its Form 10-Q for the quarter ended October 25, 2026 on time, while saying its internal-control weaknesses caused no misstatement in past financial statements.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below."
+      },
+      {
+        "source": 17,
+        "quote": "These material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements."
+      },
+      {
+        "source": 17,
+        "quote": "December 4, 2026"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 59,
+    "claim": "Nvidia said investors should no longer rely on PricewaterhouseCoopers’ prior audit report on its internal controls as of January 25, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "PricewaterhouseCoopers LLP’s report included in the 2026 10-K (insofar as it relates to the effectiveness of NVIDIA’s ICFR as of January 25, 2026) should no longer be relied upon."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 60,
+    "claim": "TechCrunch reported that Nvidia expects to file under a five-day extension by December 9, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 18,
+        "quote": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec. 9."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 61,
+    "claim": "The board is investigating possible export-control violations and Nvidia is reviewing controlled-product shipments in Taiwan.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "In addition, the investigation is reviewing whether there have been violations of export control rules."
+      },
+      {
+        "source": 17,
+        "quote": "NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 64,
+    "claim": "U.S. cyber agencies said AI cryptography disclosures pose no immediate widespread threat, yet Cloudflare pulled its full post-quantum target forward from 2029 to 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography"
+      },
+      {
+        "source": 4,
+        "quote": "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the full transition in 2027."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 65,
+    "claim": "The EU AI Act nudification ban began on December 2, 2026 with fines up to €35 million or 7% of turnover, while nine top sites stayed online.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover, whichever is higher."
+      },
+      {
+        "source": 7,
+        "quote": "Of ten most popular nudifier websites in the EU, nine were still online on 2 December 2026, and none showed meaningful safeguards."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 66,
+    "claim": "Nvidia missed its quarterly filing deadline, withdrew reliance on prior internal-control assurances, and expects to file its Form 10-Q by December 9, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below."
+      },
+      {
+        "source": 17,
+        "quote": "PricewaterhouseCoopers LLP’s report included in the 2026 10-K (insofar as it relates to the effectiveness of NVIDIA’s ICFR as of January 25, 2026) should no longer be relied upon."
+      },
+      {
+        "source": 18,
+        "quote": "The company expects to file the 10-Q within a five-day extension, or by Wednesday, Dec. 9."
+      }
+    ]
+  }
+]
