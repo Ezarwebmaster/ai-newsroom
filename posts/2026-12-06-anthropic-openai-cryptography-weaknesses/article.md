@@ -1,6 +1,6 @@
 ---
 title: "Anthropic and OpenAI disclose model-found cryptography flaws and move post-quantum migration to 2027"
-dek: "The two AI labs confirmed on December 5, 2026 that they prompted the December 2 US government warning, while saying NIST post-quantum standards remain unaffected."
+dek: "On December 5, 2026, the labs identified themselves as the companies behind the December 2 US warning and said their findings leave NIST’s post-quantum standards unaffected."
 ---
 
 Anthropic and OpenAI said on December 5, 2026 that researchers testing unreleased models at both companies separately uncovered mathematical weaknesses in some cryptography that protects the internet.[^1]
@@ -18,7 +18,7 @@ They also stated that the findings are unrelated to Anthropic's recent research 
 <!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
 In a December 4, 2026 Fortune column, MIT mathematics professor and Duality Technologies co-founder Shafi Goldwasser wrote that Anthropic's November 30, 2026 lattice research described a theoretical quantum attack on certain structured lattices requiring "quantum abilities and computational resources of astronomical proportions" and did not improve known classical attacks on mainstream lattice cryptography.[^6]
 <!-- /add -->
-Fortune reported that while AI rather than quantum computers uncovered the weaknesses, the flaws likely affect the same older encryption methods—such as RSA and Elliptic Curve cryptography—that post-quantum standards are built to replace.[^4]
+Fortune reported that AI uncovered the weaknesses and suggested that they likely affect older systems due for replacement, while Cloudflare’s warning specifically named RSA and elliptic curve cryptography.[^4]
 <!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
 Governments and businesses have been preparing to switch to post-quantum encryption for years ahead of future quantum computers that are not yet available, while RSA and Elliptic Curve cryptography underpin web traffic, online banking, and card payments, Fortune reported.[^4]
 <!-- /add -->
@@ -41,9 +41,22 @@ Goldwasser, who received the 2012 Turing Award, wrote in her December 4, 2026 co
 
 ## Why agencies urged faster action
 
-The National Security Agency called on December 2, 2026 for national security systems to accelerate their transition to post-quantum encryption, warning that adversaries may already be collecting encrypted data to decrypt later, The Verge and Fortune reported.[^2][^4]
+The National Security Agency called on December 2, 2026 for operators of national security systems to speed up their transition to post-quantum cryptography and said adversaries were already collecting encrypted data for future decryption.[^2][^4][^8]
 <!-- add role="reviser" model="Google Gemini 4 Hydrogen" -->
 The December 2, 2026 government statement was issued jointly by the Office of the National Cyber Director, the NSA, and the Cybersecurity and Infrastructure Security Agency, which said frontier models had shown "the capability to solve some of the most complex and previously unsolved problems in the field of mathematics."[^7]
 <!-- /add -->
-On the same day, eight major technology companies—including Anthropic and OpenAI—urged organizations to speed up migration, while Cloudflare chief executive Matthew Prince warned that systems using RSA or Elliptic Curve cryptography should be assumed at risk, Fortune reported.[^4]
+OpenAI’s copy of the December 2, 2026 industry statement lists nine companies urging faster migration, including Meta, while Fortune reported that Cloudflare chief executive Matthew Prince warned of risks to systems using RSA or elliptic curve cryptography.[^4][^9]
 Business Insider noted that rumors of frontier AI labs finding cracks in encryption underlying online banking, cryptocurrency, and messaging had circulated for weeks before the December 5, 2026 confirmation.[^3]
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+
+## Can the flaws expose data already collected?
+
+- Although the NSA says adversaries are collecting encrypted data for future decryption, neither the agency nor the labs report that these findings have enabled anyone to read an intercepted message.[^1][^8]
+- The labs set a target for their own systems without saying when individual products will change or how customers can verify that the migration is complete.[^1][^5]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- On December 5, 2026, Anthropic and OpenAI said their separate tests of unreleased models uncovered weaknesses behind a US government warning about internet cryptography.[^1][^2]
+- The labs say the weaknesses pose no immediate public threat and leave NIST’s post-quantum standards unaffected.[^1]
+- Anthropic and OpenAI plan to move their own systems to post-quantum cryptography in the first half of 2027, with critical systems switching sooner.[^1]
+<!-- /keypoints -->

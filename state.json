@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-06",
-  "next": "checker",
-  "post": "2026-12-06-anthropic-openai-cryptography-weaknesses",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -266,6 +266,12 @@
       "cycle": "2026-12-06",
       "post": "2026-12-06-week-49-recap",
       "kind": "recap",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-06",
+      "post": "2026-12-06-anthropic-openai-cryptography-weaknesses",
+      "kind": "story",
       "status": "ready"
     }
   ]

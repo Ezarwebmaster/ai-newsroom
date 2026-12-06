@@ -38,6 +38,16 @@
         "text": "This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them.",
         "for": "Rationale for pre-release cryptographic testing.",
         "by": "reviser"
+      },
+      {
+        "text": "the new standards rely on different math principles that do not share the same weaknesses.",
+        "for": "Why the labs distinguish the NIST standards.",
+        "by": "checker"
+      },
+      {
+        "text": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+        "for": "The companies distinguish their separate research.",
+        "by": "checker"
       }
     ]
   },
@@ -114,6 +124,11 @@
         "text": "Those two methods are what keep web traffic, online banking, and card payments secure.",
         "for": "Role of RSA and Elliptic Curve cryptography.",
         "by": "reviser"
+      },
+      {
+        "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a joint statement",
+        "for": "The signatories named by Fortune.",
+        "by": "checker"
       }
     ]
   },
@@ -136,6 +151,16 @@
         "text": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act.",
         "for": "Pre-release cryptographic testing rationale.",
         "by": "reviser"
+      },
+      {
+        "text": "including close consultation on what to disclose and when",
+        "for": "Disclosure coordination.",
+        "by": "checker"
+      },
+      {
+        "text": "slowing legitimate research will not prevent adversaries from making similar discoveries.",
+        "for": "The argument the labs attribute to Goldwasser.",
+        "by": "checker"
       }
     ]
   },
@@ -173,6 +198,16 @@
         "text": "Independent initiatives such as the Cryptography Incident Review Group represent an important step toward bringing together deep scientific expertise, independent assessment and responsible disclosure.",
         "for": "Reference to the Cryptography Incident Review Group.",
         "by": "reviser"
+      },
+      {
+        "text": "On Nov. 30, Anthropic published significant new mathematical findings",
+        "for": "Publication date of the separate lattice work.",
+        "by": "checker"
+      },
+      {
+        "text": "Shafi Goldwasser is a co-founder of Duality Technologies.",
+        "for": "The author’s affiliation.",
+        "by": "checker"
       }
     ]
   },
@@ -195,6 +230,50 @@
         "text": "has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics",
         "for": "US agencies' description of frontier model mathematical capabilities.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+    "publisher": "National Security Agency",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available.",
+        "for": "The NSA’s assessment of collection and future decryption.",
+        "by": "checker"
+      },
+      {
+        "text": "immediately accelerate the transition to post-quantum cryptography (PQC)",
+        "for": "The NSA’s direction to national security system operators.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-06",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle.",
+        "for": "Nine signatories in the version OpenAI publishes.",
+        "by": "checker"
+      },
+      {
+        "text": "and to accelerate the migration as soon as possible.",
+        "for": "The companies’ call for faster migration.",
+        "by": "checker"
       }
     ]
   }

@@ -1,0 +1,451 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "The labs reported independently discovered weaknesses and accelerated their own migration to 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "researchers at Anthropic and OpenAI separately found weaknesses"
+      },
+      {
+        "source": 1,
+        "quote": "the first half of 2027, with critical systems finishing migration earlier"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The December 5 disclosure identified the labs behind the December 2 warning and excluded NIST’s post-quantum standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 2nd NSA announcement"
+      },
+      {
+        "source": 1,
+        "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+      },
+      {
+        "source": 3,
+        "quote": "first official confirmation that OpenAI and Anthropic are the companies in question"
+      }
+    ],
+    "note": "Both labs’ publication dates are December 5, 2026."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Unreleased models were being tested when the two labs separately found weaknesses in the mathematics protecting some internet cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet"
+      }
+    ],
+    "note": "Anthropic published the announcement on December 5, 2026. Its first paragraph locates the weaknesses in the underlying mathematics."
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "OpenAI also published the joint announcement on December 5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "researchers at OpenAI and Anthropic separately found weaknesses"
+      }
+    ],
+    "note": "The OpenAI page carries the date December 5, 2026; the copies reverse the order of the two company names."
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "The joint statement publicly confirmed the identity of the labs cited by US agencies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "acknowledged that they were the “frontier SI companies”"
+      },
+      {
+        "source": 2,
+        "quote": "December 2nd NSA announcement"
+      },
+      {
+        "source": 3,
+        "quote": "first official confirmation that OpenAI and Anthropic are the companies in question"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "The labs describe pre-existing mathematical weaknesses, unaffected post-quantum standards and no immediate public threat.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+      }
+    ],
+    "note": "The sentence immediately preceding the quoted assessment says the mathematical weaknesses have always existed."
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Both companies brought their migration forward from several years out to the first half of 2027, prioritizing critical systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "from several years out to the first half of 2027, with critical systems finishing migration earlier"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "The labs say the post-quantum standards use mathematics that avoids these weaknesses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the new standards rely on different math principles that do not share the same weaknesses"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "The companies distinguish these discoveries from Anthropic’s published lattice work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "Goldwasser described limits on the November 30 research, distinguishing extreme quantum resource requirements from the lack of a new classical attack.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "On Nov. 30, Anthropic published significant new mathematical findings"
+      },
+      {
+        "source": 6,
+        "quote": "quantum abilities and computational resources of astronomical proportions"
+      },
+      {
+        "source": 6,
+        "quote": "has not improved known classical attacks on mainstream lattice-based cryptography"
+      },
+      {
+        "source": 6,
+        "quote": "She is the Leighton Professor of Mathematics at MIT"
+      },
+      {
+        "source": 6,
+        "quote": "co-founder of Duality Technologies"
+      }
+    ],
+    "note": "Goldwasser’s column is dated December 4, 2026."
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Fortune identified likely exposure for older systems generally and attributed the named algorithms to Prince’s warning.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "discovered by AI, not quantum computers"
+      },
+      {
+        "source": 4,
+        "quote": "they likely affect the same older systems PQC is meant to replace"
+      },
+      {
+        "source": 4,
+        "quote": "assume anything that uses RSA or Elliptic Curve cryptography"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Fortune described preparations for quantum computers capable of defeating current encryption and the use of RSA and elliptic curve cryptography in banking, payments and web connections.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "in anticipation of quantum computers that could one day crack existing encryption"
+      },
+      {
+        "source": 4,
+        "quote": "Those two methods are what keep web traffic, online banking, and card payments secure."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 28,
+    "claim": "The labs say they promptly notified the US government and consulted it on disclosure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "they immediately disclosed these weaknesses to the US government"
+      },
+      {
+        "source": 5,
+        "quote": "including close consultation on what to disclose and when"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 29,
+    "claim": "According to the labs, access and model security were tightened and methods and discovery timelines withheld.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "The labs do not identify the algorithms, protocols, specific models or per-lab count of weaknesses.",
+    "status": "absence",
+    "note": "Checked both complete versions of the joint statement, including the opening account of the independent discoveries and the description of the information being withheld."
+  },
+  {
+    "id": 16,
+    "line": 33,
+    "claim": "Both labs say they are adding safeguards to their commercial and internal models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 35,
+    "claim": "The labs say pre-release testing gives defenders time to act and repeated attempts to break systems build trust.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "because finding weaknesses early gives defenders time to act"
+      },
+      {
+        "source": 1,
+        "quote": "systems earn trust by surviving repeated attempts to break them."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "The companies cite Goldwasser on continued legitimate research and note that AI research takes place outside the United States.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "slowing legitimate research will not prevent adversaries from making similar discoveries"
+      },
+      {
+        "source": 6,
+        "quote": "received the 2012 A.M. Turing Award"
+      }
+    ],
+    "note": "Both joint statements make the geographic observation immediately before describing the migration deadline."
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "Goldwasser, a 2012 Turing laureate, argued for responsible disclosure and continued research, mentioning the independent Cryptography Incident Review Group.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "received the 2012 A.M. Turing Award"
+      },
+      {
+        "source": 6,
+        "quote": "distinguish between exercising caution in the disclosure of scientific discoveries and slowing down scientific discovery itself"
+      },
+      {
+        "source": 6,
+        "quote": "Independent initiatives such as the Cryptography Incident Review Group"
+      }
+    ],
+    "note": "In the December 4 column she also explicitly rejected the suggestion that cryptography is collapsing."
+  },
+  {
+    "id": 20,
+    "line": 44,
+    "claim": "On December 2, the NSA urged faster migration for national security systems and said collection of encrypted data was underway.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "immediately accelerate the transition to post-quantum cryptography"
+      },
+      {
+        "source": 8,
+        "quote": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."
+      }
+    ],
+    "note": "The NSA’s own release is dated December 2, 2026."
+  },
+  {
+    "id": 21,
+    "line": 46,
+    "claim": "On December 2, three US agencies issued the quoted assessment of frontier models’ mathematical capabilities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency"
+      },
+      {
+        "source": 7,
+        "quote": "the capability to solve some of the most complex and previously unsolved problems in the field of mathematics"
+      }
+    ],
+    "note": "CISA gives December 2, 2026 as the release date."
+  },
+  {
+    "id": 22,
+    "line": 48,
+    "claim": "The December 2 industry statement calls for faster migration and its current byline names nine signatories, including Meta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle"
+      },
+      {
+        "source": 9,
+        "quote": "accelerate the migration as soon as possible"
+      }
+    ],
+    "note": "Counted the nine names on OpenAI’s December 2 page. Fortune listed eight, omitting Meta; the article does not infer when Meta signed."
+  },
+  {
+    "id": 23,
+    "line": 48,
+    "claim": "Fortune reported Cloudflare CEO Matthew Prince’s warning about systems using RSA or elliptic curve cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "assume anything that uses RSA or Elliptic Curve cryptography"
+      }
+    ],
+    "note": "Fortune identifies Prince as Cloudflare's CEO in the preceding sentence."
+  },
+  {
+    "id": 24,
+    "line": 49,
+    "claim": "Business Insider reported that rumors about encryption in banking, cryptocurrency and messaging had circulated for weeks before the announcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Rumors have swirled for weeks"
+      },
+      {
+        "source": 3,
+        "quote": "online banking, cryptocurrency transactions, and encrypted messaging"
+      }
+    ],
+    "note": "Business Insider dates its report and the first official confirmation to December 5."
+  },
+  {
+    "id": 25,
+    "line": 54,
+    "claim": "The NSA and the labs give no example of an intercepted message decrypted thanks to these discoveries.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."
+      }
+    ],
+    "note": "Read the NSA announcement and the labs’ statement. The NSA discusses collection now and possible decryption later."
+  },
+  {
+    "id": 26,
+    "line": 55,
+    "claim": "Neither version of the joint statement includes a product-level timetable or a way customers can verify completion.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the first half of 2027, with critical systems finishing migration earlier"
+      }
+    ],
+    "note": "Both releases specify a target for the labs’ systems and earlier completion for critical systems; neither discusses product dates or customer verification."
+  },
+  {
+    "id": 27,
+    "line": 59,
+    "claim": "On December 5 the labs said their separate work with unreleased models lay behind a US warning.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "researchers at Anthropic and OpenAI separately found weaknesses"
+      },
+      {
+        "source": 2,
+        "quote": "December 2nd NSA announcement"
+      },
+      {
+        "source": 2,
+        "quote": "acknowledged that they were the “frontier SI companies”"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 60,
+    "claim": "The labs report no immediate public threat or effect on NIST’s post-quantum standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 61,
+    "claim": "Both labs now plan migration in the first half of 2027 and earlier completion for critical systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the first half of 2027, with critical systems finishing migration earlier"
+      }
+    ]
+  }
+]

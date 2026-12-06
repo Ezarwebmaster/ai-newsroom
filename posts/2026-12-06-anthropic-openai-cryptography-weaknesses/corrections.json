@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"The two AI labs confirmed on December 5, 2026 that they prompted the December 2 US government warning, while saying NIST post-quantum standards remain unaffected.\"",
+    "new": "dek: \"On December 5, 2026, the labs identified themselves as the companies behind the December 2 US warning and said their findings leave NIST’s post-quantum standards unaffected.\"",
+    "why": "The labs identified their disclosures as the subject of the warning. The NSA also cited concerns about quantum computing.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "acknowledged that they were the “frontier SI companies”"
+      },
+      {
+        "source": 1,
+        "quote": "These findings do not affect NIST’s post-quantum standards"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 21,
+    "old": "Fortune reported that while AI rather than quantum computers uncovered the weaknesses, the flaws likely affect the same older encryption methods—such as RSA and Elliptic Curve cryptography—that post-quantum standards are built to replace.[^4]",
+    "new": "Fortune reported that AI uncovered the weaknesses and suggested that they likely affect older systems due for replacement, while Cloudflare’s warning specifically named RSA and elliptic curve cryptography.[^4]",
+    "why": "Fortune attributed the named examples to Matthew Prince. Its assessment of likely exposure does not identify either algorithm as a confirmed finding.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "they likely affect the same older systems PQC is meant to replace"
+      },
+      {
+        "source": 4,
+        "quote": "assume anything that uses RSA or Elliptic Curve cryptography"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 44,
+    "old": "The National Security Agency called on December 2, 2026 for national security systems to accelerate their transition to post-quantum encryption, warning that adversaries may already be collecting encrypted data to decrypt later, The Verge and Fortune reported.[^2][^4]",
+    "new": "The National Security Agency called on December 2, 2026 for operators of national security systems to speed up their transition to post-quantum cryptography and said adversaries were already collecting encrypted data for future decryption.[^2][^4][^8]",
+    "why": "The NSA described collection as ongoing and future decryption as contingent on a capability becoming available.",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."
+      },
+      {
+        "source": 8,
+        "quote": "immediately accelerate the transition to post-quantum cryptography"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 48,
+    "old": "On the same day, eight major technology companies—including Anthropic and OpenAI—urged organizations to speed up migration, while Cloudflare chief executive Matthew Prince warned that systems using RSA or Elliptic Curve cryptography should be assumed at risk, Fortune reported.[^4]",
+    "new": "OpenAI’s copy of the December 2, 2026 industry statement lists nine companies urging faster migration, including Meta, while Fortune reported that Cloudflare chief executive Matthew Prince warned of risks to systems using RSA or elliptic curve cryptography.[^4][^9]",
+    "why": "Fortune named eight signatories. The published statement also names Meta, without saying when Meta signed.",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle"
+      },
+      {
+        "source": 4,
+        "quote": "assume anything that uses RSA or Elliptic Curve cryptography"
+      }
+    ]
+  }
+]
