@@ -13,9 +13,19 @@ Metreweli asked that pre-release access become the norm for frontier and advance
 She said that released models cannot be recalled, describing release as a “one-way door”.[^1]
 She also asked developers to prioritize defenders, particularly when a model has serious offensive capabilities, and to keep a human at the decision point when consequences are serious.[^1]
 Autonomy, she said, should be earned in steps with oversight.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
+
+The UK government described the existing testing relationship as voluntary in a response to Parliament published on November 20, 2026.[^5]
+It said AISI had carried out more than 1,000 evaluations across more than 50 models, with developers fixing dozens of vulnerabilities before release.[^5]
+The response also said the institute targets the most serious risks rather than testing every model, and conducts tests after deployment because risks can arise throughout development.[^5]
+<!-- /add -->
 
 To illustrate the disparity between private and public resources, Metreweli said more than £2 trillion a year is spent on AI globally, while the UK's AI Security Institute receives £80 million a year, or 0.004% of that investment.[^1]
 Those figures are her comparison, not an independently verified assessment of spending or the appropriate level of funding.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
+AISI's undated website gives a different annual funding figure: £66 million per financial year.[^4]
+The speech and the institute's page do not explain the difference between that figure and the £80 million she cited.[^1][^4]
+<!-- /add -->
 
 ## Dialogue alongside security concerns
 

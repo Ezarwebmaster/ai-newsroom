@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-06-2",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-06-mi6-ai-testing-china-hotlines",
   "history": [
     {

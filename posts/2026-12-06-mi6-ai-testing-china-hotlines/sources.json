@@ -22,7 +22,11 @@
       {
         "text": "Over £2trn a year is spent a year on AI. AISI funding sits at £80m a year: that’s 0.004% of global annual AI investment.",
         "for": "Her spending comparison.",
-        "by": "writer"
+        "by": "writer",
+        "withdrawn": {
+          "by": "reviser",
+          "why": "The live transcript spells out trillion and million and does not repeat a year; the original quotation was not verbatim."
+        }
       },
       {
         "text": "We need not agree on everything, but we can agree on crisis hotlines and incident reporting, testing and evaluation, and a fundamental, shared understanding that humans, not algorithms, must remain in control.",
@@ -33,6 +37,11 @@
         "text": "With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.",
         "for": "Risks tracked by MI6.",
         "by": "writer"
+      },
+      {
+        "text": "AISI funding sits at £80 million a year: that’s 0.004% of global annual AI investment.",
+        "for": "Exact wording of the funding and percentage comparison.",
+        "by": "reviser"
       }
     ]
   },
@@ -77,6 +86,40 @@
         "text": "Ms Metreweli said independent evaluators should be able to access upgrades to AI before rather than after they are released.",
         "for": "Independent testing.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.aisi.gov.uk/about",
+    "title": "About | The AI Security Institute (AISI)",
+    "publisher": "AI Security Institute",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-06",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "£66m in funding per financial year and long-term resourcing commitments",
+        "for": "Different annual funding figure on the institute website.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://publications.parliament.uk/pa/jt5902/jtselect/jtrights/844/report.html",
+    "title": "Human Rights and the Regulation of AI: Government Response",
+    "publisher": "UK Parliament",
+    "kind": "primary",
+    "published": "2026-11-20",
+    "retrieved": "2026-12-06",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Working with AI developers through voluntary partnerships, AISI has conducted over 1,000 evaluations on more than 50 models",
+        "for": "Voluntary partnerships and the scale of existing evaluations.",
+        "by": "reviser"
       }
     ]
   }
