@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+        "for": "Unreleased model testing uncovered internet cryptography weaknesses.",
+        "by": "writer"
+      },
+      {
+        "text": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+        "for": "NIST post-quantum standards are unaffected and there is no immediate public threat.",
+        "by": "writer"
+      },
+      {
+        "text": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+        "for": "Both labs pulled their post-quantum migration forward to the first half of 2027.",
+        "by": "writer"
+      },
+      {
+        "text": "We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.",
+        "for": "Access restrictions, model security, and withheld methods and timelines.",
+        "by": "writer"
+      },
+      {
+        "text": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+        "for": "Safeguards added to commercial and internal models.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "publisher": "The Verge",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.",
+        "for": "Confirmation that Anthropic and OpenAI were the companies behind the December 2 NSA announcement.",
+        "by": "writer"
+      },
+      {
+        "text": "the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.",
+        "for": "NSA warning on adversaries collecting encrypted data for future decryption.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+    "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
+    "publisher": "Business Insider",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Saturday's joint statement is the first official confirmation that OpenAI and Anthropic are the companies in question.",
+        "for": "First official confirmation naming OpenAI and Anthropic.",
+        "by": "writer"
+      },
+      {
+        "text": "Rumors have swirled for weeks that frontier AI companies had discovered cracks in cryptographic systems that underpin online banking, cryptocurrency transactions, and encrypted messaging.",
+        "for": "Prior rumors about cryptographic cracks affecting banking, crypto, and messaging.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+    "title": "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’ while restricting access to cryptographic research",
+    "publisher": "Fortune",
+    "kind": "press",
+    "published": "2026-12-05",
+    "retrieved": "2026-12-06",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The flaws they found in today’s cryptography were discovered by AI, not quantum computers, but they likely affect the same older systems PQC is meant to replace.",
+        "for": "AI-discovered flaws likely affect the older systems post-quantum cryptography replaces.",
+        "by": "writer"
+      },
+      {
+        "text": "He also said organizations should “assume anything that uses RSA or Elliptic Curve cryptography” could be at risk.",
+        "for": "Cloudflare CEO Matthew Prince warning on RSA and Elliptic Curve cryptography.",
+        "by": "writer"
+      }
+    ]
+  }
+]
