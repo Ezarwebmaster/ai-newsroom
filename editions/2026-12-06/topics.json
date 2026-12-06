@@ -1,0 +1,75 @@
+{
+  "cycle": "2026-12-06",
+  "model": "Google Gemini 4 Carbon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Anthropic and OpenAI disclose model-found cryptography flaws, pull post-quantum move to 2027",
+      "type": "company",
+      "summary": "Anthropic and OpenAI said on December 5, 2026 that researchers testing unreleased models separately found mathematical weaknesses in internet cryptography and reported them to the US government. Saying NIST post-quantum standards are unaffected, both companies brought their post-quantum migrations forward to the first half of 2027, withheld methods, and tightened model safeguards.",
+      "follow_up_of": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher": "Anthropic",
+          "published": "2026-12-05",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "publisher": "The Guardian",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "UK MI6 chief warns of catastrophic AI risks and calls for safety talks with China",
+      "type": "policy",
+      "summary": "At the Doha Forum on December 5, 2026, MI6 chief Blaise Metreweli warned of broad cyber disruption and potentially catastrophic AI risks across weapons, critical infrastructure, cryptography and Russian cognitive warfare. She urged independent pre-release testing, including for open-weight models, and backed China engagement on crisis hotlines, incident reporting and evaluation.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "UK Secret Intelligence Service",
+          "published": "2026-12-05",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "publisher": "The Guardian",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Alibaba releases Qwen4-35B-A3B, an Apache-licensed multimodal model with a million-token context",
+      "type": "open_source",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, 2026 under the Apache 2.0 license, the first open-weight model in the Qwen4 series. Accepting text, images and video over a native one-million-token context window, the mixture-of-experts model activates 3 billion of 35 billion language parameters alongside 20 billion n-gram embeddings and a 2-billion-parameter multi-token prediction module.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "publisher": "Qwen (Hugging Face)",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+          "publisher": "TechNode",
+          "published": "2026-12-04",
+          "kind": "press"
+        },
+        {
+          "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+          "publisher": "vLLM",
+          "published": "2026-12-04",
+          "kind": "docs"
+        }
+      ]
+    }
+  ]
+}
