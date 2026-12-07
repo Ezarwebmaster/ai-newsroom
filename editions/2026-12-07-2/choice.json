@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-07-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "picked": 1,
+  "why": "The first Grand Prize on a widely watched reasoning benchmark marks a measurable shift: four offline, open solutions crossed the threshold, giving readers methods to examine rather than just a score. The Loose Goose and The Defiant independently cover the results; the organizer provides the results and analysis. Recent stories have not covered this competition.",
+  "trend": [
+    {
+      "url": "https://arc.markbarney.net/news/arc-prize-wrap-up",
+      "publisher": "The Loose Goose",
+      "published": "2026-12-05"
+    },
+    {
+      "url": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+      "publisher": "The Defiant",
+      "published": "2026-12-07"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The shutdown has immediate migration deadlines, but the benchmark result has broader implications for evaluating reasoning systems."
+    },
+    {
+      "n": 3,
+      "why": "The seed round backs a promising local-compute idea, but the product is still being built and its impact remains to be demonstrated."
+    }
+  ]
+}

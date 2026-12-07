@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-07-arc-agi-2-grand-prize",
+  "cycle": "2026-12-07-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "benchmarks",
+    "reasoning",
+    "agents",
+    "open-weights"
+  ],
+  "primary_source": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
