@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Metreweli called for AI testing before release and for crisis dialogue with China.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Give independent evaluators access before release, not after"
+      },
+      {
+        "source": 1,
+        "quote": "we can agree on crisis hotlines and incident reporting"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "She asked developers for independent evaluations and human accountability and urged cooperation with China on AI risks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Give independent evaluators access before release"
+      },
+      {
+        "source": 1,
+        "quote": "When there are serious consequences, a human being must be accountable."
+      },
+      {
+        "source": 1,
+        "quote": "The Chinese government has a valuable voice in how we all manage the opportunities and risks."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "On December 5, 2026, she asked developers to give independent evaluators access before release and urged dialogue with China.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "5 December 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Give independent evaluators access before release, not after"
+      },
+      {
+        "source": 1,
+        "quote": "we can agree on crisis hotlines and incident reporting"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "She spoke at the Doha Forum in Qatar and made requests rather than announcing a legal requirement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "delivers speech at the 24th Doha Forum in Qatar"
+      }
+    ],
+    "note": "The speech frames the three points as requests (\"I ask three things\") and announces no legal duty."
+  },
+  {
+    "id": 5,
+    "line": 12,
+    "claim": "Pre-release access should be the norm for frontier and advanced developers, open-weight models included.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This should be the norm for every frontier and advanced developer"
+      },
+      {
+        "source": 1,
+        "quote": "This goes for open weight models too."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 13,
+    "claim": "Released models cannot be recalled; release is a one-way door.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Released models cannot be recalled. It is a one-way door."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "She asked developers to prioritize defenders and to keep a human at the decision point, with accountability for serious consequences.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "prioritise defenders, especially where a model has a serious offensive capability"
+      },
+      {
+        "source": 1,
+        "quote": "keep a human at the decision point, in how these systems are built, aligned and used"
+      },
+      {
+        "source": 1,
+        "quote": "When there are serious consequences, a human being must be accountable."
+      }
+    ],
+    "note": "Corrected in this step: the line had limited the human at the decision point to serious cases."
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Autonomy should be earned in steps with oversight.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Autonomy should be earned in steps, with oversight."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "A government response to Parliament published on November 20, 2026 describes AISI testing partnerships as voluntary.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Friday 20 November 2026"
+      },
+      {
+        "source": 5,
+        "quote": "Working with AI developers through voluntary partnerships"
+      }
+    ],
+    "note": "The committee received the response on November 13, 2026 and published it on November 20, 2026."
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "AISI has carried out over 1,000 evaluations on more than 50 models, and developers fixed dozens of vulnerabilities before release.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "AISI has conducted over 1,000 evaluations on more than 50 models"
+      },
+      {
+        "source": 5,
+        "quote": "has identified dozens of vulnerabilities that developers fixed before public release"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "AISI targets the most serious risks rather than every model and also tests after deployment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "the most serious risks from AI, rather than test every model"
+      },
+      {
+        "source": 5,
+        "quote": "which is why AISI also conducts post-deployment model testing"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "She said over £2 trillion a year is spent on AI and AISI receives £80 million a year, 0.004% of that.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Over £2 trillion a year is spent on AI."
+      },
+      {
+        "source": 1,
+        "quote": "AISI funding sits at £80 million a year: that’s 0.004% of global annual AI investment."
+      }
+    ],
+    "note": "£80 million divided by £2 trillion is 0.004%, so her arithmetic holds."
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "The figures are her own comparison, not an independent assessment.",
+    "status": "absence",
+    "note": "The speech gives no source for the £2 trillion figure."
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "AISI’s undated About page gives £66 million in funding per financial year.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "£66m in funding per financial year"
+      }
+    ],
+    "note": "The page shows no publication or update date."
+  },
+  {
+    "id": 15,
+    "line": 27,
+    "claim": "Neither the speech nor the AISI page explains the gap between £66 million and £80 million.",
+    "status": "absence",
+    "note": "Read the whole speech and the whole About page; neither reconciles the two figures."
+  },
+  {
+    "id": 16,
+    "line": 32,
+    "claim": "Chinese labs lead in open-weight development, and China’s government has a valuable voice on AI risks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Chinese labs are at the cutting edge of open-weight development"
+      },
+      {
+        "source": 1,
+        "quote": "The Chinese government has a valuable voice"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "She acknowledged China’s security challenge and suggested common ground on hotlines, incident reporting, testing and human control.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Britain does not underestimate the challenge China poses to our security"
+      },
+      {
+        "source": 1,
+        "quote": "we can agree on crisis hotlines and incident reporting, testing and evaluation"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "Sky News reported a proposed AI crisis hotline with China.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "proposed a crisis hotline with China on artificial intelligence threats"
+      }
+    ],
+    "note": "Sky News returned HTTP 403 at first; the page was opened in a real browser and the quotations checked."
+  },
+  {
+    "id": 19,
+    "line": 35,
+    "claim": "China has not agreed to a hotline or testing arrangement.",
+    "status": "absence",
+    "note": "Neither the speech nor the AP, Sky News or ITV reports mention any Chinese agreement."
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "MI6 is tracking risks of AI-accelerated weapons and attacks on infrastructure and cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "MI6 is also tracking emerging, potentially catastrophic risks"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "She warned of broad, complex cyber disruption as defenders patch AI-discovered vulnerabilities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "defenders race to patch vulnerabilities discovered by AI"
+      },
+      {
+        "source": 1,
+        "quote": "We should expect a period of broad, complex cyber disruption ahead."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 41,
+    "claim": "AP reported her remarks followed warnings by the AI sector and the NSA.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the AI sector and the U.S. National Security Agency warned this week"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "The UK will use its 2027 G20 presidency to seek agreement on AI for Good.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The UK will use our presidency of the G20 next year"
+      }
+    ],
+    "note": "The speech, delivered on December 5, 2026, says \"next year\", which is 2027."
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "Ratcliffe responded at a separate forum, citing disease, food and water security.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "capability of solving disease processes, and addressing food and water security issues"
+      }
+    ],
+    "note": "AP places his remarks at the Reagan National Defense Forum in California."
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "ITV News reported on December 6, 2026 that Reynolds said a legal step to force testing could cost the UK access to frontier models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Sunday 6 December 2026"
+      },
+      {
+        "source": 6,
+        "quote": "Mr Reynolds was asked whether the law could be changed to force that"
+      },
+      {
+        "source": 6,
+        "quote": "lost access to the frontier models"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "The November 20, 2026 response says pre-deployment testing is not a panacea and nothing is off the table, without making access compulsory.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Friday 20 November 2026"
+      },
+      {
+        "source": 5,
+        "quote": "Pre-deployment testing is not a panacea to AI risk."
+      },
+      {
+        "source": 5,
+        "quote": "Nothing is off the table."
+      }
+    ],
+    "note": "Read the whole response: it commits to keeping regulation under review, not to compulsory pre-release access."
+  },
+  {
+    "id": 27,
+    "line": 51,
+    "claim": "No report read for this story carries a response from China’s government.",
+    "status": "absence",
+    "note": "AP, Sky News and ITV (December 5 and 6, 2026) carry none; searches found no foreign ministry or embassy statement by December 6, 2026."
+  },
+  {
+    "id": 28,
+    "line": 55,
+    "claim": "On December 5, 2026, Metreweli asked developers to give evaluators pre-release access, open-weight models included.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "5 December 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Give independent evaluators access before release, not after"
+      },
+      {
+        "source": 1,
+        "quote": "This goes for open weight models too."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 56,
+    "claim": "She proposed common ground with China on hotlines, incident reporting, testing and human control, while noting China’s security challenge.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we can agree on crisis hotlines and incident reporting, testing and evaluation"
+      },
+      {
+        "source": 1,
+        "quote": "Britain does not underestimate the challenge China poses to our security"
+      },
+      {
+        "source": 3,
+        "quote": "proposed a crisis hotline with China"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 57,
+    "claim": "UK testing is voluntary; Reynolds said on December 6, 2026 that forcing it by law could cost access to frontier models.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Working with AI developers through voluntary partnerships"
+      },
+      {
+        "source": 6,
+        "quote": "Sunday 6 December 2026"
+      },
+      {
+        "source": 6,
+        "quote": "lost access to the frontier models"
+      }
+    ],
+    "note": "ITV says he spoke on BBC One’s Sunday With Laura Kuenssberg and published on Sunday, December 6, 2026."
+  }
+]

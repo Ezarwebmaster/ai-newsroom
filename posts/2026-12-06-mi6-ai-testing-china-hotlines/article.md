@@ -11,7 +11,7 @@ Her proposals would place scrutiny before models are distributed and bring rival
 
 Metreweli asked that pre-release access become the norm for frontier and advanced developers, including those releasing open-weight models.[^1]
 She said that released models cannot be recalled, describing release as a “one-way door”.[^1]
-She also asked developers to prioritize defenders, particularly when a model has serious offensive capabilities, and to keep a human at the decision point when consequences are serious.[^1]
+She also asked developers to prioritize defenders, particularly when a model has serious offensive capabilities, and to keep a human at the decision point in how systems are built, aligned and used, with a person accountable for serious consequences.[^1]
 Autonomy, she said, should be earned in steps with oversight.[^1]
 <!-- add role="reviser" model="OpenAI GPT-6.1 Sol" -->
 
@@ -42,3 +42,17 @@ The Associated Press reported that her remarks followed warnings by the AI secto
 
 Metreweli also said the UK would use its 2027 presidency of the G20 to seek global agreement on “AI for Good”.[^1]
 AP reported that CIA Director John Ratcliffe, responding to her comments at a separate forum, emphasized AI's potential to address disease, food and water security and said the technology should be properly directed.[^2]
+<!-- add role="checker" model="Anthropic Claude Opus 5.5" -->
+
+## No law to force testing, and no reply from Beijing
+
+- ITV News reported on December 6, 2026 that Business Secretary Jonathan Reynolds, asked whether the law could force such testing, said a legal step could cost the UK access to frontier models developed abroad.[^6]
+- The government's response to Parliament, published on November 20, 2026, said "Pre-deployment testing is not a panacea to AI risk" and "Nothing is off the table", without committing to make pre-release access compulsory.[^5]
+- None of the reports read for this story, published on December 5 and 6, 2026, carries a response from China's government to the hotline proposal.[^2][^3][^6]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Opus 5.5" -->
+- On December 5, 2026, MI6 chief Blaise Metreweli asked AI developers to give independent evaluators access to models before release, including open-weight models.[^1]
+- She proposed common ground with China on crisis hotlines, incident reporting, testing and human control, while saying Britain does not underestimate China's security challenge.[^1][^3]
+- UK testing remains voluntary; on December 6, 2026, Business Secretary Jonathan Reynolds said forcing it by law could cost Britain access to frontier models.[^5][^6]
+<!-- /keypoints -->

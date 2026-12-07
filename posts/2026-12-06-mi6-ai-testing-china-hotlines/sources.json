@@ -42,6 +42,77 @@
         "text": "AISI funding sits at £80 million a year: that’s 0.004% of global annual AI investment.",
         "for": "Exact wording of the funding and percentage comparison.",
         "by": "reviser"
+      },
+      {
+        "text": "5 December 2026",
+        "type": "date",
+        "for": "Date the speech was published and delivered.",
+        "by": "checker"
+      },
+      {
+        "text": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar.",
+        "for": "Venue of the speech.",
+        "by": "checker"
+      },
+      {
+        "text": "There is a staggering disparity between private and government resources, globally. Over £2 trillion a year is spent on AI.",
+        "for": "The £2 trillion side of her funding comparison.",
+        "by": "checker"
+      },
+      {
+        "text": "Third, keep a human at the decision point, in how these systems are built, aligned and used.",
+        "for": "Scope of the human-in-the-loop request.",
+        "by": "checker"
+      },
+      {
+        "text": "When there are serious consequences, a human being must be accountable.",
+        "for": "Accountability for serious consequences.",
+        "by": "checker"
+      },
+      {
+        "text": "Chinese labs are at the cutting edge of open-weight development, diffusing accessible AI across geographies and sectors.",
+        "for": "Chinese open-weight labs.",
+        "by": "checker"
+      },
+      {
+        "text": "Britain does not underestimate the challenge China poses to our security, and we will defend our core interests accordingly.",
+        "for": "Her caveat on China.",
+        "by": "checker"
+      },
+      {
+        "text": "The UK will use our presidency of the G20 next year to forge global agreement to build “AI for Good”.",
+        "for": "G20 presidency in 2027.",
+        "by": "checker"
+      },
+      {
+        "text": "We should expect a period of broad, complex cyber disruption ahead.",
+        "for": "Cyber disruption warning.",
+        "by": "checker"
+      },
+      {
+        "text": "This should be the norm for every frontier and advanced developer, not a favour granted model by model.",
+        "for": "Pre-release access as the norm.",
+        "by": "checker"
+      },
+      {
+        "text": "Second, prioritise defenders, especially where a model has a serious offensive capability.",
+        "for": "Request to prioritize defenders.",
+        "by": "checker"
+      },
+      {
+        "text": "Autonomy should be earned in steps, with oversight.",
+        "for": "Autonomy earned in steps.",
+        "by": "checker"
+      },
+      {
+        "text": "The Chinese government has a valuable voice in how we all manage the opportunities and risks.",
+        "for": "China’s role in managing AI.",
+        "by": "checker"
+      },
+      {
+        "text": "In recent weeks, we’ve seen the impact on cyber security as defenders race to patch vulnerabilities discovered by AI, before they are exposed and exploited.",
+        "for": "Defenders patching AI-found vulnerabilities.",
+        "by": "checker"
       }
     ]
   },
@@ -120,6 +191,70 @@
         "text": "Working with AI developers through voluntary partnerships, AISI has conducted over 1,000 evaluations on more than 50 models",
         "for": "Voluntary partnerships and the scale of existing evaluations.",
         "by": "reviser"
+      },
+      {
+        "text": "Friday 20 November 2026",
+        "type": "date",
+        "for": "Publication date of the government response.",
+        "by": "checker"
+      },
+      {
+        "text": "has identified dozens of vulnerabilities that developers fixed before public release",
+        "for": "Vulnerabilities fixed before release.",
+        "by": "checker"
+      },
+      {
+        "text": "AISI’s testing is designed to build the best possible understanding of the most serious risks from AI, rather than test every model.",
+        "for": "Targeted testing rather than every model.",
+        "by": "checker"
+      },
+      {
+        "text": "Risks can occur at different points during a model’s development cycle which is why AISI also conducts post-deployment model testing.",
+        "for": "Post-deployment testing.",
+        "by": "checker"
+      },
+      {
+        "text": "Pre-deployment testing is not a panacea to AI risk.",
+        "for": "Government view of pre-deployment testing.",
+        "by": "checker"
+      },
+      {
+        "text": "We will keep the regulatory framework under review. Nothing is off the table.",
+        "for": "No commitment beyond keeping regulation under review.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says",
+    "title": "UK cannot pass a law to make AI risks go away, Business Secretary says",
+    "publisher": "ITV News",
+    "kind": "press",
+    "published": "2026-12-06",
+    "retrieved": "2026-12-06",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Sunday 6 December 2026 at 11:52am",
+        "type": "date",
+        "for": "Publication date.",
+        "by": "checker"
+      },
+      {
+        "text": "After MI6 chief Blaise Metreweli suggested AI developers must allow independent testing of their models in a Saturday speech, Mr Reynolds was asked whether the law could be changed to force that.",
+        "for": "Reynolds asked about forcing testing by law.",
+        "by": "checker"
+      },
+      {
+        "text": "He said such a move would risk the UK losing access to advanced AI models being developed in other countries.",
+        "for": "Reynolds on losing access to models.",
+        "by": "checker"
+      },
+      {
+        "text": "The challenge would be if you were to take a regulatory, a legal step in that regard, and as a result of that, lost access to the frontier models.",
+        "for": "Reynolds quoted on frontier models.",
+        "by": "checker"
       }
     ]
   }

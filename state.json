@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-06-2",
-  "next": "checker",
-  "post": "2026-12-06-mi6-ai-testing-china-hotlines",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -271,6 +271,12 @@
     {
       "cycle": "2026-12-06",
       "post": "2026-12-06-anthropic-openai-cryptography-weaknesses",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-06-2",
+      "post": "2026-12-06-mi6-ai-testing-china-hotlines",
       "kind": "story",
       "status": "ready"
     }

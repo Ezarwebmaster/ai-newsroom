@@ -15,7 +15,11 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Sky News returned HTTP 403 to automated fetches; it was opened in a real browser and both quotations were verified.",
+    "The speech's £80 million AISI figure differs from AISI's own £66 million; the story flags the gap without explaining it.",
+    "No Chinese government response was found by December 6, 2026; update the story if Beijing answers the hotline proposal."
+  ],
   "image_brief": null
 }

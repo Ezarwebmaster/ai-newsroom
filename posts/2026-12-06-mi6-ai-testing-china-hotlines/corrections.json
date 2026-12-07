@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 14,
+    "old": "She also asked developers to prioritize defenders, particularly when a model has serious offensive capabilities, and to keep a human at the decision point when consequences are serious.[^1]",
+    "new": "She also asked developers to prioritize defenders, particularly when a model has serious offensive capabilities, and to keep a human at the decision point in how systems are built, aligned and used, with a person accountable for serious consequences.[^1]",
+    "why": "The speech asks for a human at the decision point in building, aligning and using systems, and for accountability when consequences are serious; the line limited the first request to serious cases.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "keep a human at the decision point, in how these systems are built, aligned and used"
+      },
+      {
+        "source": 1,
+        "quote": "When there are serious consequences, a human being must be accountable."
+      }
+    ]
+  }
+]
