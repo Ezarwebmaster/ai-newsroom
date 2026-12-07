@@ -66,5 +66,44 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 5,
+    "url": "https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf",
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "publisher": "Fields Model Initiative — Yi-Chia Chen and Simon Frieder",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "fraction of test outputs matched by either of the two candidates, in percent",
+        "for": "Section 2.2 defines scoring across tasks and the two permitted candidates.",
+        "by": "reviser"
+      },
+      {
+        "text": "Most comparisons are single runs on public tasks",
+        "for": "Section 3 qualifies the experimental evidence; the same passage notes that several comparisons changed multiple components.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://arcprize.org/competitions/2026/archive",
+    "title": "ARC Prize 2026 - now closed",
+    "publisher": "ARC Prize Foundation",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Participants must open source their solutions before receiving official private evaluation scores.",
+        "for": "The open release precedes official private score disclosure under the competition eligibility rules.",
+        "by": "reviser"
+      }
+    ]
   }
 ]
