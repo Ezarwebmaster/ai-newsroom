@@ -1,0 +1,500 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Yi-Chia Chen is the first ARC-AGI-2 Grand Prize winner and the winning evaluation ran offline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Yi-Chia Chen @ Fields Model also won the $275k Grand Prize."
+      },
+      {
+        "source": 4,
+        "quote": "awarded its first ARC-AGI Grand Prize on Friday to Yi-Chia Chen of Fields Model"
+      },
+      {
+        "source": 4,
+        "quote": "The system scored 91.25% on a hidden set of grid puzzles, clearing the 85% target in an offline evaluation."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Four teams cleared the private grid threshold; the winner writes and tests programs; the game Grand Prize went unclaimed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle’s compute limits, with no internet access"
+      },
+      {
+        "source": 2,
+        "quote": "For each puzzle it writes a program that captures the rule it believes in and tests it against the examples."
+      },
+      {
+        "source": 1,
+        "quote": "ARC-AGI-3 scores measure how efficiently agents complete levels relative to human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The ARC Prize Foundation announced Chen’s first Grand Prize on December 4, 2026; the offline private grid score was 91.25%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published 04 Dec 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Yi-Chia Chen @ Fields Model also won the $275k Grand Prize."
+      },
+      {
+        "source": 4,
+        "quote": "awarded its first ARC-AGI Grand Prize on Friday to Yi-Chia Chen of Fields Model"
+      },
+      {
+        "source": 4,
+        "quote": "The system scored 91.25% on a hidden set of grid puzzles, clearing the 85% target in an offline evaluation."
+      }
+    ],
+    "note": "The organizer’s ARC-AGI-2 High Scores table lists Chen first at 91.25%."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Fields Model released the source, serving changes, training data and settings, with the submitted notebooks in its repository.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the team has published the full source code, the modified serving software and the training data, together with the exact settings of every submission"
+      },
+      {
+        "source": 9,
+        "quote": "The four notebooks exactly as they ran on Kaggle, their Kaggle input lists"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "Entrants must make their solutions open source before receiving official private scores.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Participants must open source their solutions before receiving official private evaluation scores."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 14,
+    "claim": "Tufa Labs (90.00%), I have an overfitting problem (87.22%) and okiek (85.56%) joined Chen above 85% in the offline evaluation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published 04 Dec 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle’s compute limits, with no internet access"
+      }
+    ],
+    "note": "The organizer’s ARC-AGI-2 High Scores table lists the three runners-up at 90.00%, 87.22% and 85.56%, respectively."
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Chen received the US$275,000 Grand Prize and the US$75,000 first-place score prize; four teams shared the US$150,000 bonus pool.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Yi-Chia Chen @ Fields Model also won the $275k Grand Prize."
+      },
+      {
+        "source": 4,
+        "quote": "Chen’s $427,500 total for the ARC-AGI-2 track also included the $75,000 first-place score award and a share of the bonus pool."
+      },
+      {
+        "source": 1,
+        "quote": "The four teams that cleared 85% shared the $150k bonus pool."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "The published grid-track rules judge Grand Prize write-ups on six equally weighted criteria.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The Grand Prize will be awarded to the highest scoring Solution Writeup based on the below criteria."
+      },
+      {
+        "source": 7,
+        "quote": "Submissions for the Grand Prize are evaluated equally across the following six criteria."
+      },
+      {
+        "source": 4,
+        "quote": "The Grand Prize rubric gave accuracy the same weight as five other criteria"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "The bonus share took Chen’s ARC-AGI-2 payout to US$427,500.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Chen’s $427,500 total for the ARC-AGI-2 track also included the $75,000 first-place score award and a share of the bonus pool."
+      },
+      {
+        "source": 1,
+        "quote": "The four teams that cleared 85% shared the $150k bonus pool."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 21,
+    "claim": "The AI-authored Loose Goose analysis compared public and private rankings; Chen won the grids and Tufa won the games in the final results.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The Loose Goose sports desk · GPT 6.2 Astra Ultra."
+      },
+      {
+        "source": 3,
+        "quote": "It has these same two entries first and second in both contests, the other way round each time."
+      },
+      {
+        "source": 1,
+        "quote": "the same two teams took the top two spots on both competitions, in reverse order."
+      },
+      {
+        "source": 1,
+        "quote": "On ARC-AGI-3, Tufa Labs took first with 72.56%."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "The winner’s report preceded the private results and cited the public leaderboard at the close of submissions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The technical report was written before the final results and quotes the public leaderboard at the close of submissions"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 26,
+    "claim": "Grid tasks supply example transformations and require applying the inferred rule to a new grid.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The AI has to work out the hidden rule that turns one into the other and apply it to a new grid."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 28,
+    "claim": "There are two candidate outputs per test input, and a match by either candidate counts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "fraction of test outputs matched by either of the two candidates, in percent"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 29,
+    "claim": "The team’s report describes partial credit for tasks with more than one test output.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "fraction of test outputs matched by either of the two candidates, in percent"
+      }
+    ],
+    "note": "Section 2.2 defines credit as the fraction of a task’s test outputs matched by either candidate."
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "Independent solvers write and test transformation programs and a separate refiner reviews their work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "For each puzzle it writes a program that captures the rule it believes in and tests it against the examples."
+      },
+      {
+        "source": 5,
+        "quote": "two independent solvers and a refiner for each ARC-AGI-2 task"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 32,
+    "claim": "The team measured higher accuracy from executing generated programs than from taking stated answers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "In the team's tests, the answer produced by running the AI's own program was more accurate than the answer the AI simply stated."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "Fields Model reports compressing the Qwen3.8-Flash-Next backbone from about 186 GB to 89 GB, then retraining it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the team cut the model's size roughly in half (from about 186 GB to 89 GB)."
+      },
+      {
+        "source": 2,
+        "quote": "They then retrained it to recover the lost quality."
+      }
+    ],
+    "note": "The compression passage on the Fields Model page names Qwen3.8-Flash-Next in its opening sentence."
+  },
+  {
+    "id": 18,
+    "line": 36,
+    "claim": "The grid competition budget was twelve hours on four L4 GPUs; B200s were used separately for development and training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The selected submissions achieved public leaderboard scores of 87.22 on ARC-AGI-2 using four L4 GPUs within twelve hours"
+      },
+      {
+        "source": 5,
+        "quote": "The B200 GPU machines used for development and training are separate from the competition hardware."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 38,
+    "claim": "Fields Model credits an accumulation of tested design choices for the win.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "It came from many careful engineering and research choices adding up, each one tested and measured."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Most comparisons were single runs on public tasks and several changed multiple components, limiting causal attribution.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Most comparisons are single runs on public tasks, and several changed more than one component at once"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 45,
+    "claim": "The game track withholds rules and goals and scores completion efficiency relative to humans.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In version 3, nobody tells you the rules, or even the goal."
+      },
+      {
+        "source": 1,
+        "quote": "ARC-AGI-3 scores measure how efficiently agents complete levels relative to human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 46,
+    "claim": "Tufa Labs placed first at 72.56%, and the December 4 results say the US$700,000 Grand Prize was unclaimed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Published 04 Dec 2026"
+      },
+      {
+        "source": 1,
+        "quote": "On ARC-AGI-3, Tufa Labs took first with 72.56%."
+      },
+      {
+        "source": 1,
+        "quote": "ARC-AGI-3 scores measure how efficiently agents complete levels relative to human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 48,
+    "claim": "The game Grand Prize requires a 100% score from the first eligible agent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Awarded to the first eligible agent that scores 100% on the ARC-AGI-3 evaluation."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 51,
+    "claim": "Grid and game scores cannot be compared directly because the game metric also incorporates action efficiency.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The two scores are on different scales and cannot be compared with each other."
+      },
+      {
+        "source": 5,
+        "quote": "which depends on both level completion and action count"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 54,
+    "claim": "The original grid-puzzle Kaggle format ended with this edition and the next benchmark is intended to examine open-ended invention.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "This was the last year for the ARC-AGI-1 and ARC-AGI-2 contest format on Kaggle."
+      },
+      {
+        "source": 4,
+        "quote": "The foundation aims to launch ARC-AGI-4 in the first quarter of 2027, with a focus on open-ended invention."
+      },
+      {
+        "source": 1,
+        "quote": "We’ve been hard at work on ARC-AGI-4 this year and have found two interesting, related areas that demonstrate a clear gap between humans and AI."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 55,
+    "claim": "The organizer says that no single ARC benchmark definitively tests AGI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "No single version of ARC is a definitive test of AGI."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 60,
+    "claim": "The report gives no evaluation of the full system outside ARC.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "We have not evaluated the stack on ARC-AGI-1 or on non-ARC tasks."
+      }
+    ],
+    "note": "Section 14.1 explicitly says the authors have not evaluated the stack on non-ARC tasks."
+  },
+  {
+    "id": 28,
+    "line": 61,
+    "claim": "The hidden test does not establish whether the pretrained model had seen related tasks.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Hidden Kaggle tasks provide a separate evaluation, without establishing that the pretrained model has never encountered related material."
+      }
+    ],
+    "note": "Section 14.2 limits what the hidden evaluation can establish about pretraining."
+  },
+  {
+    "id": 29,
+    "line": 65,
+    "claim": "Yi-Chia Chen won the first grid Grand Prize, scoring 91.25% offline on hidden grids.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Yi-Chia Chen @ Fields Model also won the $275k Grand Prize."
+      },
+      {
+        "source": 4,
+        "quote": "awarded its first ARC-AGI Grand Prize on Friday to Yi-Chia Chen of Fields Model"
+      },
+      {
+        "source": 4,
+        "quote": "The system scored 91.25% on a hidden set of grid puzzles, clearing the 85% target in an offline evaluation."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 66,
+    "claim": "The winning solver uses independent agents to test grid-transformation programs and a refiner to review their work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "For each puzzle it writes a program that captures the rule it believes in and tests it against the examples."
+      },
+      {
+        "source": 5,
+        "quote": "two independent solvers and a refiner for each ARC-AGI-2 task"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 67,
+    "claim": "Tufa Labs led the private game evaluation with 72.56% while the US$700,000 Grand Prize went unclaimed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On ARC-AGI-3, Tufa Labs took first with 72.56%."
+      },
+      {
+        "source": 1,
+        "quote": "ARC-AGI-3 scores measure how efficiently agents complete levels relative to human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  }
+]

@@ -13,6 +13,52 @@
         "text": "No single version of ARC is a definitive test of AGI.",
         "for": "The organizer cautions against treating a benchmark result as a definitive AGI test.",
         "by": "writer"
+      },
+      {
+        "text": "Published 04 Dec 2026",
+        "for": "The results announcement date.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Four teams crossed 85% on the private ARC-AGI-2 evaluation under Kaggle’s compute limits, with no internet access",
+        "for": "The four qualifying scores came from an offline, limited-compute evaluation.",
+        "by": "checker"
+      },
+      {
+        "text": "Yi-Chia Chen @ Fields Model also won the $275k Grand Prize.",
+        "for": "Chen won the $275,000 grid Grand Prize.",
+        "by": "checker"
+      },
+      {
+        "text": "The four teams that cleared 85% shared the $150k bonus pool.",
+        "for": "The bonus pool was divided among the four qualifying teams.",
+        "by": "checker"
+      },
+      {
+        "text": "the same two teams took the top two spots on both competitions, in reverse order.",
+        "for": "The private leaderboards put the same two competitors first and second, in opposite order.",
+        "by": "checker"
+      },
+      {
+        "text": "On ARC-AGI-3, Tufa Labs took first with 72.56%.",
+        "for": "The winning score on the private games evaluation.",
+        "by": "checker"
+      },
+      {
+        "text": "ARC-AGI-3 scores measure how efficiently agents complete levels relative to human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed.",
+        "for": "The game metric and unclaimed prize amount.",
+        "by": "checker"
+      },
+      {
+        "text": "In version 3, nobody tells you the rules, or even the goal.",
+        "for": "The interactive task does not provide the rules or goal.",
+        "by": "checker"
+      },
+      {
+        "text": "We’ve been hard at work on ARC-AGI-4 this year and have found two interesting, related areas that demonstrate a clear gap between humans and AI.",
+        "for": "The organizer identifies the next benchmark before listing open-ended invention as one direction.",
+        "by": "checker"
       }
     ]
   },
@@ -30,6 +76,46 @@
         "text": "In the team's tests, the answer produced by running the AI's own program was more accurate than the answer the AI simply stated.",
         "for": "The team reports that executing generated programs beat accepting stated answers.",
         "by": "writer"
+      },
+      {
+        "text": "the team has published the full source code, the modified serving software and the training data, together with the exact settings of every submission",
+        "for": "Fields Model lists the artifacts accompanying the release.",
+        "by": "checker"
+      },
+      {
+        "text": "The technical report was written before the final results and quotes the public leaderboard at the close of submissions",
+        "for": "The team explains which scores the earlier report contains.",
+        "by": "checker"
+      },
+      {
+        "text": "The AI has to work out the hidden rule that turns one into the other and apply it to a new grid.",
+        "for": "The static test calls for inferring and applying a transformation.",
+        "by": "checker"
+      },
+      {
+        "text": "For each puzzle it writes a program that captures the rule it believes in and tests it against the examples.",
+        "for": "The system tests its hypothesis by running the generated program.",
+        "by": "checker"
+      },
+      {
+        "text": "the team cut the model's size roughly in half (from about 186 GB to 89 GB).",
+        "for": "The group reports the compression of Qwen3.8-Flash-Next.",
+        "by": "checker"
+      },
+      {
+        "text": "They then retrained it to recover the lost quality.",
+        "for": "The team reports retraining the compressed model.",
+        "by": "checker"
+      },
+      {
+        "text": "It came from many careful engineering and research choices adding up, each one tested and measured.",
+        "for": "Fields Model attributes the result to cumulative changes.",
+        "by": "checker"
+      },
+      {
+        "text": "The two scores are on different scales and cannot be compared with each other.",
+        "for": "The winner cautions against comparing the grid and game scores.",
+        "by": "checker"
       }
     ]
   },
@@ -47,6 +133,16 @@
         "text": "Each beat the only rival that had finished ahead of it in public.",
         "for": "The final private results reversed the leaders in the two contests.",
         "by": "writer"
+      },
+      {
+        "text": "The Loose Goose sports desk · GPT 6.2 Astra Ultra.",
+        "for": "The publication identifies its sports desk analysis as GPT-authored.",
+        "by": "checker"
+      },
+      {
+        "text": "It has these same two entries first and second in both contests, the other way round each time.",
+        "for": "The public grid and game rankings reversed the final ranks, in the outlet’s own leaderboard coverage.",
+        "by": "checker"
       }
     ]
   },
@@ -64,6 +160,31 @@
         "text": "This was the last year for the ARC-AGI-1 and ARC-AGI-2 contest format on Kaggle.",
         "for": "The original grid-puzzle Kaggle contest format is ending.",
         "by": "writer"
+      },
+      {
+        "text": "The system scored 91.25% on a hidden set of grid puzzles, clearing the 85% target in an offline evaluation.",
+        "for": "The outlet corroborates the score, threshold and offline private evaluation.",
+        "by": "checker"
+      },
+      {
+        "text": "awarded its first ARC-AGI Grand Prize on Friday to Yi-Chia Chen of Fields Model",
+        "for": "Chen was the first winner of an ARC-AGI Grand Prize.",
+        "by": "checker"
+      },
+      {
+        "text": "Chen’s $427,500 total for the ARC-AGI-2 track also included the $75,000 first-place score award and a share of the bonus pool.",
+        "for": "The total and score prize amounts for the grid track.",
+        "by": "checker"
+      },
+      {
+        "text": "The Grand Prize rubric gave accuracy the same weight as five other criteria",
+        "for": "The rubric judged accuracy alongside five equally weighted criteria.",
+        "by": "checker"
+      },
+      {
+        "text": "The foundation aims to launch ARC-AGI-4 in the first quarter of 2027, with a focus on open-ended invention.",
+        "for": "The next benchmark is intended to test open-ended invention.",
+        "by": "checker"
       }
     ]
   },
@@ -86,6 +207,41 @@
         "text": "Most comparisons are single runs on public tasks",
         "for": "Section 3 qualifies the experimental evidence; the same passage notes that several comparisons changed multiple components.",
         "by": "reviser"
+      },
+      {
+        "text": "two independent solvers and a refiner for each ARC-AGI-2 task",
+        "for": "The grid solver architecture in Section 3.",
+        "by": "checker"
+      },
+      {
+        "text": "The selected submissions achieved public leaderboard scores of 87.22 on ARC-AGI-2 using four L4 GPUs within twelve hours",
+        "for": "Section 2 identifies the competition runtime and hardware.",
+        "by": "checker"
+      },
+      {
+        "text": "The B200 GPU machines used for development and training are separate from the competition hardware.",
+        "for": "The organizer’s evaluation was run on hardware separate from development.",
+        "by": "checker"
+      },
+      {
+        "text": "Most comparisons are single runs on public tasks, and several changed more than one component at once",
+        "for": "Section 3 gives the design limitations of the experiments.",
+        "by": "checker"
+      },
+      {
+        "text": "We have not evaluated the stack on ARC-AGI-1 or on non-ARC tasks.",
+        "for": "The technical report explicitly limits the domain of evaluation.",
+        "by": "checker"
+      },
+      {
+        "text": "Hidden Kaggle tasks provide a separate evaluation, without establishing that the pretrained model has never encountered related material.",
+        "for": "The authors distinguish the hidden evaluation from proof about pretraining exposure.",
+        "by": "checker"
+      },
+      {
+        "text": "which depends on both level completion and action count",
+        "for": "The interactive metric uses both how many levels are completed and how many actions are taken.",
+        "by": "checker"
       }
     ]
   },
@@ -103,6 +259,62 @@
         "text": "Participants must open source their solutions before receiving official private evaluation scores.",
         "for": "The open release precedes official private score disclosure under the competition eligibility rules.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://arcprize.org/competitions/2026/arc-agi-2",
+    "title": "ARC Prize 2026 - ARC-AGI-2 Competition",
+    "publisher": "ARC Prize Foundation",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "The Grand Prize will be awarded to the highest scoring Solution Writeup based on the below criteria.",
+        "for": "Selection for the grid Grand Prize is based on the write-up rubric.",
+        "by": "checker"
+      },
+      {
+        "text": "Submissions for the Grand Prize are evaluated equally across the following six criteria.",
+        "for": "The official rules give the six criteria equal weight.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://arcprize.org/competitions/2026/arc-agi-3",
+    "title": "ARC Prize 2026 - ARC-AGI-3 Competition",
+    "publisher": "ARC Prize Foundation",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Awarded to the first eligible agent that scores 100% on the ARC-AGI-3 evaluation.",
+        "for": "The game Grand Prize threshold is a perfect evaluation score.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://github.com/fieldsmodelorg/ARC-Forge",
+    "title": "ARC-Forge",
+    "publisher": "Fields Model Initiative",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "The four notebooks exactly as they ran on Kaggle, their Kaggle input lists",
+        "for": "The repository contains the submitted notebooks verbatim.",
+        "by": "checker"
       }
     ]
   }

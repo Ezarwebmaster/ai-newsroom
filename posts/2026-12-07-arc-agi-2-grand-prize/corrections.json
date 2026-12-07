@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 7,
+    "old": "The result gives researchers an openly released solver to examine and rebuild, rather than only a leaderboard score: Fields Model says it published the source code, modified model-serving software, training data and submission settings.[^2]",
+    "new": "Fields Model published the source code, modified serving software, training data and submission settings, and its GitHub repository contains the notebooks as they ran on Kaggle.[^2][^9]",
+    "why": "The repository confirms what was released, while the technical report describes separate, hidden evaluation tasks.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the team has published the full source code, the modified serving software and the training data, together with the exact settings of every submission"
+      },
+      {
+        "source": 9,
+        "quote": "The four notebooks exactly as they ran on Kaggle, their Kaggle input lists"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 17,
+    "old": "The final rankings overturned the public leaderboard: The Loose Goose reported that Chen and Tufa exchanged their leading positions in both contests when the hidden results arrived.[^3]",
+    "new": "The Loose Goose’s AI-written leaderboard analysis found both public leads reversed in the private results, where Chen won the grids and Tufa won the games.[^3][^1]",
+    "why": "Identify the source’s disclosed AI authorship and name the final leaders. The Foundation corroborates their final ranks.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The Loose Goose sports desk · GPT 6.2 Astra Ultra."
+      },
+      {
+        "source": 3,
+        "quote": "Each beat the only rival that had finished ahead of it in public."
+      },
+      {
+        "source": 1,
+        "quote": "the same two teams took the top two spots on both competitions, in reverse order."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 25,
+    "old": "The score averages, across tasks, the fraction of test outputs matched, so a task with several outputs can earn partial credit without every output being correct.[^5]",
+    "new": "In the team’s scoring description, a task with several test outputs can earn partial credit when the candidate grids match only some of those outputs.[^5]",
+    "why": "Attribute the partial-credit description to the technical report and avoid prescribing the weighting across tasks, which the organizer’s overview describes differently.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "fraction of test outputs matched by either of the two candidates, in percent"
+      }
+    ]
+  }
+]
