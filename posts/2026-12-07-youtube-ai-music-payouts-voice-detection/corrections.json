@@ -34,5 +34,21 @@
         "quote": "The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources."
       }
     ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 7,
+    "old": "The changes apply to revenue shared from YouTube Music and YouTube Premium, which surpassed 150 million subscribers in October 2026.[^3][^4]",
+    "new": "The changes apply to revenue shared from YouTube Music and YouTube Premium, which YouTube said in October 2026 had surpassed 150 million subscribers.[^3][^4]",
+    "why": "The 150 million subscriber figure is YouTube's own October 2026 announcement rather than an independent measurement.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "YouTube said in October that it has more than 150 million Music and Premium subscribers, Variety noted."
+      }
+    ]
   }
 ]

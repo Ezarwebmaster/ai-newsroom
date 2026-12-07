@@ -1,0 +1,445 @@
+[
+  {
+    "id": 1,
+    "line": 6,
+    "claim": "YouTube announced on December 4, 2026 that it is excluding fully AI-generated tracks from music subscription payouts and rolling out singing-voice likeness detection.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 04, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "That's why we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+      },
+      {
+        "source": 1,
+        "quote": "Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 7,
+    "claim": "YouTube said in October 2026 that YouTube Music and YouTube Premium had surpassed 150 million subscribers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "YouTube said in October that it has more than 150 million Music and Premium subscribers, Variety noted."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 8,
+    "claim": "Fully AI-generated tracks remain on YouTube and uploaders can still earn ad revenue if their channels meet existing originality and monetization rules.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The announcement doesn’t say anything about cutting off ad revenue."
+      },
+      {
+        "source": 4,
+        "quote": "Even fully AI-generated tracks will remain available on YouTube, and channels uploading them may still earn ad revenue if they meet the platform’s existing monetization requirements, including those related to originality."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 12,
+    "claim": "Waleed Diab wrote that fan music subscription payments should benefit the people who make the music.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "When fans pay for a music subscription on YouTube, that money should benefit the people who make the music."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 13,
+    "claim": "Artists who use AI to assist with songwriting, instrumental elements or production remain eligible for subscription payouts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Artists using AI to assist with songwriting, generate individual instrumental elements or support music production are not automatically excluded from subscription royalties."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 15,
+    "claim": "Music partners submit Gen AI disclosures via DDEX ERN 4.3.2+ or CSV templates, while direct uploaders use YouTube Studio.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "You can provide information about Gen AI use when you deliver content to YouTube through DDEX ERN 4.3.2+ or CSV delivery templates pursuant to the terms in your SRAV."
+      },
+      {
+        "source": 6,
+        "quote": "If you don’t upload through DDEX or CSV and instead upload via YouTube Studio, you can mark disclosures in the attribute section of YouTube Studio."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 16,
+    "claim": "A song whose composition, instruments and vocals come from a model counts as fully AI-generated even across multiple prompts, while pitch correction and automated AI mastering count as No Gen AI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "An artist uses a GenAI model to completely generate the composition, instrumental performance, and vocals for a song, using multiple prompts to iterate and refine the output to their liking before downloading the track."
+      },
+      {
+        "source": 6,
+        "quote": "An engineer uses standard pitch-correction software (e.g., Auto-Tune) to correct minor tuning mistakes in a live vocal performance."
+      },
+      {
+        "source": 6,
+        "quote": "A producer uses automated AI mastering software to adjust the final equalization, compression, and sonic balance of a track."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "If no disclosure value is provided, YouTube treats the track as unknown unless other signals allow a determination.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "If you do not provide a value, YouTube will interpret it as unknown unless we are able to make a determination based on other signals."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 19,
+    "claim": "YouTube identifies fully AI tracks using its own detection technology, disclosures and digital watermarks, according to The Next Web citing the Financial Times.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "YouTube identifies fully AI tracks with its own technology, plus disclosures and digital watermarks, the FT reported."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Diab declined to say how much AI music is on YouTube and said the financial impact on artists so far was not significant.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Diab declined to say how much AI music is on YouTube. He said the financial impact on artists so far was not significant."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "Diab told the Financial Times that YouTube might have to reconsider its approach if a fully AI song became a hit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "If a fully AI song became a hit, YouTube might have to reconsider its approach, Diab told the FT."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 24,
+    "claim": "YouTube labels songs when AI plays a significant part in making them and reduces low-quality AI tracks in recommendations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Fans also deserve to know what they're listening to, which is why we now label songs on YouTube and YouTube Music when AI plays a significant part in making them."
+      },
+      {
+        "source": 1,
+        "quote": "On YouTube and YouTube Music, those recommendations connect fans with high quality music made by humans, and reduce the spread of low quality tracks generated by AI."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "YouTube began rolling out AI music labels on YouTube Music on October 14, 2026, with plans to expand them to the main YouTube app.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Oct 14, 2026"
+      },
+      {
+        "source": 7,
+        "quote": "Starting today, YouTube Music is rolling out labels to make it easier to see when a song was created primarily using generative AI."
+      },
+      {
+        "source": 7,
+        "quote": "These new music labels will also expand to the main YouTube app."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 32,
+    "claim": "The vocal likeness tool scans YouTube for AI simulations of a participating artist's voice and lets them request removal or leave the upload up.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice."
+      },
+      {
+        "source": 1,
+        "quote": "When it finds a match, the artist chooses whether to request removal or leave it up."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 34,
+    "claim": "Musicians enroll by giving consent through participating labels, replacing manual takedown or first-party privacy removal workflows.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Musicians who want to use the tool would give their consent to participating music labels and a representative for the artist could request those AI-generated tracks be taken down."
+      },
+      {
+        "source": 9,
+        "quote": "Until now, musicians or their representatives could file a first party privacy removal, or manually request the removal of certain videos."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 36,
+    "claim": "Artists cannot yet earn money from AI vocal copies found by the voice tool, according to Axios as cited by The Next Web.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Artists cannot yet earn money from the AI copies the voice tool finds, Axios reported."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 39,
+    "claim": "Diab compared the tool to Content ID and said YouTube has nothing to announce on monetization now.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Content ID has since then obviously turned into a massive revenue opportunity for the industry, and so we’re really learning from that and saying first you need to build control and choice, and then there may be opportunities in the future, but we don’t have anything to announce on that now"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 44,
+    "claim": "Universal Music Group executive vice president Michael Nash called the subscription payout change a very meaningful step.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 45,
+    "claim": "Sony Music Entertainment, Universal Music Group and Warner Music Group back the voice-detection tool, Variety reported citing two people familiar with the matter.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Fully AI-generated tracks will be removed from its subscription royalty pool, according to two people familiar with the matter"
+      },
+      {
+        "source": 8,
+        "quote": "The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 47,
+    "claim": "Daddy Yankee said the tool lets artists keep control over what is truly theirs, and SAG-AFTRA's Jeffrey Bennett welcomed it in lieu of a federal deepfake law.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Tools like YouTube's vocal likeness detection mean that artists can keep control over what is truly theirs. This matters to me and to every artist making their name now."
+      },
+      {
+        "source": 9,
+        "quote": "The ideal scenario is a federal law that mandates it, and then plenty of tools out there that can cut across all the platforms and help find unauthorized deep fake content"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 48,
+    "claim": "Sony Music requested takedowns of more than 260,000 AI deepfake tracks by the end of September 2026, nearly double its March 2026 total.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Sony Music said it requested the takedown of more than 260,000 generated AI deepfake tracks from platforms that imitate artists’ voices and likenesses by the end of September, almost double what was requested in March."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 49,
+    "claim": "Warner Music Group struck a deal with Suno for its v6 model while UMG and Sony Music sue Suno for alleged copyright infringement, claims Suno calls fundamentally flawed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "WMG struck a deal with Suno, the leading AI music generator, to help power its latest model “v6,” while UMG and Sony Music have continued to fight Suno in court over alleged copyright infringement. (Suno has called the claims “fundamentally flawed.”)"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 51,
+    "claim": "YouTube paid the music industry more than $8 billion in royalties in the year to June 2025, according to the Financial Times cited by The Next Web.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "According to the FT, YouTube paid the music industry more than $8bn in royalties in the year to June 2025."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 52,
+    "claim": "Tidal stopped paying royalties for fully AI tracks in July 2026 and plans to ban them starting December 9, 2026, while Spotify removed 50 million AI tracks from recommendations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Tidal stopped paying royalties for fully AI tracks in July and will ban them from 9 December. Spotify said in October that it had removed 50 million AI tracks from recommendations."
+      },
+      {
+        "source": 5,
+        "quote": "Tidal has announced that it will begin banning entirely AI-generated recordings from December 9, 2026."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 57,
+    "claim": "YouTube has not explained how it will enforce the payout policy or resolve disputed classifications, and gave no rollout completion date.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "However, YouTube has yet to explain exactly how it will enforce its new royalty policy or resolve disputed classifications."
+      },
+      {
+        "source": 1,
+        "quote": "That's why we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 58,
+    "claim": "Diab declined to disclose how much AI music is on YouTube.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Diab declined to say how much AI music is on YouTube. He said the financial impact on artists so far was not significant."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 59,
+    "claim": "YouTube has announced no timeline for monetizing flagged vocal clones or extending enrollment beyond participating labels.",
+    "status": "absence",
+    "note": "Read YouTube's December 4 announcement and the Los Angeles Times and The Next Web reports; YouTube said it has nothing to announce on monetization now and gave no date for broader independent artist access."
+  },
+  {
+    "id": 28,
+    "line": 63,
+    "claim": "Key point 1: YouTube announced on December 4, 2026 that fully AI-generated tracks lose subscription payouts on YouTube Music and Premium, while ad revenue remains allowed under existing rules.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 04, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "That's why we're currently rolling out changes to exclude tracks that are fully AI from subscription payouts, which keeps more of what fans pay going to human artists."
+      },
+      {
+        "source": 2,
+        "quote": "The announcement doesn’t say anything about cutting off ad revenue."
+      },
+      {
+        "source": 4,
+        "quote": "Even fully AI-generated tracks will remain available on YouTube, and channels uploading them may still earn ad revenue if they meet the platform’s existing monetization requirements, including those related to originality."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 64,
+    "claim": "Key point 2: Partially AI-assisted tracks keep subscription royalties under YouTube's disclosure rules, while YouTube labels songs with significant AI involvement and limits low-quality AI tracks in recommendations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Artists using AI to assist with songwriting, generate individual instrumental elements or support music production are not automatically excluded from subscription royalties."
+      },
+      {
+        "source": 1,
+        "quote": "Fans also deserve to know what they're listening to, which is why we now label songs on YouTube and YouTube Music when AI plays a significant part in making them."
+      },
+      {
+        "source": 1,
+        "quote": "On YouTube and YouTube Music, those recommendations connect fans with high quality music made by humans, and reduce the spread of low quality tracks generated by AI."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 65,
+    "claim": "Key point 3: YouTube began rolling out a singing-voice likeness tool letting participating artists request removal of AI vocal clones, without a monetization option yet.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice."
+      },
+      {
+        "source": 1,
+        "quote": "When it finds a match, the artist chooses whether to request removal or leave it up."
+      },
+      {
+        "source": 3,
+        "quote": "Artists cannot yet earn money from the AI copies the voice tool finds, Axios reported."
+      }
+    ]
+  }
+]

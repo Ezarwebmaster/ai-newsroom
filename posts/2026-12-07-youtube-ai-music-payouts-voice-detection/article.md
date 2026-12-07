@@ -4,7 +4,7 @@ dek: "The platform is also labeling songs with significant AI involvement while 
 ---
 
 YouTube announced on December 4, 2026 that it is excluding tracks generated entirely by AI from music subscription payouts while rolling out a tool that detects AI simulations of artists' singing voices.[^1]
-The changes apply to revenue shared from YouTube Music and YouTube Premium, which surpassed 150 million subscribers in October 2026.[^3][^4]
+The changes apply to revenue shared from YouTube Music and YouTube Premium, which YouTube said in October 2026 had surpassed 150 million subscribers.[^3][^4]
 YouTube is not removing AI-generated tracks from the service, and uploaders can still earn advertising revenue if their channels meet existing originality and monetization rules.[^2][^4]
 
 ## Subscription payouts, ad money and AI disclosures
@@ -50,3 +50,17 @@ Major labels remain split over AI music generators: Variety noted that Warner Mu
 <!-- /add -->
 YouTube paid the music industry more than $8 billion in royalties in the year to June 2025, according to the Financial Times, cited by The Next Web.[^3]
 Other streaming services have taken stricter steps: Tidal stopped paying royalties for fully AI-generated tracks in July 2026 and plans to ban them starting December 9, 2026, while Spotify said in October 2026 that it removed 50 million AI tracks from recommendations.[^3][^5]
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+
+## No dispute process, catalog figure or vocal monetization date
+
+- How YouTube will enforce the payout cutoff or handle classification disputes: RouteNote noted that YouTube has not explained how it will enforce the policy or resolve disputed track labels, and the announcement gives no completion date for the rollout.[^1][^5]
+- How much AI music is on the platform: Diab declined to tell the Financial Times the share or volume of AI-generated tracks on YouTube.[^3]
+- Whether artists will be able to monetize flagged vocal clones: YouTube has announced no timeline for revenue sharing on detected voice copies, nor when vocal likeness detection will extend beyond artists enrolling through participating labels.[^1][^3][^9]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Neon" -->
+- YouTube announced on December 4, 2026 that fully AI-generated tracks lose subscription payouts on YouTube Music and Premium, though ad revenue remains allowed under existing rules.[^1][^2][^4]
+- Partially AI-assisted tracks keep subscription royalties under YouTube's disclosure rules, while YouTube labels songs with significant AI involvement and limits low-quality AI tracks in recommendations.[^1][^5][^6]
+- YouTube also began rolling out a singing-voice likeness tool that lets participating artists request removal of AI vocal clones, without a monetization option yet.[^1][^3][^9]
+<!-- /keypoints -->
