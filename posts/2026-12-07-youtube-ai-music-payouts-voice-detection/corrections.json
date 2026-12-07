@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 22,
+    "old": "Artists cannot yet earn money from AI vocal copies flagged by the new tool, Diab told Axios, according to The Next Web.[^3]",
+    "new": "Artists cannot yet earn money from AI vocal copies flagged by the new tool, Axios reported, according to The Next Web.[^3]",
+    "why": "The Next Web attributes this point to Axios's reporting rather than to a statement by Diab.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Artists cannot yet earn money from the AI copies the voice tool finds, Axios reported."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 28,
+    "old": "Sony Music, Universal Music Group and Warner Music all back the voice-detection tool, Variety reported, as cited by The Next Web.[^3]",
+    "new": "Sony Music Entertainment, Universal Music Group and Warner Music Group back the voice-detection tool, Variety reported, citing two people familiar with the matter.[^3][^8]",
+    "why": "Direct check of Variety shows its report relied on two unnamed sources rather than public confirmation from all three labels.",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Fully AI-generated tracks will be removed from its subscription royalty pool, according to two people familiar with the matter"
+      },
+      {
+        "source": 8,
+        "quote": "The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources."
+      }
+    ]
+  }
+]

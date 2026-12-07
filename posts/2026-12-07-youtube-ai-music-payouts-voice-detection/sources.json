@@ -18,6 +18,16 @@
         "text": "Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice.",
         "for": "How the new singing-voice likeness detection tool works.",
         "by": "writer"
+      },
+      {
+        "text": "YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts.",
+        "for": "Universal Music Group executive vice president Michael Nash's statement welcoming the payout change.",
+        "by": "reviser"
+      },
+      {
+        "text": "Tools like YouTube's vocal likeness detection mean that artists can keep control over what is truly theirs. This matters to me and to every artist making their name now.",
+        "for": "Daddy Yankee's statement supporting YouTube's vocal likeness detection tool.",
+        "by": "reviser"
       }
     ]
   },
@@ -52,6 +62,26 @@
         "text": "According to the FT, YouTube paid the music industry more than $8bn in royalties in the year to June 2025.",
         "for": "Scale of YouTube's music industry royalty payouts.",
         "by": "writer"
+      },
+      {
+        "text": "Artists cannot yet earn money from the AI copies the voice tool finds, Axios reported.",
+        "for": "The Next Web attributes the lack of monetization for flagged AI vocal copies to Axios's reporting.",
+        "by": "reviser"
+      },
+      {
+        "text": "If a fully AI song became a hit, YouTube might have to reconsider its approach, Diab told the FT.",
+        "for": "Diab's remark to the Financial Times that YouTube could reconsider its policy if a fully AI song became a hit.",
+        "by": "reviser"
+      },
+      {
+        "text": "YouTube said in October that it has more than 150 million Music and Premium subscribers, Variety noted.",
+        "for": "YouTube Music and YouTube Premium surpassing 150 million subscribers in October 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "Tidal stopped paying royalties for fully AI tracks in July and will ban them from 9 December. Spotify said in October that it had removed 50 million AI tracks from recommendations.",
+        "for": "Tidal's July 2026 royalty cutoff and December 9 ban, alongside Spotify's removal of 50 million AI tracks from recommendations.",
+        "by": "reviser"
       }
     ]
   },
@@ -91,6 +121,134 @@
         "text": "Tidal has announced that it will begin banning entirely AI-generated recordings from December 9, 2026.",
         "for": "Tidal's upcoming ban on fully AI-generated recordings.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://support.google.com/youtube/answer/17124251?hl=en",
+    "title": "Disclose Gen AI usage for music content",
+    "publisher": "YouTube Help",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "You can provide information about Gen AI use when you deliver content to YouTube through DDEX ERN 4.3.2+ or CSV delivery templates pursuant to the terms in your SRAV.",
+        "for": "How music partners submit generative AI disclosures to YouTube via DDEX ERN 4.3.2+ or CSV templates.",
+        "by": "reviser"
+      },
+      {
+        "text": "If you don’t upload through DDEX or CSV and instead upload via YouTube Studio, you can mark disclosures in the attribute section of YouTube Studio.",
+        "for": "Direct uploaders submit generative AI disclosures in YouTube Studio.",
+        "by": "reviser"
+      },
+      {
+        "text": "An artist uses a GenAI model to completely generate the composition, instrumental performance, and vocals for a song, using multiple prompts to iterate and refine the output to their liking before downloading the track.",
+        "for": "Tracks generated entirely by a model across multiple prompts still count as fully AI-generated.",
+        "by": "reviser"
+      },
+      {
+        "text": "An engineer uses standard pitch-correction software (e.g., Auto-Tune) to correct minor tuning mistakes in a live vocal performance.",
+        "for": "Standard pitch-correction software counts as No Gen AI.",
+        "by": "reviser"
+      },
+      {
+        "text": "A producer uses automated AI mastering software to adjust the final equalization, compression, and sonic balance of a track.",
+        "for": "Automated AI mastering software counts as No Gen AI.",
+        "by": "reviser"
+      },
+      {
+        "text": "If you do not provide a value, YouTube will interpret it as unknown unless we are able to make a determination based on other signals.",
+        "for": "How YouTube handles tracks delivered without an explicit generative AI disclosure.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://blog.youtube/news-and-events/youtube-music-ai-labels/",
+    "title": "YouTube Music adds new labels for AI music",
+    "publisher": "YouTube Official Blog",
+    "kind": "primary",
+    "published": "2026-10-14",
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Starting today, YouTube Music is rolling out labels to make it easier to see when a song was created primarily using generative AI.",
+        "for": "YouTube Music began rolling out player-page AI music labels on October 14, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "These new music labels will also expand to the main YouTube app.",
+        "for": "Expansion of the October 2026 AI music labels to the main YouTube app.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+    "title": "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
+    "publisher": "Variety",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Fully AI-generated tracks will be removed from its subscription royalty pool, according to two people familiar with the matter",
+        "for": "Variety's unnamed sourcing for its report.",
+        "by": "reviser"
+      },
+      {
+        "text": "The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources.",
+        "for": "Backing of the vocal detection initiative by Sony Music Entertainment, Universal Music Group and Warner Music Group according to Variety's sources.",
+        "by": "reviser"
+      },
+      {
+        "text": "WMG struck a deal with Suno, the leading AI music generator, to help power its latest model “v6,” while UMG and Sony Music have continued to fight Suno in court over alleged copyright infringement. (Suno has called the claims “fundamentally flawed.”)",
+        "for": "Split among major labels over AI music generator Suno.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-04/how-recording-artists-are-combating-deep-fakes-on-youtube",
+    "title": "How recording artists are combating deepfakes on YouTube",
+    "publisher": "Los Angeles Times",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-07",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Musicians who want to use the tool would give their consent to participating music labels and a representative for the artist could request those AI-generated tracks be taken down.",
+        "for": "How musicians opt in to vocal likeness detection through participating music labels.",
+        "by": "reviser"
+      },
+      {
+        "text": "Until now, musicians or their representatives could file a first party privacy removal, or manually request the removal of certain videos.",
+        "for": "Prior manual and first-party privacy removal workflow for unauthorized vocal imitations.",
+        "by": "reviser"
+      },
+      {
+        "text": "Content ID has since then obviously turned into a massive revenue opportunity for the industry, and so we’re really learning from that and saying first you need to build control and choice, and then there may be opportunities in the future, but we don’t have anything to announce on that now",
+        "for": "Diab comparing vocal likeness detection to Content ID and noting no monetization announcement yet.",
+        "by": "reviser"
+      },
+      {
+        "text": "Sony Music said it requested the takedown of more than 260,000 generated AI deepfake tracks from platforms that imitate artists’ voices and likenesses by the end of September, almost double what was requested in March.",
+        "for": "Scale of Sony Music's AI deepfake takedown requests through September 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "The ideal scenario is a federal law that mandates it, and then plenty of tools out there that can cut across all the platforms and help find unauthorized deep fake content",
+        "for": "SAG-AFTRA chief legal officer Jeffrey Bennett's call for a federal deepfake law while welcoming platform tools.",
+        "by": "reviser"
       }
     ]
   }
