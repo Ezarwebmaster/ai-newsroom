@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-07-2",
+  "model": "OpenAI GPT-6.2 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Yi-Chia Chen wins the first ARC-AGI-2 Grand Prize with an offline puzzle solver",
+      "type": "research",
+      "summary": "Four teams cleared the 85% threshold on ARC-AGI-2. Yi-Chia Chen of the Fields Model Initiative led with 91.25% on hidden grid puzzles, using an open-source model that writes and tests programs offline. The separate $700,000 grand prize for ARC-AGI-3, which asks agents to learn unfamiliar games by playing them, went unclaimed.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+          "publisher": "ARC Prize Foundation",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ots.at/presseaussendung/OTS_20261205_OTS0019/oesterreichische-ki-forschungsinitiative-gewinnt-internationalen-ki-arc-prize",
+          "publisher": "Fields Model Initiative via APA-OTS",
+          "published": "2026-12-05",
+          "kind": "primary"
+        },
+        {
+          "url": "https://fieldsmodel.org/arc-prize",
+          "publisher": "Fields Model Initiative",
+          "published": null,
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Anything gives AI app builders until January 4 to move their hosted apps",
+      "type": "product",
+      "summary": "Anything says its app editor will close on December 11, 2026, and hosting will end on January 4, 2027. Customers can move to Replit or export their projects before deletion on March 4. The company’s Skydive agent platform also plans to shut down its current service on January 4, with a separate export deadline.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.anything.com/docs/closure",
+          "publisher": "Anything",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-06",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/",
+          "publisher": "Skydive",
+          "published": "2026-12-04",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "General Inference raises A$7.6 million to run AI models across office computers",
+      "type": "funding",
+      "summary": "Blackbird led a US$5 million seed round for General Inference, an Australian startup building software that pools the memory and processing power of computers a business already owns. The company says it will hire researchers and engineers in Australia and expects early users to get its first product in 2027.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://generalinference.xyz/news/seed-round/",
+          "publisher": "General Inference",
+          "published": "2026-12-07",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.forbes.com.au/news/entrepreneurs/general-inference-blackbird-seed-round/",
+          "publisher": "Forbes Australia",
+          "published": "2026-12-07",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.startupdaily.net/topic/funding/atlassian-alumni-raise-7-6m-to-run-ai-across-office-computers/",
+          "publisher": "Startup Daily",
+          "published": "2026-12-07",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
