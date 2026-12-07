@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-07",
+  "model": "Google Gemini 4 Carbon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "FBI warns cyber actors use autonomous AI frameworks to automate multi-stage intrusions",
+      "type": "policy",
+      "summary": "In a December 5, 2026 public service announcement, the FBI warned that cyber actors since at least October 2026 have used ARTEX and other autonomous AI frameworks to automate intrusions from reconnaissance through data exfiltration against government, law enforcement and critical infrastructure targets worldwide, urging hardened identity, API and containment controls.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+          "publisher": "FBI Internet Crime Complaint Center",
+          "published": "2026-12-05",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+          "publisher": "BleepingComputer",
+          "published": "2026-12-06",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "YouTube cuts fully AI-generated music from subscription payouts and adds singing-voice detection",
+      "type": "product",
+      "summary": "YouTube announced on December 4, 2026 that it is excluding fully AI-generated tracks from music subscription payouts and rolling out a tool letting participating artists detect AI simulations of their singing voices and request removal. YouTube also labels songs with significant AI involvement, while TechCrunch notes the update does not cut off ad revenue.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "publisher": "YouTube Official Blog",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "OpenAI publishes claimed disproof of the smooth four-dimensional Poincaré conjecture",
+      "type": "research",
+      "summary": "On December 4, 2026, OpenAI posted six manuscripts from an unnamed internal model claiming exotic four-sphere constructions that disprove the smooth four-dimensional Poincaré conjecture, with a Lean proof of the headline existence claim. OpenAI calls the manuscripts raw research data, and Nature reports mathematicians have only begun checking the unverified arguments.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "publisher": "OpenAI (GitHub)",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+          "publisher": "OpenAI (GitHub)",
+          "published": "2026-12-04",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/openai/math",
+          "publisher": "OpenAI (GitHub)",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "publisher": "Nature",
+          "published": "2026-12-05",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
