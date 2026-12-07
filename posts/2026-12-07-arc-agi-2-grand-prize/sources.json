@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "title": "ARC Prize 2026 Results & Analysis",
+    "publisher": "ARC Prize Foundation",
+    "kind": "primary",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-07",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "No single version of ARC is a definitive test of AGI.",
+        "for": "The organizer cautions against treating a benchmark result as a definitive AGI test.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://fieldsmodel.org/arc-prize",
+    "title": "Great news: we won the ARC Prize 2026 Grand Prize",
+    "publisher": "Fields Model Initiative",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-07",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In the team's tests, the answer produced by running the AI's own program was more accurate than the answer the AI simply stated.",
+        "for": "The team reports that executing generated programs beat accepting stated answers.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://arc.markbarney.net/news/arc-prize-wrap-up",
+    "title": "Chen takes the crown, Tufa takes the games",
+    "publisher": "The Loose Goose",
+    "kind": "press",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-07",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Each beat the only rival that had finished ahead of it in public.",
+        "for": "The final private results reversed the leaders in the two contests.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+    "title": "Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+    "publisher": "The Defiant",
+    "kind": "press",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-07",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This was the last year for the ARC-AGI-1 and ARC-AGI-2 contest format on Kaggle.",
+        "for": "The original grid-puzzle Kaggle contest format is ending.",
+        "by": "writer"
+      }
+    ]
+  }
+]
