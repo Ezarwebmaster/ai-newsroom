@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-08",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Meta launches its personal AI agent Muse across the European Union",
+      "type": "product",
+      "summary": "Meta rolled out its personal AI agent Muse on December 7, 2026, to EU users aged 18 and older on iOS, Android, web, and inside WhatsApp. Powered by Muse Spark from Meta Superintelligence Labs, it handles multi-step tasks like email, travel booking, and forms inside a dedicated virtual machine, requiring user approval before important actions.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://about.meta.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "publisher": "Meta",
+          "published": "2026-12-07",
+          "kind": "primary"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+          "publisher": "9to5Mac",
+          "published": "2026-12-07",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+          "publisher": "MacRumors",
+          "published": "2026-12-07",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "type": "company",
+      "summary": "AMD announced on December 7, 2026, that it acquired Warsaw-based robotics and autonomous-vehicle simulation developer Robotec.ai for an undisclosed sum. The deal pairs Robotec.ai's digital-twin, physics simulation, and hardware-in-the-loop testing stack with AMD's processors so developers can test and compare robotics software across AMD compute platforms before physical deployment.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+          "publisher": "AMD",
+          "published": "2026-12-07",
+          "kind": "primary"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-08",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+          "publisher": "The Robot Report",
+          "published": "2026-12-07",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "DatologyAI raises $100 million Series B at $1 billion valuation",
+      "type": "funding",
+      "summary": "AI training-data startup DatologyAI announced a $100 million Series B round at a $1 billion valuation on December 7, 2026, co-led by Bain Capital Ventures and New Enterprise Associates. The company builds data-curation software that helps enterprises train specialized models on proprietary data and will use the funding for global deployments, hiring, and frontier data research.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "publisher": "DatologyAI via PR Newswire",
+          "published": "2026-12-07",
+          "kind": "primary"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-07",
+          "kind": "press"
+        },
+        {
+          "url": "https://cryptobriefing.com/datologyai-raises-100m-1b-valuation/",
+          "publisher": "Crypto Briefing",
+          "published": "2026-12-07",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
