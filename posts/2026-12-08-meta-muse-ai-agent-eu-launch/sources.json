@@ -74,6 +74,21 @@
         "text": "With spaces, you can create your own custom experience inside Muse – like a tracker for your holiday savings, a weekly family planner or a board for your home renovation. Muse builds it, keeps it up to date, and you can pin it where you want in the app",
         "for": "Custom spaces such as savings trackers and family planners that can be pinned in the app.",
         "by": "reviser"
+      },
+      {
+        "text": "With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel",
+        "for": "User oversight and travel booking among Muse's core agent tasks.",
+        "by": "checker"
+      },
+      {
+        "text": "Muse asks before taking actions like sending an email or making a purchase on your behalf, can’t see your passwords or card details, and shows you everything it’s done.",
+        "for": "Meta's claim that Muse cannot see passwords or payment card details and asks before major actions.",
+        "by": "checker"
+      },
+      {
+        "text": "You’ll be able to decide whether we can use your interactions with Muse to train and improve AI at Meta, and you’ll be able to switch this on and off at any time in Settings.",
+        "for": "Meta's launch-post description of the Settings toggle for AI model training.",
+        "by": "checker"
       }
     ]
   },
@@ -127,6 +142,16 @@
         "text": "After you delete something, Muse may still \"remember\" information it learned from what you deleted. You can also use the Forget skill to have Muse forget information about specific topics or people; Muse will forget the information to the best of its ability.",
         "for": "Learned memories persisting after chat or file deletion unless the user runs the Forget skill or resets Muse.",
         "by": "reviser"
+      },
+      {
+        "text": "You can delete any message you send to Muse, Side Chats with Muse, and files in your virtual machine. If you want to start from scratch, you can reset Muse, which deletes all your Muse data.",
+        "for": "Deleting messages and virtual-machine files versus resetting Muse to erase all Muse data.",
+        "by": "checker"
+      },
+      {
+        "text": "Except in circumstances where this Privacy Policy says data will not be used, if you add Muse to the same Accounts Center as other Products, we may combine and use your information across profiles and devices.",
+        "for": "Cross-product combination of information across profiles and devices when Muse shares an Accounts Center.",
+        "by": "checker"
       }
     ]
   },
@@ -190,6 +215,16 @@
         "text": "Nothing in these Terms excludes or limits any rights you have under mandatory applicable law that cannot be waived or limited by agreement.",
         "for": "Preservation of mandatory statutory consumer rights under applicable European law.",
         "by": "reviser"
+      },
+      {
+        "text": "For German users: We are liable only as follows: We have unlimited liability in accordance with statutory provisions: arising out of injury damaging to life, limb or health; in case of intent; of gross negligence; and in accordance with the Product Liability Act.",
+        "for": "Explicit German-user heading and unlimited statutory liability rules in the European supplemental terms.",
+        "by": "checker"
+      },
+      {
+        "text": "Meta reserves the right, in its sole discretion, to modify or discontinue offering Muse for free, including any free trials, at any time and without prior notice, unless where required by law.",
+        "for": "Meta's reservation of the right to modify or discontinue free access to Muse without publishing fee schedules in the terms.",
+        "by": "checker"
       }
     ]
   },
@@ -260,6 +295,12 @@
         "text": "The EU expansion comes days after Meta’s $299 Muse Charm went on sale in the U.S.",
         "for": "US$299 Muse Charm going on sale in the United States in early December 2026 shortly before the EU rollout.",
         "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "Dec 7 2026",
+        "for": "Publication date of 9to5Mac's report on Muse's EU expansion.",
+        "by": "checker"
       }
     ]
   },
@@ -282,6 +323,12 @@
         "text": "The European Commission said on November 30 that Meta had informed it of the upcoming release, and that Muse isn't currently a designated core platform service under the Digital Markets Act. The $299 Muse Charm remains US-only.",
         "for": "Advance notice to the European Commission, DMA core platform service status and US$299 Muse Charm remaining U.S.-only.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Monday December 7, 2026",
+        "for": "Publication date of MacRumors' report on Muse's EU iOS launch.",
+        "by": "checker"
       }
     ]
   },
@@ -304,6 +351,22 @@
         "text": "Invite codes shared by existing users give new accounts 1 billion additional Muse tokens if they are redeemed in Settings within 48 hours of joining.",
         "for": "Onboarding invite codes granting 1 billion additional Muse tokens when redeemed within 48 hours.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "07 Dec 2026",
+        "for": "Publication date of The Paypers' report on Muse's EU app rollout.",
+        "by": "checker"
+      },
+      {
+        "text": "Meta introduced Muse in the US in September 2026 and described it as a proactive personal agent.",
+        "for": "September 2026 U.S. launch date of Meta's Muse agent.",
+        "by": "checker"
+      },
+      {
+        "text": "Meta has not confirmed which EU member states are covered, whether the web version at muse.ai and WhatsApp access are live in the region, or how pricing will be set in EUR.",
+        "for": "Lack of published euro subscription pricing at the time of the EU app store rollout.",
+        "by": "checker"
       }
     ]
   },
@@ -377,6 +440,21 @@
         "text": "Muse Confidential VM is intended to cryptographically and verifiably prevent Meta from accessing data in your VM.",
         "for": "Planned cryptographic prevention of Meta access in Muse Confidential VM.",
         "by": "reviser"
+      },
+      {
+        "text": "Sentinel is the sole permission authority for connector actions and network egress.",
+        "for": "Host-side Sentinel authority governing connector calls and network egress.",
+        "by": "checker"
+      },
+      {
+        "text": "For sites where you haven’t shopped before, Muse contains a wallet where payment credentials can be stored compliantly.",
+        "for": "Muse's built-in wallet handling checkouts on unfamiliar merchant websites.",
+        "by": "checker"
+      },
+      {
+        "text": "That’s why we’re investing significantly in Muse Confidential VM, and plan to deliver this capability later this year.",
+        "for": "Meta's September 8, 2026 target of delivering Muse Confidential VM later in 2026.",
+        "by": "checker"
       }
     ]
   },
@@ -415,6 +493,11 @@
         "text": "While the DPC has secured commitments from several companies regarding non-use of special category data for AI model training, our engagement on this, and other issues, is continuing and we will continue to monitor the situation closely.",
         "for": "Commitments secured by the DPC from several companies not to use special-category data for AI model training.",
         "by": "reviser"
+      },
+      {
+        "text": "Such access also raises significant issues in relation to third parties (i.e. individuals communicating with somebody who has granted an AI agent access to their private messaging account) who are likely to have no knowledge of the use of the agent",
+        "for": "Irish DPC warning about privacy risks to non-users whose communications are accessed by an AI agent.",
+        "by": "checker"
       }
     ]
   },
@@ -481,6 +564,34 @@
         "text": "The launch follows the introduction of OpenAI’s Dots agent in Europe, and EU users are expected to have access to Google’s Gemini Tasks and Anthropic’s Claude Duet.",
         "for": "European competitive context following OpenAI's Dots launch and ahead of expected EU releases for Google's Gemini Tasks and Anthropic's Claude Duet.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://about.meta.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+    "title": "Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": "2026-11-24",
+    "retrieved": "2026-12-08",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "December 7, 2026",
+        "for": "Updated date shown on Meta's EMEA Muse controls announcement.",
+        "by": "checker"
+      },
+      {
+        "text": "You can sign up to Muse using a new account, or sign up with your existing Meta account. Facebook, Instagram and Threads are connected automatically if you have your accounts in the same Accounts Center.",
+        "for": "Automatic connection of Facebook, Instagram and Threads when signing up with a Meta account in the same Accounts Center.",
+        "by": "checker"
+      },
+      {
+        "text": "When we process information about people who don’t use Muse from external sources, we don’t link it to any Meta account, and we don’t store it in a way that allows Meta to reasonably identify which information belongs to a particular person.",
+        "for": "Meta's stated handling of external data about people who do not use Muse.",
+        "by": "checker"
       }
     ]
   }

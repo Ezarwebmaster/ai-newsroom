@@ -1,0 +1,742 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Meta launched its Muse personal AI agent across the European Union with opt-out AI model training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai"
+      },
+      {
+        "source": 2,
+        "quote": "You decide whether we can use your interactions with Muse to train and improve our AI models. This setting is on when you first use Muse."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "EU adults can access the Muse Spark-powered agent across mobile, web and WhatsApp in isolated cloud VMs while EU regulators examine Digital Markets Act links.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai"
+      },
+      {
+        "source": 1,
+        "quote": "Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark"
+      },
+      {
+        "source": 1,
+        "quote": "Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you."
+      },
+      {
+        "source": 4,
+        "quote": "discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "On December 7, 2026, Meta made Muse available to adults aged 18 and older across the EU on iOS, Android, the web and WhatsApp.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 7, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai"
+      },
+      {
+        "source": 1,
+        "quote": "Chat with Muse in the app or directly in WhatsApp"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "AFP via Hespress English reported on December 7, 2026 that Muse also launched in Switzerland after OpenAI's European Dots rollout and ahead of expected EU releases for Gemini Tasks and Claude Duet.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Monday 7 December 2026"
+      },
+      {
+        "source": 11,
+        "quote": "Meta said Monday that its popular AI agent Muse was now available in the European Union and Switzerland to adults 18 and older"
+      },
+      {
+        "source": 11,
+        "quote": "The launch follows the introduction of OpenAI’s Dots agent in Europe, and EU users are expected to have access to Google’s Gemini Tasks and Anthropic’s Claude Duet."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "Meta describes Muse Spark as Meta Superintelligence Labs' first model built for real-world agentic work, turning requests into plans across connected apps and websites.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Powered by Muse Spark – the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans"
+      },
+      {
+        "source": 1,
+        "quote": "work through tasks across connected apps and websites, and keep working towards your goal."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "Muse is free for baseline needs with optional paid subscriptions for heavier usage and planned support on Meta's AI glasses in the coming months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "is coming to Meta’s AI glasses in the months ahead. It’s free to use for most of what people need, with subscription plans for those who want to do even more."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Meta says each user's Muse runs in its own cloud virtual machine with stored information and logins isolated from other Meta services and other users' agents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "Meta's September 8, 2026 security post states that each Linux VM runs the agent in an unprivileged container while host-side Sentinel governs connectors and egress, swaps surrogate tokens for credentials at the network boundary and sends approval dialogs to the client UI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "September 8, 2026"
+      },
+      {
+        "source": 8,
+        "quote": "Each Virtual Machine(VM) is an isolated linux box with a browser and enough storage, CPU, and memory to do real work"
+      },
+      {
+        "source": 8,
+        "quote": "Root inside the runtime cell is mapped to an unprivileged host user so runtime cell root is not host root."
+      },
+      {
+        "source": 8,
+        "quote": "Sentinel is the sole permission authority for connector actions and network egress."
+      },
+      {
+        "source": 8,
+        "quote": "After the concrete network request is authorized, Sentinel will replace any surrogate tokens with the real credential, obtained from authd, at the network boundary."
+      },
+      {
+        "source": 8,
+        "quote": "A dialog is presented to the user directly within the client UI — not via their conversation with Muse — and their answer is routed directly back to Sentinel"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "Meta's email connector filters one-time tokens and password-reset links, checkouts on unfamiliar sites can issue single-use cards via Stripe Link, and the public bug bounty awards up to US$300,000 overall and up to US$130,000 for single-user prompt injections.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Muse’s email connector filters out one-time tokens, password reset links, and login magic links via both deterministic filters and a classifier model."
+      },
+      {
+        "source": 8,
+        "quote": "For sites where you haven’t shopped before, Muse contains a wallet where payment credentials can be stored compliantly."
+      },
+      {
+        "source": 8,
+        "quote": "At launch, we’ve partnered with Stripe Link, and Shop Pay is coming soon. When making a payment, a single-use card number is issued"
+      },
+      {
+        "source": 8,
+        "quote": "The program awards up to $300,000 for valid reports, including up to $130,000 for successful prompt injection attempts that affect one user."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "With user oversight, Muse can operate a browser, fill forms, manage email and calendars, book travel, chase refunds, turn saved Instagram recipe Reels into shopping lists and continue tasks after the app closes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel"
+      },
+      {
+        "source": 1,
+        "quote": "opening a browser, filling out forms, even chasing a refund"
+      },
+      {
+        "source": 1,
+        "quote": "Connect your Instagram and Muse can help you turn a recipe Reel you’ve saved into a shopping list. Connect your email and calendar and it can help you sort your inbox, keep the family diary up to date"
+      },
+      {
+        "source": 1,
+        "quote": "For tasks that take more time, Muse keeps working after you close the app"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Users can customize Muse's name, appearance and personality with shared memory across the Muse app and WhatsApp, and create pinned spaces such as family planners or savings trackers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Users can customize Muse’s name, appearance, and personality, then chat with the same agent in the Muse app or WhatsApp. Meta says its memory carries across both."
+      },
+      {
+        "source": 1,
+        "quote": "With spaces, you can create your own custom experience inside Muse – like a tracker for your holiday savings, a weekly family planner or a board for your home renovation. Muse builds it, keeps it up to date, and you can pin it where you want in the app"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Meta launched Muse in the EU with global and local brand and retail connectors, while The Paypers reported on December 7, 2026 that user invite codes add 1 billion Muse tokens if redeemed within 48 hours.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the EU, Muse launches with popular global connectors alongside local connector partners across markets"
+      },
+      {
+        "source": 7,
+        "quote": "07 Dec 2026"
+      },
+      {
+        "source": 7,
+        "quote": "Invite codes shared by existing users give new accounts 1 billion additional Muse tokens if they are redeemed in Settings within 48 hours of joining."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "European launch partners include Carrefour and Accor, which announced on December 7, 2026 that ALL Accor—covering more than 45 hotel brands and over 5,800 properties—connects to Muse for dialogue-based discovery and user-approved bookings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "For the European rollout it has teamed up with companies including the supermarket giant Carrefour and the Accor hotel group."
+      },
+      {
+        "source": 10,
+        "quote": "December 7, 2026"
+      },
+      {
+        "source": 10,
+        "quote": "With ALL Accor now available in Muse, travelers can discover, plan and book their next stay across more than 45 Accor hotel brands through a simple, natural dialogue"
+      },
+      {
+        "source": 10,
+        "quote": "Throughout the journey, travelers stay in control and approve every step before any booking is made."
+      },
+      {
+        "source": 10,
+        "quote": "giving access to 5,800+ hotels from 45+ hotel brands in 110+ countries"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 29,
+    "claim": "Meta says Muse cannot see passwords or card details, asks for approval before important actions like sending emails or making purchases, and keeps conversations and VM data separate from Meta ad systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Muse asks before taking actions like sending an email or making a purchase on your behalf, can’t see your passwords or card details"
+      },
+      {
+        "source": 1,
+        "quote": "Your conversations with Muse, and the data in your virtual machine, aren’t shared with Meta’s advertising systems."
+      },
+      {
+        "source": 2,
+        "quote": "Muse doesn't share your conversations or the data in your virtual machine with Meta ad systems."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "Meta notes that external websites visited by Muse or Facebook Marketplace activity can indirectly influence ads, and the European privacy policy states Muse may retain information learned from deleted messages or files unless reset or asked via the best-effort Forget skill.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "When Muse browses the internet, it will appear as your activity, so if you ask Muse to buy a shirt from a clothing designer’s website, that designer might use your visit to show you an ad on Instagram."
+      },
+      {
+        "source": 8,
+        "quote": "if Muse makes a restaurant reservation for you or helps you find a great product on Facebook Marketplace, that may also indirectly influence the ads you see."
+      },
+      {
+        "source": 2,
+        "quote": "You can delete any message you send to Muse, Side Chats with Muse, and files in your virtual machine. If you want to start from scratch, you can reset Muse, which deletes all your Muse data."
+      },
+      {
+        "source": 2,
+        "quote": "After you delete something, Muse may still \"remember\" information it learned from what you deleted. You can also use the Forget skill to have Muse forget information about specific topics or people; Muse will forget the information to the best of its ability."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 33,
+    "claim": "Meta's December 7, 2026 launch post says users decide whether interactions train AI at Meta, while the European Muse Privacy Policy effective December 7, 2026 states the setting is on at first use and turning it off under Data controls excludes current and prior interactions from future training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 7, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "You’ll be able to decide whether we can use your interactions with Muse to train and improve AI at Meta, and you’ll be able to switch this on and off at any time in Settings."
+      },
+      {
+        "source": 2,
+        "quote": "Effective December 7, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "This setting is on when you first use Muse."
+      },
+      {
+        "source": 2,
+        "quote": "You can change it at any time using the toggle in your Settings under \"Data controls.\" When the setting is off, your interactions with Muse will not be used for future development and improvement of AI at Meta. Changes to this setting also apply to previous interactions."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "Under Meta's policies, European AI training excludes private communications such as emails or Instagram Direct Messages and special-category personal data, and Meta plans a Muse Confidential VM to keep data private even from Meta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models."
+      },
+      {
+        "source": 2,
+        "quote": "Interactions with Muse that we use in training are limited to those which do not include private communications or special categories of data."
+      },
+      {
+        "source": 2,
+        "quote": "In the future, Muse users will also have the choice to use a Muse Confidential virtual machine: an environment we're designing to keep people's information private, even from Meta."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 36,
+    "claim": "On December 4, 2026, Ireland's Data Protection Commission—EU/EEA lead GDPR authority for several global technology companies—said without naming firms that several abandoned plans to train AI models on agent-accessed private messages and several committed not to train on special-category data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "04th December 2026"
+      },
+      {
+        "source": 9,
+        "quote": "engaging with a number of global technology companies for whom it is the EU/EEA Lead Supervisory Authority under the GDPR"
+      },
+      {
+        "source": 9,
+        "quote": "Several companies with whom the DPC has been engaging had originally planned on using data extracted from private message services, through interactions with an agent or other personalised intelligence tool, to train their AI models."
+      },
+      {
+        "source": 9,
+        "quote": "the DPC has secured clear commitments from those companies that AI training on private communications will not now happen."
+      },
+      {
+        "source": 9,
+        "quote": "the DPC has secured commitments from several companies regarding non-use of special category data for AI model training"
+      }
+    ],
+    "note": "Read the entire December 4, 2026 DPC statement; it does not name any specific company."
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "Meta says that when training remains on it removes identifiers like names, email addresses and phone numbers and disassociates interactions from accounts, while current VMs rely on operational policies rather than cryptography to restrict staff access until Muse Confidential VM launches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "If you do allow this, we still remove certain categories of personally identifiable information like names, email addresses, phone numbers and Social Security Numbers before training. We also disassociate the interactions from your account."
+      },
+      {
+        "source": 8,
+        "quote": "It restricts access to your data by Meta personnel through operational policies. It does not prevent Meta from accessing data when necessary to support, secure or operate the service."
+      },
+      {
+        "source": 8,
+        "quote": "Muse Confidential VM is intended to cryptographically and verifiably prevent Meta from accessing data in your VM."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Ireland's DPC flagged risks to third parties whose messages an agent accesses without their knowledge, while Meta's EMEA controls post updated December 7, 2026 says external non-user data is not linked to Meta accounts or stored in identifiable form.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Such access also raises significant issues in relation to third parties (i.e. individuals communicating with somebody who has granted an AI agent access to their private messaging account) who are likely to have no knowledge of the use of the agent"
+      },
+      {
+        "source": 12,
+        "quote": "December 7, 2026"
+      },
+      {
+        "source": 12,
+        "quote": "When we process information about people who don’t use Muse from external sources, we don’t link it to any Meta account, and we don’t store it in a way that allows Meta to reasonably identify which information belongs to a particular person."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "Under the European supplemental terms with Meta Platforms Ireland Limited effective December 1, 2026, users are solely responsible for agent actions and bear all risk of financial loss, subject to mandatory statutory rights.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Effective December 1, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "These Terms are a legally binding agreement between you and Meta Platforms Ireland Limited (if you live in the European region)"
+      },
+      {
+        "source": 3,
+        "quote": "You are also solely responsible for the actions Muse takes or directs in furtherance of those instructions, goals and guidance in connection with your access and use of Muse."
+      },
+      {
+        "source": 3,
+        "quote": "you bear all risk of financial loss arising from such actions and your use of Muse;"
+      },
+      {
+        "source": 3,
+        "quote": "Nothing in these Terms excludes or limits any rights you have under mandatory applicable law that cannot be waived or limited by agreement."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "The European terms grant Meta a worldwide royalty-free license over shared and connected-service content to operate and improve Muse, permit Meta to monitor, log or block actions, and set separate statutory negligence rules for German users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "You grant Meta a non-exclusive, transferable, sub-licensable, royalty-free and worldwide license to host, use, distribute, modify, run, copy, publicly perform or display, translate, and create derivative works of Your Content, including from Connected Services"
+      },
+      {
+        "source": 3,
+        "quote": "solely to provide, maintain, secure and improve Muse, consistent with your privacy and application settings."
+      },
+      {
+        "source": 3,
+        "quote": "Meta reserves the right, but has no obligation, to monitor, log, review, suspend, block, or modify Muse's actions at any time"
+      },
+      {
+        "source": 3,
+        "quote": "For German users: We are liable only as follows: We have unlimited liability in accordance with statutory provisions"
+      },
+      {
+        "source": 3,
+        "quote": "Without limiting any of the above, we shall be liable for slight negligence only in the case of violation of an \"essential\" obligation under this agreement."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 49,
+    "claim": "Muse debuted in the U.S. in September 2026 and launched in the UK on November 24, 2026, while the German App Store listing Muse von Meta carried an 18+ rating and in-app purchases on December 7, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Meta introduced Muse in the US in September 2026 and described it as a proactive personal agent."
+      },
+      {
+        "source": 6,
+        "quote": "Monday December 7, 2026"
+      },
+      {
+        "source": 6,
+        "quote": "Muse launched in the U.S. in September and reached the UK on November 24."
+      },
+      {
+        "source": 7,
+        "quote": "07 Dec 2026"
+      },
+      {
+        "source": 7,
+        "quote": "The German App Store listing, titled 'Muse von Meta', carries an 18+ age rating and lists in-app purchases."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 50,
+    "claim": "Meta's US$299 Muse Charm device—released in the U.S. in early December 2026 with a 2-inch OLED screen, cameras, a fingerprint sensor and 12 months of Verizon 5G service—remains U.S.-only.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Dec 7 2026"
+      },
+      {
+        "source": 5,
+        "quote": "The EU expansion comes days after Meta’s $299 Muse Charm went on sale in the U.S."
+      },
+      {
+        "source": 5,
+        "quote": "the pocketable device gives Muse its own hardware, with a 2-inch OLED display, front and rear cameras, and a fingerprint sensor."
+      },
+      {
+        "source": 5,
+        "quote": "Charm includes Wi-Fi, Bluetooth, and 12 months of Verizon 5G service."
+      },
+      {
+        "source": 6,
+        "quote": "The $299 Muse Charm remains US-only."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 51,
+    "claim": "On November 30, 2026 in Brussels, European Commission spokesperson Thomas Regnier said Meta had notified the Commission ahead of launch and that Muse is not currently designated as a DMA core platform service.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "30 November 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Speaking at a Brussels briefing, spokesperson Thomas Regnier said the launch of the product was a decision for the company, adding that Muse is not currently subject to the EU's Digital Markets Act (DMA) as it has not been designated as a core platform service."
+      },
+      {
+        "source": 4,
+        "quote": "Regnier said the commission had already been in contact with Meta and had been informed about the upcoming launch."
+      },
+      {
+        "source": 6,
+        "quote": "The European Commission said on November 30 that Meta had informed it of the upcoming release, and that Muse isn't currently a designated core platform service under the Digital Markets Act."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 52,
+    "claim": "Regnier said launching Muse could still affect Meta's overall DMA compliance and noted ongoing discussions over how Muse relates to Meta's designated services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Now, this does not mean, of course, that it does not affect Meta's overall compliance with the DMA,"
+      },
+      {
+        "source": 4,
+        "quote": "He said discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA, particularly with obligations governing the relationship between its designated services and other services."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "Signing up with an existing Meta account automatically connects Facebook, Instagram and Threads if they share an Accounts Center, where the European privacy policy permits cross-product data combination outside its stated exclusions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "You can sign up to Muse using a new account, or sign up with your existing Meta account. Facebook, Instagram and Threads are connected automatically if you have your accounts in the same Accounts Center."
+      },
+      {
+        "source": 2,
+        "quote": "Except in circumstances where this Privacy Policy says data will not be used, if you add Muse to the same Accounts Center as other Products, we may combine and use your information across profiles and devices."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 58,
+    "claim": "Meta's EU launch announcement and European supplemental terms mention optional subscriptions and let Meta end free access without publishing euro subscription prices or weekly token limits.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It’s free to use for most of what people need, with subscription plans for those who want to do even more."
+      },
+      {
+        "source": 3,
+        "quote": "Meta reserves the right, in its sole discretion, to modify or discontinue offering Muse for free, including any free trials, at any time and without prior notice, unless where required by law."
+      },
+      {
+        "source": 7,
+        "quote": "Meta has not confirmed which EU member states are covered, whether the web version at muse.ai and WhatsApp access are live in the region, or how pricing will be set in EUR."
+      }
+    ],
+    "note": "Read Meta's entire December 7, 2026 EU announcement and European supplemental terms; neither states euro prices or token limits."
+  },
+  {
+    "id": 29,
+    "line": 59,
+    "claim": "Meta wrote on September 8, 2026 that it planned to deliver Muse Confidential VM later in 2026, but its December 7, 2026 European privacy policy gives no release date, and AI glasses support and European Charm sales remain undated.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 8,
+        "quote": "September 8, 2026"
+      },
+      {
+        "source": 8,
+        "quote": "That’s why we’re investing significantly in Muse Confidential VM, and plan to deliver this capability later this year."
+      },
+      {
+        "source": 2,
+        "quote": "Effective December 7, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "In the future, Muse users will also have the choice to use a Muse Confidential virtual machine: an environment we're designing to keep people's information private, even from Meta."
+      },
+      {
+        "source": 1,
+        "quote": "is coming to Meta’s AI glasses in the months ahead."
+      },
+      {
+        "source": 6,
+        "quote": "The $299 Muse Charm remains US-only."
+      }
+    ],
+    "note": "Checked Meta's December 7 EU post and European privacy policy; neither gives a calendar date for Confidential VM, AI glasses integration or EU Charm availability."
+  },
+  {
+    "id": 30,
+    "line": 60,
+    "claim": "Neither the European Commission's DMA talks with Meta nor the Irish DPC's GDPR review has concluded, and Meta's EU launch post publishes no country-by-country list of local European connector partners.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 4,
+        "quote": "discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA"
+      },
+      {
+        "source": 9,
+        "quote": "our engagement on this, and other issues, is continuing and we will continue to monitor the situation closely."
+      },
+      {
+        "source": 1,
+        "quote": "In the EU, Muse launches with popular global connectors alongside local connector partners across markets"
+      }
+    ],
+    "note": "Read Meta's full December 7, 2026 EU announcement; unlike its UK post, it names no specific European partner brands or per-country connector rosters."
+  },
+  {
+    "id": 31,
+    "line": 64,
+    "claim": "Meta launched its Muse personal AI agent on December 7, 2026 for adults aged 18 and older across the EU and Switzerland on mobile, web and WhatsApp.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 7, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai"
+      },
+      {
+        "source": 1,
+        "quote": "Chat with Muse in the app or directly in WhatsApp"
+      },
+      {
+        "source": 11,
+        "quote": "Meta said Monday that its popular AI agent Muse was now available in the European Union and Switzerland to adults 18 and older"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 65,
+    "claim": "Meta says each user gets an isolated cloud virtual machine and approval prompts, while European policies enable AI training by default and place transaction risks on users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you."
+      },
+      {
+        "source": 1,
+        "quote": "Above all, Muse asks for your go-ahead before important actions, like sending an email or making a purchase."
+      },
+      {
+        "source": 2,
+        "quote": "This setting is on when you first use Muse."
+      },
+      {
+        "source": 3,
+        "quote": "you bear all risk of financial loss arising from such actions and your use of Muse;"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 66,
+    "claim": "Muse launched with regional connectors including Carrefour and Accor while Brussels examines DMA links to Meta's core platforms and Ireland's DPC monitors AI agents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "For the European rollout it has teamed up with companies including the supermarket giant Carrefour and the Accor hotel group."
+      },
+      {
+        "source": 10,
+        "quote": "With ALL Accor now available in Muse, travelers can discover, plan and book their next stay across more than 45 Accor hotel brands"
+      },
+      {
+        "source": 4,
+        "quote": "discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA, particularly with obligations governing the relationship between its designated services and other services."
+      },
+      {
+        "source": 9,
+        "quote": "our engagement on this, and other issues, is continuing and we will continue to monitor the situation closely."
+      }
+    ]
+  }
+]

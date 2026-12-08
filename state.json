@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-08",
-  "next": "checker",
-  "post": "2026-12-08-meta-muse-ai-agent-eu-launch",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -289,6 +289,12 @@
     {
       "cycle": "2026-12-07-2",
       "post": "2026-12-07-arc-agi-2-grand-prize",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-08",
+      "post": "2026-12-08-meta-muse-ai-agent-eu-launch",
       "kind": "story",
       "status": "ready"
     }

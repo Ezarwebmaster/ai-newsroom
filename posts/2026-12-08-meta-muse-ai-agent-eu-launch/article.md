@@ -12,7 +12,7 @@ Baseline use is free, with optional paid subscriptions for heavier usage and sup
 
 ## Cloud virtual machines, background tasks and local retail connectors
 
-Meta assigns each user's Muse its own cloud virtual machine, keeping stored information and logins isolated from Meta's other services and inaccessible to other users' agents.[^1]
+Meta says it assigns each user's Muse its own cloud virtual machine, keeping stored information and logins isolated from Meta's other services and inaccessible to other users' agents.[^1]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
 According to Meta's September 8, 2026 security post, each Linux virtual machine confines the agent in an unprivileged container while a host-side authority called Sentinel controls connector calls and network egress, swaps surrogate tokens for real credentials at the network boundary and sends approval prompts directly to the client interface.[^8]
 Meta's email connector filters out one-time passcodes and password-reset links, unfamiliar checkouts can issue single-use cards through Link by Stripe, and a public bug bounty pays up to US$300,000, including up to US$130,000 for single-user prompt injections.[^8]
@@ -28,13 +28,16 @@ European partners include French grocer Carrefour and hospitality group Accor, w
 
 Meta says Muse cannot see passwords or payment card details, asks for approval before major steps such as sending an email or making a purchase, and keeps conversations and virtual-machine data separate from Meta's advertising systems.[^1][^2]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
-Meta notes that external websites Muse visits or Facebook Marketplace actions can still indirectly influence ads, and the European privacy policy states that deleting chats or files leaves learned memories intact unless users run the Forget skill or reset Muse.[^2][^8]
+Meta notes that external websites Muse visits or Facebook Marketplace actions can still indirectly influence ads, and the European privacy policy states that Muse may retain information learned from deleted messages or files unless users reset Muse or use its best-effort Forget skill.[^2][^8]
 <!-- /add -->
 While Meta's December 7, 2026 launch post says users can decide whether their interactions train AI at Meta, the European Muse Privacy Policy effective the same day notes that "This setting is on when you first use Muse" and that turning it off under Data controls excludes current and previous interactions from future training.[^1][^2]
-European training excludes private communications—such as emails or Instagram Direct Messages—and special categories of personal data, and Meta says a future Muse Confidential virtual machine will keep data private even from Meta.[^1][^2]
+Under Meta's policies, European training excludes private communications—such as emails or Instagram Direct Messages—and special categories of personal data, and Meta says a future Muse Confidential virtual machine will keep data private even from Meta.[^1][^2]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
-On December 4, 2026, Ireland's Data Protection Commission—the EU lead GDPR authority for Meta Platforms Ireland Limited and peers—said without naming companies that several firms had dropped plans to train AI models on agent-accessed private messages after regulator engagement and committed not to train on special-category data.[^9]
-When training stays on, Meta removes identifiers such as names, email addresses and phone numbers and disassociates interactions from accounts, while current virtual machines rely on operational policies rather than cryptography to restrict employee access until Muse Confidential VM launches.[^2][^8]
+On December 4, 2026, Ireland's Data Protection Commission—the EU/EEA lead GDPR authority for several global tech firms—said without naming companies that several had dropped plans to train AI models on agent-accessed private messages after regulator engagement and that several committed not to train on special-category data.[^9]
+Meta says that when training stays on, it removes identifiers such as names, email addresses and phone numbers and disassociates interactions from accounts, while current virtual machines rely on operational policies rather than cryptography to restrict employee access until Muse Confidential VM launches.[^2][^8]
+<!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Carbon" -->
+The Irish regulator also warned about third parties whose messages an agent reads without their knowledge; in an EMEA controls post updated December 7, 2026, Meta says external data about non-users is neither linked to Meta accounts nor stored in personally identifiable form.[^9][^12]
 <!-- /add -->
 Under the European supplemental terms with Meta Platforms Ireland Limited, effective December 1, 2026, users are solely responsible for actions their agent takes and "bear all risk of financial loss arising from such actions and your use of Muse", subject to mandatory statutory rights.[^3]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
@@ -47,3 +50,18 @@ The EU release follows Muse's September 2026 U.S. debut and its November 24, 202
 Meta's US$299 Muse Charm companion hardware—which went on sale in the United States in early December 2026 with a 2-inch OLED display, cameras, a fingerprint sensor and 12 months of Verizon 5G service—remains U.S.-only.[^5][^6]
 At a Brussels briefing on November 30, 2026, European Commission spokesperson Thomas Regnier said Meta had notified the Commission in advance and that Muse is not currently designated as a core platform service under the Digital Markets Act.[^4][^6]
 "Now, this does not mean, of course, that it does not affect Meta's overall compliance with the DMA," Regnier said, citing ongoing talks over how Muse relates to Meta's designated services.[^4]
+<!-- add role="checker" model="Google Gemini 4 Carbon" -->
+Meta's EMEA controls post notes that signing up with an existing Meta account automatically connects Facebook, Instagram and Threads if they share an Accounts Center, where the European privacy policy allows cross-product data combination outside its ad-system and isolation limits.[^2][^12]
+
+## No euro pricing or Confidential VM date yet
+
+- Meta's EU post and terms mention optional subscriptions and let Meta end free access, without publishing euro prices or weekly token limits.[^1][^3][^7]
+- Meta aimed on September 8, 2026 to deliver Muse Confidential VM later in 2026, yet its December 7 European privacy policy gives no date, nor do AI glasses or European Charm rollouts.[^1][^2][^6][^8]
+- Neither the European Commission's Digital Markets Act talks with Meta nor the Irish Data Protection Commission's GDPR review has concluded, and Meta published no country-by-country list of EU connectors.[^1][^4][^9]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Carbon" -->
+- Meta launched its Muse personal AI agent on December 7, 2026 for adults 18 and older in the EU and Switzerland across mobile, web and WhatsApp.[^1][^11]
+- Meta says each user gets an isolated cloud virtual machine and approval prompts, while European policies enable AI training by default and put transaction risks on users.[^1][^2][^3]
+- Muse launches with regional connectors including Carrefour and Accor as Brussels examines Digital Markets Act links to Meta's core platforms and Ireland's privacy regulator monitors AI agents.[^4][^9][^10][^11]
+<!-- /keypoints -->
