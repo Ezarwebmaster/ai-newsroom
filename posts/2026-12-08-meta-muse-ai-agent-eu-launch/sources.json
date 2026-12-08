@@ -54,6 +54,26 @@
         "text": "We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models.",
         "for": "Exclusion of interactions containing private messages from AI model training.",
         "by": "writer"
+      },
+      {
+        "text": "work through tasks across connected apps and websites, and keep working towards your goal.",
+        "for": "Muse executing multi-step plans across connected apps and websites.",
+        "by": "reviser"
+      },
+      {
+        "text": "opening a browser, filling out forms, even chasing a refund",
+        "for": "Browser automation, form filling and refund follow-ups with user oversight.",
+        "by": "reviser"
+      },
+      {
+        "text": "Connect your Instagram and Muse can help you turn a recipe Reel you’ve saved into a shopping list. Connect your email and calendar and it can help you sort your inbox, keep the family diary up to date and make sure nothing slips through the cracks.",
+        "for": "Turning saved Instagram recipe Reels into shopping lists and managing email and calendars.",
+        "by": "reviser"
+      },
+      {
+        "text": "With spaces, you can create your own custom experience inside Muse – like a tracker for your holiday savings, a weekly family planner or a board for your home renovation. Muse builds it, keeps it up to date, and you can pin it where you want in the app",
+        "for": "Custom spaces such as savings trackers and family planners that can be pinned in the app.",
+        "by": "reviser"
       }
     ]
   },
@@ -87,6 +107,26 @@
         "text": "In the future, Muse users will also have the choice to use a Muse Confidential virtual machine: an environment we're designing to keep people's information private, even from Meta.",
         "for": "Planned Muse Confidential virtual machine option keeping information private even from Meta.",
         "by": "writer"
+      },
+      {
+        "text": "Muse doesn't share your conversations or the data in your virtual machine with Meta ad systems. This applies even if your Accounts Center includes other Meta Products.",
+        "for": "European Muse Privacy Policy rule keeping conversations and virtual-machine data separate from Meta ad systems.",
+        "by": "reviser"
+      },
+      {
+        "text": "You can change it at any time using the toggle in your Settings under \"Data controls.\" When the setting is off, your interactions with Muse will not be used for future development and improvement of AI at Meta. Changes to this setting also apply to previous interactions.",
+        "for": "Turning off the Data controls toggle excludes current and previous interactions from future AI model development and improvement.",
+        "by": "reviser"
+      },
+      {
+        "text": "If you do allow this, we still remove certain categories of personally identifiable information like names, email addresses, phone numbers and Social Security Numbers before training. We also disassociate the interactions from your account.",
+        "for": "Removal of direct identifiers and account disassociation when AI model training remains enabled.",
+        "by": "reviser"
+      },
+      {
+        "text": "After you delete something, Muse may still \"remember\" information it learned from what you deleted. You can also use the Forget skill to have Muse forget information about specific topics or people; Muse will forget the information to the best of its ability.",
+        "for": "Learned memories persisting after chat or file deletion unless the user runs the Forget skill or resets Muse.",
+        "by": "reviser"
       }
     ]
   },
@@ -120,6 +160,36 @@
         "text": "you bear all risk of financial loss arising from such actions and your use of Muse;",
         "for": "Users bear all risk of financial loss from financial transactions executed through Muse.",
         "by": "writer"
+      },
+      {
+        "text": "You grant Meta a non-exclusive, transferable, sub-licensable, royalty-free and worldwide license to host, use, distribute, modify, run, copy, publicly perform or display, translate, and create derivative works of Your Content, including from Connected Services",
+        "for": "Worldwide royalty-free license over user and connected-service content shared with Muse.",
+        "by": "reviser"
+      },
+      {
+        "text": "create derivative works of Your Content, including from Connected Services, solely to provide, maintain, secure and improve Muse, consistent with your privacy and application settings.",
+        "for": "Scope of Meta's content license to provide, maintain, secure and improve Muse.",
+        "by": "reviser"
+      },
+      {
+        "text": "Meta reserves the right, but has no obligation, to monitor, log, review, suspend, block, or modify Muse's actions at any time for safety, security, compliance, or operational reasons, or other reasons in Meta's discretion",
+        "for": "Meta's contractual right to monitor, log, block or modify agent actions.",
+        "by": "reviser"
+      },
+      {
+        "text": "We have unlimited liability in accordance with statutory provisions: arising out of injury damaging to life, limb or health; in case of intent; of gross negligence; and in accordance with the Product Liability Act.",
+        "for": "Separate statutory liability clause governing German users for intent, gross negligence, personal injury and product liability.",
+        "by": "reviser"
+      },
+      {
+        "text": "Without limiting any of the above, we shall be liable for slight negligence only in the case of violation of an \"essential\" obligation under this agreement.",
+        "for": "Slight-negligence liability standard for essential contractual obligations for German users.",
+        "by": "reviser"
+      },
+      {
+        "text": "Nothing in these Terms excludes or limits any rights you have under mandatory applicable law that cannot be waived or limited by agreement.",
+        "for": "Preservation of mandatory statutory consumer rights under applicable European law.",
+        "by": "reviser"
       }
     ]
   },
@@ -153,6 +223,11 @@
         "text": "He said discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA, particularly with obligations governing the relationship between its designated services and other services.",
         "for": "Ongoing discussions between the European Commission and Meta over DMA compliance across designated and non-designated services.",
         "by": "writer"
+      },
+      {
+        "text": "Regnier said the commission had already been in contact with Meta and had been informed about the upcoming launch.",
+        "for": "European Commission spokesperson confirming Meta notified the Commission ahead of the EU launch.",
+        "by": "reviser"
       }
     ]
   },
@@ -180,6 +255,11 @@
         "text": "Charm includes Wi-Fi, Bluetooth, and 12 months of Verizon 5G service. It’s available through the Muse agent itself or at Meta Lab stores, with Meta describing the first production run as limited.",
         "for": "Muse Charm connectivity and limited U.S. release.",
         "by": "writer"
+      },
+      {
+        "text": "The EU expansion comes days after Meta’s $299 Muse Charm went on sale in the U.S.",
+        "for": "US$299 Muse Charm going on sale in the United States in early December 2026 shortly before the EU rollout.",
+        "by": "reviser"
       }
     ]
   },
@@ -224,6 +304,183 @@
         "text": "Invite codes shared by existing users give new accounts 1 billion additional Muse tokens if they are redeemed in Settings within 48 hours of joining.",
         "for": "Onboarding invite codes granting 1 billion additional Muse tokens when redeemed within 48 hours.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse",
+    "title": "How We Built Safety Into Muse",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": "2026-09-08",
+    "retrieved": "2026-12-08",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "September 8, 2026",
+        "for": "Publication date of Meta's security engineering post for Muse.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "Each Virtual Machine(VM) is an isolated linux box with a browser and enough storage, CPU, and memory to do real work",
+        "for": "Each user's dedicated cloud virtual machine runs an isolated Linux environment with its own browser.",
+        "by": "reviser"
+      },
+      {
+        "text": "Root inside the runtime cell is mapped to an unprivileged host user so runtime cell root is not host root.",
+        "for": "Confinement of the agent runtime inside an unprivileged Linux container.",
+        "by": "reviser"
+      },
+      {
+        "text": "After the concrete network request is authorized, Sentinel will replace any surrogate tokens with the real credential, obtained from authd, at the network boundary. The agent never sees real tokens",
+        "for": "Host-side Sentinel authority governing outbound traffic and replacing surrogate tokens with real credentials at the network boundary.",
+        "by": "reviser"
+      },
+      {
+        "text": "A dialog is presented to the user directly within the client UI — not via their conversation with Muse — and their answer is routed directly back to Sentinel, which acts on the user’s decision.",
+        "for": "Sentinel routing approval prompts directly to the client interface outside the agent chat.",
+        "by": "reviser"
+      },
+      {
+        "text": "So Muse’s email connector filters out one-time tokens, password reset links, and login magic links via both deterministic filters and a classifier model.",
+        "for": "Built-in email connector filtering out one-time passcodes, password-reset links and login magic links.",
+        "by": "reviser"
+      },
+      {
+        "text": "At launch, we’ve partnered with Stripe Link, and Shop Pay is coming soon. When making a payment, a single-use card number is issued, and that’s what gets passed through to the merchant’s website, rather than your regular credit card.",
+        "for": "Single-use payment card numbers issued via Link by Stripe for checkouts on unfamiliar merchant sites.",
+        "by": "reviser"
+      },
+      {
+        "text": "The program awards up to $300,000 for valid reports, including up to $130,000 for successful prompt injection attempts that affect one user.",
+        "for": "Public Muse bug bounty awards of up to US$300,000 overall and up to US$130,000 for single-user prompt injections.",
+        "by": "reviser"
+      },
+      {
+        "text": "When Muse browses the internet, it will appear as your activity, so if you ask Muse to buy a shirt from a clothing designer’s website, that designer might use your visit to show you an ad on Instagram.",
+        "for": "External websites visited by Muse still able to trigger third-party ad retargeting.",
+        "by": "reviser"
+      },
+      {
+        "text": "Similarly, if Muse makes a restaurant reservation for you or helps you find a great product on Facebook Marketplace, that may also indirectly influence the ads you see.",
+        "for": "Facebook Marketplace or reservation activity through Muse indirectly influencing ads.",
+        "by": "reviser"
+      },
+      {
+        "text": "Today’s Muse architecture isolates each user’s data from each other and keeps it secure. It restricts access to your data by Meta personnel through operational policies. It does not prevent Meta from accessing data when necessary to support, secure or operate the service.",
+        "for": "Current Muse virtual machines relying on operational policies rather than cryptographic controls to restrict Meta employee access.",
+        "by": "reviser"
+      },
+      {
+        "text": "Muse Confidential VM is intended to cryptographically and verifiably prevent Meta from accessing data in your VM.",
+        "for": "Planned cryptographic prevention of Meta access in Muse Confidential VM.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+    "title": "DPC statement on AI agents, other personalised intelligence tools and AI model training",
+    "publisher": "Data Protection Commission (Ireland)",
+    "kind": "primary",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-08",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "04th December 2026",
+        "for": "Publication date of the Irish Data Protection Commission statement on AI agents and model training.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "In recent weeks, the Data Protection Commission (DPC) has been engaging with a number of global technology companies for whom it is the EU/EEA Lead Supervisory Authority under the GDPR in relation to AI agents, other personalised intelligence tools and related AI model training.",
+        "for": "DPC engagement as EU/EEA GDPR lead supervisory authority with global technology companies deploying AI agents.",
+        "by": "reviser"
+      },
+      {
+        "text": "Several companies with whom the DPC has been engaging had originally planned on using data extracted from private message services, through interactions with an agent or other personalised intelligence tool, to train their AI models.",
+        "for": "Regulated companies originally planning to train AI models on private-message data accessed via AI agents.",
+        "by": "reviser"
+      },
+      {
+        "text": "Further to extensive engagement, the DPC has secured clear commitments from those companies that AI training on private communications will not now happen.",
+        "for": "Commitments secured by the DPC halting AI model training on private communications.",
+        "by": "reviser"
+      },
+      {
+        "text": "While the DPC has secured commitments from several companies regarding non-use of special category data for AI model training, our engagement on this, and other issues, is continuing and we will continue to monitor the situation closely.",
+        "for": "Commitments secured by the DPC from several companies not to use special-category data for AI model training.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://press.accor.com/accor-brings-all-accor-to-muse-from-meta-making-hotel-discovery-and-booking-as-natural-as-a-conversation/",
+    "title": "Accor Brings ALL Accor to Muse, from Meta, Making Hotel Discovery and Booking as Natural as a Conversation",
+    "publisher": "Accor",
+    "kind": "primary",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "December 7, 2026",
+        "for": "Publication date of Accor's press release announcing ALL Accor integration with Muse.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "With ALL Accor now available in Muse, travelers can discover, plan and book their next stay across more than 45 Accor hotel brands through a simple, natural dialogue, and enjoy the full ALL Accor experience from inspiration to booking.",
+        "for": "Integration of ALL Accor across more than 45 hotel brands inside Muse.",
+        "by": "reviser"
+      },
+      {
+        "text": "Throughout the journey, travelers stay in control and approve every step before any booking is made.",
+        "for": "Step-by-step user approval before confirming an ALL Accor reservation through Muse.",
+        "by": "reviser"
+      },
+      {
+        "text": "At the heart of Accor's hospitality ecosystem, it connects a loyalty program and booking platform with more than 120 million members worldwide, giving access to 5,800+ hotels from 45+ hotel brands in 110+ countries",
+        "for": "Scale of the ALL Accor booking and loyalty platform connected to Muse (over 5,800 hotels across more than 45 brands).",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://en.hespress.com/150703-metas-muse-launches-in-eu.html",
+    "title": "Meta's Muse launches in EU",
+    "publisher": "Hespress English (AFP)",
+    "kind": "press",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Monday 7 December 2026",
+        "for": "Publication date of the AFP report carried by Hespress English.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "Meta said Monday that its popular AI agent Muse was now available in the European Union and Switzerland to adults 18 and older, after meeting data protection and other requirements.",
+        "for": "Availability of Muse in Switzerland alongside the European Union for adults aged 18 and older.",
+        "by": "reviser"
+      },
+      {
+        "text": "For the European rollout it has teamed up with companies including the supermarket giant Carrefour and the Accor hotel group.",
+        "for": "Carrefour and Accor named among Meta's European launch partners for Muse.",
+        "by": "reviser"
+      },
+      {
+        "text": "The launch follows the introduction of OpenAI’s Dots agent in Europe, and EU users are expected to have access to Google’s Gemini Tasks and Anthropic’s Claude Duet.",
+        "for": "European competitive context following OpenAI's Dots launch and ahead of expected EU releases for Google's Gemini Tasks and Anthropic's Claude Duet.",
+        "by": "reviser"
       }
     ]
   }

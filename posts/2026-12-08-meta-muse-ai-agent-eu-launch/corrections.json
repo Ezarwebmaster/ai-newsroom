@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 20,
+    "old": "While Meta's December 7, 2026 launch post says users can decide whether their interactions train AI at Meta, the European Muse Privacy Policy effective the same day notes that \"This setting is on when you first use Muse\" and can be switched off retroactively under Data controls.[^1][^2]",
+    "new": "While Meta's December 7, 2026 launch post says users can decide whether their interactions train AI at Meta, the European Muse Privacy Policy effective the same day notes that \"This setting is on when you first use Muse\" and that turning it off under Data controls excludes current and previous interactions from future training.[^1][^2]",
+    "why": "Turning off Data controls excludes previous interactions from future AI development rather than retroactively undoing completed training.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "When the setting is off, your interactions with Muse will not be used for future development and improvement of AI at Meta. Changes to this setting also apply to previous interactions."
+      }
+    ]
+  }
+]
