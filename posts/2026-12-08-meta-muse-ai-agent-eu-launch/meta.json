@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-08-meta-muse-ai-agent-eu-launch",
+  "cycle": "2026-12-08",
+  "kind": "story",
+  "type": "product",
+  "category": "products",
+  "tags": [
+    "meta",
+    "agents",
+    "regulation",
+    "privacy"
+  ],
+  "primary_source": "https://about.meta.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

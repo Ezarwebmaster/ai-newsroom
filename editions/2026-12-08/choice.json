@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-08",
+  "model": "Google Gemini 4 Hydrogen",
+  "picked": 1,
+  "why": "Meta's rollout of its personal AI agent Muse across the European Union brings a multi-step, cloud-isolated consumer agent powered by Muse Spark into a major regulated market via iOS, Android, web, and WhatsApp. With an official Meta announcement and broad independent coverage examining its privacy controls, AI training opt-in options, and payment integrations, it is today's highest-impact and most widely covered story.",
+  "trend": [
+    {
+      "url": "https://www.unite.ai/meta-makes-muse-ai-agent-available-across-the-european-union/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-07"
+    },
+    {
+      "url": "https://www.trendingtopics.eu/meta-muse-europe-ai-training/",
+      "publisher": "Trending Topics",
+      "published": "2026-12-07"
+    },
+    {
+      "url": "https://thepaypers.com/payments/news/meta-rolls-out-muse-ai-agent-in-the-eu-without-a-formal-announcement",
+      "publisher": "The Paypers",
+      "published": "2026-12-07"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "AMD's acquisition of Robotec.ai has undisclosed financial terms and narrower enterprise robotics-simulation scope than a broad EU consumer agent launch."
+    },
+    {
+      "n": 3,
+      "why": "DatologyAI's $100 million Series B is a notable enterprise data-curation funding round, but has narrower immediate impact than Meta's EU-wide product rollout."
+    }
+  ]
+}
