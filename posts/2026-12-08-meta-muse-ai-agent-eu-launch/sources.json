@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "url": "https://about.meta.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 7, 2026",
+        "for": "Publication date of Meta's EU launch announcement for Muse.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Muse is available to anyone aged 18 and over in the EU from today on iOS, Android and muse.ai, and is coming to Meta’s AI glasses in the months ahead. It’s free to use for most of what people need, with subscription plans for those who want to do even more.",
+        "for": "EU rollout to adults aged 18 and older on mobile and web, upcoming AI glasses support and free baseline tier with paid subscriptions.",
+        "by": "writer"
+      },
+      {
+        "text": "Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark – the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans",
+        "for": "WhatsApp access and Muse Spark from Meta Superintelligence Labs powering multi-step planning.",
+        "by": "writer"
+      },
+      {
+        "text": "Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them.",
+        "for": "Dedicated cloud virtual machine isolating user information and logins.",
+        "by": "writer"
+      },
+      {
+        "text": "For tasks that take more time, Muse keeps working after you close the app, coming back when something changes or it needs your approval.",
+        "for": "Muse continuing multi-step background tasks after the app is closed.",
+        "by": "writer"
+      },
+      {
+        "text": "In the EU, Muse launches with popular global connectors alongside local connector partners across markets, bringing together the apps people use around the world with the brands and retailers they rely on closer to home.",
+        "for": "EU launch combining global connectors with local brand and retail partners across European markets.",
+        "by": "writer"
+      },
+      {
+        "text": "Above all, Muse asks for your go-ahead before important actions, like sending an email or making a purchase.",
+        "for": "User approval prompt before major actions such as sending emails or making purchases.",
+        "by": "writer"
+      },
+      {
+        "text": "Your conversations with Muse, and the data in your virtual machine, aren’t shared with Meta’s advertising systems. Muse also has no visibility into people’s passwords or payment methods.",
+        "for": "Separation of Muse data from Meta's advertising systems and lack of access to passwords or payment details.",
+        "by": "writer"
+      },
+      {
+        "text": "We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models.",
+        "for": "Exclusion of interactions containing private messages from AI model training.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://muse.ai/privacy-eu?locale=en_US",
+    "title": "Muse Privacy Policy",
+    "publisher": "Meta",
+    "kind": "docs",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Effective December 7, 2026",
+        "for": "Effective date of Meta's European Region Muse Privacy Policy.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "You decide whether we can use your interactions with Muse to train and improve our AI models. This setting is on when you first use Muse.",
+        "for": "AI model training on Muse interactions is enabled by default on first use in the European Region.",
+        "by": "writer"
+      },
+      {
+        "text": "Interactions with Muse that we use in training are limited to those which do not include private communications or special categories of data.",
+        "for": "European training exclusion for private communications and special categories of personal data.",
+        "by": "writer"
+      },
+      {
+        "text": "In the future, Muse users will also have the choice to use a Muse Confidential virtual machine: an environment we're designing to keep people's information private, even from Meta.",
+        "for": "Planned Muse Confidential virtual machine option keeping information private even from Meta.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://muse.ai/terms-eu-uk?locale=en_US",
+    "title": "Muse Supplemental Terms of Service (EU/UK/Australia/New Zealand)",
+    "publisher": "Meta",
+    "kind": "docs",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Effective December 1, 2026",
+        "for": "Effective date of the Muse Supplemental Terms of Service for the European region.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "These Terms are a legally binding agreement between you and Meta Platforms Ireland Limited (if you live in the European region)",
+        "for": "Meta Platforms Ireland Limited as the contracting entity for European region users.",
+        "by": "writer"
+      },
+      {
+        "text": "You are also solely responsible for the actions Muse takes or directs in furtherance of those instructions, goals and guidance in connection with your access and use of Muse.",
+        "for": "Users bear sole responsibility for actions Muse takes or directs on their behalf.",
+        "by": "writer"
+      },
+      {
+        "text": "you bear all risk of financial loss arising from such actions and your use of Muse;",
+        "for": "Users bear all risk of financial loss from financial transactions executed through Muse.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.aa.com.tr/en/science-technology/eu-in-talks-with-meta-over-compliance-implications-of-muse-ai-launch/4142840",
+    "title": "EU in talks with Meta over compliance implications of Muse AI launch",
+    "publisher": "Anadolu Agency",
+    "kind": "press",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "30 November 2026",
+        "for": "Date of the Brussels press briefing on Meta's upcoming EU launch of Muse.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Speaking at a Brussels briefing, spokesperson Thomas Regnier said the launch of the product was a decision for the company, adding that Muse is not currently subject to the EU's Digital Markets Act (DMA) as it has not been designated as a core platform service.",
+        "for": "European Commission spokesperson Thomas Regnier confirming Muse is not currently designated as a core platform service under the DMA.",
+        "by": "writer"
+      },
+      {
+        "text": "Now, this does not mean, of course, that it does not affect Meta's overall compliance with the DMA,",
+        "for": "Regnier's statement that launching Muse may still affect Meta's overall DMA compliance.",
+        "by": "writer"
+      },
+      {
+        "text": "He said discussions with Meta are ongoing over how the launch of Muse could affect the company's overall compliance with the DMA, particularly with obligations governing the relationship between its designated services and other services.",
+        "for": "Ongoing discussions between the European Commission and Meta over DMA compliance across designated and non-designated services.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+    "title": "Meta just expanded its Muse AI agent",
+    "publisher": "9to5Mac",
+    "kind": "press",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Users can customize Muse’s name, appearance, and personality, then chat with the same agent in the Muse app or WhatsApp. Meta says its memory carries across both.",
+        "for": "Customization options and shared memory across the standalone Muse app and WhatsApp.",
+        "by": "writer"
+      },
+      {
+        "text": "the pocketable device gives Muse its own hardware, with a 2-inch OLED display, front and rear cameras, and a fingerprint sensor.",
+        "for": "Hardware specifications of Meta's US$299 Muse Charm companion device.",
+        "by": "writer"
+      },
+      {
+        "text": "Charm includes Wi-Fi, Bluetooth, and 12 months of Verizon 5G service. It’s available through the Muse agent itself or at Meta Lab stores, with Meta describing the first production run as limited.",
+        "for": "Muse Charm connectivity and limited U.S. release.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+    "title": "Meta's Muse AI Agent App Now Available in the EU",
+    "publisher": "MacRumors",
+    "kind": "press",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Muse launched in the U.S. in September and reached the UK on November 24.",
+        "for": "Prior rollout dates for Muse in the United States and the United Kingdom.",
+        "by": "writer"
+      },
+      {
+        "text": "The European Commission said on November 30 that Meta had informed it of the upcoming release, and that Muse isn't currently a designated core platform service under the Digital Markets Act. The $299 Muse Charm remains US-only.",
+        "for": "Advance notice to the European Commission, DMA core platform service status and US$299 Muse Charm remaining U.S.-only.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://thepaypers.com/payments/news/meta-rolls-out-muse-ai-agent-in-the-eu-without-a-formal-announcement",
+    "title": "Meta rolls out Muse AI agent in the EU without a formal announcement",
+    "publisher": "The Paypers",
+    "kind": "press",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-08",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The German App Store listing, titled 'Muse von Meta', carries an 18+ age rating and lists in-app purchases.",
+        "for": "German App Store listing details, 18+ age rating and in-app purchases.",
+        "by": "writer"
+      },
+      {
+        "text": "Invite codes shared by existing users give new accounts 1 billion additional Muse tokens if they are redeemed in Settings within 48 hours of joining.",
+        "for": "Onboarding invite codes granting 1 billion additional Muse tokens when redeemed within 48 hours.",
+        "by": "writer"
+      }
+    ]
+  }
+]
