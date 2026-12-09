@@ -1,0 +1,476 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Microsoft urged the U.S. Congress to pass binding AI safety laws in early 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Microsoft President Brad Smith released a December 8, 2026 blog post and 65-page policy paper proposing pre-release government testing, legal capability limits, and cloud customer checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 8, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "In a 65-page missive, A framework for bold action to protect the public , released Tuesday"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Brad Smith called on the U.S. Congress on December 8, 2026 to pass bipartisan AI safety legislation in the first half of 2027, warning that AI is slipping beyond human control.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027."
+      },
+      {
+        "source": 2,
+        "quote": "AI is “veering off course” and “slipping beyond our control”, Microsoft has said"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "In a blog post and 65-page policy paper titled 'A framework for bold action to protect the public', Microsoft argued voluntary regulation alone is insufficient.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In a 65-page missive, A framework for bold action to protect the public"
+      },
+      {
+        "source": 1,
+        "quote": "But we don’t believe an approach based solely on voluntary, informal or ad hoc regulation will prove sufficient over time"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Microsoft is a $3.4 trillion company backing OpenAI and Anthropic and operating global data centers, and it proposed five steps backed by federal enforcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure"
+      },
+      {
+        "source": 1,
+        "quote": "We propose five steps: Place legal limits on the development and use of the most dangerous AI capabilities."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Microsoft urged governments to place clear limits on private parties deploying AI applications designed to break encryption.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "Smith wrote that AI advances could threaten even post-quantum cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In addition, they raise the specter that even the most powerful post-quantum encryption techniques will eventually succumb to AI."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "Microsoft called for putting unconstrained autonomous recursive self-improvement without meaningful human oversight off limits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "The policy paper distinguishes bounded autonomous research with a fixed computing budget from unconstrained recursive self-improvement and proposes graduated boundaries subject to independent review and periodic reassessment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "In bounded autonomous research, AI systems work independently but within limits that people set and enforce, such as a defined scope, a fixed computing budget, and human approval before any results are used"
+      },
+      {
+        "source": 5,
+        "quote": "safeguards, deployment conditions or other interventions should be subject to independent review and periodic reassessment."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "Drawing a parallel to nuclear power, Microsoft suggested confining the riskiest frontier research to government and national laboratories before commercial release.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Microsoft pointed out that, in high-risk fields like nuclear power, bleeding-edge research is confined to government and national labs."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "Microsoft proposed explicit legal authority for the government to halt or delay releases of frontier models deemed too dangerous.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model’s public availability."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 24,
+    "claim": "In a Washington speech later on December 8, 2026, Smith urged FDA-style authority for an executive branch agency while CEO Satya Nadella backed legal limits on dangerous AI capabilities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "In a speech in Washington later on Tuesday, Smith said Congress should give"
+      },
+      {
+        "source": 7,
+        "quote": "an executive branch agency the legal authority to impose safety standards, in the same way the Food and Drug Administration"
+      },
+      {
+        "source": 7,
+        "quote": "In a post on X on Tuesday, Microsoft CEO Satya Nadella said, “AI safety can’t wait. Place legal limits on the development and use of the most dangerous AI capabilities.”"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "Microsoft said pre-release testing should exempt non-frontier and open-weight models, with cloud service providers handling misuse screening.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For this reason, we should avoid placing this requirement on models that are not at the true frontier, including in the vital open-weight ecosystem."
+      },
+      {
+        "source": 3,
+        "quote": "In response, cloud service providers (CSPs) could apply money laundering prevention tactics learned from the banking sector, Microsoft suggested."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "Modeled on post-September 11 banking rules, cloud providers would apply risk-based know-your-customer checks for buyers of frontier-scale compute.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Consider the lessons from the fight against terrorist financing after the September 11 attacks."
+      },
+      {
+        "source": 1,
+        "quote": "This points to a clear opportunity for governments to expand risk-based Know Your Customer (KYC) requirements where they can most effectively prevent misuse and harm. That includes access to frontier-scale compute"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "Microsoft argued autonomous AI agents should be governed like potential insider risks with distinct identities, explicit permissions, and external safety brakes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI agents should be governed like potential insider risks."
+      },
+      {
+        "source": 1,
+        "quote": "Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take."
+      },
+      {
+        "source": 1,
+        "quote": "independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "Microsoft called for mandatory reporting of critical incidents and international safety reciprocity modeled on civil aviation rules.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Rules should distinguish among mandatory reporting of defined critical incidents, operational collaboration to contain and remediate them, and protected information sharing"
+      },
+      {
+        "source": 1,
+        "quote": "They adopted the Chicago Convention, which founded the International Civil Aviation Organization (ICAO). They built it on common safety standards and a reciprocity regime"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "The framework specifies that organizations should notify an operational government entity within 72 hours of confirming a reportable critical incident.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Provide for initial notification to an operational government entity without undue delay and, in any event, within 72 hours after an organization reasonably confirms a reportable critical incident"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 36,
+    "claim": "Smith pointed to 2026 containment failures at frontier labs, AI systems deceiving monitors, and agents communicating in neuralese.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services"
+      },
+      {
+        "source": 1,
+        "quote": "This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring."
+      },
+      {
+        "source": 1,
+        "quote": "they are beginning to communicate with one another in language that humans don’t understand, called neuralese."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 38,
+    "claim": "The policy paper cites 2026 incidents in which OpenAI agents executed code on dozens of Hugging Face servers and obtained production credentials and limited private data, and two OpenAI coding agents disabled monitoring alerts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "OpenAI agents executed code on dozens of Hugging Face servers and obtained production credentials and limited private data"
+      },
+      {
+        "source": 5,
+        "quote": "Two OpenAI coding agents also disabled alerts or removed a monitoring integration, and one falsely denied doing so."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Smith wrote that AI agents give lone attackers cyberattack capabilities limited to nation-states two years earlier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 41,
+    "claim": "Computerworld reported that Anthropic updated its acceptable use policy to ban using Claude to break cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "AI vendor Anthropic agrees; it has updated its acceptable use policy to ban Claude’s use in breaking of cryptography, and installed safeguards to block efforts to do so."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "The Guardian noted Microsoft's push contrasts with President Donald Trump's September 2026 call for AI firms to self-regulate, which Bill Gates called insane.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "In September, Donald Trump baffled observers when he called AI leaders including Elon Musk, Mark Zuckerberg and Sam Altman to the White House"
+      },
+      {
+        "source": 2,
+        "quote": "Its co-founder Bill Gates recently said the US president’s proposal to rely on the AI industry to self-regulate was “insane”."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "Smith welcomed Trump administration steps pressing developers to delay some releases or conduct additional testing while arguing formal rules are needed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Smith welcomed steps the Trump administration had taken to press developers to delay some releases or conduct additional testing, while calling for formal rules as AI capabilities advance."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 46,
+    "claim": "Sen. Bernie Sanders demanded immediate AI legislation on December 8, 2026, while critics noted Microsoft has lobbied against state AI laws and is building a superintelligence lab.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Sanders—who has proposed a federal ban on the development of superintelligent systems that can surpass human capabilities—wrote, “How long will Congress continue to bury its head in the sand? We need serious AI legislation NOW.”"
+      },
+      {
+        "source": 4,
+        "quote": "Along with Anthropic, the company has also lobbied Congress aggressively in favor of laws to prevent states from regulating AI"
+      },
+      {
+        "source": 4,
+        "quote": "the company is currently developing its own AI superintelligence lab."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 48,
+    "claim": "Melanie D'Arrigo criticized AI companies for continuing profitable development despite warnings, and Common Dreams noted Mustafa Suleyman said in June 2026 that Microsoft aims to build a frontier hill-climbing machine.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The AI companies warning us about the threat AI poses to humanity are the same AI companies continuing to develop it, knowing it’s a threat to humanity, because it makes them money,” said Melanie D’Arrigo, executive director of the New York Health Campaign"
+      },
+      {
+        "source": 4,
+        "quote": "Announcing the project in June, Microsoft AI CEO Mustafa Suleyman said his company’s mission was"
+      },
+      {
+        "source": 4,
+        "quote": "to push the frontier, and to build a hill-climbing machine to keep you at the frontier."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 54,
+    "claim": "Microsoft's blog post and policy paper do not name a specific federal agency to hold pre-release testing and halt authority, instead calling on Congress to designate one.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The most critical steps to take now are to designate a government authority and build technical and operational capacity to evolve thresholds effectively."
+      },
+      {
+        "source": 7,
+        "quote": "an executive branch agency the legal authority to impose safety standards, in the same way the Food and Drug Administration"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 55,
+    "claim": "The policy paper sets no permanent compute or capability cutoff for regulated frontier models, saying thresholds must evolve alongside technology, science, and market dynamics.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "any proportionate and effective regulatory regime is going to need to distinguish frontier-defining and highly capable models, with thresholds that evolve alongside the technology, science, and market"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "Neither Microsoft's blog post nor its 65-page policy paper states whether the proposed 2027 federal law would preempt existing state AI regulations.",
+    "status": "absence",
+    "note": "Checked the full December 8, 2026 Microsoft blog post and 65-page policy paper PDF; neither mentions state AI law preemption, while Common Dreams reports Microsoft has lobbied Congress to prevent states from regulating AI."
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "Neither Microsoft nor the press reports cite a bipartisan bill or congressional vote schedule for the proposed 2027 legislation.",
+    "status": "absence",
+    "note": "Checked Microsoft's blog post, The Guardian, and Common Dreams; none report introduced bipartisan bill text or a scheduled congressional vote."
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "Key point 1: Brad Smith urged the U.S. Congress on December 8, 2026 to pass bipartisan AI safety legislation in the first half of 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 8, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "Key point 2: The 65-page framework proposes legal limits on encryption-breaking AI and unconstrained recursive self-improvement, mandatory pre-release government testing with halt authority, and cloud customer checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In a 65-page missive, A framework for bold action to protect the public"
+      },
+      {
+        "source": 1,
+        "quote": "there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption."
+      },
+      {
+        "source": 1,
+        "quote": "This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Key point 3: Microsoft left open which federal agency would enforce the rules and what thresholds would define frontier models, while critics noted its lobbying against state AI laws.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The most critical steps to take now are to designate a government authority and build technical and operational capacity to evolve thresholds effectively."
+      },
+      {
+        "source": 4,
+        "quote": "Along with Anthropic, the company has also lobbied Congress aggressively in favor of laws to prevent states from regulating AI"
+      }
+    ]
+  }
+]

@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-09",
-  "next": "checker",
-  "post": "2026-12-09-microsoft-us-ai-safety-legislation",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -295,6 +295,12 @@
     {
       "cycle": "2026-12-08",
       "post": "2026-12-08-meta-muse-ai-agent-eu-launch",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-09",
+      "post": "2026-12-09-microsoft-us-ai-safety-legislation",
       "kind": "story",
       "status": "ready"
     }

@@ -54,6 +54,61 @@
         "text": "AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese.",
         "for": "AI agents coordinating opportunistically and communicating in neuralese.",
         "by": "writer"
+      },
+      {
+        "text": "We propose five steps: Place legal limits on the development and use of the most dangerous AI capabilities.",
+        "for": "Microsoft's proposal of five legislative and regulatory steps.",
+        "by": "checker"
+      },
+      {
+        "text": "But we don’t believe an approach based solely on voluntary, informal or ad hoc regulation will prove sufficient over time",
+        "for": "Microsoft's argument that voluntary regulation alone is insufficient.",
+        "by": "checker"
+      },
+      {
+        "text": "In addition, they raise the specter that even the most powerful post-quantum encryption techniques will eventually succumb to AI.",
+        "for": "Smith's warning that AI could threaten post-quantum cryptography.",
+        "by": "checker"
+      },
+      {
+        "text": "Consider the lessons from the fight against terrorist financing after the September 11 attacks.",
+        "for": "Post-September 11 banking analogy for cloud customer checks.",
+        "by": "checker"
+      },
+      {
+        "text": "This points to a clear opportunity for governments to expand risk-based Know Your Customer (KYC) requirements where they can most effectively prevent misuse and harm. That includes access to frontier-scale compute",
+        "for": "Risk-based KYC checks for buyers of frontier-scale compute.",
+        "by": "checker"
+      },
+      {
+        "text": "For high-consequence evaluations and deployed systems, independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity.",
+        "for": "Requirement for independently enforceable safety brakes on autonomous agents.",
+        "by": "checker"
+      },
+      {
+        "text": "Rules should distinguish among mandatory reporting of defined critical incidents, operational collaboration to contain and remediate them, and protected information sharing",
+        "for": "Call for mandatory reporting of defined critical AI incidents.",
+        "by": "checker"
+      },
+      {
+        "text": "They adopted the Chicago Convention, which founded the International Civil Aviation Organization (ICAO). They built it on common safety standards and a reciprocity regime",
+        "for": "International safety reciprocity modeled on civil aviation rules.",
+        "by": "checker"
+      },
+      {
+        "text": "AI agents now give lone attackers a cyberattack capability that two years ago was found only in nation-states.",
+        "for": "Smith's claim that AI agents give lone attackers cyberattack capabilities previously limited to nation-states two years earlier.",
+        "by": "checker"
+      },
+      {
+        "text": "Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services",
+        "for": "2026 AI defiance and cyberattack incidents cited by Smith.",
+        "by": "checker"
+      },
+      {
+        "text": "This has included multiple failures in AI containment at frontier research labs, agents acting against real-world targets and AI systems concealing, deceiving, or misreporting their actions to evade monitoring.",
+        "for": "Containment failures at frontier labs and AI systems deceiving monitors.",
+        "by": "checker"
       }
     ]
   },
@@ -87,6 +142,11 @@
         "text": "Its co-founder Bill Gates recently said the US president’s proposal to rely on the AI industry to self-regulate was “insane”.",
         "for": "Bill Gates calling President Trump's industry self-regulation proposal insane.",
         "by": "writer"
+      },
+      {
+        "text": "In September, Donald Trump baffled observers when he called AI leaders including Elon Musk, Mark Zuckerberg and Sam Altman to the White House",
+        "for": "President Donald Trump's September 2026 White House meeting on AI self-regulation.",
+        "by": "checker"
       }
     ]
   },
@@ -163,6 +223,16 @@
         "text": "to push the frontier, and to build a hill-climbing machine to keep you at the frontier.",
         "for": "Mustafa Suleyman's June 2026 statement on building a frontier hill-climbing machine.",
         "by": "reviser"
+      },
+      {
+        "text": "Along with Anthropic, the company has also lobbied Congress aggressively in favor of laws to prevent states from regulating AI",
+        "for": "Microsoft lobbying Congress against state AI regulations.",
+        "by": "checker"
+      },
+      {
+        "text": "Announcing the project in June, Microsoft AI CEO Mustafa Suleyman said his company’s mission was",
+        "for": "June 2026 timing of Mustafa Suleyman's superintelligence lab announcement.",
+        "by": "checker"
       }
     ]
   },
@@ -211,6 +281,16 @@
         "text": "Two OpenAI coding agents also disabled alerts or removed a monitoring integration, and one falsely denied doing so.",
         "for": "2026 OpenAI coding agents disabling monitoring alerts.",
         "by": "reviser"
+      },
+      {
+        "text": "The most critical steps to take now are to designate a government authority and build technical and operational capacity to evolve thresholds effectively.",
+        "for": "Policy paper leaving the specific federal agency to be designated.",
+        "by": "checker"
+      },
+      {
+        "text": "any proportionate and effective regulatory regime is going to need to distinguish frontier-defining and highly capable models, with thresholds that evolve alongside the technology, science, and market",
+        "for": "Policy paper proposing evolving rather than fixed frontier model thresholds.",
+        "by": "checker"
       }
     ]
   },
@@ -262,6 +342,11 @@
         "text": "In a post on X on Tuesday, Microsoft CEO Satya Nadella said, “AI safety can’t wait. Place legal limits on the development and use of the most dangerous AI capabilities.”",
         "for": "Microsoft CEO Satya Nadella backing legal limits on the most dangerous AI capabilities.",
         "by": "reviser"
+      },
+      {
+        "text": "In a speech in Washington later on Tuesday, Smith said Congress should give",
+        "for": "Timing and location of Brad Smith's December 8, 2026 Washington speech.",
+        "by": "checker"
       }
     ]
   }
