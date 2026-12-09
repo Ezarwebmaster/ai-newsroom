@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-09-microsoft-us-ai-safety-legislation",
+  "cycle": "2026-12-09",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "microsoft",
+    "regulation",
+    "safety",
+    "agents"
+  ],
+  "primary_source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

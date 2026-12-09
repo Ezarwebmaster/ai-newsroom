@@ -1,0 +1,38 @@
+{
+  "cycle": "2026-12-09",
+  "model": "Google Gemini 4 Carbon",
+  "picked": 1,
+  "why": "Microsoft's call for bipartisan U.S. AI safety legislation in the first half of 2027 puts a major frontier cloud and AI backer on record urging mandatory pre-release government model evaluations, federal authority to halt unsafe frontier releases, legal limits on dangerous capabilities, and cloud customer checks. Backed by an official post and 65-page white paper, it draws broad global coverage and introduces a U.S. legislative blueprint distinct from recent stories.",
+  "trend": [
+    {
+      "url": "https://www.aa.com.tr/en/artificial-intelligence/ai-is-slipping-beyond-our-control-microsoft-president-warns-urges-us-safeguards/4151901",
+      "publisher": "Anadolu Agency",
+      "published": "2026-12-08"
+    },
+    {
+      "url": "https://www.commondreams.org/news/microsoft-ai-regulation",
+      "publisher": "Common Dreams",
+      "published": "2026-12-08"
+    },
+    {
+      "url": "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-08"
+    },
+    {
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/microsoft-brad-smith-urges-mandatory-safety-testing-advanced-ai-10997853/",
+      "publisher": "The Indian Express",
+      "published": "2026-12-09"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Google DeepMind's Nano Banana 3 adds layered image editing and transparent backgrounds across Gemini and creative tools, an iterative model update with narrower impact than Microsoft's legislative push."
+    },
+    {
+      "n": 3,
+      "why": "Ceres emerged from stealth with $65 million for photonic inference chips, with its live LLM demo set for March 2027, giving it narrower immediate impact."
+    }
+  ]
+}
