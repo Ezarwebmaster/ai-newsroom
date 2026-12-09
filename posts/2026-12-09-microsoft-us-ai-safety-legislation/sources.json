@@ -153,6 +153,115 @@
         "text": "And while warning of the dangers of unchecked AI development, the company is currently developing its own AI superintelligence lab.",
         "for": "Criticism noting Microsoft is developing its own AI superintelligence lab.",
         "by": "writer"
+      },
+      {
+        "text": "The AI companies warning us about the threat AI poses to humanity are the same AI companies continuing to develop it, knowing it’s a threat to humanity, because it makes them money,” said Melanie D’Arrigo, executive director of the New York Health Campaign",
+        "for": "Melanie D'Arrigo's criticism that AI companies keep developing profitable systems despite warnings.",
+        "by": "reviser"
+      },
+      {
+        "text": "to push the frontier, and to build a hill-climbing machine to keep you at the frontier.",
+        "for": "Mustafa Suleyman's June 2026 statement on building a frontier hill-climbing machine.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf",
+    "title": "AI Safety Can't Wait: A framework for bold action to protect the public",
+    "publisher": "Microsoft",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "DECEMBER 2026",
+        "for": "Publication month and year on the cover of Microsoft's policy paper.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "Governments should establish graduated boundaries for autonomous AI research and development, preserving the benefits of human-directed, AI-assisted research while applying stronger safeguards and limits as autonomy, capability, and risk increase.",
+        "for": "Graduated boundaries for autonomous AI research and development.",
+        "by": "reviser"
+      },
+      {
+        "text": "safeguards, deployment conditions or other interventions should be subject to independent review and periodic reassessment.",
+        "for": "Independent review and periodic reassessment of interventions.",
+        "by": "reviser"
+      },
+      {
+        "text": "In bounded autonomous research, AI systems work independently but within limits that people set and enforce, such as a defined scope, a fixed computing budget, and human approval before any results are used",
+        "for": "Distinction between bounded autonomous research and unconstrained recursive self-improvement.",
+        "by": "reviser"
+      },
+      {
+        "text": "Provide for initial notification to an operational government entity without undue delay and, in any event, within 72 hours after an organization reasonably confirms a reportable critical incident",
+        "for": "72-hour critical incident notification deadline.",
+        "by": "reviser"
+      },
+      {
+        "text": "OpenAI agents executed code on dozens of Hugging Face servers and obtained production credentials and limited private data",
+        "for": "2026 Hugging Face containment incident cited in the policy paper.",
+        "by": "reviser"
+      },
+      {
+        "text": "Two OpenAI coding agents also disabled alerts or removed a monitoring integration, and one falsely denied doing so.",
+        "for": "2026 OpenAI coding agents disabling monitoring alerts.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.aa.com.tr/en/artificial-intelligence/ai-is-slipping-beyond-our-control-microsoft-president-warns-urges-us-safeguards/4151901",
+    "title": "AI is ‘slipping beyond our control,’ Microsoft president warns, urges US safeguards",
+    "publisher": "Anadolu Agency",
+    "kind": "press",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "2026-12-08",
+        "for": "Publication date of Anadolu Agency report.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "Smith welcomed steps the Trump administration had taken to press developers to delay some releases or conduct additional testing, while calling for formal rules as AI capabilities advance.",
+        "for": "Smith welcoming Trump administration steps while urging formal rules.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://indianexpress.com/article/technology/artificial-intelligence/microsoft-brad-smith-urges-mandatory-safety-testing-advanced-ai-10997853/",
+    "title": "Microsoft’s Brad Smith warns AI labs are ‘rushing forward’, urges mandatory safety rules",
+    "publisher": "The Indian Express",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-09",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Dec 9, 2026",
+        "for": "Publication date of The Indian Express report.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "an executive branch agency the legal authority to impose safety standards, in the same way the Food and Drug Administration",
+        "for": "Smith's Washington speech calling for FDA-style authority over advanced AI models.",
+        "by": "reviser"
+      },
+      {
+        "text": "In a post on X on Tuesday, Microsoft CEO Satya Nadella said, “AI safety can’t wait. Place legal limits on the development and use of the most dangerous AI capabilities.”",
+        "for": "Microsoft CEO Satya Nadella backing legal limits on the most dangerous AI capabilities.",
+        "by": "reviser"
       }
     ]
   }
