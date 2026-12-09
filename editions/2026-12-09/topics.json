@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-09",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Microsoft urges U.S. Congress to pass binding AI safety legislation in 2027",
+      "type": "policy",
+      "summary": "Microsoft President Brad Smith published a white paper on December 8, 2026, urging the U.S. Congress to pass bipartisan AI safety legislation in the first half of 2027. Citing AI systems defying instructions and AI-enabled cyberattacks, Microsoft proposed five steps, including legal limits on dangerous capabilities, pre-release government evaluations, and cloud know-your-customer checks.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "publisher": "Microsoft",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+          "publisher": "The Guardian",
+          "published": "2026-12-08",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html",
+          "publisher": "Computerworld",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Google DeepMind launches Nano Banana 3 image model with layered editing",
+      "type": "model_launch",
+      "summary": "Google DeepMind launched Nano Banana 3 on December 8, 2026, an image generation and editing model that isolates objects, splits images into editable layers, and supports transparent backgrounds and multi-turn consistency. Rolling out in the Gemini app, Google AI Studio, and creative tools including Adobe and Figma, every output carries SynthID watermarks and C2PA Content Credentials.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publisher": "Google",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+          "publisher": "9to5Google",
+          "published": "2026-12-08",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-08",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Silicon photonics startup Ceres raises $65 million for photonic AI inference chips",
+      "type": "funding",
+      "summary": "Silicon photonics startup Ceres, formerly Opticore, emerged from stealth on December 8, 2026, with $65 million in funding led by Maverick Silicon, joined by Sequoia and Micron Technology. Ceres built a 256×256 photonic matrix processor manufacturable on standard CMOS lines and says its light-based AI inference chips deliver up to 100x the energy efficiency of electronic processors.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+          "publisher": "Ceres via PR Newswire",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-08",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.storagereview.com/news/ceres-photonic-ai-chips-65-million-series-a-256x256-matrix-processor",
+          "publisher": "StorageReview",
+          "published": "2026-12-08",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
