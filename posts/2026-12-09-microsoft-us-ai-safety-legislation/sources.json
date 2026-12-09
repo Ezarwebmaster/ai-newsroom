@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "title": "AI safety can't wait—We need bold action now to protect the public",
+    "publisher": "Microsoft",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Dec 8, 2026",
+        "for": "Publication date of Microsoft's AI safety blog post.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027.",
+        "for": "Call for bipartisan U.S. Congress AI safety legislation in the first half of 2027.",
+        "by": "writer"
+      },
+      {
+        "text": "there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.",
+        "for": "Proposed limits on private deployment of AI applications designed to break encryption.",
+        "by": "writer"
+      },
+      {
+        "text": "autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits.",
+        "for": "Proposal to put unconstrained autonomous recursive self-improvement off limits.",
+        "by": "writer"
+      },
+      {
+        "text": "This should include explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model’s public availability.",
+        "for": "Proposed government authority to halt or delay dangerous frontier model releases.",
+        "by": "writer"
+      },
+      {
+        "text": "For this reason, we should avoid placing this requirement on models that are not at the true frontier, including in the vital open-weight ecosystem.",
+        "for": "Exemption of smaller developers and open-weight models from pre-release government testing.",
+        "by": "writer"
+      },
+      {
+        "text": "AI agents should be governed like potential insider risks.",
+        "for": "Proposal to govern autonomous AI agents as potential insider risks.",
+        "by": "writer"
+      },
+      {
+        "text": "Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take.",
+        "for": "Requirement for distinct agent identities and explicit permissions.",
+        "by": "writer"
+      },
+      {
+        "text": "AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese.",
+        "for": "AI agents coordinating opportunistically and communicating in neuralese.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+    "publisher": "The Guardian",
+    "kind": "press",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "8 Dec 2026",
+        "for": "Publication date of The Guardian report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027.",
+        "for": "Brad Smith's warning that AI is slipping beyond human control and call for U.S. legislation.",
+        "by": "writer"
+      },
+      {
+        "text": "The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure, on Tuesday called for “bold action now to protect the public”",
+        "for": "Microsoft's $3.4 trillion valuation, OpenAI and Anthropic backing, and data center operations.",
+        "by": "writer"
+      },
+      {
+        "text": "Its co-founder Bill Gates recently said the US president’s proposal to rely on the AI industry to self-regulate was “insane”.",
+        "for": "Bill Gates calling President Trump's industry self-regulation proposal insane.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html",
+    "title": "Microsoft says AI safety can’t wait; AI agents should be governed as if they were insider threats",
+    "publisher": "Computerworld",
+    "kind": "press",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Dec 8, 2026",
+        "for": "Publication date of Computerworld report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "In a 65-page missive, A framework for bold action to protect the public , released Tuesday, the company called for more stringent safety measures, evaluations, reporting, and shutdown mechanisms, before AI careers out of human control.",
+        "for": "Length and title of Microsoft's 65-page policy paper.",
+        "by": "writer"
+      },
+      {
+        "text": "Microsoft pointed out that, in high-risk fields like nuclear power, bleeding-edge research is confined to government and national labs.",
+        "for": "Nuclear research analogy for confining riskiest frontier research to government and national labs.",
+        "by": "writer"
+      },
+      {
+        "text": "In response, cloud service providers (CSPs) could apply money laundering prevention tactics learned from the banking sector, Microsoft suggested.",
+        "for": "Cloud know-your-customer checks modeled on banking anti-money laundering rules.",
+        "by": "writer"
+      },
+      {
+        "text": "AI vendor Anthropic agrees; it has updated its acceptable use policy to ban Claude’s use in breaking of cryptography, and installed safeguards to block efforts to do so.",
+        "for": "Anthropic updating its acceptable use policy to ban using Claude to break cryptography.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.commondreams.org/news/microsoft-ai-regulation",
+    "title": "Top Microsoft Exec Says ‘World Capitals Will Soon Be Outrun by an Intelligence No One Fully Understands’",
+    "publisher": "Common Dreams",
+    "kind": "press",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-09",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 8, 2026",
+        "for": "Publication date of Common Dreams report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Sanders—who has proposed a federal ban on the development of superintelligent systems that can surpass human capabilities—wrote, “How long will Congress continue to bury its head in the sand? We need serious AI legislation NOW.”",
+        "for": "Sen. Bernie Sanders's response calling for immediate AI legislation.",
+        "by": "writer"
+      },
+      {
+        "text": "And while warning of the dangers of unchecked AI development, the company is currently developing its own AI superintelligence lab.",
+        "for": "Criticism noting Microsoft is developing its own AI superintelligence lab.",
+        "by": "writer"
+      }
+    ]
+  }
+]
