@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-10-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "picked": 1,
+  "why": "Samsung’s largest acquisition puts a major chipmaker further into the cooling infrastructure needed by data centers. The agreed $14.5 billion deal has a primary announcement and broad independent coverage, and adds an infrastructure story distinct from the recent model, policy and server-diversion coverage.",
+  "trend": [
+    {
+      "url": "https://www.axios.com/2026/12/09/samsung-modexus-data-centers",
+      "publisher": "Axios",
+      "published": "2026-12-09"
+    },
+    {
+      "url": "https://apnews.com/article/korea-samsung-modexus-data-cooling-6f897850e8d41fbd6f91d18fe3371768",
+      "publisher": "Associated Press",
+      "published": "2026-12-09"
+    },
+    {
+      "url": "https://www.koreajoongangdaily.com/business/why-samsung-is-betting-145-billion-on-us-data-center-cooling-firm-modexus/13013586",
+      "publisher": "Korea JoongAng Daily",
+      "published": "2026-12-09"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Google’s global agent rollout and rival-model support matter, but the OpenAI integration is still a preview planned for the following week."
+    },
+    {
+      "n": 3,
+      "why": "The MiMiMo preprint tests an intriguing weight-sharing technique, but its evidence is a research experiment rather than a comparably broad infrastructure deal."
+    }
+  ]
+}

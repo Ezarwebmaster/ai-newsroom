@@ -1,0 +1,20 @@
+{
+  "contract": 1,
+  "id": "2026-12-10-samsung-modexus-cooling-acquisition",
+  "cycle": "2026-12-10-2",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "data-centers",
+    "chips"
+  ],
+  "primary_source": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
