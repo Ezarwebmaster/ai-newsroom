@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 8,
+    "old": "CBS News, Fortune and TechTarget identified the unnamed U.S. manufacturer as Super Micro Computer, where Liaw was a co-founder and board member and Chang led the Taiwan office.[^1][^2][^3][^4]",
+    "new": "Supermicro identified itself as the unnamed U.S. manufacturer, Fortune reported, and CBS News and TechTarget also named Super Micro Computer, where Liaw was a co-founder and board member and Chang led the Taiwan office.[^1][^2][^3][^4]",
+    "why": "Fortune reports that Supermicro identified itself as the unnamed manufacturer in its own statement; it was not an identification made by the outlets.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Supermicro issued a statement on Tuesday, identifying itself as the unnamed manufacturer in the superseding indictment"
+      }
+    ]
+  }
+]

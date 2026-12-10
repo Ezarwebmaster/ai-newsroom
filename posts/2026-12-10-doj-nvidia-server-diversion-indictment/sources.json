@@ -114,6 +114,26 @@
         "text": "A superseding indictment is merely an accusation. All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law.",
         "for": "Presumption of innocence for all charged defendants.",
         "by": "writer"
+      },
+      {
+        "text": "The Bureau of Industry and Security’s investigation of Megaspeed and others led to these charges.",
+        "for": "Lutnick on the BIS investigation.",
+        "by": "reviser"
+      },
+      {
+        "text": "a Singapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China",
+        "for": "DOJ description of Megaspeed.",
+        "by": "reviser"
+      },
+      {
+        "text": "Shao financed the procurement of servers with Nvidia GPUs for Megaspeed and its customers and coordinated their onward shipment to China",
+        "for": "Shao's alleged role.",
+        "by": "reviser"
+      },
+      {
+        "text": "“For over a year, the Department of Justice, in coordination with the Department of Commerce and the FBI, has been investigating",
+        "for": "Length of the investigation.",
+        "by": "reviser"
       }
     ]
   },
@@ -318,6 +338,36 @@
         "text": "And in a recent statement, a spokesperson said, “We are cooperating with the U.S. government and law enforcement to aid its work on this matter.”",
         "for": "Nvidia's statement on cooperating with U.S. law enforcement.",
         "by": "writer"
+      },
+      {
+        "text": "Prosecutors said at least $510 million worth of U.S.-assembled servers were diverted to China between late April and mid-May 2025 alone.",
+        "for": "The $510 million figure.",
+        "by": "reviser"
+      },
+      {
+        "text": "The systems were allegedly repackaged in unmarked boxes before being forwarded to China.",
+        "for": "Unmarked boxes.",
+        "by": "reviser"
+      },
+      {
+        "text": "The alleged route involved servers assembled in the United States, shipped to the manufacturer's facilities in Taiwan",
+        "for": "The route via Taiwan.",
+        "by": "reviser"
+      },
+      {
+        "text": "One, identified as Conglomerate-1, had told Nvidia it would serve as Megaspeed's anchor customer",
+        "for": "Anchor customer.",
+        "by": "reviser"
+      },
+      {
+        "text": "The U.S. Department of War added Conglomerate-1 to its list of Chinese military companies in June 2026.",
+        "for": "Department of War listing.",
+        "by": "reviser"
+      },
+      {
+        "text": "The company has challenged that designation in federal court.",
+        "for": "Court challenge.",
+        "by": "reviser"
       }
     ]
   },
@@ -409,6 +459,61 @@
         "text": "While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries.",
         "for": "Absence of criminal charges against anyone at Nvidia or Megaspeed.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/10/2003869181",
+    "title": "More charges announced in illegal Nvidia chip shipping case",
+    "publisher": "Taipei Times (AFP)",
+    "kind": "press",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-10",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Thu, Dec 10, 2026",
+        "for": "Publication date.",
+        "by": "reviser"
+      },
+      {
+        "text": "sometimes referred to as “the CFO of Megaspeed,” collaborated with co-conspirators to provide false addresses for the servers",
+        "for": "Shao described as Megaspeed's CFO.",
+        "by": "reviser"
+      },
+      {
+        "text": "Washington introduced fresh export controls targeting chip smuggling and blocking Chinese companies from remotely accessing high-end AI chips",
+        "for": "New export controls.",
+        "by": "reviser"
+      },
+      {
+        "text": "is scheduled to appear before the House Intelligence Committee today in a closed session.",
+        "for": "Huang's House Intelligence Committee appearance.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12",
+    "title": "Megaspeed denies connection to Chinese CEO accused in Nvidia chip scheme",
+    "publisher": "Business Insider",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-10",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In a statement posted to the company's website on Wednesday, Megaspeed CEO Tan Yong Pong said the Chinese business exec",
+        "for": "Megaspeed CEO's statement.",
+        "by": "reviser"
+      },
+      {
+        "text": "primarily works with Megaspeed to finance its procurement of servers and coordinate the servers' shipment to China.",
+        "for": "Indictment on Shao's role.",
+        "by": "reviser"
       }
     ]
   }
