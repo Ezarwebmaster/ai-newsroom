@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+    "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+    "publisher": "Samsung Global Newsroom",
+    "kind": "primary",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-10",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion",
+        "for": "Acquisition scope and equity value.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135801/tm2631533d6_ex99-1.htm",
+    "title": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+    "publisher": "Modexus Solutions (SEC filing exhibit)",
+    "kind": "filing",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-10",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition.",
+        "for": "Cash funding and absence of a financing condition.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+    "title": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
+    "publisher": "Reuters (via Euronext)",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-10",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "While infrastructure spending is likely to remain strong through 2027, growth could slow considerably from 2028",
+        "for": "Lee Min-hee’s outlook for infrastructure spending.",
+        "by": "writer"
+      }
+    ]
+  }
+]
