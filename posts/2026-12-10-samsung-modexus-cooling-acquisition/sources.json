@@ -30,6 +30,11 @@
         "text": "Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition.",
         "for": "Cash funding and absence of a financing condition.",
         "by": "writer"
+      },
+      {
+        "text": "Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees.",
+        "for": "Brinker’s stated benefits for Modexus of joining Samsung.",
+        "by": "reviser"
       }
     ]
   },
@@ -47,6 +52,33 @@
         "text": "While infrastructure spending is likely to remain strong through 2027, growth could slow considerably from 2028",
         "for": "Lee Min-hee’s outlook for infrastructure spending.",
         "by": "writer"
+      },
+      {
+        "text": "Modexus, known as Modine Manufacturing before rebranding in November",
+        "for": "The company’s previous name and November rebranding.",
+        "by": "reviser"
+      },
+      {
+        "text": "revenue of $2.1 billion for the year ended March 2026",
+        "for": "Modexus’s revenue for the year ended March 2026; the surrounding source passage excludes a spun-off business.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://en.yna.co.kr/view/AEN20261209001452320",
+    "title": "(2nd LD) Samsung to buy U.S. HVAC firm Modexus Solutions for US$14.46 bln",
+    "publisher": "Yonhap News Agency",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-10",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "surpassing the previous record of $8 billion for its acquisition of audio electronics company Harman International in 2017.",
+        "for": "Samsung’s previous acquisition record.",
+        "by": "reviser"
       }
     ]
   }
