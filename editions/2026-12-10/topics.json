@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-10",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "OpenAI and Moonshot roll out early violence-prevention interventions in ChatGPT",
+      "type": "product",
+      "summary": "OpenAI announced on December 9, 2026, a partnership with violence-prevention organization Moonshot to add graduated interventions in ChatGPT for users showing persistent fixation on violence. New measures include in-chat warnings, closing conversations with crisis-support notices, 24-hour account pauses, and guardian alerts for linked teen accounts. OpenAI says protected accounts sent 43% fewer high-risk messages in rollout testing.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "publisher": "OpenAI",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.livemint.com/ai/openai-introduces-new-chatgpt-safety-measures-to-curb-potential-violence-how-will-they-work-11796867640482.html",
+          "publisher": "Mint",
+          "published": "2026-12-10",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.businesstoday.in/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10",
+          "publisher": "Business Today",
+          "published": "2026-12-10",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "U.S. Congress packages AI chip export caps and tracking rules into FY2027 NDAA",
+      "type": "policy",
+      "summary": "House Armed Services Committee Chairman Mike Rogers released the negotiated FY2027 National Defense Authorization Act text on December 8, 2026, incorporating the AI Overwatch Act, Chip Security Act, and MATCH Act. The bill codifies an 18-month ban on top-tier AI chip exports to China, caps lower-tier shipments, mandates hardware tracking mechanisms, and restricts remote cloud compute access.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792",
+          "publisher": "U.S. House Armed Services Committee",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://casrai.org/news/ndaa-fy27-text-chip-security-license-requirement-distillation-provisions-2026",
+          "publisher": "CASRAI",
+          "published": "2026-12-09",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/en/news/china/us-congress-set-pass-three-export-control-bills-tighten-chinas-access-advanced-ai-computing-power",
+          "publisher": "Lianhe Zaobao",
+          "published": "2026-12-10",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "DOJ unseals superseding indictment in $2.5 billion Nvidia AI server diversion case",
+      "type": "company",
+      "summary": "The U.S. Department of Justice unsealed a superseding indictment on December 8, 2026, charging Chinese national Shuwei Shao alongside Yih-Shyan Liaw and Ruei-Tsang Chang in an alleged conspiracy to divert roughly $2.5 billion in Nvidia-powered servers to China via Singapore-based Megaspeed. Prosecutors allege the defendants used dummy servers and falsified end-user records to evade export controls.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "publisher": "U.S. Department of Justice",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "publisher": "The Guardian",
+          "published": "2026-12-08",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.techtarget.com/news/doj-indictment-details-510m-nvidia-server-diversion-to-china/876779/",
+          "publisher": "TechTarget",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
