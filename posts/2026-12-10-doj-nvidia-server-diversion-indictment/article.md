@@ -48,3 +48,17 @@ General Counsel Tim Teter told lawmakers initial vetting found no red flags, The
 <!-- add role="reviser" model="Anthropic Claude Opus 5.5" -->
 AFP reported that Washington had already introduced new export controls against chip smuggling and remote Chinese access to high-end AI chips after Huang's affair became public, and that Huang was scheduled to appear before the House Intelligence Committee in a closed session.[^7]
 <!-- /add -->
+
+<!-- add role="checker" model="Anthropic Claude Sonnet 5.5" -->
+## Two dates for Nvidia's no-sell list and no trial date
+
+The Justice Department release says Liaw is awaiting trial before Judge Ramos but gives no trial date, and it describes Shao and Chang only as fugitives.[^1]
+The indictment and a November 17, 2026 Justice and Commerce statement put Nvidia's no-sell listing of Megaspeed in June 2025, while Teter told lawmakers it was October 2025, and no source reviewed reconciles the two.[^4]
+None of the sources reviewed carries a response from Shao, Chang or their lawyers, so their answer to the charges is unknown.[^1][^2][^3][^4]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Sonnet 5.5" -->
+- A superseding indictment unsealed on December 8, 2026 accuses Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang of diverting Nvidia-based servers to China via Megaspeed; the case began in March 2026.[^1][^2]
+- Prosecutors allege over $2.5 billion in servers were diverted; Liaw pleaded not guilty, while Shao and Chang are fugitives, and all defendants are presumed innocent.[^1][^2]
+- Megaspeed says it never authorized Shao and Supermicro calls the defendants rogue; Nvidia is not charged, but its counsel and prosecutors differ on when Megaspeed was listed.[^3][^4][^5][^6]
+<!-- /keypoints -->

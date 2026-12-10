@@ -15,7 +15,10 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Allegations only: Liaw pleaded not guilty; Shao and Chang are fugitives and have not responded.",
+    "Nvidia's no-sell listing date differs between the indictment (June 2025) and Teter's testimony (October 2025); the article states both."
+  ],
   "image_brief": null
 }

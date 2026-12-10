@@ -1,0 +1,511 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "The indictment alleges a scheme to divert about $2.5 billion in servers; Shao is the third charged executive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Liaw and Chang were previously charged for participating in a scheme while employed at the U.S. Manufacturer to unlawfully divert over approximately $2.5 billion worth of the U.S. Manufacturer’s servers integrating Nvidia GPUs to China."
+      },
+      {
+        "source": 1,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "A superseding indictment was unsealed on December 8, 2026 charging Shao, Liaw and Chang; Megaspeed denied authorizing Shao; Liaw pleaded not guilty.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Tuesday, December 8, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Liaw has pleaded not guilty. Shao and Chang are currently fugitives."
+      },
+      {
+        "source": 2,
+        "quote": "Megaspeed said in a statement on Wednesday that Shao was never an employee of the company, adding that the company has never authorized Shao to act on its behalf in any capacity."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Prosecutors unsealed the indictment on December 8, 2026 charging Shao with conspiring to divert Nvidia servers to China via Megaspeed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws."
+      },
+      {
+        "source": 1,
+        "quote": "Tuesday, December 8, 2026"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Shao, 52, joins a March 2026 case against Liaw, 71, and Chang, 53, over about $2.5 billion in servers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Liaw, 71, a U.S. citizen, is awaiting trial. Chang, 53, a citizen of Taiwan, and Shao, 52, a citizen of China, remain fugitives. The case is pending before U.S. District Judge Edgardo Ramos."
+      },
+      {
+        "source": 1,
+        "quote": "Liaw and Chang were previously charged in the Southern District of New York in March 2026"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Supermicro identified itself as the unnamed manufacturer; CBS and TechTarget named Super Micro Computer; Liaw was co-founder and board member and Chang led the Taiwan office.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Supermicro issued a statement on Tuesday, identifying itself as the unnamed manufacturer in the superseding indictment and praising its own compliance."
+      },
+      {
+        "source": 2,
+        "quote": "The other defendants, Yih-Shyan Liaw and Ruei-Tsang Chang, worked with Super Micro Computer Inc, a U.S.-based company that makes AI servers containing Nvidia chips."
+      },
+      {
+        "source": 1,
+        "quote": "Chang is a former general manager in the U.S. Manufacturer’s Taiwan office."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "Each defendant faces a 20-year ECRA conspiracy count and smuggling and fraud conspiracy counts of up to five years each.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Liaw, Chang, and Shao are each charged with one count of conspiring to violate the Export Controls Reform Act, which carries a maximum penalty of 20 years in prison; one count of conspiring to smuggle goods from the United States, which carries a maximum penalty of five years in prison"
+      },
+      {
+        "source": 1,
+        "quote": "one count of conspiring to defraud the United States, which carries a maximum penalty of five years in prison."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Blanche said DOJ, Commerce and FBI had investigated for over a year; Lutnick said BIS's Megaspeed investigation led to the charges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "“For over a year, the Department of Justice, in coordination with the Department of Commerce and the FBI, has been investigating"
+      },
+      {
+        "source": 1,
+        "quote": "The Bureau of Industry and Security’s investigation of Megaspeed and others led to these charges."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "Shao chairs Jiangsu Lettall Electronic, owns a missile and radar parts maker, and met Liaw at Supermicro's California headquarters in about January 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Chinese corporate records showed Shao chairs and controls Jiangsu Lettall Electronic."
+      },
+      {
+        "source": 1,
+        "quote": "Shao was introduced to Liaw in approximately January 2025, when Shao visited the U.S. Manufacturer’s headquarters in California."
+      },
+      {
+        "source": 2,
+        "quote": "The Justice Department also alleged that Shao owns another company that develops parts for Chinese missile and radar systems."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "DOJ describes Megaspeed as purporting to provide legitimate cloud services and says Shao financed server purchases and coordinated shipment to China.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a Singapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China"
+      },
+      {
+        "source": 1,
+        "quote": "Shao financed the procurement of servers with Nvidia GPUs for Megaspeed and its customers and coordinated their onward shipment to China"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "AFP says the indictment calls Shao sometimes 'the CFO of Megaspeed' and that he helped provide false addresses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "sometimes referred to as “the CFO of Megaspeed,” collaborated with co-conspirators to provide false addresses for the servers"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Sun told Liaw Megaspeed failed compliance; Liaw asked him to use a Japanese firm to order over 1,000 servers for Shao on Megaspeed's behalf.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Willy Sun informed Liaw that Megaspeed was not a customer because it could not pass the U.S. Manufacturer’s compliance processes."
+      },
+      {
+        "source": 1,
+        "quote": "In response, Liaw asked Willy Sun to use a Japanese company to place orders for over 1,000 servers with Nvidia GPUs from the U.S. Manufacturer on behalf of Shao, specifying in a text message that the downstream buyer of the servers was actually Megaspeed."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "TechTarget and TechCrunch reported the orders included B200 and H200 processors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Liaw then asked the broker to use a Japanese company to procure more than 1,000 servers equipped with Nvidia B200 and H200 GPUs for Shao, with Megaspeed as the downstream buyer."
+      },
+      {
+        "source": 6,
+        "quote": "According to the indictment, the three men — Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw, and Ruei-Tsang “Steven” Chang — purchased roughly $2.5 billion worth of server equipment, including B200 and H200 GPUs, with the intention of reselling the equipment to Megaspeed"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "After a late-February 2025 compliance hold, Liaw and Shao allegedly routed more servers, with July 2025 orders through multiple brokers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Despite the U.S. Manufacturer having placed a compliance hold on dealings with Megaspeed in or around late February 2025, Liaw continued to work with Shao to procure servers from the U.S. Manufacturer on behalf of Megaspeed and its customers in China."
+      },
+      {
+        "source": 1,
+        "quote": "For example, on or about July 26, 2025, Liaw encouraged Shao to place purchase orders with the U.S. Manufacturer to ensure allocations of servers with Nvidia GPUs"
+      },
+      {
+        "source": 4,
+        "quote": "In July 2025, Liaw asked Shao to order 256 servers equipped with Nvidia B300 GPUs, directing him to use brokers and companies in multiple Southeast Asian countries."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "Conglomerate told Nvidia it would be Megaspeed's anchor customer; Department of War listed it in June 2026; it is challenging this in court.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "One, identified as Conglomerate-1, had told Nvidia it would serve as Megaspeed's anchor customer"
+      },
+      {
+        "source": 4,
+        "quote": "The U.S. Department of War added Conglomerate-1 to its list of Chinese military companies in June 2026."
+      },
+      {
+        "source": 4,
+        "quote": "The company has challenged that designation in federal court."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 27,
+    "claim": "Co-conspirators allegedly staged non-working dummy servers to pass inspections.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The defendants also staged “dummy” servers — non-working, physical replicas of servers — to pass inspections at locations where the U.S. Manufacturer was told the servers would be stored, when in fact the actual servers had already been unlawfully shipped to China."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "The March 2026 case alleged at least $510 million in servers reached China between late April and mid-May 2025, repackaged in unmarked boxes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Prosecutors said at least $510 million worth of U.S.-assembled servers were diverted to China between late April and mid-May 2025 alone."
+      },
+      {
+        "source": 4,
+        "quote": "The systems were allegedly repackaged in unmarked boxes before being forwarded to China."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "Liaw, a U.S. citizen awaiting trial before Judge Ramos, pleaded not guilty; Shao and Chang are fugitives.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Liaw, 71, a U.S. citizen, is awaiting trial. Chang, 53, a citizen of Taiwan, and Shao, 52, a citizen of China, remain fugitives. The case is pending before U.S. District Judge Edgardo Ramos."
+      },
+      {
+        "source": 2,
+        "quote": "Liaw has pleaded not guilty. Shao and Chang are currently fugitives."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "No comment from Shao, Chang or counsel appears in the sources; prosecutors note presumption of innocence.",
+    "status": "absence",
+    "note": "Read the DOJ release and four press articles; none quotes the defendants or counsel."
+  },
+  {
+    "id": 19,
+    "line": 36,
+    "claim": "Megaspeed, uncharged, said on December 9, 2026 it never employed or authorized Shao, called his activity unrelated, and pledged cooperation, an internal probe and possible legal action.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm, Megaspeed said, adding that Shao is not, and has never been, an employee of the company."
+      },
+      {
+        "source": 2,
+        "quote": "Megaspeed also said it is conducting an internal investigation, and it \"reserves all rights to pursue legal action and seek remedies against Shao for any losses or damages caused to the Company as a result of his unauthorized or unlawful use of the Company's name.\""
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 38,
+    "claim": "Business Insider says CEO Tan Yong Pong issued the statement; the indictment says Shao works with Megaspeed to finance server procurement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "In a statement posted to the company's website on Wednesday, Megaspeed CEO Tan Yong Pong said the Chinese business exec"
+      },
+      {
+        "source": 8,
+        "quote": "primarily works with Megaspeed to finance its procurement of servers and coordinate the servers' shipment to China."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "Supermicro said on December 8, 2026 it was never a target, blocked Megaspeed in February 2025, and called the defendants three rogue individuals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“Megaspeed was, in fact, blocked by Supermicro in February 2025 and was never a customer or end user of Supermicro.”"
+      },
+      {
+        "source": 3,
+        "quote": "“Megaspeed was, in fact, blocked by Supermicro in February 2025 and was never a customer or end user of Supermicro.”"
+      },
+      {
+        "source": 3,
+        "quote": "It goes on to call the defendants charged—including Liaw who served on Supermicro’s board at the time of his arrest—”three rogue individuals.”"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "Nvidia is not charged and told outlets it is cooperating with the U.S. government.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries."
+      },
+      {
+        "source": 6,
+        "quote": "“We are cooperating with the U.S. government and law enforcement to aid its work on this matter,” Nvidia said in a statement."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "The U.S. added Megaspeed to its restricted list on November 23, 2026, and Huang admitted an affair with a former Megaspeed executive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The U.S. added Megaspeed and Apex to its restricted list on Nov. 23."
+      },
+      {
+        "source": 3,
+        "quote": "Huang has admitted to having an affair with Alice Huang (no relation), a former executive at Megaspeed who some U.S. officials believe was connected to Chinese intelligence."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 46,
+    "claim": "Huang told the Senate Banking Committee Megaspeed did not divert chips to China 'to the best of my knowledge'.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "In public testimony before the Senate Banking Committee last week, Huang said he did not believe Megaspeed diverted chips to China \"to the best of my knowledge.\""
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 47,
+    "claim": "Teter said vetting found no red flags and that Nvidia listed Megaspeed in October 2025, not June 2025 as filings said, without automatically notifying OEMs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Huang has maintained that he did not believe Megaspeed was diverting Nvidia chips to China, while Nvidia general counsel Tim Teter told US lawmakers earlier in December that the company’s diligence on Megaspeed found no red flags."
+      },
+      {
+        "source": 4,
+        "quote": "The indictment and a Nov. 17 joint statement from the Justice and Commerce departments said Nvidia placed Megaspeed on a no-sell list in June 2025. Teter told lawmakers Nvidia added the company to the list in October 2025, after Megaspeed denied Nvidia access to its Malaysian facilities"
+      },
+      {
+        "source": 4,
+        "quote": "Teter also said Nvidia has visibility into its original equipment manufacturers' customers but doesn’t automatically notify OEMs when a company is added to its no-sell list."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 49,
+    "claim": "AFP reported new U.S. export controls and Huang's scheduled closed House Intelligence Committee session.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Washington introduced fresh export controls targeting chip smuggling and blocking Chinese companies from remotely accessing high-end AI chips"
+      },
+      {
+        "source": 7,
+        "quote": "is scheduled to appear before the House Intelligence Committee today in a closed session."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 55,
+    "claim": "The DOJ release gives no trial date for Liaw and describes Shao and Chang as fugitives.",
+    "status": "absence",
+    "note": "Read the whole DOJ release: it says Liaw is awaiting trial before Judge Ramos and gives no date."
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "The indictment and a November 17, 2026 joint statement put Nvidia's no-sell listing in June 2025; Teter said October 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The indictment and a Nov. 17 joint statement from the Justice and Commerce departments said Nvidia placed Megaspeed on a no-sell list in June 2025. Teter told lawmakers Nvidia added the company to the list in October 2025, after Megaspeed denied Nvidia access to its Malaysian facilities"
+      },
+      {
+        "source": 4,
+        "quote": "The indictment and a Nov. 17 joint statement from the Justice and Commerce departments said Nvidia placed Megaspeed on a no-sell list in June 2025. Teter told lawmakers Nvidia added the company to the list in October 2025, after Megaspeed denied Nvidia access to its Malaysian facilities"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "No source carries a response from Shao, Chang or their lawyers.",
+    "status": "absence",
+    "note": "Checked all sources."
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "Key point 1: December 8, 2026 indictment accuses Shao, Liaw and Chang; the case began in March 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Tuesday, December 8, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Liaw and Chang were previously charged in the Southern District of New York in March 2026"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "Key point 2: over $2.5 billion alleged; Liaw pleaded not guilty; Shao and Chang fugitives; presumed innocent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A superseding indictment is merely an accusation. All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law."
+      },
+      {
+        "source": 2,
+        "quote": "Liaw has pleaded not guilty. Shao and Chang are currently fugitives."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Key point 3: Megaspeed and Supermicro denials; Nvidia not charged; differing no-sell dates.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm, Megaspeed said, adding that Shao is not, and has never been, an employee of the company."
+      },
+      {
+        "source": 3,
+        "quote": "It goes on to call the defendants charged—including Liaw who served on Supermicro’s board at the time of his arrest—”three rogue individuals.”"
+      },
+      {
+        "source": 6,
+        "quote": "While the indictment alleges that Nvidia chips were being smuggled to Megaspeed, it does not charge anyone at either company with participating in the scheme, limiting its charges to the intermediaries."
+      },
+      {
+        "source": 4,
+        "quote": "The indictment and a Nov. 17 joint statement from the Justice and Commerce departments said Nvidia placed Megaspeed on a no-sell list in June 2025. Teter told lawmakers Nvidia added the company to the list in October 2025, after Megaspeed denied Nvidia access to its Malaysian facilities"
+      }
+    ]
+  }
+]

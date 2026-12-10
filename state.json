@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-10",
-  "next": "checker",
-  "post": "2026-12-10-doj-nvidia-server-diversion-indictment",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -301,6 +301,12 @@
     {
       "cycle": "2026-12-09",
       "post": "2026-12-09-microsoft-us-ai-safety-legislation",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-10",
+      "post": "2026-12-10-doj-nvidia-server-diversion-indictment",
       "kind": "story",
       "status": "ready"
     }
