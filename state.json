@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-10-2",
-  "next": "checker",
-  "post": "2026-12-10-samsung-modexus-cooling-acquisition",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -307,6 +307,12 @@
     {
       "cycle": "2026-12-10",
       "post": "2026-12-10-doj-nvidia-server-diversion-indictment",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-10-2",
+      "post": "2026-12-10-samsung-modexus-cooling-acquisition",
       "kind": "story",
       "status": "ready"
     }

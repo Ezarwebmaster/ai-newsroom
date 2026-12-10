@@ -1,6 +1,6 @@
 ---
 title: "Samsung agrees to buy Modexus for $14.5 billion to expand data center cooling"
-dek: "The cash deal would add North American cooling customers to Samsung’s European business. Shareholder and regulatory approvals remain, with completion expected in mid-2027."
+dek: "Samsung would gain a North American cooling business alongside Europe’s FläktGroup. The companies expect the cash deal to close in mid-2027 if shareholders and regulators approve it."
 ---
 
 Samsung Electronics announced on December 9, 2026 that it had agreed to acquire Wisconsin-based cooling equipment maker Modexus Solutions for about $14.5 billion in equity value.[^1]
@@ -17,7 +17,7 @@ Samsung expects to finance the purchase from existing cash, and the agreement ha
 Both companies’ boards approved it unanimously.[^2]
 
 The companies expect completion in mid-2027, subject to support from holders of at least two-thirds of Modexus’s outstanding voting common shares and other closing conditions.[^2]
-Regulatory requirements include U.S. antitrust clearance and review by the Committee on Foreign Investment in the United States.[^2]
+The U.S. antitrust waiting period must expire or end early, and the Committee on Foreign Investment in the United States must clear the deal.[^2][^5]
 
 ## Air and liquid cooling across the Atlantic
 
@@ -43,6 +43,20 @@ The news agency puts its value at about 30 times Modexus’s estimated earnings 
 Yonhap reports that this would also be Samsung’s biggest acquisition, exceeding the $8 billion it paid for audio electronics company Harman International in 2017.[^4]
 <!-- /add -->
 
-BNK Investment & Securities analyst Lee Min-hee told Reuters that the valuation could make the timing look late.[^3]
+Reuters quoted BNK Investment & Securities analyst Lee Min-hee as saying the valuation could make the timing look late.[^3]
 He expects infrastructure spending to stay strong through 2027 but warned that “growth could slow considerably from 2028”.[^3]
 Reuters reported that Samsung shares closed down 2.5% on December 9, 2026, compared with a 1.3% decline in the broader market.[^3]
+
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+## When could Samsung or Modexus walk away over delays?
+
+- Modexus plans to ask shareholders to vote at a special meeting, but its announcement gives no date for the vote.[^2]
+- Neither company gives a timetable for U.S. clearance.[^1][^2]
+- If only regulatory approvals remain apart from conditions due at closing, the date after which either side can end the deal over delays automatically shifts from December 8, 2027 to June 8, 2028.[^5][^6]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- Samsung agreed to pay $267.35 per Modexus share in cash, valuing the cooling equipment maker at about $14.5 billion.[^1][^2][^4]
+- Samsung says Modexus’s air and liquid cooling systems and North American data center customers would complement FläktGroup’s business in Europe.[^1]
+- Samsung and Modexus expect to close in mid-2027, pending regulatory clearance and approval from holders of at least two-thirds of Modexus’s outstanding voting shares.[^2][^6]
+<!-- /keypoints -->

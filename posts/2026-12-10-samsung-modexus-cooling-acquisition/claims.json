@@ -1,0 +1,458 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Samsung agreed to buy Modexus for about $14.5 billion to expand data center cooling.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      },
+      {
+        "source": 1,
+        "quote": "air and liquid cooling portfolio, including its chiller technology"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The deal would pair the North American business with FläktGroup in Europe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "The companies target mid-2027 for the cash deal, subject to shareholder and regulatory approvals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Samsung will pay $267.35 per share in cash"
+      },
+      {
+        "source": 4,
+        "quote": "The transaction, subject to approval by Modexus shareholders and regulatory reviews in relevant countries"
+      },
+      {
+        "source": 2,
+        "quote": "The transaction is expected to close in mid-calendar year 2027."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 6,
+    "claim": "Samsung announced an agreement on December 9, 2026 for about $14.5 billion in equity value for Wisconsin-based Modexus.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      }
+    ],
+    "note": "Samsung’s Korea dateline gives the date, the second paragraph specifies equity value and the company profile places headquarters in Wisconsin."
+  },
+  {
+    "id": 5,
+    "line": 7,
+    "claim": "Modexus supplies air and liquid cooling, including chillers, to a customer base focused on large North American cloud and data center operators.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "air and liquid cooling portfolio, including its chiller technology"
+      },
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      }
+    ],
+    "note": "The third paragraph of the Samsung announcement describes the customer mix and the equipment together."
+  },
+  {
+    "id": 6,
+    "line": 8,
+    "claim": "Samsung describes Modexus and FläktGroup as its North American and European cooling businesses respectively.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 10,
+    "claim": "Reuters identifies Modine Manufacturing as the prior name and dates the rebranding to November 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Modexus, known as Modine Manufacturing before rebranding in November"
+      }
+    ],
+    "note": "The December 9, 2026 report refers to November in the immediately preceding month."
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "The December 8, 2026 release filed as Exhibit 99.1 specifies $267.35 in cash per common share.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 8, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Samsung will pay $267.35 per share in cash"
+      }
+    ],
+    "note": "Checked the heading and the first sentence under Terms of the Transaction in the SEC exhibit. Yonhap independently reports the same price."
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "Samsung expects to use existing cash and financing is not a closing condition.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "Both boards approved the agreement unanimously.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition."
+      }
+    ],
+    "note": "The sentence immediately following the financing terms in Exhibit 99.1 records both unanimous approvals. Samsung independently confirms this in its second paragraph."
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "The companies expect a mid-2027 closing, subject to the two-thirds voting threshold and other conditions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The transaction is expected to close in mid-calendar year 2027."
+      },
+      {
+        "source": 6,
+        "quote": "at least two-thirds (2/3rds) of all of the outstanding shares of Common Stock"
+      },
+      {
+        "source": 4,
+        "quote": "The transaction, subject to approval by Modexus shareholders and regulatory reviews in relevant countries"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "U.S. conditions include the end of the antitrust waiting period and clearance from the foreign investment committee.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "expiration or termination of the waiting period under the Hart-Scott-Rodino"
+      },
+      {
+        "source": 2,
+        "quote": "clearance by the Committee on Foreign Investment in the United States"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Samsung’s December 9 release counts 29 factories in 10 countries.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Asia, comprising 29 manufacturing sites across 10 countries."
+      }
+    ],
+    "note": "The dateline on the Samsung release is December 9, 2026."
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "Reuters gives annual revenue of $2.1 billion through March 2026 after excluding the spun-off business.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "revenue of $2.1 billion for the year ended March 2026"
+      }
+    ],
+    "note": "The exclusion immediately follows the year in the same Reuters sentence."
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "Samsung plans to own all of Modexus and run it as a standalone subsidiary.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      }
+    ],
+    "note": "Samsung’s second paragraph explicitly describes a separate subsidiary under full ownership."
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "Current management, Southeast Wisconsin headquarters and existing facilities would stay.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees."
+      }
+    ],
+    "note": "Checked both sentences in Operating Structure and Leadership in Exhibit 99.1, which specify management continuity and retention of the headquarters and facilities."
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "On December 8, CEO Neil Brinker said joining Samsung would support investment, customer service and employee opportunities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 8, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees."
+      }
+    ],
+    "note": "The SEC exhibit names Brinker as president and CEO and attributes these projections to him."
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "Reuters reported on December 9, 2026 that Samsung bought Germany’s FläktGroup in 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      }
+    ],
+    "note": "The second paragraph of the dated Reuters dispatch explicitly names the country and purchase year. Samsung confirms the European operation."
+  },
+  {
+    "id": 19,
+    "line": 35,
+    "claim": "TM Roh links the proposed deal to Samsung’s plan for growth in cooling AI infrastructure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      },
+      {
+        "source": 1,
+        "quote": "air and liquid cooling portfolio, including its chiller technology"
+      }
+    ],
+    "note": "Samsung identifies Roh as president and CEO and quotes his view of demand in the paragraph following the regional breakdown."
+  },
+  {
+    "id": 20,
+    "line": 36,
+    "claim": "Samsung expects its consumer electronics division to continue investing in heating and cooling, robotics and medical technology.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      }
+    ],
+    "note": "Checked the DX Division section in Samsung’s release and the corresponding Reuters account, which identifies DX as the consumer electronics division."
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "Reuters calls this the largest proposed foreign acquisition by a South Korean company.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      },
+      {
+        "source": 4,
+        "quote": "surpassing the previous record of $8 billion for its acquisition of audio electronics company Harman International in 2017."
+      }
+    ],
+    "note": "The Reuters lead specifies the national record. Yonhap separately reports the narrower Samsung record."
+  },
+  {
+    "id": 22,
+    "line": 41,
+    "claim": "Reuters gives a valuation of around 30 times projected fiscal 2027 EBITDA.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "deal value is about 30 times Modexus' estimated earnings"
+      }
+    ],
+    "note": "The remainder of this Reuters sentence specifies the four adjustments defining EBITDA."
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "Yonhap reports Samsung’s prior record was the $8 billion Harman acquisition in 2017.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "surpassing the previous record of $8 billion for its acquisition of audio electronics company Harman International in 2017."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 46,
+    "claim": "Reuters attributes skepticism over the timing at this valuation to BNK analyst Lee Min-hee.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the deal, given its valuations, may seem late"
+      }
+    ],
+    "note": "The sentence introducing Lee immediately after the EBITDA comparison gives his affiliation and his view of the timing. Reuters does not specify how it obtained the comment."
+  },
+  {
+    "id": 25,
+    "line": 47,
+    "claim": "Lee expects strong infrastructure spending through 2027 and warns growth may slow considerably from 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "While infrastructure spending is likely to remain strong through 2027, growth could slow considerably from 2028"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 48,
+    "claim": "Samsung fell 2.5% against a market decline of 1.3% on December 9, 2026.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "down 2.5% on Wednesday, underperforming a 1.3% fall"
+      }
+    ],
+    "note": "The dispatch is dated Wednesday, December 9, 2026, and gives Wednesday’s closing prices."
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "The release announces a special shareholder vote without specifying the date.",
+    "status": "absence",
+    "note": "Read the proxy filing discussion and the section on forward-looking statements in Exhibit 99.1. Neither schedules the meeting."
+  },
+  {
+    "id": 28,
+    "line": 54,
+    "claim": "The companies give no timetable for U.S. regulatory clearance.",
+    "status": "absence",
+    "note": "Both releases give an expected closing window but no separate date for either U.S. regulatory condition."
+  },
+  {
+    "id": 29,
+    "line": 55,
+    "claim": "If only regulatory approvals remain apart from closing-day conditions, the termination date moves from December 8, 2027 to June 8, 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "December 8, 2027 (the “End Date”), which will be automatically extended to June 8, 2028"
+      },
+      {
+        "source": 6,
+        "quote": "End Date shall automatically be extended to June 8, 2028"
+      }
+    ],
+    "note": "Checked Item 1.01 against Section 8.1(c), including the exception for conditions that can only be fulfilled at closing."
+  },
+  {
+    "id": 30,
+    "line": 59,
+    "claim": "The cash offer is $267.35 a share for about $14.5 billion in equity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Samsung will pay $267.35 per share in cash"
+      },
+      {
+        "source": 1,
+        "quote": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 60,
+    "claim": "Modexus’s North American air and liquid cooling business would complement FläktGroup in Europe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "air and liquid cooling portfolio, including its chiller technology"
+      },
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 61,
+    "claim": "The mid-2027 target depends on regulatory approvals and support from at least two-thirds of outstanding voting shares.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The transaction is expected to close in mid-calendar year 2027."
+      },
+      {
+        "source": 2,
+        "quote": "clearance by the Committee on Foreign Investment in the United States"
+      },
+      {
+        "source": 6,
+        "quote": "at least two-thirds (2/3rds) of all of the outstanding shares of Common Stock"
+      }
+    ]
+  }
+]

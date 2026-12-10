@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"The cash deal would add North American cooling customers to Samsung’s European business. Shareholder and regulatory approvals remain, with completion expected in mid-2027.\"",
+    "new": "dek: \"Samsung would gain a North American cooling business alongside Europe’s FläktGroup. The companies expect the cash deal to close in mid-2027 if shareholders and regulators approve it.\"",
+    "why": "Samsung describes separate regional businesses. The original wording suggested that Modexus customers would join the European operation.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "FläktGroup in Europe and Modexus in North America"
+      },
+      {
+        "source": 2,
+        "quote": "The transaction is expected to close in mid-calendar year 2027."
+      },
+      {
+        "source": 4,
+        "quote": "Samsung will pay $267.35 per share in cash"
+      },
+      {
+        "source": 4,
+        "quote": "The transaction, subject to approval by Modexus shareholders and regulatory reviews in relevant countries"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 20,
+    "old": "Regulatory requirements include U.S. antitrust clearance and review by the Committee on Foreign Investment in the United States.[^2]",
+    "new": "The U.S. antitrust waiting period must expire or end early, and the Committee on Foreign Investment in the United States must clear the deal.[^2][^5]",
+    "why": "The filing distinguishes the end of the antitrust waiting period from the affirmative clearance required from the foreign investment committee.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "expiration or termination of the waiting period under the Hart-Scott-Rodino"
+      },
+      {
+        "source": 2,
+        "quote": "clearance by the Committee on Foreign Investment in the United States"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 46,
+    "old": "BNK Investment & Securities analyst Lee Min-hee told Reuters that the valuation could make the timing look late.[^3]",
+    "new": "Reuters quoted BNK Investment & Securities analyst Lee Min-hee as saying the valuation could make the timing look late.[^3]",
+    "why": "Reuters quotes Lee but does not identify the remarks as an interview with its reporters.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the deal, given its valuations, may seem late"
+      }
+    ]
+  }
+]

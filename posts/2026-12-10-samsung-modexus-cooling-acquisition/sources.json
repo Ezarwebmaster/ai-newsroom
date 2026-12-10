@@ -13,6 +13,21 @@
         "text": "Samsung to acquire 100% in Modexus, a leading data center cooling systems company, for USD 14.5 billion",
         "for": "Acquisition scope and equity value.",
         "by": "writer"
+      },
+      {
+        "text": "FläktGroup in Europe and Modexus in North America",
+        "for": "How Samsung divides its cooling strategy between the two regions.",
+        "by": "checker"
+      },
+      {
+        "text": "air and liquid cooling portfolio, including its chiller technology",
+        "for": "The cooling equipment Modexus would contribute.",
+        "by": "checker"
+      },
+      {
+        "text": "Asia, comprising 29 manufacturing sites across 10 countries.",
+        "for": "Size of the global manufacturing network.",
+        "by": "checker"
       }
     ]
   },
@@ -35,6 +50,22 @@
         "text": "Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees.",
         "for": "Brinker’s stated benefits for Modexus of joining Samsung.",
         "by": "reviser"
+      },
+      {
+        "text": "December 8, 2026",
+        "for": "Date of the announcement in Racine, Wisconsin.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "clearance by the Committee on Foreign Investment in the United States",
+        "for": "The committee must clear the deal.",
+        "by": "checker"
+      },
+      {
+        "text": "The transaction is expected to close in mid-calendar year 2027.",
+        "for": "The companies’ target for closing.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +93,21 @@
         "text": "revenue of $2.1 billion for the year ended March 2026",
         "for": "Modexus’s revenue for the year ended March 2026; the surrounding source passage excludes a spun-off business.",
         "by": "reviser"
+      },
+      {
+        "text": "deal value is about 30 times Modexus' estimated earnings",
+        "for": "Reuters’ multiple, based on estimated fiscal 2027 EBITDA.",
+        "by": "checker"
+      },
+      {
+        "text": "down 2.5% on Wednesday, underperforming a 1.3% fall",
+        "for": "Relative changes in Samsung shares and the broader market.",
+        "by": "checker"
+      },
+      {
+        "text": "the deal, given its valuations, may seem late",
+        "for": "Lee’s view of the relationship between timing and valuation.",
+        "by": "checker"
       }
     ]
   },
@@ -79,6 +125,60 @@
         "text": "surpassing the previous record of $8 billion for its acquisition of audio electronics company Harman International in 2017.",
         "for": "Samsung’s previous acquisition record.",
         "by": "reviser"
+      },
+      {
+        "text": "Samsung will pay $267.35 per share in cash",
+        "for": "Independent report of the per-share cash price.",
+        "by": "checker"
+      },
+      {
+        "text": "The transaction, subject to approval by Modexus shareholders and regulatory reviews in relevant countries",
+        "for": "Outstanding approvals.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+    "title": "Modexus Solutions, Inc. — Form 8-K, Item 1.01, Entry into a Material Definitive Agreement",
+    "publisher": "Modexus Solutions (SEC filing)",
+    "kind": "filing",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-10",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "expiration or termination of the waiting period under the Hart-Scott-Rodino",
+        "for": "The U.S. antitrust waiting period in Item 1.01.",
+        "by": "checker"
+      },
+      {
+        "text": "December 8, 2027 (the “End Date”), which will be automatically extended to June 8, 2028",
+        "for": "The two dates in the regulatory extension provision of Item 1.01.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135801/tm2631533d6_ex2-1.htm",
+    "title": "Agreement and Plan of Merger among Modexus Solutions, Samsung Electronics and Santana WI Holdings, Exhibit 2.1",
+    "publisher": "Modexus Solutions (SEC filing)",
+    "kind": "filing",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-10",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "at least two-thirds (2/3rds) of all of the outstanding shares of Common Stock",
+        "for": "The threshold counts all voting shares outstanding.",
+        "by": "checker"
+      },
+      {
+        "text": "End Date shall automatically be extended to June 8, 2028",
+        "for": "The effect of Section 8.1(c) when the regulatory exception applies.",
+        "by": "checker"
       }
     ]
   }
