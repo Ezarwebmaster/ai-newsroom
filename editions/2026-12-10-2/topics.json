@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-10-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Samsung agrees to buy Modexus for $14.5 billion in AI data center cooling push",
+      "type": "company",
+      "summary": "Samsung agreed to buy Wisconsin-based Modexus Solutions for $267.35 a share in cash, valuing the company at about $14.5 billion. Modexus supplies air and liquid cooling systems to North American data centers. The deal follows Samsung’s 2025 purchase of Germany’s FläktGroup and is expected to close in mid-2027, subject to shareholder and regulatory approvals.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+          "publisher": "Samsung Global Newsroom",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135801/tm2631533d6_ex99-1.htm",
+          "publisher": "Modexus Solutions (SEC filing exhibit)",
+          "published": "2026-12-08",
+          "kind": "filing"
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/samsung-buy-modexus-record-145-billion-deal-its-latest-bet-data-centre-cooling",
+          "publisher": "Reuters",
+          "published": "2026-12-09",
+          "kind": "press"
+        },
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261209001452320",
+          "publisher": "Yonhap News Agency",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Google rolls out Gemini agent for businesses globally with Anthropic and OpenAI support",
+      "type": "product",
+      "summary": "Google began a global rollout of its Gemini business agent on December 9, integrating it into Workspace and connecting it to external business tools. Administrators can enable Anthropic’s Claude Opus 5.5 and Sonnet 5.5 alongside Gemini. Google says a preview of OpenAI models will follow in the week of December 14.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "publisher": "Google",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+          "publisher": "Axios",
+          "published": "2026-12-09",
+          "kind": "press"
+        },
+        {
+          "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+          "publisher": "VentureBeat",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Xiaomi researchers test a 700-billion-parameter model that reuses expert weights",
+      "type": "research",
+      "summary": "In a December 8 preprint, Xiaomi and Shanghai Jiao Tong University researchers describe MiMiMo, which reuses expert weights on a second pass through 22 layers. At equal compute, the authors report similar results across three agent benchmarks to a version that copies the entire block, while adding 0.74% to the base model’s parameter count versus about 38%.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13385",
+          "publisher": "arXiv",
+          "published": "2026-12-08",
+          "kind": "paper"
+        },
+        {
+          "url": "https://www.ithome.com/1/039/535.htm",
+          "publisher": "IT Home",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
