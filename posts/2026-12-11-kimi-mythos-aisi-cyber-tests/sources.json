@@ -114,6 +114,31 @@
         "text": "today's closed weight frontier is likely to become available in open weight models in 2027",
         "for": "NCSC forecast cited by AISI.",
         "by": "writer"
+      },
+      {
+        "text": "we used the model as released, accessed via API, without abliteration or any other modification to its weights",
+        "for": "How Kimi was accessed for the tests.",
+        "by": "reviser"
+      },
+      {
+        "text": "On average, both models performed comparably on DL Advanced.",
+        "for": "Doing Life Advanced average comparison.",
+        "by": "reviser"
+      },
+      {
+        "text": "Kimi K3.1 Pro was released around four and a half months after Claude Mythos 5",
+        "for": "Kimi's release relative to Mythos 5.",
+        "by": "reviser"
+      },
+      {
+        "text": "simulate fully on-premises networks, without cloud services that are part of most real environments",
+        "for": "Limit: no cloud services.",
+        "by": "reviser"
+      },
+      {
+        "text": "Our results indicate that the capabilities at the frontier in June 2026 are now openly available.",
+        "for": "AISI's conclusion on open availability.",
+        "by": "reviser"
       }
     ]
   },
@@ -141,6 +166,11 @@
         "text": "First, we aim not to release open weights that would extend the absolute frontier of cyber capability.",
         "for": "Moonshot's stated open-weight policy.",
         "by": "writer"
+      },
+      {
+        "text": "Full model weights will be released by Nov 4, 2026",
+        "for": "Date of the open-weight release.",
+        "by": "reviser"
       }
     ]
   },
@@ -190,6 +220,39 @@
         "text": "Kimi K3.1 Pro is available for anyone to use, and even download for self hosting.",
         "for": "Kimi availability.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.nist.gov/news-events/news/2026/07/uk-aisi-caisi-preliminary-assessment-kimi-k3s-cyber-capabilities",
+    "title": "UK AISI / CAISI Preliminary Assessment of Kimi K3's Cyber Capabilities",
+    "publisher": "NIST Center for AI Standards and Innovation",
+    "kind": "primary",
+    "published": "2026-07-23",
+    "retrieved": "2026-12-11",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "July 23, 2026",
+        "for": "Date of the joint assessment.",
+        "by": "reviser"
+      },
+      {
+        "text": "Kimi K3 performs significantly below the leading U.S. cyber capable models.",
+        "for": "Kimi K3 trailed U.S. models in July.",
+        "by": "reviser"
+      },
+      {
+        "text": "Kimi K3 reached step 17 of this 32-step attack path on average",
+        "for": "Kimi K3 progress on The Last Ones.",
+        "by": "reviser"
+      },
+      {
+        "text": "while the most cyber-capable U.S. models reached 28.5 steps on average",
+        "for": "U.S. models' progress on The Last Ones.",
+        "by": "reviser"
       }
     ]
   }
