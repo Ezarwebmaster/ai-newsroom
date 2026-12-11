@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-11",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 1,
+  "why": "Nvidia's pledge to own Vera Rubin systems placed with regional cloud providers is the day's most widely reported development, covered by NPR, SCMP, The Hill and Courthouse News. It continues yesterday's Megaspeed indictment story, and a House committee statement gives a primary source.",
+  "trend": [
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "publisher": "South China Morning Post",
+      "published": "2026-12-10"
+    },
+    {
+      "url": "https://www.courthousenews.com/counterintelligence-catastrophe-house-lawmakers-say-nvidia-ceo-testimony-unsatisfactory/",
+      "publisher": "Courthouse News Service",
+      "published": "2026-12-10"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
+      "publisher": "The Hill",
+      "published": "2026-12-11"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Exa's $500 million Series D is notable, but only one outlet besides the company covers it so far, and it reaches fewer readers. It may feed the recap."
+    },
+    {
+      "n": 3,
+      "why": "Google's worldwide Gemini agent rollout is a product story with a primary source, but OpenAI models arrive only next week in preview. Better told once that is live."
+    }
+  ]
+}

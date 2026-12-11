@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-11-nvidia-owns-vera-rubin-regional-clouds",
+  "cycle": "2026-12-11",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "nvidia",
+    "chips",
+    "regulation"
+  ],
+  "primary_source": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+  "follow_up_of": "2026-12-10-doj-nvidia-server-diversion-indictment",
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
