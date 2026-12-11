@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-11-2",
+  "model": "OpenAI GPT-6.1 Sol",
+  "picked": 1,
+  "why": "AISI provides independent evidence that a downloadable model has reached a formerly restricted capability level, with immediate relevance to security teams and release policy. TechRadar and SCMP report the findings independently. This adds a concrete evaluation to recent safety-policy coverage. Frame it narrowly: comparison with June's Mythos 5, not today's frontier; small samples, simulated networks without active defenders, and neither model completing the hardest range. Keep the handoff focused on findings and limits.",
+  "trend": [
+    {
+      "url": "https://www.techradar.com/pro/chinas-kimi-k3-1-pro-matches-claude-mythos-5-in-cyber-tests-and-anyone-can-download-it",
+      "publisher": "TechRadar",
+      "published": "2026-12-10"
+    },
+    {
+      "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+      "publisher": "South China Morning Post",
+      "published": "2026-12-09"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Broadcom's results are confirmed, but the larger annual AI target remains a forecast. Reuters highlights customer concentration; the independent capability evaluation has broader security implications today."
+    },
+    {
+      "n": 3,
+      "why": "Ideogram's release is useful for local editing, but commercial revenue limits and separate hosting agreements narrow deployment. Its headline editing leaderboard measures the hosted model, not Dev."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-11-kimi-mythos-aisi-cyber-tests",
+  "cycle": "2026-12-11-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "open-weights",
+    "benchmarks",
+    "safety",
+    "anthropic"
+  ],
+  "primary_source": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

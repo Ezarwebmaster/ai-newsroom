@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-11-2",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-11-kimi-mythos-aisi-cyber-tests",
   "history": [
     {
       "cycle": "2026-11-12",
