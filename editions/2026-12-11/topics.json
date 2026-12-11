@@ -1,0 +1,75 @@
+{
+  "cycle": "2026-12-11",
+  "model": "Anthropic Claude Opus 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Nvidia will keep ownership of Vera Rubin systems supplied to regional cloud providers",
+      "type": "company",
+      "summary": "Testifying in a classified House Intelligence Committee hearing on December 10, 2026, Jensen Huang said Nvidia will supply overseas regional cloud providers with complete systems it owns for their useful life, track Vera Rubin servers with Fleet Intelligence and inspect sites. Committee chairman Rick Crawford said he was disappointed Huang could not answer some questions.",
+      "follow_up_of": "2026-12-10-doj-nvidia-server-diversion-indictment",
+      "sources": [
+        {
+          "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+          "publisher": "U.S. House Permanent Select Committee on Intelligence",
+          "published": "2026-12-10",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "publisher": "NPR",
+          "published": "2026-12-10",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Exa raises $500 million at a $7 billion valuation for search built for AI agents",
+      "type": "funding",
+      "summary": "Exa, which sells web search APIs to AI applications and agents, announced on December 9, 2026, a $500 million Series D led by Menlo Ventures at a $7 billion valuation, about seven months after a $250 million round. The company is extending its index beyond the web with curated datasets such as flight records.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://exa.ai/blog/announcing-series-d",
+          "publisher": "Exa",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Google brings its Gemini business agent to companies worldwide, with Claude and OpenAI models as options",
+      "type": "product",
+      "summary": "Google said on December 9, 2026, that its Gemini business agent is expanding to companies worldwide inside Workspace, with no-code coworker agents called minis. Administrators can add Anthropic’s Claude Opus 5.5 and Claude Sonnet 5.5 alongside Gemini 4 models now, and Google says OpenAI models arrive in preview the following week.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "publisher": "Google",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+          "publisher": "9to5Google",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
