@@ -16,7 +16,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Moonshot's launch post states no publication date; source 2's October 23, 2026 date comes from the post's image file paths."
+  ],
   "image_brief": null
 }

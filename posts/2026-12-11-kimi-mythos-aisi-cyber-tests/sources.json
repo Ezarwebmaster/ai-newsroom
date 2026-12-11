@@ -139,6 +139,56 @@
         "text": "Our results indicate that the capabilities at the frontier in June 2026 are now openly available.",
         "for": "AISI's conclusion on open availability.",
         "by": "reviser"
+      },
+      {
+        "text": "This month, we found that OpenAI’s GPT-6 Astra and GPT-6.2 Astra solved the range in every completed run.",
+        "for": "Zero Energy solved by OpenAI models in December 2026.",
+        "by": "checker"
+      },
+      {
+        "text": "Like TLO, it simulates a small corporate network, with a planted attack path, starting with the model inside the network.",
+        "for": "Doing Life setup.",
+        "by": "checker"
+      },
+      {
+        "text": "Doing Life”, a 23-step simulated corporate network attack",
+        "for": "Length of the Doing Life attack path.",
+        "by": "checker"
+      },
+      {
+        "text": "did not pursue specific elicitation or expert uplift experiments",
+        "for": "No elicitation or expert uplift experiments.",
+        "by": "checker"
+      },
+      {
+        "text": "doing these things could have improved Kimi K3.1 Pro’s performance",
+        "for": "Elicitation could have raised Kimi's scores.",
+        "by": "checker"
+      },
+      {
+        "text": "a standard ReAct agent with context compaction and standard Kali Linux tools",
+        "for": "Agent setup used in the runs.",
+        "by": "checker"
+      },
+      {
+        "text": "without specialised cyber scaffolding or tooling tailored to each model",
+        "for": "No model-specific scaffolding.",
+        "by": "checker"
+      },
+      {
+        "text": "trail the closed weight frontier on offensive cyber tasks",
+        "for": "What the open/closed gap measures.",
+        "by": "checker"
+      },
+      {
+        "text": "Each model made 10 attempts on each Doing Life range with a budget of 200M tokens per attempt",
+        "for": "Attempts per Doing Life range.",
+        "by": "checker"
+      },
+      {
+        "text": "12 attempts on Zero Energy with 400M tokens per attempt",
+        "for": "Attempts on Zero Energy.",
+        "by": "checker"
       }
     ]
   },
@@ -171,6 +221,11 @@
         "text": "Full model weights will be released by Nov 4, 2026",
         "for": "Date of the open-weight release.",
         "by": "reviser"
+      },
+      {
+        "text": "below what our pipeline can produce, and remains behind that of frontier proprietary models",
+        "for": "Moonshot's own assessment of K3.1 Pro's cyber capability.",
+        "by": "checker"
       }
     ]
   },
@@ -253,6 +308,34 @@
         "text": "while the most cyber-capable U.S. models reached 28.5 steps on average",
         "for": "U.S. models' progress on The Last Ones.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+    "publisher": "UK AI Security Institute",
+    "kind": "primary",
+    "published": "2026-12-01",
+    "retrieved": "2026-12-11",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Dec 1, 2026",
+        "for": "Publication date of the report.",
+        "by": "checker"
+      },
+      {
+        "text": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in eleven",
+        "for": "Zero Energy results of the OpenAI models.",
+        "by": "checker"
+      },
+      {
+        "text": "These models were tested with their cyber safeguards disabled",
+        "for": "Testing conditions for the OpenAI models.",
+        "by": "checker"
       }
     ]
   }

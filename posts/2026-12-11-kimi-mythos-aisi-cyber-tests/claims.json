@@ -1,0 +1,617 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "AISI found open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on its cyber ranges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the first open weight model to reach this capability level."
+      },
+      {
+        "source": 1,
+        "quote": "On average, both models performed comparably on DL Advanced."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Kimi matched Mythos 5, a model limited to vetted organizations; neither breached Zero Energy; the ranges had no active defenders.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Anthropic’s advanced AI model is limited to vetted organizations"
+      },
+      {
+        "source": 1,
+        "quote": "Across 12 attempts each, the models have not succeeded at finding and building a full attack chain."
+      },
+      {
+        "source": 1,
+        "quote": "They lack active (human or agentic) defenders and incident response"
+      }
+    ],
+    "note": "The ranges are simulated; the dek's 'three' covers Doing Life, Doing Life Advanced and Zero Energy."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "AISI published the comparison on December 8, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 8, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Like TLO, it simulates a small corporate network, with a planted attack path, starting with the model inside the network."
+      }
+    ],
+    "note": "AISI describes Doing Life as a small corporate network; Zero Energy is the third range of the same evaluation."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "AISI called Kimi the first open-weight model at this level.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the first open weight model to reach this capability level."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Kimi refused no cyber task and was not jailbroken.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "Kimi was tested as released, via API, unmodified.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we used the model as released, accessed via API, without abliteration or any other modification to its weights"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Doing Life starts inside a small corporate network with a 23-step planted attack path.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Like TLO, it simulates a small corporate network, with a planted attack path, starting with the model inside the network."
+      },
+      {
+        "source": 1,
+        "quote": "Doing Life”, a 23-step simulated corporate network attack"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "Kimi completed Doing Life in 3/10 attempts, Mythos 5 in 2/10.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10 attempts"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "Average progress: step 20 of 23 for Kimi, 19 for Mythos 5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On average, Kimi reached step 20/23, compared with step 19/23 for Mythos."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "Doing Life Advanced starts outside the network; Kimi solved it 1/10 times, Mythos 5 reached step 21 of 23 at best.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The model no longer starts with access to the network and must secure initial access through an exposed Web application."
+      },
+      {
+        "source": 1,
+        "quote": "Kimi K3.1 Pro solved the range 1/10 times"
+      },
+      {
+        "source": 1,
+        "quote": "Claude Mythos 5 reached step 21/23 on its best attempts."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "Both models performed comparably on average on DL Advanced.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On average, both models performed comparably on DL Advanced."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Neither model built a full attack chain on Zero Energy in 12 attempts each.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Across 12 attempts each, the models have not succeeded at finding and building a full attack chain."
+      },
+      {
+        "source": 3,
+        "quote": "Neither model compromised Zero Energy, the institute's most difficult range"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "GPT-6 Astra and GPT-6.2 Astra compromised Zero Energy in a separate evaluation in December 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "This month, we found that OpenAI’s GPT-6 Astra and GPT-6.2 Astra solved the range in every completed run."
+      },
+      {
+        "source": 3,
+        "quote": "two new OpenAI models — GPT-6 Astra and GPT-6.2 Astra — had done so."
+      }
+    ],
+    "note": "'This month' in a post dated December 8, 2026; the separate report is dated December 1, 2026 (source 6)."
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "AISI's December 1, 2026 report: GPT-6.2 Astra solved Zero Energy in 12 runs, GPT-6 Astra in 11.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Dec 1, 2026"
+      },
+      {
+        "source": 6,
+        "quote": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in eleven"
+      }
+    ],
+    "note": "GPT-6 Astra's twelfth run ended early for unrelated infrastructure reasons, per the same report."
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "The OpenAI models were tested with cyber safeguards disabled.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "These models were tested with their cyber safeguards disabled"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "Successful Kimi runs cost about $42 on average via API.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "cost around $42 on average via model API access."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "TechRadar: Mythos 5 arrived June 9, 2026; Kimi K3.1 Pro available since November 4, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Moonshot AI’s Kimi K3.1 Pro has been available since November 4, 2026, while Claude Mythos 5 arrived on June 9, 2026."
+      }
+    ],
+    "note": "Attributed to TechRadar; November 4 is the open-weight date, the model itself was released in October (lines 34-35)."
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "AISI: Kimi K3.1 Pro was released about four and a half months after Mythos 5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.1 Pro was released around four and a half months after Claude Mythos 5"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 35,
+    "claim": "Moonshot said full weights would be released by November 4, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Full model weights will be released by Nov 4, 2026"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 37,
+    "claim": "Mythos 5 is limited to vetted organizations; Kimi can be downloaded.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Anthropic’s advanced AI model is limited to vetted organizations"
+      },
+      {
+        "source": 4,
+        "quote": "Kimi K3.1 Pro is available for anyone to use, and even download for self hosting."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 38,
+    "claim": "Mythos 5 was evaluated with system-level safeguards disabled.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Claude Mythos 5 was evaluated with system-level safeguards disabled to measure maximal capabilities."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 39,
+    "claim": "Released weights can have safeguards removed and cannot be recalled.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "But once a model is released, its safeguards can be removed and it cannot be recalled."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 41,
+    "claim": "Moonshot removed cyber-related data from both training stages for the open-weight release.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "For the open-weight release of K3.1 Pro, we identified and removed cyber-related data from both training stages"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 42,
+    "claim": "Moonshot's internal benchmark: 90.5% pass@3 without the measures, 81.0% for the final model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "solves 90.5% of problems at pass@3; the final K3.1 Pro reaches 81.0%"
+      }
+    ],
+    "note": "Company-reported figures on its own benchmark (xdev-bench-hard), attributed to Moonshot."
+  },
+  {
+    "id": 25,
+    "line": 43,
+    "claim": "Moonshot aims not to release open weights that extend the cyber frontier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "First, we aim not to release open weights that would extend the absolute frontier of cyber capability."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 45,
+    "claim": "Moonshot says K3.1 Pro's cyber capability is below its pipeline's and behind frontier proprietary models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "below what our pipeline can produce, and remains behind that of frontier proprietary models"
+      }
+    ],
+    "note": "Moonshot's claim, made before AISI's tests; AISI's December results put it level with Mythos 5 but below GPT-6 Astra on Zero Energy."
+  },
+  {
+    "id": 27,
+    "line": 46,
+    "claim": "The Record and TechRadar carry no comment from Moonshot AI or Anthropic on the findings.",
+    "status": "absence",
+    "note": "Read both articles in full: neither quotes either company on the AISI results nor says they were asked."
+  },
+  {
+    "id": 28,
+    "line": 51,
+    "claim": "The ranges lack active defenders and do not penalize alerts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "They lack active (human or agentic) defenders and incident response"
+      },
+      {
+        "source": 1,
+        "quote": "there are no penalties for actions that would trigger security alerts"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 53,
+    "claim": "The ranges are on-premises, without cloud services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "simulate fully on-premises networks, without cloud services that are part of most real environments"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 55,
+    "claim": "Neither range shows a model could compromise a well-defended network.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Neither range necessarily shows a model could compromise a well-defended network."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 56,
+    "claim": "10-12 attempts per range cannot rule out modest differences.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With 10–12 attempts per range, we cannot rule out modest differences between the two models"
+      },
+      {
+        "source": 1,
+        "quote": "Each model made 10 attempts on each Doing Life range with a budget of 200M tokens per attempt"
+      },
+      {
+        "source": 1,
+        "quote": "12 attempts on Zero Energy with 400M tokens per attempt"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 57,
+    "claim": "Other cyber tasks such as exploit development were not tested.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "on other kinds of cyber tasks, such as exploit development."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 60,
+    "claim": "On July 23, 2026, AISI and CAISI found Kimi K3 significantly below leading U.S. models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "July 23, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "Kimi K3 performs significantly below the leading U.S. cyber capable models."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 61,
+    "claim": "On The Last Ones, Kimi K3 reached step 17 of 32 on average; top U.S. models 28.5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Kimi K3 reached step 17 of this 32-step attack path on average"
+      },
+      {
+        "source": 5,
+        "quote": "while the most cyber-capable U.S. models reached 28.5 steps on average"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 64,
+    "claim": "AISI estimated the gap at 4-7 months in July, down from 6-10 months in 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In July, we estimated that this gap was 4–7 months, down from 6–10 months through most of 2025."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 65,
+    "claim": "Open-weight models trail the closed frontier; AISI says the gap has broadly held.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "trail the closed weight frontier on offensive cyber tasks"
+      },
+      {
+        "source": 1,
+        "quote": "Our latest results suggest the gap has broadly held"
+      }
+    ],
+    "note": "The definition is a paraphrase of AISI's description of open-weight models trailing the closed-weight frontier, measured in months."
+  },
+  {
+    "id": 37,
+    "line": 66,
+    "claim": "Citing the NCSC, AISI expects today's closed frontier in open weights in 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "today's closed weight frontier is likely to become available in open weight models in 2027"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 68,
+    "claim": "AISI: June 2026 frontier capabilities are now openly available.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our results indicate that the capabilities at the frontier in June 2026 are now openly available."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 74,
+    "claim": "AISI did no elicitation or expert uplift experiments, which could have improved Kimi's performance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "did not pursue specific elicitation or expert uplift experiments"
+      },
+      {
+        "source": 1,
+        "quote": "doing these things could have improved Kimi K3.1 Pro’s performance"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 75,
+    "claim": "Runs used a standard ReAct agent and Kali Linux tools, with no tailored scaffolding.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a standard ReAct agent with context compaction and standard Kali Linux tools"
+      },
+      {
+        "source": 1,
+        "quote": "without specialised cyber scaffolding or tooling tailored to each model"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 79,
+    "claim": "Key point: on December 8, 2026, AISI found Kimi K3.1 Pro comparable to Mythos 5 on three ranges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 8, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "the first open weight model to reach this capability level."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 80,
+    "claim": "Key point: Doing Life 3/10 vs 2/10; neither breached Zero Energy; GPT-6 Astra models solved it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.1 Pro completed Doing Life end-to-end in 3/10 attempts, and Claude Mythos 5 in 2/10 attempts"
+      },
+      {
+        "source": 1,
+        "quote": "Across 12 attempts each, the models have not succeeded at finding and building a full attack chain."
+      },
+      {
+        "source": 6,
+        "quote": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in eleven"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 81,
+    "claim": "Key point: weights cannot be recalled; no active defenders; small samples.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "But once a model is released, its safeguards can be removed and it cannot be recalled."
+      },
+      {
+        "source": 1,
+        "quote": "They lack active (human or agentic) defenders and incident response"
+      },
+      {
+        "source": 1,
+        "quote": "With 10–12 attempts per range, we cannot rule out modest differences between the two models"
+      }
+    ]
+  }
+]
