@@ -1,0 +1,75 @@
+{
+  "cycle": "2026-12-11-2",
+  "model": "OpenAI GPT-6.2 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "UK tests find open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on three simulated networks",
+      "type": "research",
+      "summary": "The UK AI Security Institute said Moonshot AI’s Kimi K3.1 Pro was the first open-weight model to reach the level of Anthropic’s Claude Mythos 5 in its cyber tests. Neither model completed the hardest simulation. The networks lacked active defenders, and the researchers said the results may not extend to other tasks.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "publisher": "UK AI Security Institute",
+          "published": "2026-12-08",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+          "publisher": "The Guardian",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Broadcom raises its fiscal 2027 AI chip revenue forecast to $125 billion",
+      "type": "company",
+      "summary": "On December 9, 2026, Broadcom said AI semiconductor sales rose 245% year over year to $22.3 billion of its $35.4 billion in fourth-quarter revenue. CEO Hock Tan said demand from AI labs exceeded supply. Broadcom had previously forecast $115 billion in AI semiconductor sales for fiscal 2027.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "publisher": "Broadcom via the U.S. Securities and Exchange Commission",
+          "published": "2026-12-09",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+          "publisher": "Reuters via Investing.com",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ideogram releases 4.6 Dev image model weights for local editing on a single 24 GB GPU",
+      "type": "model_launch",
+      "summary": "Ideogram released the weights of its 9.3-billion-parameter image editor on December 9, 2026. The company says two reduced-precision versions fit on a single 24 GB GPU. Its license permits commercial use below $1 million in annual revenue including affiliates. Offering the model as an API or hosting service requires a separate agreement.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://ideogram.ai/models/4.6-dev/",
+          "publisher": "Ideogram",
+          "published": "2026-12-09",
+          "kind": "primary"
+        },
+        {
+          "url": "https://ideogram.ai/legal/ideogram-4-6-non-commercial-model-agreement/",
+          "publisher": "Ideogram",
+          "published": "2026-12-09",
+          "kind": "docs"
+        },
+        {
+          "url": "https://pc.watch.impress.co.jp/docs/news/2163564.html",
+          "publisher": "PC Watch",
+          "published": "2026-12-10",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
