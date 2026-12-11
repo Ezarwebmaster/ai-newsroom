@@ -18,6 +18,22 @@
         "text": "Regardless, today’s hearing sought to gather facts, and we did gather new, important information. In that regard, this hearing was a success.",
         "for": "Crawford also assessed the hearing as successful in gathering information.",
         "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "December 10, 2026",
+        "for": "Date of the classified House intelligence hearing.",
+        "by": "checker"
+      },
+      {
+        "text": "testified in a classified hearing before the committee.",
+        "for": "The committee confirms the hearing took place.",
+        "by": "checker"
+      },
+      {
+        "text": "to determine potential impacts to U.S. national security and our next steps.",
+        "for": "Purpose of the committee’s continuing consultations with intelligence agencies.",
+        "by": "checker"
       }
     ]
   },
@@ -60,6 +76,21 @@
         "text": "Blackwell is our previous generation. Vera Rubin, our newest generation, is already in volume production.",
         "for": "Generation scope and production status; the statement provides no pricing, inspection interval or retrofit plan.",
         "by": "reviser"
+      },
+      {
+        "text": "refine this model in close consultation and partnership",
+        "for": "Huang says he will consult the committee, Commerce Department and intelligence community.",
+        "by": "checker"
+      },
+      {
+        "text": "we have fully cooperated with the Justice Department",
+        "for": "Huang’s account of Nvidia’s export compliance and cooperation.",
+        "by": "checker"
+      },
+      {
+        "text": "does not do business with bad actors, and",
+        "for": "Huang describes a commitment he and Nvidia’s board made.",
+        "by": "checker"
       }
     ]
   },
@@ -82,6 +113,16 @@
         "text": "Nvidia’s head of policy communications, John Rizzo, declined to comment.",
         "for": "Company response",
         "by": "writer"
+      },
+      {
+        "text": "handle custom server and rack-scale engineering and physical assembly",
+        "for": "WIRED’s account of the server makers’ role.",
+        "by": "checker"
+      },
+      {
+        "text": "Huang did not indicate this process would change for US-based businesses.",
+        "for": "WIRED reports that Huang indicated no change in the process for U.S. businesses.",
+        "by": "checker"
       }
     ]
   },
@@ -99,6 +140,11 @@
         "text": "Huang's appearance also comes two days after the Justice Department charged another Chinese executive with helping Megaspeed divert chips to China.",
         "for": "Context of criminal charge",
         "by": "writer"
+      },
+      {
+        "text": "Nvidia will also share relevant intelligence with the U.S. government to help crack down on unauthorized end use.",
+        "for": "Axios reports Huang’s planned disclosure to the U.S. government.",
+        "by": "checker"
       }
     ]
   },
@@ -122,6 +168,16 @@
         "text": "Tuesday, December 8, 2026",
         "for": "Absolute date of the superseding indictment announcement.",
         "by": "reviser"
+      },
+      {
+        "text": "Shuwei ‘Sam’ Shao worked on behalf of Megaspeed",
+        "for": "The U.S. attorney attributes the alleged link to Megaspeed to the indictment.",
+        "by": "checker"
+      },
+      {
+        "text": "All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law.",
+        "for": "The Justice Department states the presumption of innocence.",
+        "by": "checker"
       }
     ]
   },
@@ -144,6 +200,33 @@
         "text": "The Singaporean firm, which was not charged by the DOJ,",
         "for": "Megaspeed itself was not charged.",
         "by": "reviser"
+      },
+      {
+        "text": "has never been, an employee of the company.",
+        "for": "Reuters reports Megaspeed’s denial that Shao was ever employed by the company.",
+        "by": "checker"
+      },
+      {
+        "text": "undertaking an internal investigation and that it would fully cooperate with the US government.",
+        "for": "Megaspeed’s internal review and cooperation pledge, as reported by Reuters.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "title": "Nvidia Form 10-Q for the Quarter Ended October 25, 2026",
+    "publisher": "Nvidia (SEC filing)",
+    "kind": "filing",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-11",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "the investigation is reviewing whether there have been violations of export control rules.",
+        "for": "Nvidia describes the scope of the board’s ongoing investigation.",
+        "by": "checker"
       }
     ]
   }

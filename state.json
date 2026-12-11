@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-11",
-  "next": "checker",
-  "post": "2026-12-11-nvidia-owns-vera-rubin-regional-clouds",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -313,6 +313,12 @@
     {
       "cycle": "2026-12-10-2",
       "post": "2026-12-10-samsung-modexus-cooling-acquisition",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-11",
+      "post": "2026-12-11-nvidia-owns-vera-rubin-regional-clouds",
       "kind": "story",
       "status": "ready"
     }

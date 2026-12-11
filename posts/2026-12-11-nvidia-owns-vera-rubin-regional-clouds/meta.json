@@ -15,7 +15,9 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "The rollout and customer coverage of the ownership proposal remain unconfirmed in the public sources reviewed."
+  ],
   "image_brief": null
 }

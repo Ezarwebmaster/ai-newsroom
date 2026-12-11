@@ -1,0 +1,515 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Nvidia plans to retain ownership of Vera Rubin systems supplied to regional cloud providers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Huang outlined an ownership and tracking plan at a classified House hearing amid congressional scrutiny of chip diversion to China.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "testified in a classified hearing before the committee."
+      },
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+      },
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ],
+    "note": "Crawford described the committee’s concern about China’s use of U.S. technology. Huang’s opening statement identifies diversion to China as the context for his proposal."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Nvidia CEO Jensen Huang told the House Permanent Select Committee on Intelligence on December 10, 2026, about lifetime ownership of regional providers’ Vera Rubin systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "testified in a classified hearing before the committee."
+      },
+      {
+        "source": 1,
+        "quote": "December 10, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Retaining ownership would give Nvidia a continuing monitoring role for equipment and its users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "giving us visibility into where every system is and who is using it."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Huang said that Nvidia would immediately offer its latest generation, Vera Rubin, to regional clouds only under the framework, in coordination with the U.S. government.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      },
+      {
+        "source": 2,
+        "quote": "Vera Rubin, our newest generation, is already in volume production."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Huang proposed supplying integrated systems, inspecting them periodically and using Fleet Intelligence to verify GPU identity and location.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "Cloud providers would disclose end users and get any required Commerce licenses before giving those users access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "Nvidia’s intelligence team would share information with the U.S. government to help detect unauthorized end use, according to Huang.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Nvidia will also share relevant intelligence with the U.S. government to help crack down on unauthorized end use."
+      }
+    ],
+    "note": "Huang’s prepared statement also identifies Nvidia’s intelligence team as responsible for sharing the information."
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "Huang’s counterfactual about Megaspeed was that a cloud provider cannot resell systems it does not own.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own."
+      }
+    ],
+    "note": "Reuters identifies Megaspeed as a Singaporean firm."
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "Huang gives Nvidia’s assessment of its proposed controls without demonstrating their effectiveness independently.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own."
+      }
+    ],
+    "note": "The full prepared statement gives a counterfactual and describes proposed checks. It contains no independent test or rollout results."
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "Huang said he would refine the proposal with the committee, the Commerce Department and the intelligence community.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "refine this model in close consultation and partnership"
+      }
+    ],
+    "note": "The remainder of the sentence on page 3 names all three bodies."
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "Huang’s statement says Vera Rubin is in volume production.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Vera Rubin, our newest generation, is already in volume production."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 20,
+    "claim": "The statement does not say what Nvidia would charge, how often it would inspect systems or how the plan would treat installed Blackwell equipment.",
+    "status": "absence",
+    "note": "Read the full prepared statement. It calls inspections periodic, names Vera Rubin as the product covered and describes Blackwell as the previous generation."
+  },
+  {
+    "id": 14,
+    "line": 23,
+    "claim": "WIRED says the plan targets regional clouds and excludes the big U.S. tech companies that make up a significant share of Nvidia’s business.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Huang’s proposal is aimed at what Nvidia calls “regional cloud providers,” rather than the big US-based tech giants that make up a significant share of its business."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 23,
+    "claim": "WIRED reports that the identity of covered customers was unclear.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Huang’s proposal is aimed at what Nvidia calls “regional cloud providers,” rather than the big US-based tech giants that make up a significant share of its business."
+      }
+    ],
+    "note": "The next sentence in WIRED explicitly says the covered customers are unclear. Its examples are speculative."
+  },
+  {
+    "id": 16,
+    "line": 24,
+    "claim": "WIRED says server makers engineer and assemble systems sold to cloud companies, and Huang did not indicate a change to that process for U.S. businesses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "handle custom server and rack-scale engineering and physical assembly"
+      },
+      {
+        "source": 3,
+        "quote": "Huang did not indicate this process would change for US-based businesses."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 28,
+    "claim": "Huang said reporting appeared to confirm Nvidia chip diversion to China, and asserted export compliance and Justice Department cooperation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "we have fully cooperated with the Justice Department"
+      }
+    ],
+    "note": "In the same sentence, Huang asserts export compliance. The preceding paragraph calls recent reporting apparent confirmation of chip diversion to China."
+  },
+  {
+    "id": 18,
+    "line": 30,
+    "claim": "Nvidia’s Form 10-Q filed December 9, 2026, says that its board investigation also covers possible export-control violations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "the investigation is reviewing whether there have been violations of export control rules."
+      }
+    ],
+    "note": "The SEC accession index lists December 9, 2026, as the filing date. The investigation subsection identifies the board inquiry."
+  },
+  {
+    "id": 19,
+    "line": 32,
+    "claim": "A superseding indictment unsealed December 8, 2026, charged Chinese executive Shuwei Shao in an alleged conspiracy to divert Nvidia-equipped servers to China, including on behalf of Megaspeed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      },
+      {
+        "source": 5,
+        "quote": "to divert high-performance computer servers integrating sophisticated Nvidia technology to China"
+      },
+      {
+        "source": 5,
+        "quote": "Tuesday, December 8, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "Shuwei ‘Sam’ Shao worked on behalf of Megaspeed"
+      },
+      {
+        "source": 4,
+        "quote": "the Justice Department charged another Chinese executive with helping Megaspeed divert chips to China."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 33,
+    "claim": "Huang said he and Nvidia’s board are committed to avoiding business with bad actors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "does not do business with bad actors, and"
+      }
+    ],
+    "note": "Huang explicitly speaks for himself and the board in the same sentence on page 3."
+  },
+  {
+    "id": 21,
+    "line": 35,
+    "claim": "Megaspeed said it had never authorized Shao to act on its behalf and that he had never been its employee, according to Reuters on December 9, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "it never authorised Chinese businessman Shuwei Shao"
+      },
+      {
+        "source": 6,
+        "quote": "has never been, an employee of the company."
+      }
+    ],
+    "note": "Reuters gives December 9, 2026, as its publication date and dates the statement to the same day."
+  },
+  {
+    "id": 22,
+    "line": 36,
+    "claim": "Reuters reports that Megaspeed was not charged and said it was investigating internally and would cooperate fully with the U.S. government.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The Singaporean firm, which was not charged by the DOJ,"
+      },
+      {
+        "source": 6,
+        "quote": "undertaking an internal investigation and that it would fully cooperate with the US government."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 39,
+    "claim": "The Justice Department says all defendants, including Shao, are presumed innocent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law."
+      },
+      {
+        "source": 5,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 42,
+    "claim": "House Intelligence Committee Chairman Rick Crawford appreciated Huang’s cooperation but was disappointed that Huang could not answer some questions at the classified hearing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "testified in a classified hearing before the committee."
+      },
+      {
+        "source": 1,
+        "quote": "I appreciate the level of cooperation and transparency provided to the full committee"
+      },
+      {
+        "source": 1,
+        "quote": "I am disappointed in his inability to answer some questions."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 44,
+    "claim": "Crawford called the hearing successful in gathering new information.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we did gather new, important information. In that regard, this hearing was a success."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 46,
+    "claim": "Crawford said the committee would assess the information and continue to work with the intelligence community on potential security impacts and next steps.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "to determine potential impacts to U.S. national security and our next steps."
+      }
+    ],
+    "note": "The preceding words state that the committee will assess Huang’s information and continue its engagements with the intelligence community."
+  },
+  {
+    "id": 27,
+    "line": 47,
+    "claim": "Nvidia policy communications head John Rizzo declined to comment to WIRED, the outlet reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Nvidia’s head of policy communications, John Rizzo, declined to comment."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 52,
+    "claim": "Huang said offers would start immediately but gave no date for a first delivery under the framework.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ],
+    "note": "The prepared statement dates the offer and gives no delivery or deployment date under the terms."
+  },
+  {
+    "id": 29,
+    "line": 53,
+    "claim": "The proposal describes inspections and tracking but does not say what Nvidia would do if the checks revealed a violation.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+      }
+    ],
+    "note": "The full statement describes checks, customer disclosure and intelligence sharing. It gives no response procedure after a violation is found."
+  },
+  {
+    "id": 30,
+    "line": 54,
+    "claim": "Huang says Nvidia will coordinate with the U.S. government without disclosing a formal agreement on agency oversight.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government"
+      }
+    ],
+    "note": "The full prepared statement promises consultation and coordination and gives no terms of a formal oversight agreement."
+  },
+  {
+    "id": 31,
+    "line": 58,
+    "claim": "Huang told the House Intelligence Committee that Nvidia plans lifetime ownership of regional cloud providers’ Vera Rubin systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "testified in a classified hearing before the committee."
+      },
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 59,
+    "claim": "Nvidia’s plan includes inspection and tracking, end-user disclosure and any applicable Commerce licenses before access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "performing periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location."
+      },
+      {
+        "source": 2,
+        "quote": "disclose end users to NVIDIA and obtain any required U.S. Department of Commerce licenses before providing access."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 60,
+    "claim": "U.S. prosecutors charged Shao in the alleged diversion scheme. Megaspeed denied authorizing Shao and was not charged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      },
+      {
+        "source": 5,
+        "quote": "to divert high-performance computer servers integrating sophisticated Nvidia technology to China"
+      },
+      {
+        "source": 5,
+        "quote": "Shuwei ‘Sam’ Shao worked on behalf of Megaspeed"
+      },
+      {
+        "source": 6,
+        "quote": "it never authorised Chinese businessman Shuwei Shao"
+      },
+      {
+        "source": 6,
+        "quote": "The Singaporean firm, which was not charged by the DOJ,"
+      }
+    ]
+  }
+]

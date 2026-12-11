@@ -18,5 +18,77 @@
         "quote": "Tuesday, December 8, 2026"
       }
     ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 6,
+    "old": "Nvidia CEO Jensen Huang told a House intelligence committee on December 10, 2026 that the company plans to retain ownership of complete Vera Rubin systems supplied to regional cloud providers for their useful life.[^2][^3]",
+    "new": "Nvidia CEO Jensen Huang told the House Permanent Select Committee on Intelligence on December 10, 2026, that the company plans to retain ownership of complete Vera Rubin systems supplied to regional cloud providers for their useful life.[^1][^2][^3]",
+    "why": "Identifies the committee by its official name and cites its statement for the hearing and date.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "testified in a classified hearing before the committee."
+      },
+      {
+        "source": 1,
+        "quote": "December 10, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 2,
+        "quote": "Starting immediately, and in coordination with the U.S. government, we plan to offer Vera Rubin to regional cloud providers only under this framework."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 29,
+    "old": "Axios and Reuters reported that the Justice Department charged Chinese executive Shuwei Shao on December 8, 2026 over alleged diversion involving Megaspeed.[^4][^5][^6]",
+    "new": "In a superseding indictment unsealed on December 8, 2026, prosecutors charged Chinese executive Shuwei Shao with conspiring to divert Nvidia-equipped servers to China, including on behalf of Megaspeed.[^4][^5][^6]",
+    "why": "The date reported by the Justice Department is the unsealing date, and the charge is conspiracy to divert servers equipped with Nvidia technology.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      },
+      {
+        "source": 5,
+        "quote": "Tuesday, December 8, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "to divert high-performance computer servers integrating sophisticated Nvidia technology to China"
+      },
+      {
+        "source": 5,
+        "quote": "Shuwei ‘Sam’ Shao worked on behalf of Megaspeed"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 30,
+    "old": "The allegation remains a charge, and Huang said the company is committed to avoiding business with bad actors.[^2][^4]",
+    "new": "Huang said he and Nvidia’s board are committed to avoiding business with bad actors.[^2][^4]",
+    "why": "Attributes the commitment to Huang and the board, as the statement does. A separate sentence states the presumption of innocence.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "does not do business with bad actors, and"
+      }
+    ]
   }
 ]
