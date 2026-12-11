@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6 Astra",
+    "kind": "fact",
+    "line": 26,
+    "old": "Axios reported that the hearing came two days after the Justice Department charged another Chinese executive in connection with alleged diversion by Megaspeed.[^4]",
+    "new": "Axios and Reuters reported that the Justice Department charged Chinese executive Shuwei Shao on December 8, 2026 over alleged diversion involving Megaspeed.[^4][^5][^6]",
+    "why": "Replaces a relative date with the primary release’s absolute date, identifies the charged executive, and adds the original DOJ announcement and a second independent outlet.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      },
+      {
+        "source": 5,
+        "quote": "Tuesday, December 8, 2026"
+      }
+    ]
+  }
+]

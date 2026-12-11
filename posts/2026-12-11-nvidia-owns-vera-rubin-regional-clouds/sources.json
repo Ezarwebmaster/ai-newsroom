@@ -13,6 +13,11 @@
         "text": "While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions.",
         "for": "Crawford response to hearing",
         "by": "writer"
+      },
+      {
+        "text": "Regardless, today’s hearing sought to gather facts, and we did gather new, important information. In that regard, this hearing was a success.",
+        "for": "Crawford also assessed the hearing as successful in gathering information.",
+        "by": "reviser"
       }
     ]
   },
@@ -50,6 +55,11 @@
         "text": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own.",
         "for": "Huang on diversion",
         "by": "writer"
+      },
+      {
+        "text": "Blackwell is our previous generation. Vera Rubin, our newest generation, is already in volume production.",
+        "for": "Generation scope and production status; the statement provides no pricing, inspection interval or retrofit plan.",
+        "by": "reviser"
       }
     ]
   },
@@ -89,6 +99,51 @@
         "text": "Huang's appearance also comes two days after the Justice Department charged another Chinese executive with helping Megaspeed divert chips to China.",
         "for": "Context of criminal charge",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+    "publisher": "U.S. Department of Justice",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-11",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws.",
+        "for": "Identity of newly charged executive and alleged diversion.",
+        "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "Tuesday, December 8, 2026",
+        "for": "Absolute date of the superseding indictment announcement.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.businesstimes.com.sg/companies-markets/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-act-its-behalf",
+    "title": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
+    "publisher": "Reuters (via The Business Times)",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-11",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "it never authorised Chinese businessman Shuwei Shao, whom the US Department of Justice",
+        "for": "Megaspeed denies authorizing Shao; the report also carries its denial of employment and pledge to investigate and cooperate.",
+        "by": "reviser"
+      },
+      {
+        "text": "The Singaporean firm, which was not charged by the DOJ,",
+        "for": "Megaspeed itself was not charged.",
+        "by": "reviser"
       }
     ]
   }
