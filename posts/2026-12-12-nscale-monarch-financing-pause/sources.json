@@ -13,6 +13,62 @@
         "text": "we have not obtained binding commitments for any of the financings",
         "for": "Absence of binding financing commitments, checked directly in Chrome after the capture script failed to locate the longer excerpt.",
         "by": "writer"
+      },
+      {
+        "text": "As filed with the Securities and Exchange Commission on November 12, 2026.",
+        "for": "The filing date. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "On August 25, 2026, we entered into the Anthropic Services Agreements, which provide for aggregate payments to us of up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements.",
+        "for": "Contract date, ceiling and conditions. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "deploying NVIDIA Vera Rubin NVL72 GPUs across four tranches, each with a multi-year service term commencing on acceptance of the applicable tranche",
+        "for": "Equipment and tranche acceptance. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "We are required to use best efforts to obtain qualifying financing for the required GPU equipment and data center infrastructure within a specified period following the effective date (or such later date as may be mutually agreed and subject to additional negotiation)",
+        "for": "Financing obligation and extension. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability.",
+        "for": "Termination after late delivery. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date",
+        "for": "Limits on excused delays. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche.",
+        "for": "Excused delays still have a termination threshold. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "We expect total data center and power capital expenditures at the Monarch Compute Campus of approximately $10 billion to $10.5 billion for Building 1.",
+        "for": "Building and power capital estimate. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "Of this amount, approximately $1 billion had been incurred as of September 30, 2026,",
+        "for": "Amount incurred and measurement date. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "we expect capital expenditures for GPUs and other compute equipment at the Monarch Compute Campus of approximately $21 billion to $22 billion.",
+        "for": "Separate computing equipment estimate. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
+      },
+      {
+        "text": "The Anthropic Services Agreements do not specify a minimum financing amount.",
+        "for": "Financing amount is unspecified. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
       }
     ]
   },
@@ -35,6 +91,31 @@
         "text": "As mentioned a ramping down for the holidays was already scheduled from Dec. 23 to Jan. 3.",
         "for": "The original holiday break at Monarch.",
         "by": "reviser"
+      },
+      {
+        "text": "As of today, we are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.",
+        "for": "Announcement of the ramp-down.",
+        "by": "checker"
+      },
+      {
+        "text": "As has been publicly reported, full financing for Monarch is not yet secured, and current market conditions are causing it to take more time.",
+        "for": "Company account of financing conditions.",
+        "by": "checker"
+      },
+      {
+        "text": "The site is not being left idle; critical crews remain active to ensure safety and compliance.",
+        "for": "Continuing essential work.",
+        "by": "checker"
+      },
+      {
+        "text": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027.",
+        "for": "Conditional forecast for resuming construction.",
+        "by": "checker"
+      },
+      {
+        "text": "Hundreds of people work at the site. As mentioned a ramping down for the holidays was already scheduled from Dec. 23 to Jan. 3. The shutdown announced Wednesday will likely go past that.",
+        "for": "Workforce and holiday interruption.",
+        "by": "checker"
       }
     ]
   },
@@ -52,6 +133,16 @@
         "text": "the governor said he had spoken to company representatives and expressed disappointment at the situation.",
         "for": "Governor Morrisey’s response after speaking with the company.",
         "by": "writer"
+      },
+      {
+        "text": "He called the effect on the hundreds of workers employed on the project “terrible,”",
+        "for": "Governor’s characterization of the effect on workers.",
+        "by": "checker"
+      },
+      {
+        "text": "But we’re going to monitor it very closely and certainly we’re going to be in a position",
+        "for": "Governor’s monitoring pledge.",
+        "by": "checker"
       }
     ]
   },
@@ -69,6 +160,11 @@
         "text": "Nscale is not selling the site, we have initiated a temporary pause of construction",
         "for": "Nscale denies selling Monarch, checked directly in Chrome after the capture script failed to locate the longer excerpt.",
         "by": "writer"
+      },
+      {
+        "text": "which scrapped a $1.65 billion deal to buy AI software startup Anyscale on Wednesday",
+        "for": "Canceled acquisition and reported value. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker"
       }
     ]
   },
@@ -86,6 +182,12 @@
         "text": "terms extending into 2033, with fees accruing only as capacity is delivered to and accepted by us.",
         "for": "Anthropic describes the payment horizon and when charges start.",
         "by": "reviser"
+      },
+      {
+        "text": "Prospectus dated November 18, 2026",
+        "for": "Prospectus date differs from its filing date. Rechecked word for word in Chrome after capture did not find it.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -108,6 +210,11 @@
         "text": "Butler said he’s concerned about the local economy because the area is already counting on the tax revenue the Monarch Compute Campus is expected to produce",
         "for": "Local plans for the projected tax receipts.",
         "by": "reviser"
+      },
+      {
+        "text": "including $90 million a year for Mason County Schools.",
+        "for": "Local report identifies schools as a recipient of projected tax receipts.",
+        "by": "checker"
       }
     ]
   },
@@ -130,6 +237,11 @@
         "text": "Phase 1 is engineered to host 1.38GW of AI computing capacity.",
         "for": "The first phase’s planned capacity.",
         "by": "reviser"
+      },
+      {
+        "text": "Phase 1 is just the start: Monarch is designed as a multi-phase campus, with a clear expansion path to 8GW+ as workload demand grows.",
+        "for": "Campus has multiple planned phases.",
+        "by": "checker"
       }
     ]
   }

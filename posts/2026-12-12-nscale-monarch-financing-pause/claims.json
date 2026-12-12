@@ -1,0 +1,462 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Nscale is pausing Monarch construction while seeking financing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As of today, we are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Work pauses in stages, financing is expected in early 2027 and Anthropic contracts depend on delivery and service.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Work will pause in stages, and there will not be an immediate sitewide stop."
+      },
+      {
+        "source": 2,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      },
+      {
+        "source": 1,
+        "quote": "On August 25, 2026, we entered into the Anthropic Services Agreements, which provide for aggregate payments to us of up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The Monarch ramp-down was announced on December 9, 2026 in West Virginia.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As of today, we are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing."
+      }
+    ],
+    "note": "The MetroNews report is dated December 9, 2026 and reproduces Nscale’s “As of today” statement; its dateline places the campus in West Virginia."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Nscale attributed the unsecured full financing and slowdown to market conditions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As has been publicly reported, full financing for Monarch is not yet secured, and current market conditions are causing it to take more time."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "Nscale says work pauses in stages and critical crews remain for safety and compliance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Work will pause in stages, and there will not be an immediate sitewide stop."
+      },
+      {
+        "source": 2,
+        "quote": "The site is not being left idle; critical crews remain active to ensure safety and compliance."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "The spokesperson linked restarting and acceleration to financing expected in the first quarter of 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "The forecast concerns financing rather than an unconditional construction restart date.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ],
+    "note": "The statement makes restart conditional on closing financing and supplies the expected quarter for that closing."
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "The November 12 filing disclosed no binding financing commitments for the Anthropic agreements.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "As filed with the Securities and Exchange Commission on November 12, 2026."
+      },
+      {
+        "source": 1,
+        "quote": "we have not obtained binding commitments for any of the financings"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "Nscale must use best efforts to finance equipment and infrastructure within an extendable period.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We are required to use best efforts to obtain qualifying financing for the required GPU equipment and data center infrastructure within a specified period following the effective date (or such later date as may be mutually agreed and subject to additional negotiation)"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "The August 25 agreements provide up to approximately $44.6 billion subject to delivery and availability.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On August 25, 2026, we entered into the Anthropic Services Agreements, which provide for aggregate payments to us of up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "Four Vera Rubin NVL72 GPU tranches have terms commencing on acceptance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "deploying NVIDIA Vera Rubin NVL72 GPUs across four tranches, each with a multi-year service term commencing on acceptance of the applicable tranche"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "Anthropic’s November 18 prospectus says fees accrue upon delivered and accepted capacity over terms extending into 2033.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Prospectus dated November 18, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "terms extending into 2033, with fees accruing only as capacity is delivered to and accepted by us."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "Anthropic can terminate a tranche without liability after a specified period beyond its expected delivery date.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "Excused delays are limited to industry-wide GPU supply constraints and require timely binding orders.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Delays in delivery are excused only to the extent caused by industry‑wide supply constraints affecting the GPU systems to be provided and only if we have placed binding orders with our supplier within a specified period after the effective date"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "Anthropic can terminate a tranche after excused delays exceed a specified threshold.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "if such excused delays exceed a specified threshold, Anthropic may terminate the affected tranche."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "The November 12 filing estimated Building 1 and power at $10–10.5 billion, with about $1 billion incurred by September 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "As filed with the Securities and Exchange Commission on November 12, 2026."
+      },
+      {
+        "source": 1,
+        "quote": "We expect total data center and power capital expenditures at the Monarch Compute Campus of approximately $10 billion to $10.5 billion for Building 1."
+      },
+      {
+        "source": 1,
+        "quote": "Of this amount, approximately $1 billion had been incurred as of September 30, 2026,"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "Monarch computing equipment was separately estimated at $21–22 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we expect capital expenditures for GPUs and other compute equipment at the Monarch Compute Campus of approximately $21 billion to $22 billion."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 33,
+    "claim": "The estimates are not secured financing and no minimum financing amount is specified.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We expect total data center and power capital expenditures at the Monarch Compute Campus of approximately $10 billion to $10.5 billion for Building 1."
+      },
+      {
+        "source": 1,
+        "quote": "we expect capital expenditures for GPUs and other compute equipment at the Monarch Compute Campus of approximately $21 billion to $22 billion."
+      },
+      {
+        "source": 1,
+        "quote": "The Anthropic Services Agreements do not specify a minimum financing amount."
+      },
+      {
+        "source": 1,
+        "quote": "we have not obtained binding commitments for any of the financings"
+      }
+    ],
+    "note": "The filing labels the sums expected expenditures, separately discloses absent financing commitments and explicitly specifies no minimum amount."
+  },
+  {
+    "id": 19,
+    "line": 36,
+    "claim": "Nscale’s wider Mason County Monarch plan involves more than $69 billion and multiple phases.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "With more than $69 billion in planned capital investment, Monarch is one of the most consequential AI infrastructure commitments in U.S. history."
+      },
+      {
+        "source": 7,
+        "quote": "Phase 1 is just the start: Monarch is designed as a multi-phase campus, with a clear expansion path to 8GW+ as workload demand grows."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 37,
+    "claim": "Nscale says Phase 1 is engineered for 1.38GW of computing capacity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Phase 1 is engineered to host 1.38GW of AI computing capacity."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "MetroNews reported hundreds of workers and a shutdown likely beyond the holiday break on December 9, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Hundreds of people work at the site. As mentioned a ramping down for the holidays was already scheduled from Dec. 23 to Jan. 3. The shutdown announced Wednesday will likely go past that."
+      }
+    ],
+    "note": "The source page is dated December 9, 2026; “likely” remains attributed to its report."
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "The scheduled holiday break ran December 23, 2026 to January 3, 2027.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As mentioned a ramping down for the holidays was already scheduled from Dec. 23 to Jan. 3."
+      }
+    ],
+    "note": "The December 9, 2026 report places the coming December-to-January break across the year boundary."
+  },
+  {
+    "id": 23,
+    "line": 46,
+    "claim": "Morrisey expressed disappointment after talking to representatives at his December 10, 2026 press conference.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the governor said he had spoken to company representatives and expressed disappointment at the situation."
+      }
+    ],
+    "note": "WVPB published on December 10, 2026 and identifies the press conference as Thursday morning, the same date."
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "Morrisey called the worker impact terrible and promised close monitoring.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "He called the effect on the hundreds of workers employed on the project “terrible,”"
+      },
+      {
+        "source": 3,
+        "quote": "But we’re going to monitor it very closely and certainly we’re going to be in a position"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 50,
+    "claim": "Delegate Butler said Mason County was counting on projected tax receipts, including schools.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Butler said he’s concerned about the local economy because the area is already counting on the tax revenue the Monarch Compute Campus is expected to produce"
+      },
+      {
+        "source": 6,
+        "quote": "including $90 million a year for Mason County Schools."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 53,
+    "claim": "Reuters reported Nscale scrapped the planned $1.65 billion Anyscale acquisition on December 9, 2026.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "which scrapped a $1.65 billion deal to buy AI software startup Anyscale on Wednesday"
+      }
+    ],
+    "note": "Reuters’ December 9 dateline and the weekday Wednesday identify December 9, 2026; the report was subsequently updated December 10."
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "Nscale denied selling Monarch and said the temporary pause was for financing in a December 10 Facebook statement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Nscale is not selling the site, we have initiated a temporary pause of construction"
+      },
+      {
+        "source": 6,
+        "quote": "Recent reports suggesting that Nscale is selling the Monarch Compute Campus in West Virginia are false,” the company said on its Facebook page."
+      }
+    ],
+    "note": "MetroNews’ December 10 page identifies the denial as a statement Thursday night and locates it on Facebook."
+  },
+  {
+    "id": 28,
+    "line": 59,
+    "claim": "The pause statement discloses no final financing amount, committed lenders, pricing or closing conditions.",
+    "status": "absence",
+    "note": "Read the complete Nscale pause statement reproduced in source 2; it says full financing remains unsecured but gives none of these package details."
+  },
+  {
+    "id": 29,
+    "line": 60,
+    "claim": "The pause statement supplies no revised Anthropic tranche dates or termination assessment.",
+    "status": "absence",
+    "note": "Read the complete statement in source 2 against the contract summary in source 1; no revised delivery schedule or determination of triggered termination rights is provided."
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "The filing’s contract summary does not quantify its financing period, delivery grace periods or excused-delay threshold.",
+    "status": "absence",
+    "note": "Read source 1’s Anthropic contract summary: it uses “specified period” and “specified threshold”, without durations for these provisions."
+  },
+  {
+    "id": 31,
+    "line": 65,
+    "claim": "Nscale announced the December 9, 2026 ramp-down and continuing critical crews.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As of today, we are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing."
+      },
+      {
+        "source": 2,
+        "quote": "The site is not being left idle; critical crews remain active to ensure safety and compliance."
+      }
+    ],
+    "note": "The dated December 9 MetroNews report reproduces the company’s “As of today” announcement."
+  },
+  {
+    "id": 32,
+    "line": 66,
+    "claim": "The up-to-$44.6 billion customer payments depend on accepted capacity and delivery/service obligations and do not establish secured project financing.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On August 25, 2026, we entered into the Anthropic Services Agreements, which provide for aggregate payments to us of up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements."
+      },
+      {
+        "source": 5,
+        "quote": "terms extending into 2033, with fees accruing only as capacity is delivered to and accepted by us."
+      },
+      {
+        "source": 1,
+        "quote": "we have not obtained binding commitments for any of the financings"
+      }
+    ],
+    "note": "Customer revenue conditions and the separate disclosure of absent financing commitments distinguish the contract ceiling from secured funding."
+  },
+  {
+    "id": 33,
+    "line": 67,
+    "claim": "The company expects financing in Q1 2027, while final funding terms and revised delivery dates are absent from the announcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ],
+    "note": "Read the full statement in source 2: no revised Anthropic delivery dates or final funding terms appear."
+  }
+]

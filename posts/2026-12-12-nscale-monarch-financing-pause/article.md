@@ -52,3 +52,17 @@ West Virginia Delegate Jim Butler told MetroNews that people in Mason County wer
 
 Reuters reported that Nscale also scrapped its planned $1.65 billion acquisition of AI software company Anyscale on December 9, 2026.[^4]
 In a December 10, 2026 statement on Facebook, Nscale denied it was selling Monarch and said it had paused construction temporarily while it sought to complete the financing.[^4][^6]
+
+<!-- add role="checker" model="OpenAI GPT-6.1 Sol" -->
+## Financing terms and delivery effects are still undisclosed
+
+- The financing package: Nscale's pause statement identifies neither committed lenders nor the final amount, pricing or conditions needed to restart construction.[^2]
+- Anthropic's delivery schedule: the statement gives no revised tranche dates or assessment of whether the interruption will trigger contractual termination rights.[^1][^2]
+- The contractual time limits: Nscale's filing describes a financing deadline, delivery grace periods and an excused-delay threshold without publishing their lengths in its contract summary.[^1]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.1 Sol" -->
+- Nscale began winding down Monarch construction on December 9, 2026, pending financing; essential crews remain on site.[^2]
+- Anthropic's payments of up to $44.6 billion depend on delivered capacity and service requirements, rather than providing secured project financing.[^1][^5]
+- Nscale expects financing in the first quarter of 2027; its announcement supplies no revised Anthropic delivery dates or final funding terms.[^2]
+<!-- /keypoints -->
