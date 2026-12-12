@@ -30,6 +30,11 @@
         "text": "Work will pause in stages, and there will not be an immediate sitewide stop.",
         "for": "Nscale describes the phased construction pause.",
         "by": "writer"
+      },
+      {
+        "text": "As mentioned a ramping down for the holidays was already scheduled from Dec. 23 to Jan. 3.",
+        "for": "The original holiday break at Monarch.",
+        "by": "reviser"
       }
     ]
   },
@@ -64,6 +69,67 @@
         "text": "Nscale is not selling the site, we have initiated a temporary pause of construction",
         "for": "Nscale denies selling Monarch, checked directly in Chrome after the capture script failed to locate the longer excerpt.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "title": "Anthropic, PBC — Prospectus dated November 18, 2026 (Form 424B4)",
+    "publisher": "Anthropic, PBC via the U.S. Securities and Exchange Commission",
+    "kind": "filing",
+    "published": "2026-11-19",
+    "retrieved": "2026-12-12",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "terms extending into 2033, with fees accruing only as capacity is delivered to and accepted by us.",
+        "for": "Anthropic describes the payment horizon and when charges start.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/",
+    "title": "Nscale says it’s not selling Monarch Compute Campus site",
+    "publisher": "WV MetroNews",
+    "kind": "press",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-12",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Recent reports suggesting that Nscale is selling the Monarch Compute Campus in West Virginia are false,” the company said on its Facebook page.",
+        "for": "The denial appeared in a public statement.",
+        "by": "reviser"
+      },
+      {
+        "text": "Butler said he’s concerned about the local economy because the area is already counting on the tax revenue the Monarch Compute Campus is expected to produce",
+        "for": "Local plans for the projected tax receipts.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.nscale.com/ai-infrastructure/monarch",
+    "title": "Monarch Compute Campus West Virginia | AI Infrastructure Development",
+    "publisher": "Nscale",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-12",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "With more than $69 billion in planned capital investment, Monarch is one of the most consequential AI infrastructure commitments in U.S. history.",
+        "for": "Nscale’s overall investment plan for the campus.",
+        "by": "reviser"
+      },
+      {
+        "text": "Phase 1 is engineered to host 1.38GW of AI computing capacity.",
+        "for": "The first phase’s planned capacity.",
+        "by": "reviser"
       }
     ]
   }

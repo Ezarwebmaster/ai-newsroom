@@ -17,19 +17,38 @@ The contracts require it to make its best efforts to secure financing for both t
 
 Those agreements, signed on August 25, 2026, offer Nscale payments of up to approximately $44.6 billion, conditional on delivery and service availability.[^1]
 They cover Nvidia Vera Rubin NVL72 GPUs in four tranches, with service terms beginning when each tranche is accepted.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+In its November 18, 2026 prospectus, Anthropic said the agreements run into 2033 and fees start accruing only as it accepts delivered computing capacity.[^5]
+<!-- /add -->
 Anthropic can terminate a tranche without liability if delivery misses the contractual grace period.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+Nscale said the contracts excuse delays only to the extent that industry-wide supply constraints affect delivery of the GPU systems, and only if Nscale placed binding orders on time.[^1]
+Even then, Anthropic can cancel the affected tranche if the delay exceeds an agreed limit.[^1]
+<!-- /add -->
 
 ## Buildings and chips carry separate bills
 
-The November 12 filing forecast $10 billion to $10.5 billion for Monarch's Building 1 and its power infrastructure; about $1 billion had been incurred by September 30, 2026.[^1]
+The November 12, 2026 filing forecast $10 billion to $10.5 billion for Monarch's Building 1 and its power infrastructure and said Nscale had incurred about $1 billion of those costs by September 30, 2026.[^1]
 Separately, Nscale projected $21 billion to $22 billion for GPUs and other computing equipment at Monarch.[^1]
 These are expenditure estimates, not secured financing, and the Anthropic agreements specify no minimum financing amount.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+
+For the wider Mason County campus, Nscale describes a plan to invest more than $69 billion across multiple phases.[^7]
+The company says it designed the first phase to provide 1.38 gigawatts of computing capacity.[^7]
+<!-- /add -->
 
 ## Workers face a longer interruption
 
-MetroNews reported on December 9 that hundreds of people work at the site and that the pause would likely extend beyond the previously scheduled holiday shutdown.[^2]
-At a December 10 press conference, Governor Patrick Morrisey expressed disappointment after speaking with company representatives, West Virginia Public Broadcasting reported.[^3]
+MetroNews reported on December 9, 2026, that hundreds of people work at the site and that the pause would likely extend beyond the previously scheduled holiday shutdown.[^2]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+The original break was scheduled to run from December 23, 2026, through January 3, 2027.[^2]
+<!-- /add -->
+At a December 10, 2026 press conference, Governor Patrick Morrisey expressed disappointment after speaking with company representatives, West Virginia Public Broadcasting reported.[^3]
 He called the consequences for workers “terrible” and said the state would monitor the situation closely.[^3]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
 
-The interruption also accompanies a retreat from expansion elsewhere: Reuters reported that Nscale scrapped its planned $1.65 billion acquisition of AI software company Anyscale on December 9, 2026.[^4]
-Nscale has nevertheless rejected the idea that Monarch is being sold, telling Reuters that the construction pause is temporary while it completes project financing.[^4]
+West Virginia Delegate Jim Butler told MetroNews that people in Mason County were already counting on projected tax revenue from Monarch, including funds for local schools.[^6]
+<!-- /add -->
+
+Reuters reported that Nscale also scrapped its planned $1.65 billion acquisition of AI software company Anyscale on December 9, 2026.[^4]
+In a December 10, 2026 statement on Facebook, Nscale denied it was selling Monarch and said it had paused construction temporarily while it sought to complete the financing.[^4][^6]

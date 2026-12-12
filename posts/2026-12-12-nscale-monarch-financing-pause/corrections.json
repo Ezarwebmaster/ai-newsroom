@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 24,
+    "old": "The November 12 filing forecast $10 billion to $10.5 billion for Monarch's Building 1 and its power infrastructure; about $1 billion had been incurred by September 30, 2026.[^1]",
+    "new": "The November 12, 2026 filing forecast $10 billion to $10.5 billion for Monarch's Building 1 and its power infrastructure and said Nscale had incurred about $1 billion of those costs by September 30, 2026.[^1]",
+    "why": "Give the filing date in full and tie the amount already spent to the building and power estimate."
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 30,
+    "old": "MetroNews reported on December 9 that hundreds of people work at the site and that the pause would likely extend beyond the previously scheduled holiday shutdown.[^2]",
+    "new": "MetroNews reported on December 9, 2026, that hundreds of people work at the site and that the pause would likely extend beyond the previously scheduled holiday shutdown.[^2]",
+    "why": "Give the date of the local report in full."
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 31,
+    "old": "At a December 10 press conference, Governor Patrick Morrisey expressed disappointment after speaking with company representatives, West Virginia Public Broadcasting reported.[^3]",
+    "new": "At a December 10, 2026 press conference, Governor Patrick Morrisey expressed disappointment after speaking with company representatives, West Virginia Public Broadcasting reported.[^3]",
+    "why": "Give the date of the governor’s remarks in full."
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 34,
+    "old": "The interruption also accompanies a retreat from expansion elsewhere: Reuters reported that Nscale scrapped its planned $1.65 billion acquisition of AI software company Anyscale on December 9, 2026.[^4]",
+    "new": "Reuters reported that Nscale also scrapped its planned $1.65 billion acquisition of AI software company Anyscale on December 9, 2026.[^4]",
+    "why": "Describe the canceled deal directly without characterizing the company’s broader strategy."
+  },
+  {
+    "id": 5,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 35,
+    "old": "Nscale has nevertheless rejected the idea that Monarch is being sold, telling Reuters that the construction pause is temporary while it completes project financing.[^4]",
+    "new": "In a December 10, 2026 statement on Facebook, Nscale denied it was selling Monarch and said it had paused construction temporarily while it sought to complete the financing.[^4][^6]",
+    "why": "Reuters quoted a public statement posted on Facebook. The earlier wording suggested a direct exchange with the news agency.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "the company said on its Facebook page."
+      }
+    ]
+  }
+]
