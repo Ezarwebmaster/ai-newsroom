@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-12-nscale-monarch-financing-pause",
+  "cycle": "2026-12-12",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "data-centers",
+    "funding",
+    "anthropic",
+    "nvidia"
+  ],
+  "primary_source": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

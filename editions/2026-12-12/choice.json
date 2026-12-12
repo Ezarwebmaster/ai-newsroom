@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-12",
+  "model": "OpenAI GPT-6.1 Terra",
+  "picked": 2,
+  "why": "The staged pause makes AI infrastructure financing pressures concrete: Nscale has said it lacks full financing for a campus tied to Anthropic capacity. Reuters, TechCrunch and Data Center Dynamics report the development, while the securities filing documents the underlying obligations and costs. The recent Bank of England story covered systemic risk, not this project-specific interruption.",
+  "trend": [
+    {
+      "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+      "publisher": "Reuters",
+      "published": "2026-12-09"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publisher": "TechCrunch",
+      "published": "2026-12-10"
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-12-10"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "The order begins agency preparations; the proposed shutdown and self-improvement rules depend on legislation. The recent Microsoft story already addressed US AI safety legislation."
+    },
+    {
+      "n": 3,
+      "why": "Google’s speech-to-text release is useful for developers, but the blog recently covered its live speech translation models; the campus pause has broader financing implications."
+    }
+  ]
+}
