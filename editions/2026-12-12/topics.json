@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-12",
+  "model": "OpenAI GPT-6.2 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "California orders agencies to prepare for AI shutdowns and possible limits on self-improving models",
+      "type": "policy",
+      "summary": "Governor Gavin Newsom directed agencies to draft emergency shutdown guidance and propose ways to measure automated AI research. Enforcing a cap on self-improvement would require legislation. A separate provision gives the state technology department 72 hours to instruct agencies to replace weak encryption.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "publisher": "Office of Governor Gavin Newsom",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+          "publisher": "State of California",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://news.bgov.com/bloomberg-government-news/newsom-orders-agencies-to-prepare-for-proposed-ai-safety-rules",
+          "publisher": "Bloomberg Government",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Nscale winds down work at West Virginia AI campus while it seeks financing",
+      "type": "company",
+      "summary": "Nscale said construction at its Monarch Compute Campus would pause in stages. It expects financing to close in the first quarter of 2027. In a November securities filing, Nscale said its contracts to supply Anthropic with computing capacity required it to seek financing for the site and equipment, and that it had yet to secure binding commitments.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+          "publisher": "Nscale plc via the U.S. Securities and Exchange Commission",
+          "published": "2026-11-12",
+          "kind": "filing"
+        },
+        {
+          "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+          "publisher": "West Virginia Public Broadcasting",
+          "published": "2026-12-10",
+          "kind": "press"
+        },
+        {
+          "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+          "publisher": "WV MetroNews",
+          "published": "2026-12-09",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Google releases Gemini transcription models for live calls and recordings up to eight hours",
+      "type": "model_launch",
+      "summary": "Gemini Transcribe Live 1 handles streaming speech in 88 languages. The batch model, Gemini Transcribe 1, supports 93 languages and can distinguish up to eight speakers on recordings shorter than 15 minutes. Both are available through the Gemini API and Google AI Studio, and both accept up to 1,000 custom terms to help recognize names and specialized vocabulary.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "publisher": "Google",
+          "published": "2026-12-10",
+          "kind": "primary"
+        },
+        {
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+          "publisher": "The Decoder",
+          "published": "2026-12-10",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
