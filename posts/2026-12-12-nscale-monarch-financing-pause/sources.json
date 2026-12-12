@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "title": "Nscale plc — Form S-1/A",
+    "publisher": "Nscale plc via the U.S. Securities and Exchange Commission",
+    "kind": "filing",
+    "published": "2026-11-12",
+    "retrieved": "2026-12-12",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "we have not obtained binding commitments for any of the financings",
+        "for": "Absence of binding financing commitments, checked directly in Chrome after the capture script failed to locate the longer excerpt.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+    "title": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers",
+    "publisher": "WV MetroNews",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-12",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Work will pause in stages, and there will not be an immediate sitewide stop.",
+        "for": "Nscale describes the phased construction pause.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/",
+    "title": "Construction Of Mason County Data Center Paused",
+    "publisher": "West Virginia Public Broadcasting",
+    "kind": "press",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-12",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "the governor said he had spoken to company representatives and expressed disappointment at the situation.",
+        "for": "Governor Morrisey’s response after speaking with the company.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953",
+    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+    "publisher": "Reuters via Investing.com",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-12",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Nscale is not selling the site, we have initiated a temporary pause of construction",
+        "for": "Nscale denies selling Monarch, checked directly in Chrome after the capture script failed to locate the longer excerpt.",
+        "by": "writer"
+      }
+    ]
+  }
+]
