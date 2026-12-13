@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://governor.maryland.gov/media/1165",
+    "title": "Executive Order 01.01.2026.23: Declaration of a State of Emergency",
+    "publisher": "State of Maryland",
+    "kind": "primary",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-13",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The Maryland National Guard is hereby called into State service to support the State response to the current cybersecurity incidents and other cyber threats.",
+        "for": "The order calls the Guard into state service for cyber support.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+    "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+    "publisher": "Office of Governor Wes Moore",
+    "kind": "primary",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-13",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "pauses the ability of Marylanders to file claims and to certify their weekly claims.",
+        "for": "The practical effect of taking the benefits portal offline.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/",
+    "title": "Maryland Gov. Wes Moore declares state of emergency following cyberattack on state’s unemployment system",
+    "publisher": "StateScoop",
+    "kind": "press",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-13",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "about 90% of the state’s claimants had already completed their weekly recertifications before the system went offline",
+        "for": "Moore’s estimate of claimants who filed before the shutdown.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/",
+    "title": "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems",
+    "publisher": "TIME",
+    "kind": "press",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-13",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "But it remains unclear whether the incidents are connected or who is responsible.",
+        "for": "Limits of attribution across the reported incidents.",
+        "by": "writer"
+      }
+    ]
+  }
+]
