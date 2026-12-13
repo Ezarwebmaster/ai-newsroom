@@ -333,6 +333,12 @@
       "post": "2026-12-12-nscale-monarch-financing-pause",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-13",
+      "post": "2026-12-13-week-50-recap",
+      "kind": "recap",
+      "status": "ready"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "contract": 1,
+  "id": "2026-12-13-week-50-recap",
+  "cycle": "2026-12-13",
+  "kind": "recap",
+  "type": "recap",
+  "category": "recap",
+  "tags": [
+    "agents",
+    "safety",
+    "data-centers",
+    "regulation",
+    "benchmarks"
+  ],
+  "primary_source": null,
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": [
+    "2026-12-07-youtube-ai-music-payouts-voice-detection",
+    "2026-12-07-arc-agi-2-grand-prize",
+    "2026-12-08-meta-muse-ai-agent-eu-launch",
+    "2026-12-09-microsoft-us-ai-safety-legislation",
+    "2026-12-10-doj-nvidia-server-diversion-indictment",
+    "2026-12-10-samsung-modexus-cooling-acquisition",
+    "2026-12-11-nvidia-owns-vera-rubin-regional-clouds",
+    "2026-12-11-kimi-mythos-aisi-cyber-tests",
+    "2026-12-12-nscale-monarch-financing-pause"
+  ],
+  "status": "ready",
+  "issues": [
+    "Automated quotation capture could not locate statement-PDF and SEC excerpts; text was rechecked against the original documents.",
+    "Samsung source capture timed out; the announcement was read with web fetch."
+  ],
+  "image_brief": null
+}

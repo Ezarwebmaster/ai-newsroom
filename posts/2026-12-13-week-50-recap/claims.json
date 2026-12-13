@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "AI's rules reached music, agents and the hardware beneath them",
+    "status": "derived",
+    "note": "Editorial synthesis of the seven sections and nine linked stories; no separate claim of a new event."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The week brought new limits on music payouts, a European agent rollout, calls for binding safety laws and a financing pause beneath the AI buildout.",
+    "status": "derived",
+    "note": "Editorial synthesis of the seven sections and nine linked stories; no separate claim of a new event."
+  },
+  {
+    "id": 3,
+    "line": 8,
+    "claim": "Fully AI-generated songs face a new restriction on YouTube: exclusion from music subscription payouts, under changes announced on December 4, 2026 and covered in the linked story.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "exclude tracks that are fully AI from subscription payouts"
+      },
+      {
+        "source": 1,
+        "quote": "the artist chooses whether to request removal or leave it up."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 9,
+    "claim": "The company also began rolling out detection of AI imitations of participating artists' singing voices, letting artists request removal or leave a match online.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "exclude tracks that are fully AI from subscription payouts"
+      },
+      {
+        "source": 1,
+        "quote": "the artist chooses whether to request removal or leave it up."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "Together with labels for songs involving significant AI use, those measures give artists and listeners more controls over synthetic music; the payout announcement itself gives no completion date for the rollout.",
+    "status": "derived",
+    "note": "Synthesis of the announcement’s payout, voice-control and labeling provisions; the full announcement provides no rollout completion date."
+  },
+  {
+    "id": 6,
+    "line": 14,
+    "claim": "Yi-Chia Chen won the first ARC-AGI-2 Grand Prize with a solver running offline under competition limits, as the linked story explained.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "has won the first-ever Grand Prize of the international ARC Prize."
+      },
+      {
+        "source": 2,
+        "quote": "it writes a program that captures the rule it believes in"
+      },
+      {
+        "source": 3,
+        "quote": "No single version of ARC is a definitive test of AGI."
+      },
+      {
+        "source": 3,
+        "quote": "human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Fields Model says the system proposes programs and tests them against example grids, and has released code, training data and submission settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "has won the first-ever Grand Prize of the international ARC Prize."
+      },
+      {
+        "source": 2,
+        "quote": "it writes a program that captures the rule it believes in"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "That makes the result open to rebuilding and scrutiny, while the separate interactive-game Grand Prize remained unclaimed.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "The distinction matters: the organizer cautions that no single ARC version definitively tests artificial general intelligence.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "No single version of ARC is a definitive test of AGI."
+      },
+      {
+        "source": 3,
+        "quote": "human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 21,
+    "claim": "Meta launched Muse for adults in the European Union on December 7, 2026, extending its personal agent to mobile, web and WhatsApp; see the linked story.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Muse is available to anyone aged 18 and over in the EU"
+      },
+      {
+        "source": 4,
+        "quote": "Muse asks for your go-ahead before important actions"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "Meta says the agent works across connected services from an isolated cloud computer and asks before important actions such as sending email or purchasing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Muse is available to anyone aged 18 and over in the EU"
+      },
+      {
+        "source": 4,
+        "quote": "Muse asks for your go-ahead before important actions"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Muse’s European model-training permission starts enabled; users can disable it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "This setting is on when you first use Muse."
+      },
+      {
+        "source": 5,
+        "quote": "those which do not include private communications or special categories of data."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "The policy excludes interactions containing private communications or special categories of data from training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "This setting is on when you first use Muse."
+      },
+      {
+        "source": 5,
+        "quote": "those which do not include private communications or special categories of data."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 28,
+    "claim": "In the linked story, Microsoft urged bipartisan U.S. safety legislation in the first half of 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "on a bipartisan basis in the first half of 2027."
+      },
+      {
+        "source": 6,
+        "quote": "Adopt safety regulation, including government evaluations, for advanced frontier models."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 29,
+    "claim": "Brad Smith's December 8, 2026 proposal calls for legal limits on dangerous capabilities, government evaluations of advanced models and customer checks by cloud providers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "on a bipartisan basis in the first half of 2027."
+      },
+      {
+        "source": 6,
+        "quote": "Adopt safety regulation, including government evaluations, for advanced frontier models."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "The significance is the requested shift in authority: governments would set enforceable boundaries around frontier development and access, alongside stronger incident response and international cooperation.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "This remains Microsoft's legislative proposal; its publication does not itself create those legal obligations.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "U.S. prosecutors added Shuwei Shao to a server-diversion case, alleging shipments to China for Megaspeed and customers; the linked story covered the charges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao"
+      },
+      {
+        "source": 7,
+        "quote": "A superseding indictment is merely an accusation. All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law."
+      },
+      {
+        "source": 8,
+        "quote": "All are charged with conspiring to divert Nvidia-equipped servers to China."
+      },
+      {
+        "source": 8,
+        "quote": "Megaspeed has denied wrongdoing, saying its operations comply with applicable laws"
+      },
+      {
+        "source": 9,
+        "quote": "Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 36,
+    "claim": "The reviewed reports contain no response from Shao.",
+    "status": "absence",
+    "note": "Read the complete DOJ release, TechTarget report and Reuters company-response report; none carries Shao’s response."
+  },
+  {
+    "id": 20,
+    "line": 37,
+    "claim": "In his December 10, 2026 statement, Jensen Huang proposed retaining ownership of Vera Rubin systems supplied to regional clouds, with inspections, location verification and end-user disclosure, as the linked story explained.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 10,
+        "quote": "to disclose end users to NVIDIA and obtain any required"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 38,
+    "claim": "That would make oversight of equipment and customers a continuing part of Nvidia's business relationship, rather than ending at the sale.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "The UK AI Security Institute found downloadable Kimi K3.1 Pro comparable to Claude Mythos 5 on its simulated networks, the subject of the linked story.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "comparably to Claude Mythos 5 on every range"
+      },
+      {
+        "source": 11,
+        "quote": "Neither model could complete Zero Energy, our harder range."
+      },
+      {
+        "source": 11,
+        "quote": "lack active (human or agentic) defenders and incident"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "The institute says neither completed its hardest range, and the networks lacked active defenders or penalties for triggering alerts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "comparably to Claude Mythos 5 on every range"
+      },
+      {
+        "source": 11,
+        "quote": "Neither model could complete Zero Energy, our harder range."
+      },
+      {
+        "source": 11,
+        "quote": "lack active (human or agentic) defenders and incident"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "Those limits matter when interpreting claims about real-world security: the evaluation does not establish success against well-defended production networks.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 25,
+    "line": 45,
+    "claim": "AISI also cautions that its limited attempts cannot rule out modest performance differences or establish parity on other cyber tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "comparably to Claude Mythos 5 on every range"
+      },
+      {
+        "source": 11,
+        "quote": "Neither model could complete Zero Energy, our harder range."
+      },
+      {
+        "source": 11,
+        "quote": "lack active (human or agentic) defenders and incident"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 49,
+    "claim": "Samsung agreed on December 9, 2026 to buy Modexus for about $14.5 billion in equity value, bringing air and liquid cooling equipment and North American customers into its planned portfolio; see the linked story.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "for an equity value of approximately USD 14.5 billion"
+      },
+      {
+        "source": 12,
+        "quote": "The transaction is expected to close in mid-2027, subject to approval"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 50,
+    "claim": "The transaction still requires shareholder and regulatory approvals, with closing expected in mid-2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "for an equity value of approximately USD 14.5 billion"
+      },
+      {
+        "source": 12,
+        "quote": "The transaction is expected to close in mid-2027, subject to approval"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 51,
+    "claim": "At Nscale's Monarch campus, meanwhile, construction began winding down for a financing pause, as the linked story reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 52,
+    "claim": "The juxtaposition puts distinct constraints on the buildout in view: cooling suppliers are attracting acquisition spending while an infrastructure developer still needs project funding.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 30,
+    "line": 57,
+    "claim": "Next week, watch for binding funding commitments and revised delivery information at Monarch, rather than treating a financing forecast as a restart date.",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 31,
+    "line": 58,
+    "claim": "Nscale told WV MetroNews it expects financing to close in the first quarter of 2027, with construction resuming afterward.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 59,
+    "claim": "Its securities filing describes up to $44.6 billion in Anthropic payments conditional on delivery and service availability, alongside financing requirements and termination rights for late delivery.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements."
+      },
+      {
+        "source": 14,
+        "quote": "As of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements."
+      },
+      {
+        "source": 14,
+        "quote": "If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 60,
+    "claim": "A signed customer contract therefore leaves a separate question for lenders and customers: when can the funded capacity actually arrive?",
+    "status": "derived",
+    "note": "Editorial interpretation or watch criterion grounded in the cited source provisions; not an announced additional event."
+  },
+  {
+    "id": 34,
+    "line": 63,
+    "claim": "YouTube is excluding fully AI songs from subscription payouts, while Muse's European training setting starts on and can be switched off.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "exclude tracks that are fully AI from subscription payouts"
+      },
+      {
+        "source": 1,
+        "quote": "the artist chooses whether to request removal or leave it up."
+      },
+      {
+        "source": 5,
+        "quote": "This setting is on when you first use Muse."
+      },
+      {
+        "source": 5,
+        "quote": "those which do not include private communications or special categories of data."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 64,
+    "claim": "Microsoft proposed binding safety laws; Nvidia proposed continued ownership and monitoring of systems supplied to regional clouds.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "on a bipartisan basis in the first half of 2027."
+      },
+      {
+        "source": 6,
+        "quote": "Adopt safety regulation, including government evaluations, for advanced frontier models."
+      },
+      {
+        "source": 10,
+        "quote": "integrated computer systems and retain ownership of them for their entire useful life"
+      },
+      {
+        "source": 10,
+        "quote": "to disclose end users to NVIDIA and obtain any required"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 65,
+    "claim": "Samsung's cooling acquisition still needs approvals, while Nscale's Monarch construction restart depends on closing project financing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "for an equity value of approximately USD 14.5 billion"
+      },
+      {
+        "source": 12,
+        "quote": "The transaction is expected to close in mid-2027, subject to approval"
+      },
+      {
+        "source": 13,
+        "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 36,
+    "claim": "Megaspeed denied authorizing Shao.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 36,
+    "claim": "The allegations remain unproven.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "A superseding indictment is merely an accusation. All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law."
+      }
+    ]
+  }
+]

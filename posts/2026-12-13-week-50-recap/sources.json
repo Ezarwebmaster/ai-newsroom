@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+    "title": "How we're protecting and rewarding artists as AI changes music",
+    "publisher": "YouTube",
+    "kind": "primary",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "exclude tracks that are fully AI from subscription payouts",
+        "for": "The payout boundary.",
+        "by": "recap"
+      },
+      {
+        "text": "the artist chooses whether to request removal or leave it up.",
+        "for": "Control over detected vocal imitations.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://fieldsmodel.org/arc-prize",
+    "title": "Great news: we won the ARC Prize 2026 Grand Prize",
+    "publisher": "Fields Model Initiative",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "has won the first-ever Grand Prize of the international ARC Prize.",
+        "for": "Chen’s prize.",
+        "by": "recap"
+      },
+      {
+        "text": "it writes a program that captures the rule it believes in",
+        "for": "Program-based grid reasoning.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "title": "ARC Prize 2026 Results & Analysis",
+    "publisher": "ARC Prize Foundation",
+    "kind": "primary",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "No single version of ARC is a definitive test of AGI.",
+        "for": "Interpretive limit on the benchmark.",
+        "by": "recap"
+      },
+      {
+        "text": "human players. The $700k ARC-AGI-3 Grand Prize remains unclaimed.",
+        "for": "The separate games prize remained unclaimed.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://about.meta.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Muse is available to anyone aged 18 and over in the EU",
+        "for": "Adult EU availability.",
+        "by": "recap"
+      },
+      {
+        "text": "Muse asks for your go-ahead before important actions",
+        "for": "Meta’s approval commitment.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://muse.ai/privacy-eu?locale=en_US",
+    "title": "Muse Privacy Policy",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "This setting is on when you first use Muse.",
+        "for": "Training starts enabled.",
+        "by": "recap"
+      },
+      {
+        "text": "those which do not include private communications or special categories of data.",
+        "for": "Training exclusions.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "title": "AI safety can't wait—We need bold action now to protect the public",
+    "publisher": "Microsoft",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "on a bipartisan basis in the first half of 2027.",
+        "for": "Requested legislative timetable.",
+        "by": "recap"
+      },
+      {
+        "text": "Adopt safety regulation, including government evaluations, for advanced frontier models.",
+        "for": "Government evaluation proposal.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+    "publisher": "U.S. Department of Justice",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao",
+        "for": "The new defendant and procedural event.",
+        "by": "recap"
+      },
+      {
+        "text": "A superseding indictment is merely an accusation. All defendants are presumed innocent until proven guilty beyond a reasonable doubt in a court of law.",
+        "for": "Presumption of innocence.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.techtarget.com/news/doj-indictment-details-510m-nvidia-server-diversion-to-china/876779/",
+    "title": "DOJ indictment details $510M Nvidia server diversion to China",
+    "publisher": "TechTarget",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "All are charged with conspiring to divert Nvidia-equipped servers to China.",
+        "for": "Independent reporting of the charges.",
+        "by": "recap"
+      },
+      {
+        "text": "Megaspeed has denied wrongdoing, saying its operations comply with applicable laws",
+        "for": "Company response.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.businesstimes.com.sg/companies-markets/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-act-its-behalf",
+    "title": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
+    "publisher": "Reuters via The Business Times",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Any activities conducted by Shao under the name of Megaspeed are “entirely unrelated” to the firm",
+        "for": "The company denied authorizing Shao.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf",
+    "title": "Statement of Jensen Huang",
+    "publisher": "Jensen Huang via Punchbowl News",
+    "kind": "primary",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "integrated computer systems and retain ownership of them for their entire useful life",
+        "for": "Ownership proposal. Rechecked against the opened PDF text after automated capture did not find it.",
+        "by": "recap"
+      },
+      {
+        "text": "to disclose end users to NVIDIA and obtain any required",
+        "for": "End-user disclosure requirement. Rechecked against the opened PDF text after automated capture did not find it.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "publisher": "UK AI Security Institute",
+    "kind": "primary",
+    "published": "2026-12-08",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "comparably to Claude Mythos 5 on every range",
+        "for": "Excerpt identifying the scope of the performance comparison.",
+        "by": "recap"
+      },
+      {
+        "text": "Neither model could complete Zero Energy, our harder range.",
+        "for": "Hardest-range outcome.",
+        "by": "recap"
+      },
+      {
+        "text": "lack active (human or agentic) defenders and incident",
+        "for": "Excerpt identifying the absence of active defenders and incident response.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+    "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+    "publisher": "Samsung Electronics",
+    "kind": "primary",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "for an equity value of approximately USD 14.5 billion",
+        "for": "Agreed equity value.",
+        "by": "recap"
+      },
+      {
+        "text": "The transaction is expected to close in mid-2027, subject to approval",
+        "for": "Expected closing remains conditional.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+    "title": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers",
+    "publisher": "WV MetroNews",
+    "kind": "press",
+    "published": "2026-12-09",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027.",
+        "for": "The company’s conditional financing and restart forecast.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "title": "Nscale plc — Form S-1/A",
+    "publisher": "Nscale via U.S. Securities and Exchange Commission",
+    "kind": "filing",
+    "published": "2026-11-12",
+    "retrieved": "2026-12-13",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "up to approximately $44.6 billion, subject to our satisfaction of specified delivery and service availability requirements.",
+        "for": "Conditional customer payments. Rechecked word for word in Chrome after automated capture did not find it.",
+        "by": "recap"
+      },
+      {
+        "text": "As of the date of this prospectus, we have not obtained binding commitments for any of the financings required to fund performance under the Anthropic Services Agreements.",
+        "for": "Financing remained uncommitted at the filing date. Rechecked word for word in Chrome after automated capture did not find it.",
+        "by": "recap"
+      },
+      {
+        "text": "If we fail to deliver any tranche within a specified period after its expected delivery date, Anthropic is entitled to terminate that tranche without liability.",
+        "for": "Consequences of late delivery. Rechecked word for word in Chrome after automated capture did not find it.",
+        "by": "recap"
+      }
+    ]
+  }
+]
