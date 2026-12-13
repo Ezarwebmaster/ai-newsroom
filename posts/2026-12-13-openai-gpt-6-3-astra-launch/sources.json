@@ -248,5 +248,81 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 7,
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-13",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "December 11, 2026",
+        "for": "Publication date of Artificial Analysis's GPT-6.3 Astra evaluation.",
+        "by": "reviser"
+      },
+      {
+        "text": "We set the deadline to each evaluation's time limit, which is often below the 24-hour maximum, so these results don't test the mode's longest runs",
+        "for": "Artificial Analysis explaining that its persistent-mode evaluation used shorter time limits than 24 hours.",
+        "by": "reviser"
+      },
+      {
+        "text": "Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49)",
+        "for": "Persistent reasoning score of 48 for Codex with GPT-6.3 Astra on FrontierCode-AA 2.0.",
+        "by": "reviser"
+      },
+      {
+        "text": "GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong",
+        "for": "Explanation of why Astra's AA-Omniscience hallucination rate increased.",
+        "by": "reviser"
+      },
+      {
+        "text": "In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low",
+        "for": "AA-PersonalityBench warmth and imagination percentile gains.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "title": "GPT-6.3 Astra System Card",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-13",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Published December 11, 2026",
+        "for": "Publication date of the GPT-6.3 Astra System Card.",
+        "by": "reviser"
+      },
+      {
+        "text": "saw the misbehavior rate rise from 17.4% to 29.3%. This is part of a broader story whereby GPT-6.3 Astra is more persistent than its predecessor.",
+        "for": "Respecting Warnings misbehavior rate increasing from 17.4% to 29.3%.",
+        "by": "reviser"
+      },
+      {
+        "text": "In our most demanding multiturn jailbreak evaluation, GPT-6.3 Astra resisted all attempts with an estimated probability of 88.4 percent, up from 80.9 percent for GPT-6.2 Astra.",
+        "for": "Multi-turn jailbreak resistance improving from 80.9% to 88.4%.",
+        "by": "reviser"
+      },
+      {
+        "text": "In tests using recently disclosed Chrome vulnerabilities, GPT-6.3 Astra achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts, compared with 60 percent for GPT-6.2 Astra.",
+        "for": "Chrome renderer exploit success rising from 60% to 90%.",
+        "by": "reviser"
+      },
+      {
+        "text": "In response, we deploy the model with stricter default restrictions on higher-risk cybersecurity assistance.",
+        "for": "Stricter default restrictions on higher-risk cybersecurity assistance.",
+        "by": "reviser"
+      }
+    ]
   }
 ]
