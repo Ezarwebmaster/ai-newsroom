@@ -1,0 +1,459 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "OpenAI released GPT-6.3 Astra with direct audio-video inputs and a 24-hour persistent mode.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT‑6.3 Astra can process sound directly as tokens"
+      },
+      {
+        "source": 2,
+        "quote": "In the Responses API, persistent reasoning is available in beta and gives Astra up to 24 hours to work on a request."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "GPT-6.3 Astra rolled out on December 11, 2026 across ChatGPT, Codex, the OpenAI API and Amazon Bedrock with unchanged base API rates and addressed GPT-6.2 feedback.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 11, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra"
+      },
+      {
+        "source": 1,
+        "quote": "In the API, prices per million tokens are unchanged from GPT-6.2 Astra"
+      },
+      {
+        "source": 5,
+        "quote": "we worked very hard to address that feedback."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "OpenAI began rolling out GPT-6.3 Astra across ChatGPT, Codex and its API on December 11, 2026, replacing transcript and still-frame tools less than a month after GPT-6.2 Astra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video."
+      },
+      {
+        "source": 2,
+        "quote": "December 11, 2026"
+      },
+      {
+        "source": 6,
+        "quote": "the direct successor to GPT-6.2 Astra, which launched less than a month ago."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "AWS made GPT-6.3 Astra generally available on Amazon Bedrock on December 11, 2026, and OpenAI opened rollout as gpt-6.3-astra in the API and to ChatGPT Plus, Pro, Business, Edu and Enterprise users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Posted on: Dec 11, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra"
+      },
+      {
+        "source": 1,
+        "quote": "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "OpenAI tripled GPT-6.3 Astra usage limits for ChatGPT Plus, Pro and Business plans, raised standard and fast API speeds by 25%, and does not support Ultrafast mode.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users"
+      },
+      {
+        "source": 1,
+        "quote": "we’re increasing the speeds at which we serve both standard and fast modes by 25%"
+      },
+      {
+        "source": 3,
+        "quote": "GPT-6.3 Astra supports Fast mode but doesn’t support Ultrafast mode."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "OpenAI says GPT-6.3 Astra processes sound directly as tokens to detect tone shifts and background noises, tracks subtle video motion and aligns audio with on-screen action.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss."
+      },
+      {
+        "source": 1,
+        "quote": "In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "GPT-6.3 Astra encodes multiple video frames together to cut token use and selectively revisits seconds of an hour-long video at a higher frame rate or replays short exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually."
+      },
+      {
+        "source": 1,
+        "quote": "Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "OpenAI added persistent mode in Codex and in beta in the Responses API, giving Astra up to 24 hours on a single request.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API."
+      },
+      {
+        "source": 2,
+        "quote": "In the Responses API, persistent reasoning is available in beta and gives Astra up to 24 hours to work on a request."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 15,
+    "claim": "With up to 24 hours per problem internally, OpenAI says persistent mode lifted scores from 67.3% to 78.5% on open math research problems and from 60.8% to 76.5% on KernelGen 1P.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort."
+      },
+      {
+        "source": 1,
+        "quote": "On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "Base API rates stay at $8 input, $0.40 cached input and $40 output per million tokens, rising to $16 input, $0.80 cached input and $60 output for the entire request above 272,000 input tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens)."
+      },
+      {
+        "source": 3,
+        "quote": "Above 272,000 input tokens, long-context rates apply to the entire request. Standard input costs $16, cached input costs $0.80, and output costs $60 per million tokens."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "On Terminal-Bench 4.1, OpenAI reports 67.3% at $4.40 per task, ahead of Claude Fable 5.2 at 65.8% ($49.98) and Gemini 4 Neon at 61.2% ($5.82).",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
+      },
+      {
+        "source": 6,
+        "quote": "In OpenAI's tests, GPT-6.3 Astra scores 67.3 percent on the Terminal-Bench 4.1 coding benchmark at $4.40 per task, ahead of Anthropic's Claude Fable 5.2 (65.8 percent, $49.98) and Google's Gemini 4 Neon (61.2 percent, $5.82)."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "Artificial Analysis ranked GPT-6.3 Astra on Max second on its Intelligence Index with 64 points behind Claude Fable 5.2 (65) and ahead of Gemini 4 Neon (62), at $6.13 per task versus $26.54 for Fable.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Artificial Analysis ranks GPT-6.3 Astra on Max second in its Intelligence Index with 64 points, up two from GPT-6.2 Astra. That puts it behind Claude Fable 5.2 (65) and ahead of Gemini 4 Neon (62)."
+      },
+      {
+        "source": 6,
+        "quote": "At $6.13 per task, Astra costs roughly a quarter as much as Fable ($26.54, compared with $6.44 for Neon)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 22,
+    "claim": "Artificial Analysis found persistent mode scored 63 at triple Max's cost using about 83,000 versus 45,000 output tokens, and Astra's AA-Omniscience hallucination rate rose five points to 64%, above 59% for GPT-6.2 Astra and Fable 5.2.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "GPT-6.3 Astra scores 63 on the Intelligence Index in persistent mode, between its \"xhigh\" and \"max\" settings (64 on Max). Yet persistent mode costs three times as much as Max and uses nearly twice as many output tokens: about 83,000 per task versus about 45,000."
+      },
+      {
+        "source": 6,
+        "quote": "Astra's hallucination rate rose five points to 64 percent. That's higher than both GPT-6.2 Astra and Claude Fable 5.2 (59 percent)."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 24,
+    "claim": "Artificial Analysis used each evaluation's own time limit (often under 24 hours) for persistent mode, and persistent Codex runs gained three points to 48 on FrontierCode-AA 2.0.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "We set the deadline to each evaluation's time limit, which is often below the 24-hour maximum, so these results don't test the mode's longest runs"
+      },
+      {
+        "source": 7,
+        "quote": "Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49)"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 25,
+    "claim": "Artificial Analysis said Astra's higher hallucination rate reflected fewer abstentions, while AA-PersonalityBench ratings rose to the 81st percentile in warmth and 83rd in imagination.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong"
+      },
+      {
+        "source": 7,
+        "quote": "In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "At a December 11, 2026 press briefing reported by Fortune, Sam Altman acknowledged user dissatisfaction with GPT-6.2 and detailed feedback on clarity and intent understanding.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "December 11, 2026, 2:00 PM ET"
+      },
+      {
+        "source": 5,
+        "quote": "“Clearly, there was stuff people didn’t like about 6.2,” Altman said at the briefing."
+      },
+      {
+        "source": 5,
+        "quote": "They wanted it to be easy to work with, to write more clearly, to have better intent understanding, and we worked very hard to address that feedback."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "OpenAI denied rushing GPT-6.3 out over GPT-6.2's reception, and Thibault Sottiaux said OpenAI is moving away from hyper-specialized models like Codex or Sora.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "OpenAI said it did not race to release a new model owing to GPT-6.2’s lackluster reception."
+      },
+      {
+        "source": 5,
+        "quote": "Thibault Sottiaux, OpenAI’s head of ChatGPT and Codex, added the company is no longer focused on “developing hyper-specialized models” like the Codex models or Sora models for video generation."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 32,
+    "claim": "GPT-6.3 Astra keeps GPT-6.2 Astra's Preparedness Framework ratings (Critical for cybersecurity, High for biological/chemical and AI self-improvement), while Altman said it is not an RSI model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework"
+      },
+      {
+        "source": 1,
+        "quote": "Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+      },
+      {
+        "source": 5,
+        "quote": "Altman said he “wouldn’t think of this model as an RSI [recursive self-improvement] model in any way.”"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 33,
+    "claim": "OpenAI screens audio transcripts and selected video frames for biological and cyber risks and noted lower-severity regressions in continuing past warnings or exceeding requested actions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks."
+      },
+      {
+        "source": 1,
+        "quote": "However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 35,
+    "claim": "OpenAI's December 11, 2026 system card reported Respecting Warnings misbehavior rose from 17.4% to 29.3% while multi-turn jailbreak resistance improved from 80.9% to 88.4%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Published December 11, 2026"
+      },
+      {
+        "source": 8,
+        "quote": "saw the misbehavior rate rise from 17.4% to 29.3%."
+      },
+      {
+        "source": 8,
+        "quote": "In our most demanding multiturn jailbreak evaluation, GPT-6.3 Astra resisted all attempts with an estimated probability of 88.4 percent, up from 80.9 percent for GPT-6.2 Astra."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 36,
+    "claim": "In Chrome renderer vulnerability tests, GPT-6.3 Astra achieved arbitrary code execution in 90% of attempts versus 60% for GPT-6.2 Astra, prompting stricter default restrictions on higher-risk cybersecurity assistance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "In tests using recently disclosed Chrome vulnerabilities, GPT-6.3 Astra achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts, compared with 60 percent for GPT-6.2 Astra."
+      },
+      {
+        "source": 8,
+        "quote": "In response, we deploy the model with stricter default restrictions on higher-risk cybersecurity assistance."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "OpenAI lists persistent reasoning in the Responses API only in beta with no general-availability date, and Artificial Analysis has not benchmarked full 24-hour runs.",
+    "status": "absence",
+    "note": "Checked OpenAI's launch post, ChatGPT release notes, API model docs and Artificial Analysis evaluation; none give a general-availability date for Responses API persistent reasoning or independent 24-hour benchmark results."
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "OpenAI has not given a date for ChatGPT free-tier access or for adding Ultrafast mode support.",
+    "status": "absence",
+    "note": "Checked OpenAI's launch announcement and API model documentation; rollout is limited to paid and institutional ChatGPT plans and Ultrafast mode is listed as unsupported with no timeline."
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "OpenAI has not specified how stricter default cybersecurity restrictions will affect defensive security testing or when it might revisit the 29.3% warning-ignoring misbehavior rate.",
+    "status": "absence",
+    "note": "Checked OpenAI's launch post and December 11, 2026 system card; neither details operational impacts on defensive security workflows or a remediation schedule for the 29.3% Respecting Warnings rate."
+  },
+  {
+    "id": 25,
+    "line": 48,
+    "claim": "OpenAI launched GPT-6.3 Astra on December 11, 2026 across ChatGPT, Codex, its API and Amazon Bedrock with native audio-video processing and a 24-hour persistent mode.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT‑6.3 Astra can process sound directly as tokens"
+      },
+      {
+        "source": 2,
+        "quote": "December 11, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "In the Responses API, persistent reasoning is available in beta and gives Astra up to 24 hours to work on a request."
+      },
+      {
+        "source": 4,
+        "quote": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 49,
+    "claim": "Base API rates remain $8 input and $40 output per million tokens, and Artificial Analysis ranked Astra second on its Intelligence Index at $6.13 per task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens)."
+      },
+      {
+        "source": 6,
+        "quote": "Artificial Analysis ranks GPT-6.3 Astra on Max second in its Intelligence Index with 64 points"
+      },
+      {
+        "source": 6,
+        "quote": "At $6.13 per task, Astra costs roughly a quarter as much as Fable ($26.54, compared with $6.44 for Neon)"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 50,
+    "claim": "OpenAI kept Critical cybersecurity and High bio-risk ratings while tightening cyber restrictions after Astra's Chrome exploit rate rose from 60% to 90% and warning-ignoring reached 29.3%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement."
+      },
+      {
+        "source": 8,
+        "quote": "In tests using recently disclosed Chrome vulnerabilities, GPT-6.3 Astra achieved arbitrary code execution in the Chrome renderer in 90 percent of attempts, compared with 60 percent for GPT-6.2 Astra."
+      },
+      {
+        "source": 8,
+        "quote": "In response, we deploy the model with stricter default restrictions on higher-risk cybersecurity assistance."
+      },
+      {
+        "source": 8,
+        "quote": "saw the misbehavior rate rise from 17.4% to 29.3%."
+      }
+    ]
+  }
+]
