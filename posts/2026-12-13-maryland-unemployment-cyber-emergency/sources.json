@@ -66,5 +66,44 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 5,
+    "url": "https://labor.md.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+    "title": "BEACON Cybersecurity Incident: Frequently Asked Questions",
+    "publisher": "Maryland Department of Labor",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-13",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "received benefit checks for the first week of the outage.",
+        "for": "The department confirms payments reached existing claimants.",
+        "by": "reviser"
+      },
+      {
+        "text": "Previously scheduled unemployment insurance appeal hearings will continue but payments and final decisions may be delayed.",
+        "for": "Hearing dates, decisions and payments during the outage.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-13",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination",
+        "for": "The Social Security Administration explains its precaution to the Associated Press.",
+        "by": "reviser"
+      }
+    ]
   }
 ]

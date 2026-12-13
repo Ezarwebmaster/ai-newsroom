@@ -10,12 +10,20 @@ For residents, that meant losing the ability to submit new claims or certify the
 ## Payments depend on when claimants filed
 
 About 90% of Maryland’s claimants had completed their weekly recertifications before the shutdown and would receive their checks on time, Moore said at his December 11, 2026 press conference, according to StateScoop.[^3]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Astra" -->
+In its December 12, 2026 update, the Maryland Department of Labor confirmed that roughly 90% of existing claimants had received their payments for the first week of the outage.[^5]
+<!-- /add -->
 For people who could not file before the outage, he said the Department of Labor was working to backdate claims so benefits owed would be paid when the system returned.[^3]
 That commitment addresses eventual entitlement; it does not remove the immediate interruption to filing.[^2][^3]
 
 The governor’s office had no estimated restoration time in its December 11, 2026 announcement.[^2]
 It said the labor department was developing alternative ways to accept certifications and new claims.
 Telephone agents could answer general questions, but new claims were temporarily unavailable; the Baltimore assistance kiosk also could not handle claims or payments.[^2]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Astra" -->
+
+People who already had an appeal hearing scheduled could still attend, the department said, though a final decision or payment could take longer.[^5]
+It also said it would extend deadlines for appeals and for responding to requests for information.[^5]
+<!-- /add -->
 
 ## Guard support as vendors face a backlog
 
@@ -30,4 +38,10 @@ The governor’s office said the response would also strengthen protections for 
 Moore’s order describes the wave of incidents as powered by AI, but does not name a model or present technical evidence establishing its role in Maryland’s disruption.[^1]
 TIME reported on December 12, 2026 that government systems in at least 17 states had been affected, while saying it remained unclear whether the incidents were connected or who was responsible.[^4]
 Its report said the federal Labor Department was investigating the scope of the attacks and responsibility for them.[^4]
+<!-- add role="reviser" model="OpenAI GPT-6.2 Astra" -->
+
+The Social Security Administration told the Associated Press on December 12, 2026 that it had temporarily cut connections to state unemployment systems to protect federal records.[^6]
+Michele Evermore, a former federal Labor Department official, told the AP that states use those records to verify new claims and that some could check applicants’ information another way.[^6]
+
+<!-- /add -->
 The emergency declaration expands Maryland’s response capacity while those central questions remain unresolved.[^1][^4]
