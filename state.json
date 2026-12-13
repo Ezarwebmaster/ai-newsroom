@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-13",
-  "next": "checker",
-  "post": "2026-12-13-maryland-unemployment-cyber-emergency",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -338,6 +338,12 @@
       "cycle": "2026-12-13",
       "post": "2026-12-13-week-50-recap",
       "kind": "recap",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-13",
+      "post": "2026-12-13-maryland-unemployment-cyber-emergency",
+      "kind": "story",
       "status": "ready"
     }
   ]

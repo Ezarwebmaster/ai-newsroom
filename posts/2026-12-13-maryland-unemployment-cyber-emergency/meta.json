@@ -14,7 +14,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Maryland's public notices give no restoration date for BEACON and do not state whether any claimant or employer records were accessed before the shutdown.",
+    "TIME and the Associated Press blocked automated HTTP retrieval (406 and 403); their unquoted details were cross-checked against indexed excerpts and CBS Baltimore."
+  ],
   "image_brief": null
 }

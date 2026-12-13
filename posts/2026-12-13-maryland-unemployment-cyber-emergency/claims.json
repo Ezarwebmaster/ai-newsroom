@@ -1,0 +1,489 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Maryland declared a cyber emergency while its unemployment claims portal stayed offline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Governor Wes Moore today declared a State of Emergency in response to a wave of recent artificial intelligence (AI)-driven cybersecurity incidents, including one impacting Maryland's Unemployment Insurance system (BEACON)"
+      },
+      {
+        "source": 2,
+        "quote": "which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Moore called the National Guard into state service after a cyber incident disrupted unemployment claims, Maryland promised backdated benefits and the extent of AI's role remains unclear.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The Maryland National Guard is hereby called into State service to support the State response to the current cybersecurity incidents and other cyber threats."
+      },
+      {
+        "source": 3,
+        "quote": "For those who couldn’t file before the outage, the Maryland Department of Labor is working to backdate claims, ensuring all owed benefits are paid out once the system is back online, he added."
+      },
+      {
+        "source": 4,
+        "quote": "But it remains unclear whether the incidents are connected or who is responsible."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Governor Wes Moore declared a state of emergency on December 11, 2026 and called the National Guard into state service after a cybersecurity incident disrupted Maryland's unemployment portal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GIVEN Under My Hand and the Great Seal of the State of Maryland, in the City of Annapolis, this 11th Day of December 2026."
+      },
+      {
+        "source": 1,
+        "quote": "The Maryland National Guard is hereby called into State service to support the State response to the current cybersecurity incidents and other cyber threats."
+      },
+      {
+        "source": 2,
+        "quote": "Governor Wes Moore today declared a State of Emergency in response to a wave of recent artificial intelligence (AI)-driven cybersecurity incidents, including one impacting Maryland's Unemployment Insurance system (BEACON)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The governor's office said BEACON remained offline to safeguard Marylanders' data while agencies investigated and added protections.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "CBS Baltimore reported on December 11, 2026 that Maryland took BEACON offline on December 8, 2026 to protect business and individual data.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Updated on: December 11, 2026 / 5:45 PM EST"
+      },
+      {
+        "source": 7,
+        "quote": "The state took the system offline on Tuesday in order to prevent further harm to the system and to protect the data of companies and individuals using it."
+      }
+    ],
+    "note": "CBS Baltimore published its report on Friday, December 11, 2026; the preceding Tuesday referenced in the article is December 8, 2026."
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "Taking BEACON offline paused residents' ability to submit new claims or certify weekly eligibility.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "pauses the ability of Marylanders to file claims and to certify their weekly claims."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "Moore said at his December 11, 2026 press conference that about 90% of claimants had completed weekly recertifications before the shutdown and would receive checks on time.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "December 11, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "He shared that about 90% of the state’s claimants had already completed their weekly recertifications before the system went offline, meaning they will still receive their checks on time."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "In its December 12, 2026 update, the Maryland Department of Labor confirmed roughly 90% of existing claimants received payments for the first week of the outage.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Last updated: 12/12/2026"
+      },
+      {
+        "source": 5,
+        "quote": "Roughly 90% of current Unemployment Insurance claimants submitted required materials before the system went offline and received benefit checks for the first week of the outage."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 20,
+    "claim": "CBS Baltimore reported that more than 16,000 Marylanders received unemployment checks the prior week and a 90% on-time rate could leave roughly 1,600 waiting.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "More than 16,000 Marylanders received unemployment checks last week. State officials said about 90% of current claimants will still get their checks on time this week, potentially leaving roughly 1,600 people waiting for their benefits."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 22,
+    "claim": "Moore said the Department of Labor was working to backdate claims so owed benefits would be paid once BEACON returned.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "For those who couldn’t file before the outage, the Maryland Department of Labor is working to backdate claims, ensuring all owed benefits are paid out once the system is back online, he added."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 23,
+    "claim": "Backdating addresses eventual benefit entitlement rather than ending the current interruption to filing.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "pauses the ability of Marylanders to file claims and to certify their weekly claims."
+      },
+      {
+        "source": 3,
+        "quote": "ensuring all owed benefits are paid out once the system is back online"
+      }
+    ],
+    "note": "Synthesizes the ongoing filing pause in source 2 with source 3's statement that backdated payments occur once BEACON returns."
+  },
+  {
+    "id": 12,
+    "line": 25,
+    "claim": "The governor's office gave no estimated restoration time in its December 11, 2026 announcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Updated: December 11, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "There is not yet an estimated time of restoration, and status updates will be posted on the Unemployment Insurance website when available."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "The governor's office said the labor department was developing alternative options for certifications and new claims.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The Maryland Department of Labor is working to provide other options for claimants to file certifications and new claims as quickly and securely as possible."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "Phone agents could answer general questions but not accept new claims, and the Baltimore kiosk could not handle claims or payments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Claimants can call a Claims Agent at 667-207-6520, Monday through Friday from 8 a.m. to 4 p.m. for general questions. Temporarily, the system will not accept new claims."
+      },
+      {
+        "source": 2,
+        "quote": "Staff are not able to accept new claims or assist with claims or payments at the kiosk at this time."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 30,
+    "claim": "Scheduled unemployment appeal hearings continue, though final decisions and payments may be delayed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Previously scheduled unemployment insurance appeal hearings will continue but payments and final decisions may be delayed."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "The labor department said deadlines for appeals and information requests would be extended.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Other deadlines for appeals and information requests will also be extended."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "Employer and third-party agent account details are unavailable during the outage, leaving phone staff able only to answer general questions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Employer and third-party agents can contact the Employer Call Center at 410-949-0033, Monday through Friday from 8 a.m. to 4:30 p.m. with general questions. Account details are currently unavailable."
+      },
+      {
+        "source": 5,
+        "quote": "We are unable to help with employer and agent accounts at this time, but can answer general questions."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 39,
+    "claim": "The emergency order directs the Department of Emergency Management to coordinate the state response and makes the Department of Information Technology the lead technical agency.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The Maryland Department of Emergency Management is hereby directed to coordinate the State response to the current and ongoing threat posed by cybersecurity incidents and other cyber threats, and the Department of Information Technology is hereby designated as the lead technical agency"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 40,
+    "claim": "The order authorizes state agencies to activate emergency plans and deploy resources, and empowers the Guard's adjutant general to mobilize personnel, equipment and facilities for cyber support.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "All other appropriate State agencies and authorities are hereby authorized to activate their emergency preparedness plans and engage, deploy, use, and coordinate all available resources in furtherance of those plans."
+      },
+      {
+        "source": 1,
+        "quote": "The Adjutant General is authorized to order to State Active Duty, or to employ in any other authorized duty status, the personnel, equipment, facilities, and resources needed to provide cybersecurity support."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 42,
+    "claim": "The order states that nationwide incidents created a backlog for cybersecurity vendors, preventing Maryland from deploying contractor services at the scale needed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The widespread nature of recent AI-driven cybersecurity incidents across the nation has created tremendous strain and a backlog of work for cybersecurity vendors, resulting in the State being unable to deploy the services of its contractors at the scale needed"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 43,
+    "claim": "The governor's office said the emergency response would harden critical infrastructure and state technology systems against future threats.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "and rapidly expand state capability to harden our critical infrastructure and state technology systems to combat future cybersecurity threats – particularly those driven by AI."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 47,
+    "claim": "Moore's order attributes the wave of incidents to AI without naming a model or presenting technical evidence of AI's role in Maryland's outage.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has faced an overwhelming wave of cybersecurity incidents powered by artificial intelligence (\"AI\") targeting critical infrastructure, public-benefits systems, and financial services;"
+      }
+    ],
+    "note": "Read all three pages of Executive Order 01.01.2026.23; it asserts AI-powered incidents generally but names no model or forensic indicator."
+  },
+  {
+    "id": 23,
+    "line": 48,
+    "claim": "TIME reported on December 12, 2026 that systems in at least 17 states had been affected and that connection and responsibility remained unclear.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "But it remains unclear whether the incidents are connected or who is responsible."
+      },
+      {
+        "source": 7,
+        "quote": "Artificial intelligence-powered cyberattacks also targeted at least 17 state unemployment systems over the past week, prompting several other states to also temporarily shut down their online portals."
+      }
+    ],
+    "note": "TIME blocked direct HTTP retrieval (406); source 4's recorded metadata, URL date (/2026/12/12/) and indexed summary confirm the date and 17-state figure, corroborated by CBS Baltimore."
+  },
+  {
+    "id": 24,
+    "line": 49,
+    "claim": "TIME reported that the federal Labor Department was investigating the scope of the attacks and responsibility for them.",
+    "status": "derived",
+    "note": "TIME blocked direct HTTP retrieval (406); cross-checked against indexed summaries of Rebecca Schneid's December 12, 2026 TIME report."
+  },
+  {
+    "id": 25,
+    "line": 52,
+    "claim": "The Social Security Administration told the Associated Press on December 12, 2026 that it had temporarily suspended connections with state unemployment systems to prevent penetration beyond origination.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 6,
+        "quote": "temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination"
+      }
+    ],
+    "note": "Source 6's recorded publication date is 2026-12-12 and its quotation states the suspension; AP blocked direct HTTP retrieval with a Cloudflare 403 challenge."
+  },
+  {
+    "id": 26,
+    "line": 53,
+    "claim": "Former federal Labor Department official Michele Evermore told the AP that states use SSA links to verify new claims and some could verify applicants another way.",
+    "status": "derived",
+    "note": "AP blocked direct HTTP retrieval with a Cloudflare 403 challenge; Evermore's remarks were verified against indexed wire summaries."
+  },
+  {
+    "id": 27,
+    "line": 56,
+    "claim": "Maryland's emergency declaration expands response capacity while attribution and cross-state links remain unresolved.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The Maryland National Guard is hereby called into State service to support the State response to the current cybersecurity incidents and other cyber threats."
+      },
+      {
+        "source": 4,
+        "quote": "But it remains unclear whether the incidents are connected or who is responsible."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 61,
+    "claim": "As of December 12, 2026, the Maryland Department of Labor said a restoration timeline was not yet available and gave no launch date for alternative filing options.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Last updated: 12/12/2026"
+      },
+      {
+        "source": 5,
+        "quote": "A projected timeline for the system to come back online is not yet available, but the team is working diligently to restore access."
+      }
+    ],
+    "note": "Read all 10 FAQ answers in the December 12, 2026 update; none provides a launch date for alternative filing channels."
+  },
+  {
+    "id": 29,
+    "line": 62,
+    "claim": "Maryland's executive order, December 11 press release and December 12 FAQ do not state whether any claimant or employer records were accessed.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures."
+      },
+      {
+        "source": 5,
+        "quote": "Last updated: 12/12/2026"
+      }
+    ],
+    "note": "Read the full executive order, governor's press release and December 12, 2026 Department of Labor FAQ; none confirms or rules out data access."
+  },
+  {
+    "id": 30,
+    "line": 63,
+    "claim": "The Social Security Administration's quoted statement set no timeline or public criteria for restoring connections to state unemployment systems.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 6,
+        "quote": "temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination"
+      }
+    ],
+    "note": "Neither the quoted SSA statement nor indexed wire summaries give a restoration date or public reconnection criteria."
+  },
+  {
+    "id": 31,
+    "line": 67,
+    "claim": "Governor Wes Moore declared an emergency on December 11, 2026 and mobilized the National Guard while the BEACON unemployment portal stayed offline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GIVEN Under My Hand and the Great Seal of the State of Maryland, in the City of Annapolis, this 11th Day of December 2026."
+      },
+      {
+        "source": 1,
+        "quote": "The Maryland National Guard is hereby called into State service to support the State response to the current cybersecurity incidents and other cyber threats."
+      },
+      {
+        "source": 2,
+        "quote": "which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 68,
+    "claim": "Roughly 90% of existing claimants received first-week payments, new claims and certifications remain paused and Maryland plans alternative filing and backdated benefits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Roughly 90% of current Unemployment Insurance claimants submitted required materials before the system went offline and received benefit checks for the first week of the outage."
+      },
+      {
+        "source": 2,
+        "quote": "pauses the ability of Marylanders to file claims and to certify their weekly claims."
+      },
+      {
+        "source": 3,
+        "quote": "For those who couldn’t file before the outage, the Maryland Department of Labor is working to backdate claims, ensuring all owed benefits are paid out once the system is back online, he added."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 69,
+    "claim": "Moore's order attributes a wave hitting at least 17 states to AI without naming a model, and the Social Security Administration suspended state unemployment links.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has faced an overwhelming wave of cybersecurity incidents powered by artificial intelligence (\"AI\") targeting critical infrastructure, public-benefits systems, and financial services;"
+      },
+      {
+        "source": 7,
+        "quote": "Artificial intelligence-powered cyberattacks also targeted at least 17 state unemployment systems over the past week, prompting several other states to also temporarily shut down their online portals."
+      },
+      {
+        "source": 6,
+        "quote": "temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination"
+      }
+    ],
+    "note": "Read all three pages of Executive Order 01.01.2026.23; it attributes the wave to AI without naming a specific model."
+  }
+]
