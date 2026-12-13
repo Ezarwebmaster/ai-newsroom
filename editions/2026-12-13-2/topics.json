@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-13-2",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "OpenAI releases GPT-6.3 Astra with direct audio and video inputs",
+      "type": "model_launch",
+      "summary": "OpenAI began rolling out its flagship GPT-6.3 Astra model across ChatGPT, Codex, its Responses API and Amazon Bedrock on December 11, 2026. The company says the model analyzes raw audio and video directly and adds a persistent mode for long-running tasks in Codex and the Responses API.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+          "publisher": "OpenAI",
+          "published": "2026-12-11",
+          "kind": "docs"
+        },
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+          "publisher": "Amazon Web Services",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "publisher": "Fortune",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Trump signs NSPM-19 directing federal agencies to harden cybersecurity with AI",
+      "type": "policy",
+      "summary": "President Donald Trump signed National Security Presidential Memorandum 19 on December 11, 2026, directing federal civilian agencies to deploy AI-enabled tools for cyber defense. Agencies must inventory internet-facing IT and operational technology systems within 30 days, assess risks within 90 days and plan legacy system replacements within 12 months.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+          "publisher": "The White House",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+          "publisher": "FedScoop",
+          "published": "2026-12-11",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/americas/trump-signs-memorandum-to-strengthen-us-cybersecurity-against-ai-threats/4156502",
+          "publisher": "Anadolu Agency",
+          "published": "2026-12-12",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Cloudflare releases open-weight Clef 2 multimodal decision model under Apache 2.0",
+      "type": "open_source",
+      "summary": "Cloudflare released Clef 2, its second-generation multimodal decision model, on Workers AI and Hugging Face under an Apache 2.0 license on December 11, 2026. Built on a mixture-of-experts Qwen4 backbone, Clef 2 processes text, JSON and up to 32 images in one pass in roughly 100 milliseconds.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+          "publisher": "Cloudflare",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "publisher": "Hugging Face",
+          "published": "2026-12-11",
+          "kind": "listing"
+        }
+      ]
+    }
+  ]
+}
