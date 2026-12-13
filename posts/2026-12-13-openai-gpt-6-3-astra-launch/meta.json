@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-13-openai-gpt-6-3-astra-launch",
+  "cycle": "2026-12-13-2",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "openai",
+    "multimodal",
+    "coding",
+    "agents",
+    "api"
+  ],
+  "primary_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

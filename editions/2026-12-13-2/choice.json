@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-13-2",
+  "model": "Google Gemini 4 Neon",
+  "picked": 1,
+  "why": "OpenAI’s GPT-6.3 Astra is a major flagship release arriving weeks after GPT-6.2, adding direct audio and video inputs and a persistent mode for long tasks across ChatGPT, Codex, the Responses API and Amazon Bedrock. OpenAI published the full launch post and documentation, and Quartz, SiliconANGLE and The Decoder all covered the rollout. After today’s earlier cyber-emergency story, a broad model launch affecting developers and subscribers is the clearest choice.",
+  "trend": [
+    {
+      "url": "https://qz.com/openai-gpt-6-3-astra-launch-backlash-121126",
+      "publisher": "Quartz",
+      "published": "2026-12-11"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-11"
+    },
+    {
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "publisher": "The Decoder",
+      "published": "2026-12-11"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "NSPM-19 sets 30-day to 12-month federal cybersecurity deadlines, but today’s first edition already covered Maryland’s cyber emergency and recent stories covered federal cryptography warnings."
+    },
+    {
+      "n": 3,
+      "why": "Cloudflare’s Apache 2.0 Clef 2 decision model on Workers AI is a useful developer release, but narrower in scope and press coverage than OpenAI’s flagship launch."
+    }
+  ]
+}
