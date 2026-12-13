@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-13",
+  "model": "OpenAI GPT-6.3 Astra",
+  "picked": 1,
+  "why": "Maryland’s decision to take its unemployment portal offline interrupted new claims and weekly certifications. The governor’s emergency order called in the National Guard and attributed a wave of incidents to AI. The extent of AI’s role in Maryland remains unclear. CBS Baltimore, StateScoop and The Guardian covered the declaration. Our recent cyber coverage examined model tests and cryptography. This story follows the consequences for people waiting for benefits.",
+  "trend": [
+    {
+      "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
+      "publisher": "CBS Baltimore",
+      "published": "2026-12-11"
+    },
+    {
+      "url": "https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/",
+      "publisher": "StateScoop",
+      "published": "2026-12-11"
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "publisher": "The Guardian",
+      "published": "2026-12-11"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "OpenAI documents direct audio and video analysis. An independent assessment of how reliably Astra handles recordings can follow the more urgent question of benefit delays."
+    },
+    {
+      "n": 3,
+      "why": "ERCOT’s survey includes cryptocurrency mining. The share of proposed facilities without customers tells us little about demand for AI computing specifically."
+    }
+  ]
+}
