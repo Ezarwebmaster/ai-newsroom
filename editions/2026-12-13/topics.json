@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-13",
+  "model": "OpenAI GPT-6.2 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Maryland declares a cyber emergency after its unemployment portal goes offline",
+      "type": "policy",
+      "summary": "Governor Wes Moore declared an emergency on December 11, 2026, and called the Maryland National Guard into state service for cybersecurity support. Maryland took its unemployment insurance portal offline while it investigated. Moore attributed the incidents to AI, and TIME reported that government systems in at least 17 states were affected.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+          "publisher": "Office of Governor Wes Moore",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://governor.maryland.gov/media/1165",
+          "publisher": "State of Maryland",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/",
+          "publisher": "TIME",
+          "published": "2026-12-12",
+          "kind": "press"
+        },
+        {
+          "url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+          "publisher": "Associated Press",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "OpenAI releases GPT-6.3 Astra with direct audio and video inputs",
+      "type": "model_launch",
+      "summary": "OpenAI began rolling out GPT-6.3 Astra in ChatGPT, Codex and its API on December 11, 2026. The company says the model can analyze audio and video directly. A persistent mode lets it spend hours on one request in Codex and in the Responses API, where the feature is in beta.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "publisher": "OpenAI",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+          "publisher": "OpenAI",
+          "published": "2026-12-11",
+          "kind": "docs"
+        },
+        {
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "publisher": "Fortune",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Two-thirds of proposed data centers in Texas grid survey report no computing customer",
+      "type": "research",
+      "summary": "Texas grid operator ERCOT reported on December 10, 2026, that 286 of 429 surveyed facilities seeking grid connections had no end-use customer for their computing capacity. The survey included crypto-mining facilities and relied on responses from developers. The projects without customers accounted for 61% of the surveyed facilities’ requested power.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf#page=121",
+          "publisher": "Electric Reliability Council of Texas",
+          "published": "2026-12-10",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ercot.com/news/release/12102026-ercot-publishes-data",
+          "publisher": "Electric Reliability Council of Texas",
+          "published": "2026-12-10",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/",
+          "publisher": "Fortune",
+          "published": "2026-12-11",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
