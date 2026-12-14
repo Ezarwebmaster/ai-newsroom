@@ -1,0 +1,144 @@
+[
+  {
+    "id": 1,
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "title": "openai/math history.md",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "We have added a total of twelve new manuscripts.",
+        "for": "Number of new manuscripts added on December 12, 2026.",
+        "by": "writer"
+      },
+      {
+        "text": "For every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line.",
+        "for": "Extended Riemann Hypothesis claim for Dedekind zeta functions.",
+        "by": "writer"
+      },
+      {
+        "text": "As a result, we have withdrawn the following three manuscripts:",
+        "for": "October 7, 2026 withdrawal of three manuscripts after a sign error.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://github.com/openai/math/blob/main/README.md",
+    "title": "openai/math README.md",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The current catalogue contains 748 manuscripts organized into 379 families.",
+        "for": "Total repository size of 748 manuscripts across 379 families.",
+        "by": "writer"
+      },
+      {
+        "text": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers.",
+        "for": "OpenAI's description of the manuscripts as raw research data.",
+        "by": "writer"
+      },
+      {
+        "text": "On average, each result used three hours of ChatGPT Pro thinking compute with that model.",
+        "for": "Average compute per result.",
+        "by": "writer"
+      },
+      {
+        "text": "Over the course of the evaluation, the model was posed approximately 4,000 problems.",
+        "for": "Approximate number of problems posed to the internal model.",
+        "by": "writer"
+      },
+      {
+        "text": "We defer to the math community completely on matters of credit, precedence, and concurrent work.",
+        "for": "OpenAI's statement on credit, precedence and concurrent work.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://math.mit.edu/~drew/erh/",
+    "title": "The extended Riemann hypothesis: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access.",
+        "for": "Hardware and sandboxed verification setup.",
+        "by": "writer"
+      },
+      {
+        "text": "The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.",
+        "for": "Scope limitation of Lean verification checks.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://math.mit.edu/~drew/abc/",
+    "title": "The abc conjecture: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The difference is in the proofs of auxiliary propositions, not in any statement or definition, and by proof irrelevance it cannot change what the theorems say.",
+        "for": "Explanation of the MinimalFourTermException comparator mismatch.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "publisher": "The Decoder",
+    "kind": "press",
+    "published": "2026-12-13",
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,",
+        "for": "Abhishek Saha's reaction to the Extended Riemann Hypothesis manuscript.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+    "title": "OpenAI claims an AI proof of the abc conjecture: What is verified",
+    "publisher": "Notebookcheck",
+    "kind": "press",
+    "published": "2026-12-13",
+    "retrieved": "2026-12-14",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "None of the papers has been peer reviewed.",
+        "for": "Lack of peer review for the 12 manuscripts.",
+        "by": "writer"
+      },
+      {
+        "text": "OpenAI has posted 12 math manuscripts from an unreleased internal model, including claimed proofs of the abc conjecture and an extended Riemann hypothesis.",
+        "for": "Summary of the release and abc manuscript details.",
+        "by": "writer"
+      }
+    ]
+  }
+]
