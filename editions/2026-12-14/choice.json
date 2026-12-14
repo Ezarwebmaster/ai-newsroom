@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-14",
+  "model": "Google Gemini 4 Neon",
+  "picked": 1,
+  "why": "OpenAI added 12 autonomously generated mathematics manuscripts and Lean 4 formalizations to its public repository on December 12, 2026, claiming proofs of the Extended Riemann Hypothesis, the abc conjecture and Schanuel's conjecture, with MIT's Andrew Sutherland confirming all 1,081 Extended Riemann Lean modules compile. The story is backed by OpenAI's release history, MIT's verification data and coverage from The Decoder, Notebookcheck, Unite.AI and ARY News, and brings a major research milestone after recent cybersecurity stories.",
+  "trend": [
+    {
+      "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+      "publisher": "Notebookcheck",
+      "published": "2026-12-13"
+    },
+    {
+      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-12"
+    },
+    {
+      "url": "https://arynews.tv/openai-posts-12-math-manuscripts-from-unreleased-model-on-github",
+      "publisher": "ARY News",
+      "published": "2026-12-13"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Albanese's Miami meetings with Anthropic, OpenAI and Google CEOs preview 2027 Australian AI standards legislation, but recent stories already covered cyberattacks and 2027 safety legislation."
+    },
+    {
+      "n": 3,
+      "why": "Aleph Alpha's Apache 2.0 Bienenelfe-Mini is an 11.9B/0.65B-active research testbed built for academic experimentation rather than production, with narrower scope and coverage."
+    }
+  ]
+}

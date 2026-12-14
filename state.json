@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-14",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-14-openai-math-manuscripts-lean-proofs",
   "history": [
     {
       "cycle": "2026-11-12",
