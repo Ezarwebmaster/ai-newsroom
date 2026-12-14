@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-14-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "OpenAI launches Skydive for voice-controlled computer use",
+      "type": "product",
+      "summary": "OpenAI released Skydive in the ChatGPT macOS app, combining voice or text instructions with computer control. Initial availability is limited by subscription and geography; reporters observed demonstrations but everyday performance remains to be tested.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/meet-skydive/",
+          "publisher": "OpenAI",
+          "published": "2026-12-14",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-14",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+          "publisher": "Axios",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "SenseTime releases SenseNova Realita streaming avatar model",
+      "type": "open_source",
+      "summary": "SenseTime released an interactive avatar model and enterprise API. The company says a test generated continuous video for up to 24 hours; its real-time benchmarks used multiple GPUs, while two modes also have single-GPU presets.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://sensetime.com/en/news/realita-press-release-20261214-1056",
+          "publisher": "SenseTime",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+          "publisher": "SenseNova on GitHub",
+          "published": "2026-12-11",
+          "kind": "docs"
+        },
+        {
+          "url": "https://technode.com/2026/12/14/sensetime-releases-realita-avatar-model-with-live-motion-control/",
+          "publisher": "TechNode",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Cryptography researchers call for access to frontier models",
+      "type": "policy",
+      "summary": "In a December 11 open letter, cryptography researchers asked Anthropic and OpenAI to offer model access under narrow safeguards, arguing that restrictions hinder defensive research. The letter follows the labs’ disclosures of model-found cryptography weaknesses and restrictions.",
+      "follow_up_of": "2026-12-06-anthropic-openai-cryptography-weaknesses",
+      "sources": [
+        {
+          "url": "https://cryptography-letter.ai/",
+          "publisher": "Cryptography researchers",
+          "published": "2026-12-11",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+          "publisher": "Axios",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
