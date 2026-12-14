@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"An unreleased OpenAI model produced 12 new number theory and transcendence manuscripts on December 12, 2026, with MIT's Andrew Sutherland confirming the Lean proofs compile while paper review remains pending.\"",
+    "new": "dek: \"OpenAI published 12 new number theory and transcendence manuscripts from an unreleased model on December 12, 2026, with independent checks confirming the Lean proofs compile while paper review remains pending.\"",
+    "why": "OpenAI published the manuscripts (dated December 11, 2026) on GitHub on December 12 rather than producing them that day, and Waterloo's Michael Rubinstein verified compilation alongside MIT's Sutherland.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 8,
+        "quote": "On 12 December 2026 OpenAI released a manuscript, The extended Riemann hypothesis for Dedekind zeta functions (dated 11 December 2026, 145 pages)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 21,
+    "old": "For the abc family, 1,189 modules totaling 248,201 lines compiled, and ClassicalABC, EffectiveABC and SharpHigherABC passed every check.[^4]",
+    "new": "For the four abc conjecture challenges, 1,189 modules totaling 248,201 lines compiled, and ClassicalABC, EffectiveABC and SharpHigherABC passed every check.[^4]",
+    "why": "OpenAI groups abc inside the three-paper Diophantine family (family 383) rather than an abc family; Sutherland's 1,189-module count covers only the four abc conjecture challenges.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The solution modules for these challenges and everything they import from the repository come to 1,189 modules and 248,201 lines of Lean"
+      },
+      {
+        "source": 4,
+        "quote": "Current state: 3 of 4 challenges pass every check"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 29,
+    "old": "OpenAI noted in its release history that Levent Alpöge announced on December 7, 2026 that he and a colleague had used Claude on several of the same problems after sharing Lean problem statements.[^1]",
+    "new": "OpenAI noted in its release history that Levent Alpöge announced on December 7, 2026—by sharing formal Lean problem statements—that he and a colleague had used Claude on several of the same problems.[^1]",
+    "why": "OpenAI's history states Alpöge made his December 7 announcement 'by sharing their formal problem statements in Lean,' not that he used Claude after sharing them.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 31,
+    "old": "Earlier in the repository's history, on October 7, 2026, a sign error forced OpenAI to withdraw three manuscripts and revise 14 others.[^1]",
+    "new": "Earlier in the repository's history, on October 7, 2026, OpenAI withdrew three manuscripts over a sign error and revised 14 others with proof repairs and corrected statements.[^1]",
+    "why": "In OpenAI's October 7 release notes, the sign error invalidated one paper and two dependent papers (the three withdrawals), whereas the 14 revised manuscripts were separate proof and statement fixes.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a sign error invalidates a stabilization-trace cancellation argument and the construction used by two dependent papers. As a result, we have withdrawn the following three manuscripts:"
+      },
+      {
+        "source": 1,
+        "quote": "We have revised 14 other manuscripts with proof repairs, corrected statements, clearer hypotheses and dependencies, and one correction to an obsolete citation."
+      }
+    ]
+  }
+]

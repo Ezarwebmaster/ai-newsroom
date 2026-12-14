@@ -23,6 +23,64 @@
         "text": "As a result, we have withdrawn the following three manuscripts:",
         "for": "October 7, 2026 withdrawal of three manuscripts after a sign error.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "December 12, 2026",
+        "for": "Release date heading of the 12 new manuscripts.",
+        "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "December 4, 2026",
+        "for": "Release date heading of the exotic four-spheres manuscripts.",
+        "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "October 7, 2026",
+        "for": "Release date heading of the three withdrawals and 14 revisions.",
+        "by": "reviser"
+      },
+      {
+        "text": "This family of manuscripts builds on the theory of the Euclidean geometry of tensors from our November 24 announcement, which contained results on the computational complexity of algorithms",
+        "for": "Link between arithmetic tensor geometry and the November 24, 2026 complexity papers.",
+        "by": "reviser"
+      },
+      {
+        "text": "Three manuscripts give an explicit bound for integer triples in the abc conjecture, an effective form of Vojta’s truncated height inequality for points of bounded degree with applications to strong Bombieri–Lang, and effective results on Zilber–Pink for mixed Shimura varieties.",
+        "for": "Three Diophantine manuscripts and their results.",
+        "by": "reviser"
+      },
+      {
+        "text": "The case of the rational numbers gives the Riemann hypothesis.",
+        "for": "Classical Riemann Hypothesis as the rational-number special case.",
+        "by": "reviser"
+      },
+      {
+        "text": "N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean.",
+        "for": "Exact wording of OpenAI's note on Levent Alpöge's December 7, 2026 announcement.",
+        "by": "reviser"
+      },
+      {
+        "text": "Six manuscripts give two approaches to constructing exotic four-spheres, one using Khovanov homology and the other using nonabelian monopoles.",
+        "for": "December 4, 2026 release of six exotic four-sphere manuscripts.",
+        "by": "reviser"
+      },
+      {
+        "text": "The accompanying Lean proof establishes that a smooth four-manifold exists which is homeomorphic but not diffeomorphic to the standard four-sphere.",
+        "for": "Accompanying Lean proof disproving the smooth four-dimensional Poincaré conjecture.",
+        "by": "reviser"
+      },
+      {
+        "text": "In “Algebraicity of Weil classes on split abelian eightfolds” a sign error invalidates a stabilization-trace cancellation argument and the construction used by two dependent papers. As a result, we have withdrawn the following three manuscripts:",
+        "for": "Sign error invalidating one paper and two dependent manuscripts on October 7, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "We have revised 14 other manuscripts with proof repairs, corrected statements, clearer hypotheses and dependencies, and one correction to an obsolete citation.",
+        "for": "Separate revision of 14 other manuscripts on October 7, 2026.",
+        "by": "reviser"
       }
     ]
   },
@@ -60,6 +118,16 @@
         "text": "We defer to the math community completely on matters of credit, precedence, and concurrent work.",
         "for": "OpenAI's statement on credit, precedence and concurrent work.",
         "by": "writer"
+      },
+      {
+        "text": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.",
+        "for": "Attribution of the manuscripts to an unnamed internal OpenAI model.",
+        "by": "reviser"
+      },
+      {
+        "text": "See the Comparator instructions for additional checking instructions. The repository has ~42% top-line results formalized.",
+        "for": "Share of top-line results across the repository with Lean formalizations.",
+        "by": "reviser"
       }
     ]
   },
@@ -82,6 +150,26 @@
         "text": "The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.",
         "for": "Scope limitation of Lean verification checks.",
         "by": "writer"
+      },
+      {
+        "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC. All checks have finished.",
+        "for": "Sutherland's December 12, 2026 Claude Code verification timestamp and completion.",
+        "by": "reviser"
+      },
+      {
+        "text": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions",
+        "for": "Scope of formalized theorems in the Extended Riemann Hypothesis family.",
+        "by": "reviser"
+      },
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "Module and line count for the Extended Riemann Hypothesis Lean formalization.",
+        "by": "reviser"
+      },
+      {
+        "text": "The hypothesis is one of the seven Millennium Prize Problems posed by the Clay Mathematics Institute.",
+        "for": "Classical Riemann Hypothesis as a Clay Mathematics Institute Millennium Prize Problem.",
+        "by": "reviser"
       }
     ]
   },
@@ -99,6 +187,21 @@
         "text": "The difference is in the proofs of auxiliary propositions, not in any statement or definition, and by proof irrelevance it cannot change what the theorems say.",
         "for": "Explanation of the MinimalFourTermException comparator mismatch.",
         "by": "writer"
+      },
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 1,189 modules and 248,201 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "Module and line count for the four abc conjecture challenges.",
+        "by": "reviser"
+      },
+      {
+        "text": "Current state: 3 of 4 challenges pass every check; 1 fail one or more (see the table).",
+        "for": "Three of four abc challenges passing every check.",
+        "by": "reviser"
+      },
+      {
+        "text": "Challenge proof: a term of 7,881 characters in our rendering. Solution proof: a term of 7,688 characters.",
+        "for": "Character lengths of the differing auxiliary proof terms in MinimalFourTermException.",
+        "by": "reviser"
       }
     ]
   },
@@ -116,6 +219,16 @@
         "text": "By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,",
         "for": "Abhishek Saha's reaction to the Extended Riemann Hypothesis manuscript.",
         "by": "writer"
+      },
+      {
+        "text": "The paper, one of 12 new manuscripts OpenAI released yesterday, runs about 150 pages. But as math professor Abhishek Saha points out, it relies heavily on two other AI-generated papers, one more than 200 pages long and the other more than 100.",
+        "for": "Saha's note on the roughly 150-page length and reliance on two other AI-generated papers.",
+        "by": "reviser"
+      },
+      {
+        "text": "Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof.",
+        "for": "Alpöge releasing 41 uncompiled Lean files ending in sorry without proofs.",
+        "by": "reviser"
       }
     ]
   },
@@ -138,6 +251,166 @@
         "text": "OpenAI has posted 12 math manuscripts from an unreleased internal model, including claimed proofs of the abc conjecture and an extended Riemann hypothesis.",
         "for": "Summary of the release and abc manuscript details.",
         "by": "writer"
+      },
+      {
+        "text": "The Japanese mathematician Shinichi Mochizuki has claimed a proof since 2012. Most of the field does not accept it, because Peter Scholze and Jakob Stix pointed to what they consider a fatal gap in 2018. OpenAI's paper runs to 82 pages.",
+        "for": "Mochizuki's 2012 abc claim, the 2018 Scholze-Stix objection, and OpenAI's 82-page abc paper.",
+        "by": "reviser"
+      },
+      {
+        "text": "On November 20, Anthropic mathematician Levent Alpöge posted a proof of the classical Riemann hypothesis that he found with Claude, also only as Lean code.",
+        "for": "Alpöge's November 20, 2026 Claude-assisted classical Riemann hypothesis Lean proof.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+    "title": "math/lean/docs/382.md at main · openai/math · GitHub",
+    "publisher": "OpenAI",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-14",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "For every number field and every prime, Lean proves Leopoldt’s regulator rank formula and the Gross–Kuz’min formula for local norms of",
+        "for": "Lean formalization of Leopoldt and Gross-Kuz'min formulas in family 382.",
+        "by": "reviser"
+      },
+      {
+        "text": "The Comparator statements do not cover the papers’ general tensor bounds, adelic comparison of Hodge filtrations, monodromy theorem for period relations, or the Mumford–Tate conjecture for abelian varieties.",
+        "for": "Transcendence-family claims omitted from OpenAI's Lean Comparator statements.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis",
+    "publisher": "Michael Rubinstein (University of Waterloo)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "On 12 December 2026 OpenAI released a manuscript, The extended Riemann hypothesis for Dedekind zeta functions (dated 11 December 2026, 145 pages), in its repository github.com/openai/math, together with a formal proof in the Lean proof assistant.",
+        "for": "December 11, 2026 date and 145-page length of the Extended Riemann Hypothesis manuscript.",
+        "by": "reviser"
+      },
+      {
+        "text": "That page records a check run with Claude Code on University of Waterloo compute servers, starting from the public repository.",
+        "for": "Rubinstein's independent check on University of Waterloo compute servers.",
+        "by": "reviser"
+      },
+      {
+        "text": "Status (12 December 2026): complete; every check passed. All 1,083 files compile with no errors; the theorems depend only on Lean's three standard axioms; a replay of every file through Lean's kernel accepted all 1,083;",
+        "for": "All 1,083 files compiling and depending only on Lean's three standard axioms.",
+        "by": "reviser"
+      },
+      {
+        "text": "and five checkers accepted the exported proof: the independently written nanoda, con-ron and con-leche, Lean's own kernel, and the paranoid build of Lean's kernel.",
+        "for": "Five exported-proof checkers accepting the Extended Riemann Hypothesis proof.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://math.mit.edu/~drew/schanuel/",
+    "title": "Schanuel’s conjecture: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "openai/math family 382: complex Schanuel, algebraic independence of e and π, e^e, four exponentials, complex logarithms",
+        "for": "Scope of Sutherland's Schanuel verification including algebraic independence of e and pi.",
+        "by": "reviser"
+      },
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 5,993 modules and 1,410,020 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "5,993 modules and 1,410,020 lines of Lean for complex Schanuel's conjecture.",
+        "by": "reviser"
+      },
+      {
+        "text": "4891 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log",
+        "for": "Sandboxed Schanuel build finishing in 4,891 seconds with zero errors.",
+        "by": "reviser"
+      },
+      {
+        "text": "14 of 14 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log",
+        "for": "14 target theorems in the Schanuel verification depending only on standard axioms.",
+        "by": "reviser"
+      },
+      {
+        "text": "exit 0, 1 h 5 min. fresh-lean4lean.log target module",
+        "for": "1-hour-5-minute whole-closure lean4lean replay passing on Schanuel.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://math.mit.edu/~drew/zilber-pink/",
+    "title": "Effective Zilber–Pink for mixed Shimura varieties: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-13",
+    "retrieved": "2026-12-14",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 13,808 modules and 2,607,453 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "13,808 modules and 2,607,453 lines of Lean for Effective Zilber-Pink.",
+        "by": "reviser"
+      },
+      {
+        "text": "The difference is in the proof of an auxiliary proposition, not in any statement or definition. con-leche and con-ron --compare accept the same pair.",
+        "for": "Auxiliary proof mismatch in lake comparator while con-leche and con-ron accept EffectiveZilberPink.",
+        "by": "reviser"
+      },
+      {
+        "text": "nanoda stops with an internal error (“index 2147483648 exceeds 31-bit capacity”) on this 4.7 GB export. That is a size limit of the checker, not a rejection of any declaration.",
+        "for": "4.7 GB export hitting nanoda's 31-bit table limit.",
+        "by": "reviser"
+      },
+      {
+        "text": "The machine (384 GB) ran out of memory and the run was ended after 2 h 10 min, with no declaration rejected.",
+        "for": "384 GB machine running out of memory during whole-export kernel replay without rejecting any declaration.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "title": "The AI Avalanche Continues to Sweep Over Math",
+    "publisher": "Quanta Magazine",
+    "kind": "press",
+    "published": "2026-12-11",
+    "retrieved": "2026-12-14",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "OpenAI’s result disproves the smooth version of the Poincaré conjecture in four dimensions. It shows that there exists an exotic four-dimensional shape that is homotopy equivalent to a 4-sphere but that cannot be smoothly deformed into it.",
+        "for": "OpenAI's disproof of the four-dimensional smooth Poincaré conjecture.",
+        "by": "reviser"
+      },
+      {
+        "text": "As of this writing, he has released 41 formal statements of theorems on his website, but not the corresponding proofs. Among them is the abc conjecture,",
+        "for": "Alpöge releasing 41 formal theorem statements including the abc conjecture without proofs.",
+        "by": "reviser"
+      },
+      {
+        "text": "As this article went to press, Alpöge had not shared the actual proofs in question, just the statements he says he, an anonymous colleague, and the AI model Claude have proved.",
+        "for": "Alpöge sharing only theorem statements without the underlying proofs.",
+        "by": "reviser"
       }
     ]
   }
