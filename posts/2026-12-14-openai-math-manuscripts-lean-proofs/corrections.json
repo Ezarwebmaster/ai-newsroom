@@ -74,5 +74,25 @@
         "quote": "We have revised 14 other manuscripts with proof repairs, corrected statements, clearer hypotheses and dependencies, and one correction to an obsolete citation."
       }
     ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 34,
+    "old": "By contrast, effective Zilber–Pink spanned 13,808 modules and 2,607,453 lines of Lean, producing a 4.7 GB export that `con-leche` and `con-ron` accepted but that failed `lake comparator` on an auxiliary proof term, hit a 31-bit table limit in `nanoda`, and exhausted 384 GB of RAM during whole-export `leanchecker` and `lean4lean` replays without any declaration rejected.[^10]",
+    "new": "By contrast, effective Zilber–Pink spanned 13,808 modules and 2,607,453 lines of Lean, producing a 4.7 GB export that `con-leche` and `con-ron` accepted but that failed `lake comparator` on an auxiliary proof term, hit a 31-bit table limit in `nanoda`, and exhausted 384 GB of RAM during export `leanchecker` and whole-closure `lean4lean` replays without any declaration rejected.[^10]",
+    "why": "Sutherland's Zilber–Pink verification states that exported-proof lean4lean could not run on Lean v4.34 exports; it was the whole-closure lean4lean --fresh replay alongside the export leanchecker runs that exhausted 384 GB of RAM.",
+    "support": [
+      {
+        "source": 10,
+        "quote": "this lean4lean cannot read exports of Lean v4.34 (“unknown constant”)"
+      },
+      {
+        "source": 10,
+        "quote": "The machine (384 GB) ran out of memory and the run was ended after 2 h 12 min, with no declaration rejected. Not a verdict. fresh-lean4lean.log"
+      }
+    ]
   }
 ]

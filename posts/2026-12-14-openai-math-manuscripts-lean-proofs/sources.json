@@ -81,6 +81,17 @@
         "text": "We have revised 14 other manuscripts with proof repairs, corrected statements, clearer hypotheses and dependencies, and one correction to an obsolete citation.",
         "for": "Separate revision of 14 other manuscripts on October 7, 2026.",
         "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "November 24, 2026",
+        "for": "November 24, 2026 release date heading for the complexity and tensor manuscripts.",
+        "by": "checker"
+      },
+      {
+        "text": "Perhaps surprisingly, the Euclidean geometry of tensors developed into a theory of arithmetic tensor geometry that turned out to be useful for studying transcendence.",
+        "for": "Development of arithmetic tensor geometry for studying transcendence.",
+        "by": "checker"
       }
     ]
   },
@@ -128,6 +139,11 @@
         "text": "See the Comparator instructions for additional checking instructions. The repository has ~42% top-line results formalized.",
         "for": "Share of top-line results across the repository with Lean formalizations.",
         "by": "reviser"
+      },
+      {
+        "text": "This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them.",
+        "for": "Ongoing addition of Lean formalizations without a fixed schedule.",
+        "by": "checker"
       }
     ]
   },
@@ -170,6 +186,16 @@
         "text": "The hypothesis is one of the seven Millennium Prize Problems posed by the Clay Mathematics Institute.",
         "for": "Classical Riemann Hypothesis as a Clay Mathematics Institute Millennium Prize Problem.",
         "by": "reviser"
+      },
+      {
+        "text": "2008 of 2008 modules accepted, 0 failed; 192 s. replay-results.txt",
+        "for": "Lean kernel replay via leanchecker accepting all modules.",
+        "by": "checker"
+      },
+      {
+        "text": "2008 of 2008 modules accepted, 0 failed; 410 s. l4l-results.txt",
+        "for": "lean4lean replay accepting all modules.",
+        "by": "checker"
       }
     ]
   },
@@ -202,6 +228,16 @@
         "text": "Challenge proof: a term of 7,881 characters in our rendering. Solution proof: a term of 7,688 characters.",
         "for": "Character lengths of the differing auxiliary proof terms in MinimalFourTermException.",
         "by": "reviser"
+      },
+      {
+        "text": "The constant named is an auxiliary theorem that Lean generates while elaborating a definition in the statement: a proof of a type-class fact.",
+        "for": "Auxiliary type-class proof causing the MinimalFourTermException Comparator mismatch.",
+        "by": "checker"
+      },
+      {
+        "text": "What this means: MinimalFourTermException does not pass Comparator as published, in either version; the abc conjecture itself (ClassicalABC, EffectiveABC) and SharpHigherABC pass every check.",
+        "for": "ClassicalABC, EffectiveABC and SharpHigherABC passing every check while MinimalFourTermException fails Comparator.",
+        "by": "checker"
       }
     ]
   },
@@ -229,6 +265,11 @@
         "text": "Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof.",
         "for": "Alpöge releasing 41 uncompiled Lean files ending in sorry without proofs.",
         "by": "reviser"
+      },
+      {
+        "text": "Even after Alpöge's Riemann proof was formally verified in November, the Clay Mathematics Institute made clear that formal correctness alone wasn't enough: it called for a thorough human understanding of the proof and an unhurried review.",
+        "for": "Clay Mathematics Institute requirement for human understanding and unhurried review beyond formal verification.",
+        "by": "checker"
       }
     ]
   },
@@ -261,6 +302,16 @@
         "text": "On November 20, Anthropic mathematician Levent Alpöge posted a proof of the classical Riemann hypothesis that he found with Claude, also only as Lean code.",
         "for": "Alpöge's November 20, 2026 Claude-assisted classical Riemann hypothesis Lean proof.",
         "by": "reviser"
+      },
+      {
+        "text": "On December 7, Alpöge announced further results, including the abc conjecture, but only as a list of statements without proofs, according to Scientific American.",
+        "for": "December 7, 2026 announcement of theorem statements without proofs by Levent Alpöge.",
+        "by": "checker"
+      },
+      {
+        "text": "OpenAI notes this and makes no claim to have been first. It has not said which model wrote the papers or whether the public will ever get access to it.",
+        "for": "OpenAI not identifying the internal model or saying whether the public will receive access.",
+        "by": "checker"
       }
     ]
   },
@@ -352,6 +403,11 @@
         "text": "exit 0, 1 h 5 min. fresh-lean4lean.log target module",
         "for": "1-hour-5-minute whole-closure lean4lean replay passing on Schanuel.",
         "by": "reviser"
+      },
+      {
+        "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 22:01 UTC. Checks still running are marked.",
+        "for": "Timestamp and running whole-closure status on Sutherland's complex Schanuel page.",
+        "by": "checker"
       }
     ]
   },
@@ -384,6 +440,21 @@
         "text": "The machine (384 GB) ran out of memory and the run was ended after 2 h 10 min, with no declaration rejected.",
         "for": "384 GB machine running out of memory during whole-export kernel replay without rejecting any declaration.",
         "by": "reviser"
+      },
+      {
+        "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-13 23:58 UTC. All checks have finished.",
+        "for": "December 13, 2026 completion timestamp on Sutherland's Zilber-Pink page.",
+        "by": "checker"
+      },
+      {
+        "text": "The machine (384 GB) ran out of memory and the run was ended after 2 h 12 min, with no declaration rejected. Not a verdict. fresh-lean4lean.log",
+        "for": "Whole-closure lean4lean replay exhausting 384 GB of RAM without rejecting any declaration.",
+        "by": "checker"
+      },
+      {
+        "text": "this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check.",
+        "for": "Exported-proof lean4lean inability to read Lean v4.34 exports on Zilber-Pink.",
+        "by": "checker"
       }
     ]
   },
@@ -411,6 +482,80 @@
         "text": "As this article went to press, Alpöge had not shared the actual proofs in question, just the statements he says he, an anonymous colleague, and the AI model Claude have proved.",
         "for": "Alpöge sharing only theorem statements without the underlying proofs.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://math.mit.edu/~drew/leopoldt/",
+    "title": "p-adic Schanuel, Leopoldt, zeta values and periods: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "openai/math family 382: p-adic Schanuel and logarithms, Leopoldt and Gross–Kuz’min, odd zeta values, multiple zeta values, approximation of periods and π",
+        "for": "Scope of Sutherland's p-adic Schanuel, Leopoldt and zeta-value audit.",
+        "by": "checker"
+      },
+      {
+        "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 23:36 UTC. Checks still running are marked.",
+        "for": "December 12, 2026 timestamp and running check status on Leopoldt.",
+        "by": "checker"
+      },
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 6,313 modules and 1,472,152 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "6,313 modules and 1,472,152 lines of Lean for p-adic Schanuel, Leopoldt and zeta values.",
+        "by": "checker"
+      },
+      {
+        "text": "3574 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log",
+        "for": "Sandboxed compilation finishing in 3,574 seconds with zero errors.",
+        "by": "checker"
+      },
+      {
+        "text": "24 of 24 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log",
+        "for": "All 24 target theorems depending only on Lean's three standard axioms.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://math.mit.edu/~drew/vojta/",
+    "title": "Vojta’s conjecture and strong Bombieri–Lang: verification status",
+    "publisher": "Andrew Sutherland (MIT)",
+    "kind": "data",
+    "published": "2026-12-12",
+    "retrieved": "2026-12-14",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:39 UTC. All checks have finished.",
+        "for": "December 12, 2026 timestamp and completion of Sutherland's Vojta audit.",
+        "by": "checker"
+      },
+      {
+        "text": "The solution modules for these challenges and everything they import from the repository come to 1,789 modules and 374,926 lines of Lean, on top of Mathlib and nothing else.",
+        "for": "1,789 modules and 374,926 lines of Lean for Vojta's conjecture and strong Bombieri-Lang.",
+        "by": "checker"
+      },
+      {
+        "text": "lake comparator (Lean v4.36.0) rejects all three Vojta challenges with “Const does not match between challenge and target”. Every other check on this page passes.",
+        "for": "All three Vojta challenges failing lake comparator while passing every other check.",
+        "by": "checker"
+      },
+      {
+        "text": "The constant named is an auxiliary theorem that Lean generates while elaborating a definition in the statement: a proof of a type-class fact.",
+        "for": "Auxiliary type-class proof causing the Vojta lake comparator mismatches.",
+        "by": "checker"
+      },
+      {
+        "text": "con-leche and con-ron --compare, which compare theorems by statement, accept the same pairs, and every kernel accepts the solution.",
+        "for": "Statement comparators and every kernel accepting all three Vojta challenges.",
+        "by": "checker"
       }
     ]
   }

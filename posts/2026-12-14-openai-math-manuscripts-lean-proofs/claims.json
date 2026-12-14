@@ -1,0 +1,699 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "OpenAI posted 12 AI-generated math manuscripts claiming proofs of the Extended Riemann Hypothesis and the abc conjecture.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 6,
+        "quote": "OpenAI has posted 12 math manuscripts from an unreleased internal model, including claimed proofs of the abc conjecture and an extended Riemann hypothesis."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "OpenAI published 12 new number theory and transcendence manuscripts from an unreleased model on December 12, 2026, and independent checks confirmed the Lean proofs compile while peer review remains pending.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 6,
+        "quote": "None of the papers has been peer reviewed."
+      },
+      {
+        "source": 8,
+        "quote": "All 1,083 files compile with no errors"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "OpenAI added 12 manuscripts from an unnamed internal model to its public math repository on December 12, 2026, claiming proofs of the Extended Riemann Hypothesis, the abc conjecture and Schanuel's conjecture.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 1,
+        "quote": "Three manuscripts give an explicit bound for integer triples in the abc conjecture"
+      },
+      {
+        "source": 1,
+        "quote": "For every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line."
+      },
+      {
+        "source": 2,
+        "quote": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The repository now holds 748 manuscripts across 379 result families, which OpenAI describes as raw research data rather than polished academic papers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The current catalogue contains 748 manuscripts organized into 379 families."
+      },
+      {
+        "source": 2,
+        "quote": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "None of the 12 new manuscripts has been peer reviewed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "OpenAI has posted 12 math manuscripts from an unreleased internal model"
+      },
+      {
+        "source": 6,
+        "quote": "None of the papers has been peer reviewed."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "The December 12, 2026 release groups the 12 papers into three families: eight on transcendence, three on Diophantine problems and one on the Extended Riemann Hypothesis for Dedekind zeta functions.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 1,
+        "quote": "Three manuscripts give an explicit bound for integer triples in the abc conjecture"
+      },
+      {
+        "source": 1,
+        "quote": "For every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line."
+      }
+    ],
+    "note": "OpenAI's December 12, 2026 release notes in history.md list three numbered result families (382, 383 and 384) totaling 12 manuscripts: eight bulleted papers under Transcendence (family 382), three under Diophantine problems (family 383) and one under Extended Riemann Hypothesis (family 384)."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "OpenAI says the transcendence papers develop arithmetic tensor geometry from its November 24, 2026 computational complexity work and apply it to Schanuel's conjecture, its p-adic analogue and odd zeta values.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "November 24, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "This family of manuscripts builds on the theory of the Euclidean geometry of tensors from our November 24 announcement, which contained results on the computational complexity of algorithms"
+      },
+      {
+        "source": 1,
+        "quote": "Perhaps surprisingly, the Euclidean geometry of tensors developed into a theory of arithmetic tensor geometry that turned out to be useful for studying transcendence."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "The transcendence family also claims proofs of the Mumford-Tate, Leopoldt and Gross-Kuz'min conjectures, while OpenAI's scope documentation notes its Lean Comparator files omit Mumford-Tate, the monodromy period-relations theorem and general tensor bounds.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "For every number field and every prime, Lean proves Leopoldt’s regulator rank formula and the Gross–Kuz’min formula for local norms of"
+      },
+      {
+        "source": 7,
+        "quote": "The Comparator statements do not cover the papers’ general tensor bounds, adelic comparison of Hodge filtrations, monodromy theorem for period relations, or the Mumford–Tate conjecture for abelian varieties."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "The Diophantine family includes an 82-page manuscript claiming an explicit bound for integer triples in the abc conjecture alongside effective results on Vojta's inequality and Zilber-Pink.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Three manuscripts give an explicit bound for integer triples in the abc conjecture, an effective form of Vojta’s truncated height inequality for points of bounded degree with applications to strong Bombieri–Lang, and effective results on Zilber–Pink for mixed Shimura varieties."
+      },
+      {
+        "source": 6,
+        "quote": "OpenAI's paper runs to 82 pages."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "The 145-page Extended Riemann manuscript, dated December 11, 2026, yields the classical Riemann Hypothesis (one of seven Clay Millennium Prize Problems) as its rational-number case, while its Lean scope adds GRH for primitive Dirichlet characters and Hecke and Artin L-functions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "The extended Riemann hypothesis for Dedekind zeta functions (dated 11 December 2026, 145 pages)"
+      },
+      {
+        "source": 1,
+        "quote": "The case of the rational numbers gives the Riemann hypothesis."
+      },
+      {
+        "source": 3,
+        "quote": "The hypothesis is one of the seven Millennium Prize Problems posed by the Clay Mathematics Institute."
+      },
+      {
+        "source": 3,
+        "quote": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "OpenAI says most repository results used three hours of ChatGPT Pro thinking compute on average from an unreleased model posed approximately 4,000 problems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "On average, each result used three hours of ChatGPT Pro thinking compute with that model."
+      },
+      {
+        "source": 2,
+        "quote": "Over the course of the evaluation, the model was posed approximately 4,000 problems."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 25,
+    "claim": "MIT mathematician Andrew Sutherland ran independent sandboxed checks on December 12, 2026 using Claude Code on a 192-core AWS machine without network access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC."
+      },
+      {
+        "source": 3,
+        "quote": "The checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "For the Extended Riemann Hypothesis family, all 1,081 Lean modules totaling 199,784 lines passed every build and kernel replay check, including leanchecker and lean4lean.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean, on top of Mathlib and nothing else."
+      },
+      {
+        "source": 3,
+        "quote": "2008 of 2008 modules accepted, 0 failed; 192 s. replay-results.txt"
+      },
+      {
+        "source": 3,
+        "quote": "2008 of 2008 modules accepted, 0 failed; 410 s. l4l-results.txt"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 28,
+    "claim": "Waterloo mathematician Michael Rubinstein checked the Extended Riemann proof across 1,083 files on December 12, 2026, confirming dependence only on Lean's three standard axioms and acceptance by nanoda, con-ron, con-leche, and Lean's default and paranoid kernels.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "That page records a check run with Claude Code on University of Waterloo compute servers, starting from the public repository."
+      },
+      {
+        "source": 8,
+        "quote": "Status (12 December 2026): complete; every check passed. All 1,083 files compile with no errors; the theorems depend only on Lean's three standard axioms;"
+      },
+      {
+        "source": 8,
+        "quote": "and five checkers accepted the exported proof: the independently written nanoda, con-ron and con-leche, Lean's own kernel, and the paranoid build of Lean's kernel."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 30,
+    "claim": "For the four abc conjecture challenges, 1,189 modules totaling 248,201 lines compiled, and ClassicalABC, EffectiveABC and SharpHigherABC passed every check.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The solution modules for these challenges and everything they import from the repository come to 1,189 modules and 248,201 lines of Lean"
+      },
+      {
+        "source": 4,
+        "quote": "Current state: 3 of 4 challenges pass every check; 1 fail one or more (see the table)."
+      },
+      {
+        "source": 4,
+        "quote": "the abc conjecture itself (ClassicalABC, EffectiveABC) and SharpHigherABC pass every check."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "MinimalFourTermException failed lake comparator because an auxiliary type-class proof differed (7,881 characters versus 7,688), though the statements are identical.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The constant named is an auxiliary theorem that Lean generates while elaborating a definition in the statement: a proof of a type-class fact."
+      },
+      {
+        "source": 4,
+        "quote": "Challenge proof: a term of 7,881 characters in our rendering. Solution proof: a term of 7,688 characters."
+      },
+      {
+        "source": 4,
+        "quote": "The difference is in the proofs of auxiliary propositions, not in any statement or definition, and by proof irrelevance it cannot change what the theorems say."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Sutherland audited complex Schanuel's conjecture on December 12, 2026: 5,993 modules totaling 1,410,020 lines across 14 target theorems compiled in 4,891 seconds with zero errors and passed a 1-hour-5-minute lean4lean whole-closure replay, covering algebraic independence of e and pi.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Page last updated 2026-12-12 22:01 UTC."
+      },
+      {
+        "source": 9,
+        "quote": "openai/math family 382: complex Schanuel, algebraic independence of e and π, e^e, four exponentials, complex logarithms"
+      },
+      {
+        "source": 9,
+        "quote": "5,993 modules and 1,410,020 lines of Lean"
+      },
+      {
+        "source": 9,
+        "quote": "4891 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log"
+      },
+      {
+        "source": 9,
+        "quote": "14 of 14 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log"
+      },
+      {
+        "source": 9,
+        "quote": "exit 0, 1 h 5 min. fresh-lean4lean.log target module"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "Effective Zilber-Pink (13,808 modules; 2,607,453 lines; 4.7 GB export) passed con-leche and con-ron, failed lake comparator on an auxiliary proof, hit nanoda's 31-bit limit, and exhausted 384 GB RAM on export leanchecker and whole-closure lean4lean replays with no rejections.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "13,808 modules and 2,607,453 lines of Lean"
+      },
+      {
+        "source": 10,
+        "quote": "The difference is in the proof of an auxiliary proposition, not in any statement or definition. con-leche and con-ron --compare accept the same pair."
+      },
+      {
+        "source": 10,
+        "quote": "nanoda stops with an internal error (“index 2147483648 exceeds 31-bit capacity”) on this 4.7 GB export."
+      },
+      {
+        "source": 10,
+        "quote": "The machine (384 GB) ran out of memory and the run was ended after 2 h 10 min, with no declaration rejected."
+      },
+      {
+        "source": 10,
+        "quote": "The machine (384 GB) ran out of memory and the run was ended after 2 h 12 min, with no declaration rejected. Not a verdict. fresh-lean4lean.log"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "Sutherland's other December 12, 2026 audits compiled 24 p-adic Schanuel, Leopoldt and zeta theorems (6,313 modules; 1,472,152 lines) in 3,574 seconds, while all three Vojta challenges (1,789 modules; 374,926 lines) passed every kernel check despite auxiliary comparator mismatches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "Page last updated 2026-12-12 23:36 UTC."
+      },
+      {
+        "source": 12,
+        "quote": "6,313 modules and 1,472,152 lines of Lean"
+      },
+      {
+        "source": 12,
+        "quote": "3574 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log"
+      },
+      {
+        "source": 12,
+        "quote": "24 of 24 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log"
+      },
+      {
+        "source": 13,
+        "quote": "1,789 modules and 374,926 lines of Lean"
+      },
+      {
+        "source": 13,
+        "quote": "lake comparator (Lean v4.36.0) rejects all three Vojta challenges with “Const does not match between challenge and target”. Every other check on this page passes."
+      },
+      {
+        "source": 13,
+        "quote": "a proof of a type-class fact."
+      },
+      {
+        "source": 13,
+        "quote": "every kernel accepts the solution."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "Sutherland cautioned that whether the formalized Lean statements match what the papers claim is a separate question not settled by these checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "OpenAI notes that roughly 42% of top-line results across the repository have Lean formalizations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The repository has ~42% top-line results formalized."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "Math professor Abhishek Saha wrote on X that the roughly 150-page Extended Riemann manuscript relies heavily on two other AI-generated papers and reads like a psychedelic dream conjured up by a superhuman AI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The paper, one of 12 new manuscripts OpenAI released yesterday, runs about 150 pages. But as math professor Abhishek Saha points out, it relies heavily on two other AI-generated papers"
+      },
+      {
+        "source": 5,
+        "quote": "By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "OpenAI noted in its release history that Levent Alpöge announced on December 7, 2026 by sharing formal Lean problem statements that he and a colleague had used Claude on several of the same problems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "Anthropic's Levent Alpöge posted a Claude-assisted Riemann Lean proof on November 20, 2026 and 41 sorry Lean files without proofs on December 7, 2026, including an abc claim disputed since Mochizuki (2012) and Scholze-Stix (2018).",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "On November 20, Anthropic mathematician Levent Alpöge posted a proof of the classical Riemann hypothesis that he found with Claude, also only as Lean code."
+      },
+      {
+        "source": 5,
+        "quote": "Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof."
+      },
+      {
+        "source": 6,
+        "quote": "On December 7, Alpöge announced further results, including the abc conjecture, but only as a list of statements without proofs"
+      },
+      {
+        "source": 11,
+        "quote": "As of this writing, he has released 41 formal statements of theorems on his website, but not the corresponding proofs. Among them is the abc conjecture,"
+      },
+      {
+        "source": 6,
+        "quote": "The Japanese mathematician Shinichi Mochizuki has claimed a proof since 2012. Most of the field does not accept it, because Peter Scholze and Jakob Stix pointed to what they consider a fatal gap in 2018."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 48,
+    "claim": "OpenAI's December 12, 2026 update followed its December 4, 2026 release of six manuscripts and a Lean proof disproving the four-dimensional smooth Poincaré conjecture.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "December 4, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Six manuscripts give two approaches to constructing exotic four-spheres, one using Khovanov homology and the other using nonabelian monopoles."
+      },
+      {
+        "source": 11,
+        "quote": "OpenAI’s result disproves the smooth version of the Poincaré conjecture in four dimensions."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "OpenAI deferred to the mathematics community on matters of credit, precedence and concurrent work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We defer to the math community completely on matters of credit, precedence, and concurrent work."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 51,
+    "claim": "On October 7, 2026, OpenAI withdrew three manuscripts over a sign error and revised 14 others with proof repairs and corrected statements.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "October 7, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "a sign error invalidates a stabilization-trace cancellation argument and the construction used by two dependent papers. As a result, we have withdrawn the following three manuscripts:"
+      },
+      {
+        "source": 1,
+        "quote": "We have revised 14 other manuscripts with proof repairs, corrected statements, clearer hypotheses and dependencies, and one correction to an obsolete citation."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "OpenAI has not identified the internal model behind the 748 manuscripts or stated whether the public will ever receive access to it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The current catalogue contains 748 manuscripts organized into 379 families."
+      },
+      {
+        "source": 6,
+        "quote": "It has not said which model wrote the papers or whether the public will ever get access to it."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "Outside mathematicians have not yet verified that OpenAI's Lean definitions match the 12 unreviewed papers, OpenAI gives no schedule for formalizing omitted results such as Mumford-Tate, and the Clay Mathematics Institute requires human understanding and unhurried review beyond formal checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "whether they say what the papers claim is a separate question, not settled by these checks."
+      },
+      {
+        "source": 6,
+        "quote": "OpenAI has posted 12 math manuscripts from an unreleased internal model"
+      },
+      {
+        "source": 6,
+        "quote": "None of the papers has been peer reviewed."
+      },
+      {
+        "source": 2,
+        "quote": "We will continue to update this repository with Lean formalizations as we obtain them."
+      },
+      {
+        "source": 7,
+        "quote": "The Comparator statements do not cover the papers’ general tensor bounds, adelic comparison of Hodge filtrations, monodromy theorem for period relations, or the Mumford–Tate conjecture for abelian varieties."
+      },
+      {
+        "source": 5,
+        "quote": "the Clay Mathematics Institute made clear that formal correctness alone wasn't enough: it called for a thorough human understanding of the proof and an unhurried review."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 58,
+    "claim": "Whole-closure kernel replays remained running on Sutherland's complex Schanuel and Leopoldt logs, no machine above 384 GB had completed Zilber-Pink's unfinished replays, and Levent Alpöge had still not published proofs for his 41 sorry files.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Checks still running are marked."
+      },
+      {
+        "source": 12,
+        "quote": "Checks still running are marked."
+      },
+      {
+        "source": 10,
+        "quote": "The machine (384 GB) ran out of memory and the run was ended after 2 h 10 min, with no declaration rejected."
+      },
+      {
+        "source": 5,
+        "quote": "Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof."
+      },
+      {
+        "source": 11,
+        "quote": "As this article went to press, Alpöge had not shared the actual proofs in question"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "OpenAI posted 12 unreviewed manuscripts from an unnamed internal model on December 12, 2026, claiming proofs of Extended Riemann, the abc conjecture and Schanuel's conjecture.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 2,
+        "quote": "produced by an unnamed internal OpenAI model."
+      },
+      {
+        "source": 6,
+        "quote": "None of the papers has been peer reviewed."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Independent MIT and Waterloo audits confirmed the Extended Riemann, abc and Schanuel Lean proofs compile on standard axioms, without settling whether they match the papers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "whether they say what the papers claim is a separate question, not settled by these checks."
+      },
+      {
+        "source": 4,
+        "quote": "the abc conjecture itself (ClassicalABC, EffectiveABC) and SharpHigherABC pass every check."
+      },
+      {
+        "source": 8,
+        "quote": "All 1,083 files compile with no errors; the theorems depend only on Lean's three standard axioms;"
+      },
+      {
+        "source": 9,
+        "quote": "14 of 14 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 64,
+    "claim": "The release expands OpenAI's repository to 748 manuscripts amid concurrent claims by Anthropic's Levent Alpöge, who posted 41 Lean statements without proofs on December 7, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The current catalogue contains 748 manuscripts organized into 379 families."
+      },
+      {
+        "source": 1,
+        "quote": "N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here"
+      },
+      {
+        "source": 5,
+        "quote": "Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof."
+      },
+      {
+        "source": 11,
+        "quote": "As of this writing, he has released 41 formal statements of theorems on his website, but not the corresponding proofs."
+      }
+    ]
+  }
+]

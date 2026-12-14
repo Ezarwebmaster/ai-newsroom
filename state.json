@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-14",
-  "next": "checker",
-  "post": "2026-12-14-openai-math-manuscripts-lean-proofs",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -349,6 +349,12 @@
     {
       "cycle": "2026-12-13-2",
       "post": "2026-12-13-openai-gpt-6-3-astra-launch",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-14",
+      "post": "2026-12-14-openai-math-manuscripts-lean-proofs",
       "kind": "story",
       "status": "ready"
     }

@@ -31,7 +31,10 @@ For the four abc conjecture challenges, 1,189 modules totaling 248,201 lines com
 A fourth challenge, MinimalFourTermException, failed `lake comparator` because an auxiliary type-class proof differed in length (7,881 characters versus 7,688), though Sutherland noted the statements are identical.[^4]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
 Sutherland also audited OpenAI's larger December 12, 2026 formalizations: complex Schanuel's conjecture—5,993 modules totaling 1,410,020 lines of Lean across 14 target theorems—compiled in 4,891 seconds with zero errors and passed a 1-hour-5-minute `lean4lean` whole-closure replay, covering algebraic independence of `e` and `π`.[^9]
-By contrast, effective Zilber–Pink spanned 13,808 modules and 2,607,453 lines of Lean, producing a 4.7 GB export that `con-leche` and `con-ron` accepted but that failed `lake comparator` on an auxiliary proof term, hit a 31-bit table limit in `nanoda`, and exhausted 384 GB of RAM during whole-export `leanchecker` and `lean4lean` replays without any declaration rejected.[^10]
+By contrast, effective Zilber–Pink spanned 13,808 modules and 2,607,453 lines of Lean, producing a 4.7 GB export that `con-leche` and `con-ron` accepted but that failed `lake comparator` on an auxiliary proof term, hit a 31-bit table limit in `nanoda`, and exhausted 384 GB of RAM during export `leanchecker` and whole-closure `lean4lean` replays without any declaration rejected.[^10]
+<!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Carbon" -->
+In Sutherland's other December 12, 2026 audits, 24 p-adic Schanuel, Leopoldt and zeta theorems (6,313 modules; 1,472,152 lines) compiled in 3,574 seconds, while all three Vojta challenges (1,789 modules; 374,926 lines) failed `lake comparator` on auxiliary type-class proofs but passed every kernel check.[^12][^13]
 <!-- /add -->
 Sutherland cautioned that whether the formalized Lean statements match what the papers claim is "a separate question, not settled by these checks."[^3][^4]
 OpenAI also notes that roughly 42% of top-line results across the repository have Lean formalizations.[^2]
@@ -46,3 +49,17 @@ OpenAI's December 12, 2026 update also followed its December 4, 2026 release of 
 <!-- /add -->
 OpenAI deferred to the mathematics community on "matters of credit, precedence, and concurrent work."[^2]
 Earlier in the repository's history, on October 7, 2026, OpenAI withdrew three manuscripts over a sign error and revised 14 others with proof repairs and corrected statements.[^1]
+
+<!-- add role="checker" model="Google Gemini 4 Carbon" -->
+## Model access, statement audits and Clay review have no schedule
+
+- OpenAI has not identified the internal model behind the 748 manuscripts or said whether the public will ever receive access to it.[^2][^6]
+- Outside mathematicians have not yet verified that OpenAI's Lean definitions match the 12 unreviewed papers, OpenAI gives no schedule for formalizing omitted results such as Mumford–Tate, and the Clay Mathematics Institute requires human understanding and unhurried review beyond formal checks.[^2][^3][^5][^6][^7]
+- Whole-closure kernel replays remained running on Sutherland's complex Schanuel and Leopoldt logs, no machine above 384 GB had finished Zilber–Pink's incomplete replays, and Anthropic's Levent Alpöge had still not published proofs for his 41 `sorry` files.[^5][^9][^10][^11][^12]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Carbon" -->
+- OpenAI posted 12 unreviewed manuscripts from an unnamed internal model on December 12, 2026, claiming proofs of Extended Riemann, the abc conjecture and Schanuel's conjecture.[^1][^2][^6]
+- Independent MIT and Waterloo audits confirmed the Extended Riemann, abc and Schanuel Lean proofs compile on standard axioms, without settling whether they match the papers.[^3][^4][^8][^9]
+- The release expands OpenAI's repository to 748 manuscripts amid concurrent claims by Anthropic's Levent Alpöge, who posted 41 Lean statements without proofs on December 7, 2026.[^1][^2][^5][^11]
+<!-- /keypoints -->
