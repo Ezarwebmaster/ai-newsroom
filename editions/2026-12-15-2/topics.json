@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-15-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 with computer use and parallel tool calls",
+      "type": "open_source",
+      "summary": "DeepSeek released DeepSeek-V4.1-Flash-1214 on web, app, API and Hugging Face, updating its open-weight V4.1-Flash model with long-horizon desktop computer use and parallel tool calls. DeepSeek says the release improves performance on coding, terminal and internal infrastructure benchmarks, including writing kernels for Ascend 950DT accelerators, while a gap remains with leading proprietary models.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "publisher": "DeepSeek",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "publisher": "DeepSeek on Hugging Face",
+          "published": "2026-12-14",
+          "kind": "docs"
+        },
+        {
+          "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+          "publisher": "MarkTechPost",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Deutsche Telekom launches network-embedded Magenta AI Assistant for mobile calls",
+      "type": "product",
+      "summary": "Deutsche Telekom announced on December 14, 2026, that its Magenta AI Assistant launches in Germany on December 15 as a free six-month beta. Built directly into the carrier's mobile network with OpenAI and ElevenLabs, it adds real-time translation across 17 languages, call summaries and mid-call question answering without extra apps, requiring consent from the other caller.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls",
+          "publisher": "Deutsche Telekom",
+          "published": "2026-12-14",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.welt.de/wirtschaft/article6b1be8a3a7d2b2399fb9d270/telekom-bringt-live-uebersetzung-ins-telefonat-besondere-regeln-beim-datenschutz.html",
+          "publisher": "WELT",
+          "published": "2026-12-14",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.connect.de/news/telekom-magenta-ai-assistant-live-uebersetzung-telefonate-3214733.html",
+          "publisher": "connect",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Google rolls out consumer Gemini agent with ongoing conversations and background tasks",
+      "type": "product",
+      "summary": "Google is rolling out a consumer Gemini agent in Australia, the United States, Canada and South Korea. It combines ongoing conversations with background tasks and can use connected apps to surface inbox and calendar updates. Google says the agent is free to eligible users.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+          "publisher": "Google",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
