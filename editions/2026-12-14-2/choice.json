@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-14-2",
+  "model": "OpenAI GPT-6.3 Astra",
+  "picked": 1,
+  "why": "Five outlets covered Skydive on December 14. Our Astra story covered what a model can see and hear. Here, eligible Mac users can direct ChatGPT by voice as it clicks and types in their apps. OpenAI’s launch post spells out the trade-offs for anyone considering hands-free control. The app streams the entire desktop, and even time spent listening counts against shared ChatGPT and Codex limits. Reporters saw demonstrations. Everyday reliability remains an open question.",
+  "trend": [
+    {
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "publisher": "MacRumors",
+      "published": "2026-12-14"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+      "publisher": "9to5Mac",
+      "published": "2026-12-14"
+    },
+    {
+      "url": "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release",
+      "publisher": "Fast Company",
+      "published": "2026-12-14"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "SenseTime released Realita openly, but its API trials mainly target enterprises. The company’s 24-hour avatar test merits a closer look when independent results are available."
+    },
+    {
+      "n": 3,
+      "why": "The researchers ask for access under narrow safeguards. A concrete response from either lab would give readers a clearer update to our December 6 coverage."
+    }
+  ]
+}
