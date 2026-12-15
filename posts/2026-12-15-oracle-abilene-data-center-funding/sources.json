@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+    "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion",
+    "publisher": "Oracle",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas, a major milestone in its cloud infrastructure growth plan.",
+        "for": "Completion of the Abilene, Texas AI data center campus.",
+        "by": "writer"
+      },
+      {
+        "text": "Total quarterly revenues increased 38% to $22.1 billion driven by continued strong execution in infrastructure, with early delivery to key customers, and double-digit growth in cloud applications.",
+        "for": "Q2 FY27 total revenue and growth.",
+        "by": "writer"
+      },
+      {
+        "text": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion.",
+        "for": "Q2 FY27 cloud infrastructure revenue growth.",
+        "by": "writer"
+      },
+      {
+        "text": "Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures.",
+        "for": "Quarterly negative free cash flow.",
+        "by": "writer"
+      },
+      {
+        "text": "With these issuances complete, Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt.",
+        "for": "Funding status through fiscal 2030.",
+        "by": "writer"
+      },
+      {
+        "text": "Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing.",
+        "for": "Deferred cash outlays breakdown.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build-out",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Revenue for the quarter increased 38% to $22.1 billion, surpassing Wall Street’s expectations of $21.3 billion.",
+        "for": "Comparison with Wall Street revenue estimates.",
+        "by": "writer"
+      },
+      {
+        "text": "Net income was just under $5 billion, down 19% from the year-ago quarter, which benefited from a one-time $2.7 billion pre-tax gain on the sale of Oracle’s stake in chip company Ampere.",
+        "for": "Net income decline and Ampere gain comparison.",
+        "by": "writer"
+      },
+      {
+        "text": "Without getting into too much detail, this is a $15.7 billion committed facility.",
+        "for": "Vendor financing facility size disclosed by CFO.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+    "title": "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Oracle said its debt now stands at around $135 billion.",
+        "for": "Oracle's total debt load.",
+        "by": "writer"
+      },
+      {
+        "text": "On a conference call with analysts, Oracle Chief Executive Clay Magouyrk (pictured) said the company will soon be able to offer access to Google’s tensor processing units, which are an alternative to Nvidia Corp.’s graphics processing units, through Oracle Cloud Infrastructure.",
+        "for": "Planned availability of Google TPUs on Oracle Cloud Infrastructure.",
+        "by": "writer"
+      },
+      {
+        "text": "In addition, he said, Oracle has provided more than 100,000 Nvidia GPUs to Meta so far.",
+        "for": "Nvidia GPUs supplied to Meta.",
+        "by": "writer"
+      },
+      {
+        "text": "However, the stock is still down 49% in the year-to-date, while the Nasdaq is up 1% over the same stretch.",
+        "for": "Year-to-date stock performance.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.businesstimes.com.sg/companies-markets/oracles-contracted-backlog-falls-despite-us42-billion-new-deals",
+    "title": "Oracle's contracted backlog falls despite US$42 billion in new deals",
+    "publisher": "The Business Times",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Remaining performance obligations, a measure of contracted backlog, stood at US$638 billion, up US$115 billion from a year earlier but down from US$664 billion in the prior quarter.",
+        "for": "Sequential decline in remaining performance obligations.",
+        "by": "writer"
+      },
+      {
+        "text": "The rule, issued in November, requires licences to supply advanced AI chips to overseas data centres that serve major Chinese customers.",
+        "for": "U.S. Commerce Department rule affecting removed contracts.",
+        "by": "writer"
+      },
+      {
+        "text": "The cloud provider also forecast third-quarter revenue above Wall Street estimates, and its shares rose about 1 per cent in extended trading.",
+        "for": "Extended trading share price reaction.",
+        "by": "writer"
+      }
+    ]
+  }
+]
