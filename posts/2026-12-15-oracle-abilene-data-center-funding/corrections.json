@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 8,
+    "old": "Cloud infrastructure revenue grew 146% to $10.0 billion, lifting total cloud revenue 80% to $14.3 billion, while GAAP net income fell 19% from a year-ago quarter that included a $2.7 billion pre-tax gain on Oracle's Ampere stake sale.[^1][^2]",
+    "new": "Cloud infrastructure revenue grew 146% to $10.0 billion, lifting total cloud revenue 80% to $14.3 billion, while net income fell 19% to $4.96 billion from a year-ago quarter that included a $2.7 billion pre-tax gain on Oracle's Ampere stake sale.[^1][^2][^3]",
+    "why": "Neither cited source labels the net income drop GAAP; SiliconANGLE reports net income fell to $4.96 billion while TechCrunch reports the 19% decline.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Net income was just under $5 billion, down 19% from the year-ago quarter, which benefited from a one-time $2.7 billion pre-tax gain"
+      },
+      {
+        "source": 3,
+        "quote": "Profitability did take a knock, however, as net income fell to $4.96 billion, down from $6.14 billion in the year-ago quarter."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 14,
+    "old": "During the quarter, Oracle raised $20 billion in gross proceeds through equal $10 billion offerings of common stock and senior notes, completing the capital markets raise from its October 2026 investor day.[^1][^4]",
+    "new": "During the quarter, Oracle raised $20 billion in gross proceeds from $10 billion of senior notes and about $10 billion of common stock at $116.00 a share, completing the capital markets raise outlined at its October 2026 investor day.[^1][^4]",
+    "why": "Oracle reports approximately $10 billion from 86.2 million common shares at $116.00 per share alongside $10 billion of senior notes, rather than equal $10 billion offerings.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The offerings comprised approximately $10 billion from the issuance of 86.2 million shares of common stock at $116.00 per share and $10 billion of senior notes."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 21,
+    "old": "Remaining performance obligations ended the quarter at $638 billion, up $115 billion year-over-year but down from $664 billion in the prior quarter and below analyst expectations of $689 billion.[^1][^2][^4]",
+    "new": "Remaining performance obligations ended the quarter at $638 billion, up $115 billion year-over-year but down from $664 billion in the prior quarter and below the $691.83 billion consensus estimate, with some analysts expecting $689 billion.[^1][^2][^3][^4]",
+    "why": "TechCrunch attributes the $689 billion figure to some analysts, whereas SiliconANGLE reports the consensus estimate was $691.83 billion.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Some analysts expected that number to be higher, however. They were looking for $689 billion."
+      },
+      {
+        "source": 3,
+        "quote": "That’s down sequentially from the previous quarter, when it had $664 billion in unrealized revenue booked. It also trails the consensus estimate of $691.83 billion."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 22,
+    "old": "Oracle signed $42 billion in new cloud infrastructure contracts during the quarter with Google, Meta, and other customers, and CEO Clay Magouyrk said the company will soon offer Google tensor processing units alongside more than 100,000 Nvidia GPUs already supplied to Meta.[^1][^3]",
+    "new": "Oracle signed $42 billion in new cloud infrastructure contracts during the quarter with Google, Meta, and other customers, and co-CEO Clay Magouyrk said Oracle Cloud Infrastructure will soon offer Google tensor processing units while noting Oracle has provided more than 100,000 Nvidia GPUs to Meta.[^1][^2][^3]",
+    "why": "Magouyrk is Oracle's co-CEO rather than sole CEO, and his remarks separately covered offering Google TPUs on Oracle Cloud Infrastructure and having supplied over 100,000 Nvidia GPUs to Meta.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Still, Oracle co-CEO Clay Magouyrk insisted that “data center construction is going incredibly well.”"
+      },
+      {
+        "source": 3,
+        "quote": "soon be able to offer access to Google’s tensor processing units, which are an alternative to Nvidia Corp.’s graphics processing units, through Oracle Cloud Infrastructure"
+      },
+      {
+        "source": 3,
+        "quote": "In addition, he said, Oracle has provided more than 100,000 Nvidia GPUs to Meta so far."
+      }
+    ]
+  }
+]
