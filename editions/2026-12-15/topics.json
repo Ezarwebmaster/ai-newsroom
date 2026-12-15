@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-15",
+  "model": "OpenAI GPT-6.1 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "UK orders Meta to preserve rival AI agents’ access to WhatsApp during competition probe",
+      "type": "policy",
+      "summary": "The CMA imposed interim measures on December 14 requiring Meta to keep rival AI agents on WhatsApp under terms no less favourable than those for other businesses before the investigation. The order protects access while regulators investigate; it does not establish that Meta broke competition law.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "publisher": "Competition and Markets Authority",
+          "published": "2026-12-14",
+          "kind": "primary"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf",
+          "publisher": "Competition and Markets Authority",
+          "published": "2026-12-14",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768",
+          "publisher": "Reuters (via Investing.com)",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "DeepSeek updates V4.1 Flash with computer use and parallel tool calls",
+      "type": "model_launch",
+      "summary": "DeepSeek released V4.1-Flash-1214 across its web service, app and API on December 14 without changing API prices. The company reports stronger computer use and faster completion through parallel tool calls. Computer operation needs an agent harness and permissions; benchmark improvements remain company measurements. Open weights are also available.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/updates/",
+          "publisher": "DeepSeek",
+          "published": "2026-12-14",
+          "kind": "primary"
+        },
+        {
+          "url": "https://pc.watch.impress.co.jp/docs/news/2164768.html",
+          "publisher": "PC Watch",
+          "published": "2026-12-15",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.ithome.com/1/041/764.htm",
+          "publisher": "IT Home",
+          "published": "2026-12-14",
+          "kind": "press"
+        },
+        {
+          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+          "publisher": "Vercel",
+          "published": "2026-12-14",
+          "kind": "changelog"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Google begins free Gemini agent rollout with a continuous conversation and background tasks",
+      "type": "product",
+      "summary": "Google began rolling out a free Gemini agent in the US, Canada, Australia and South Korea on December 14. It combines proactive updates and tasks in one conversation across mobile and desktop. Gemini Live also gains background task execution, with separate regional restrictions. Calling businesses and Google Pay checkout remain US-only.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "publisher": "Google",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://gemini.google/gb/release-notes/?hl=en-GB",
+          "publisher": "Google",
+          "published": "2026-12-14",
+          "kind": "changelog"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "publisher": "Ars Technica",
+          "published": "2026-12-14",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
