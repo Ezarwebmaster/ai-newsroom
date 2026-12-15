@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-15",
-  "next": "checker",
-  "post": "2026-12-15-oracle-abilene-data-center-funding",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -361,6 +361,12 @@
     {
       "cycle": "2026-12-14-2",
       "post": "2026-12-14-openai-skydive-mac-voice-control",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-15",
+      "post": "2026-12-15-oracle-abilene-data-center-funding",
       "kind": "story",
       "status": "ready"
     }

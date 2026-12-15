@@ -1,0 +1,730 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Oracle completed the Abilene AI campus and says it has funded the investment cycle through fiscal 2030.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "completion of its gigawatt-scale AI datacenter campus in Abilene, Texas"
+      },
+      {
+        "source": 1,
+        "quote": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Fiscal Q2 cloud infrastructure revenue climbed 146% to $10.0 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "Oracle said early delivery accelerated capex and quarterly free cash flow was negative $24.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures"
+      },
+      {
+        "source": 1,
+        "quote": "AI datacenter ahead of schedule in Abilene, Texas"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 6,
+    "claim": "Oracle announced on December 14, 2026 that the gigawatt-scale Abilene, Texas campus was complete ahead of schedule.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "completion of its gigawatt-scale AI datacenter campus in Abilene, Texas"
+      },
+      {
+        "source": 1,
+        "quote": "AI datacenter ahead of schedule in Abilene, Texas"
+      }
+    ],
+    "note": "The linked earnings release is dated December 14, 2026."
+  },
+  {
+    "id": 5,
+    "line": 6,
+    "claim": "Oracle said its AI investment cycle was funded through fiscal 2030.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 7,
+    "claim": "The quarter ended November 30, 2026. Revenue was up 38% year over year to $22.1 billion, above approximately $21.3 billion expected.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Total quarterly revenues increased 38% to $22.1 billion"
+      },
+      {
+        "source": 4,
+        "quote": "ended November 30 rose 38 per cent to US$22.1 billion, compared with estimates of US$21.32 billion"
+      }
+    ],
+    "note": "The SEC exhibit labels the period 2026, and $21.32 billion rounds to $21.3 billion."
+  },
+  {
+    "id": 7,
+    "line": 8,
+    "claim": "Cloud infrastructure rose 146% to $10.0 billion and overall cloud sales rose 80% to $14.3 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion"
+      },
+      {
+        "source": 3,
+        "quote": "cloud revenue jumped 80% from a year earlier, to $14.3 billion"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 8,
+    "claim": "Net income fell 19% to $4.96 billion. The prior year's quarter included a $2.7 billion pretax Ampere gain.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "net income fell to $4.96 billion, down from $6.14 billion in the year-ago quarter"
+      },
+      {
+        "source": 2,
+        "quote": "Net income was just under $5 billion, down 19% from the year-ago quarter"
+      },
+      {
+        "source": 2,
+        "quote": "$2.7 billion pre-tax gain on the sale of Oracle’s stake in chip company Ampere"
+      }
+    ],
+    "note": "The SEC income statement presents $4,958 million and $6,135 million."
+  },
+  {
+    "id": 9,
+    "line": 10,
+    "claim": "Adjusted EPS grew 33% to $2.04 excluding the year-earlier Ampere gain, beating $1.89 expected.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Non-GAAP earnings per share reached $2.04, up 33% in USD and constant currency"
+      },
+      {
+        "source": 2,
+        "quote": "$2.7 billion pre-tax gain on the sale of Oracle’s stake in chip company Ampere"
+      },
+      {
+        "source": 3,
+        "quote": "$2.04 per share, easily beating Wall Street’s forecast of $1.89 per share"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 10,
+    "claim": "GAAP operating income grew 57% to $7.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GAAP operating income was up 57% to $7.4 billion"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 11,
+    "claim": "Cloud applications sales rose 10% to $4.3 billion and services sales fell 2% to $1.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion"
+      },
+      {
+        "source": 1,
+        "quote": "Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers’ continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 11,
+    "claim": "Oracle linked the fall in software and hardware sales, down 4% to $5.6 billion and 7% to $0.7 billion, to on-premises customers moving to cloud services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers’ continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 16,
+    "claim": "Oracle says it brought forward data center capex. Operating cash flow was $6.4 billion and quarterly free cash flow was negative $24.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI datacenter ahead of schedule in Abilene, Texas"
+      },
+      {
+        "source": 1,
+        "quote": "Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures"
+      },
+      {
+        "source": 5,
+        "quote": "Oracle's cash flow from operating activities was 6.407 billion US dollars"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 18,
+    "claim": "Oracle reported $30.825 billion in Q2 capex and negative $24.418 billion of Q2 free cash flow.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "capital expenditure in the same period reached 30.825 billion US dollars"
+      },
+      {
+        "source": 5,
+        "quote": "the free cash flow was negative 24.418 billion US dollars"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 18,
+    "claim": "36Kr Europe reported Bloomberg analyst estimates of about $20.2 billion for capex and a $14.5 billion free cash flow deficit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The analyst consensus compiled by Bloomberg was about 20.2 billion US dollars, and the expected free cash flow gap was about 14.5 billion US dollars"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 20,
+    "claim": "Oracle kept its fiscal 2027 guidance of $90 billion to $95 billion in capex and about $70 billion in net cash outlay.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "$90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 21,
+    "claim": "Oracle's $20 billion gross raise completed the plan from its October 2026 investor day. It consisted of $10 billion in senior notes and about $10 billion of stock priced at $116 per share.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "approximately $10 billion from the issuance of 86.2 million shares of common stock at $116.00 per share and $10 billion of senior notes"
+      },
+      {
+        "source": 1,
+        "quote": "These offerings completed the $20 billion capital markets raise outlined at Investor Day"
+      },
+      {
+        "source": 4,
+        "quote": "At its October investor day, Oracle forecast"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 23,
+    "claim": "Oracle issued 86.2 million shares in Q2 after a Q1 at-the-market program that sold 141 million shares and, according to 36Kr, raised about $20 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "141 million shares under the at-the-market equity program in Q1 and 86.2 million shares in the underwritten common stock offering completed in Q2"
+      },
+      {
+        "source": 5,
+        "quote": "Oracle had raised about 20 billion US dollars through the ATM stock issuance plan"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 25,
+    "claim": "Oracle says its fiscal 2027 to 2030 investment cycle is funded excluding refinancing of existing debt.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 26,
+    "claim": "The approximately $110 billion of planned deferrals consists of $40 billion of contracted prepayments, $45 billion of customer hardware and $25 billion of vendor finance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Oracle expects to defer approximately $110 billion in upfront cash outlays"
+      },
+      {
+        "source": 1,
+        "quote": "through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 26,
+    "claim": "Maxson said a $15.7 billion committed vendor-financing facility would be disclosed in a Form 10-Q.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We’ll disclose one of our vendor financing arrangements in our 10-Q filing tomorrow. Without getting into too much detail, this is a $15.7 billion committed facility."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 28,
+    "claim": "Oracle says the deferrals run through fiscal 2028's second half, helping to cut upfront funding requirements by around half.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "through second half of FY 2028, Oracle expects to defer approximately $110 billion in upfront cash outlays"
+      },
+      {
+        "source": 1,
+        "quote": "the ~50% reduction in capital requirements"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 28,
+    "claim": "Maxson did not identify the vendor behind the $15.7 billion facility and said it would be disclosed in the December 15, 2026 Form 10-Q.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We’ll disclose one of our vendor financing arrangements in our 10-Q filing tomorrow. Without getting into too much detail, this is a $15.7 billion committed facility."
+      },
+      {
+        "source": 2,
+        "quote": "she did not name the vendor behind the $15.7 billion financing agreement"
+      }
+    ],
+    "note": "The evening of December 14 in the U.S. is when the remarks were made. 'Tomorrow' in that context means December 15."
+  },
+  {
+    "id": 24,
+    "line": 30,
+    "claim": "Oracle expects about negative $5 billion in free cash flow in the second half of fiscal 2027, with a move into positive territory in the second half of fiscal 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "in the second half of fiscal 2027 to be about negative US$5 billion"
+      },
+      {
+        "source": 1,
+        "quote": "free cash flow positive during the second half of its fiscal year 2028 and is targeting more than $30 billion in free cash flow in fiscal year 2029"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 32,
+    "claim": "Oracle reiterated a target above $30 billion of free cash flow for fiscal 2029 and at least $225 billion of revenue for fiscal 2030.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "free cash flow positive during the second half of its fiscal year 2028 and is targeting more than $30 billion in free cash flow in fiscal year 2029"
+      },
+      {
+        "source": 1,
+        "quote": "total revenue of $225 billion or more in fiscal year 2030"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 37,
+    "claim": "Remaining performance obligations ended at $638 billion, up $115 billion from a year earlier and down from $664 billion one quarter before.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "stood at US$638 billion, up US$115 billion from a year earlier but down from US$664 billion in the prior quarter"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 37,
+    "claim": "SiliconANGLE reported a $691.83 billion consensus estimate and TechCrunch reported a $689 billion expectation from some analysts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It also trails the consensus estimate of $691.83 billion"
+      },
+      {
+        "source": 2,
+        "quote": "Some analysts expected that number to be higher, however. They were looking for $689 billion."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 38,
+    "claim": "New cloud infrastructure agreements with Google, Meta and others totaled $42 billion in the quarter.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "new cloud infrastructure contracts with a total value of 42 billion US dollars"
+      }
+    ],
+    "note": "The details on contract type and named customers are in Oracle's earnings release and the Reuters report."
+  },
+  {
+    "id": 29,
+    "line": 38,
+    "claim": "Co-CEO Clay Magouyrk said OCI would offer Google TPUs soon and that Oracle had supplied Meta with more than 100,000 Nvidia GPUs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Oracle co-CEO Clay Magouyrk insisted"
+      },
+      {
+        "source": 3,
+        "quote": "soon be able to offer access to Google’s tensor processing units"
+      },
+      {
+        "source": 3,
+        "quote": "Oracle has provided more than 100,000 Nvidia GPUs to Meta so far"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 40,
+    "claim": "Magouyrk said Microsoft did not renew the GPU cluster it contracted for Bing three years earlier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Three years ago, Microsoft needed GPU capacity for Bing and contracted for what was at the time a largest cluster of GPUs. Microsoft told us months ago they would not be renewing their cluster"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 40,
+    "claim": "Magouyrk claimed a 12% resale premium before the return and a 6.5-hour turnaround for an unnamed customer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was paying us. The cluster was returned, securely re-provisioned, and in a new customer’s hands in 6.5 hours"
+      },
+      {
+        "source": 6,
+        "quote": "And the new, unnamed customer even paid more"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 42,
+    "claim": "Maxson attributed the backlog decline in part to revenue recognition and removal of contracts affected by November 2026 U.S. chip-access rules.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "some backlog converting to revenue and the removal of some contracts"
+      },
+      {
+        "source": 4,
+        "quote": "requires licences to supply advanced AI chips to overseas data centres that serve major Chinese customers"
+      },
+      {
+        "source": 9,
+        "quote": "direct or indirect access to a significant volume of computing power to or for an entity headquartered in, or whose ultimate parent company"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 44,
+    "claim": "The U.S. rule covers direct and indirect access and looks at the headquarters of the customer or its ultimate parent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "direct or indirect access to a significant volume of computing power to or for an entity headquartered in, or whose ultimate parent company"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 47,
+    "claim": "Maxson said replacements had covered the value of removed deals, while post-November 30 signings did not count in Q2 backlog.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "We've closed enough contracts in value to close off the entirety of the value of those removal of certain contracts"
+      },
+      {
+        "source": 5,
+        "quote": "After the end of the quarter, Oracle signed new contracts sufficient to cover the value of the previously removed contracts, but these transactions have not been included in the RPO data as of November 30"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 47,
+    "claim": "Maxson expects about 15% of the backlog to be recognized within 12 months and 39% between months 13 and 36.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "about 15 per cent of the backlog is expected to convert to revenue over the next 12 months and 39 per cent between 13 and 36 months"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 52,
+    "claim": "Oracle's dollar revenue forecast was for third-quarter growth of 36% to 40%, with full-year fiscal 2027 revenue still expected above $90 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "currency and between 36% and 40% in USD"
+      },
+      {
+        "source": 2,
+        "quote": "full-year fiscal 2027 guidance of more than $90 billion in revenue"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 52,
+    "claim": "Oracle shares gained about 1% in December 14, 2026 extended trading.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "its shares rose about 1 per cent in extended trading"
+      }
+    ],
+    "note": "The Business Times timestamps the session as Monday, December 14."
+  },
+  {
+    "id": 38,
+    "line": 53,
+    "claim": "Oracle stock was down 49% year to date, near its 52-week low. Its reported debt was around $135 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the stock is still down 49% in the year-to-date"
+      },
+      {
+        "source": 4,
+        "quote": "Oracle shares fell to their lowest close in more than three years earlier this month"
+      },
+      {
+        "source": 3,
+        "quote": "Oracle said its debt now stands at around $135 billion"
+      }
+    ],
+    "note": "TechCrunch also says the shares were still trading near their 52-week low."
+  },
+  {
+    "id": 39,
+    "line": 53,
+    "claim": "OpenAI and SoftBank are central to the announced $500 billion Stargate build-out, and the market is concerned about Oracle's OpenAI exposure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "joined OpenAI and SoftBank in announcing plans to invest $500 billion"
+      },
+      {
+        "source": 4,
+        "quote": "quarterly cash burn and the unexpected contraction in backlog"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 55,
+    "claim": "Reuters reported a record for the cost of insuring Oracle's debt against default earlier in December 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Oracle shares fell to their lowest close in more than three years earlier this month"
+      },
+      {
+        "source": 4,
+        "quote": "The cost of insuring Oracle’s debt against default hit a record the same day"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 55,
+    "claim": "S&P Global Ratings' outside estimate that OpenAI made up about half of prior RPO remains unconfirmed by Oracle, according to 36Kr Europe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "about half of Oracle's previous RPO may come from OpenAI. But Oracle has not publicly confirmed this proportion"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 57,
+    "claim": "SiliconANGLE's analyst saw diversification progress, while Reuters' analyst emphasized spending and the backlog decline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "New infrastructure contracts with Google and Meta also signal progress on customer diversification"
+      },
+      {
+        "source": 4,
+        "quote": "quarterly cash burn and the unexpected contraction in backlog"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 62,
+    "claim": "No dollar value was given for the removed contracts in the release or the remarks Reuters reported.",
+    "status": "absence",
+    "note": "The release gives aggregate backlog; Reuters gives the reasons for its movement and quotes Maxson on replacement deals, without quantifying removals."
+  },
+  {
+    "id": 44,
+    "line": 63,
+    "claim": "The release does not allocate the $42 billion in new contracts among Google, Meta and other customers.",
+    "status": "absence",
+    "note": "The release names Google and Meta and gives a combined contract total only."
+  },
+  {
+    "id": 45,
+    "line": 64,
+    "claim": "TechCrunch's earnings-call account gives no borrowing rate or first draw date for the committed vendor facility.",
+    "status": "absence",
+    "note": "The TechCrunch report gives the size of the facility and the planned filing disclosure without those terms."
+  },
+  {
+    "id": 46,
+    "line": 68,
+    "claim": "Oracle reported early completion of its gigawatt-scale Abilene campus and 146% cloud infrastructure revenue growth to $10 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI datacenter ahead of schedule in Abilene, Texas"
+      },
+      {
+        "source": 1,
+        "quote": "completion of its gigawatt-scale AI datacenter campus in Abilene, Texas"
+      },
+      {
+        "source": 1,
+        "quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "line": 69,
+    "claim": "Oracle says it has funding through fiscal 2030 excluding debt refinancing and reported quarterly free cash flow of negative $24.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt"
+      },
+      {
+        "source": 1,
+        "quote": "Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "line": 70,
+    "claim": "Backlog declined from $664 billion to $638 billion despite $42 billion of cloud deals, as revenue recognition and chip rules reduced the balance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "stood at US$638 billion, up US$115 billion from a year earlier but down from US$664 billion in the prior quarter"
+      },
+      {
+        "source": 5,
+        "quote": "new cloud infrastructure contracts with a total value of 42 billion US dollars"
+      },
+      {
+        "source": 7,
+        "quote": "some backlog converting to revenue and the removal of some contracts"
+      },
+      {
+        "source": 4,
+        "quote": "requires licences to supply advanced AI chips to overseas data centres that serve major Chinese customers"
+      }
+    ]
+  }
+]

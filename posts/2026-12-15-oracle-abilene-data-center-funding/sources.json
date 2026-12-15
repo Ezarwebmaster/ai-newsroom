@@ -88,6 +88,16 @@
         "text": "This assumption reflects the issuance of 141 million shares under the at-the-market equity program in Q1 and 86.2 million shares in the underwritten common stock offering completed in Q2.",
         "for": "First-quarter 141 million share at-the-market issuance preceding Q2's 86.2 million share offering.",
         "by": "reviser"
+      },
+      {
+        "text": "AI datacenter ahead of schedule in Abilene, Texas",
+        "for": "The Abilene campus was completed ahead of schedule.",
+        "by": "checker"
+      },
+      {
+        "text": "$90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion",
+        "for": "Oracle's fiscal 2027 capital expenditure and net cash outlay forecasts.",
+        "by": "checker"
       }
     ]
   },
@@ -135,6 +145,16 @@
         "text": "Still, Oracle co-CEO Clay Magouyrk insisted that “data center construction is going incredibly well.”",
         "for": "Clay Magouyrk's title as Oracle co-CEO.",
         "by": "reviser"
+      },
+      {
+        "text": "full-year fiscal 2027 guidance of more than $90 billion in revenue",
+        "for": "Oracle's fiscal 2027 revenue forecast.",
+        "by": "checker"
+      },
+      {
+        "text": "joined OpenAI and SoftBank in announcing plans to invest $500 billion",
+        "for": "Oracle, OpenAI and SoftBank's announced Stargate investment plan.",
+        "by": "checker"
       }
     ]
   },
@@ -182,6 +202,16 @@
         "text": "That’s down sequentially from the previous quarter, when it had $664 billion in unrealized revenue booked. It also trails the consensus estimate of $691.83 billion.",
         "for": "Sequential RPO comparison and $691.83 billion consensus estimate.",
         "by": "reviser"
+      },
+      {
+        "text": "cloud revenue jumped 80% from a year earlier, to $14.3 billion",
+        "for": "Reported total cloud revenue and growth.",
+        "by": "checker"
+      },
+      {
+        "text": "New infrastructure contracts with Google and Meta also signal progress on customer diversification",
+        "for": "The view of Jacob Bourne, quoted by SiliconANGLE.",
+        "by": "checker"
       }
     ]
   },
@@ -229,6 +259,16 @@
         "text": "At its October investor day, Oracle forecast total revenue of US$225 billion or more for fiscal 2030.",
         "for": "October timing of Oracle's investor day and fiscal 2030 revenue target.",
         "by": "reviser"
+      },
+      {
+        "text": "ended November 30 rose 38 per cent to US$22.1 billion, compared with estimates of US$21.32 billion",
+        "for": "Quarter-end day, quarterly revenue and analyst estimate.",
+        "by": "checker"
+      },
+      {
+        "text": "quarterly cash burn and the unexpected contraction in backlog",
+        "for": "Concerns identified by Brian Mulberry, quoted by Reuters.",
+        "by": "checker"
       }
     ]
   },
@@ -266,6 +306,16 @@
         "text": "Reuters cited estimates from S&P Global Ratings that about half of Oracle's previous RPO may come from OpenAI. But Oracle has not publicly confirmed this proportion.",
         "for": "S&P Global Ratings estimate of OpenAI's share of Oracle's prior backlog and lack of Oracle confirmation.",
         "by": "reviser"
+      },
+      {
+        "text": "Oracle's cash flow from operating activities was 6.407 billion US dollars",
+        "for": "Quarterly operating cash flow before capital spending.",
+        "by": "checker"
+      },
+      {
+        "text": "new cloud infrastructure contracts with a total value of 42 billion US dollars",
+        "for": "Value of new contracts in the quarter.",
+        "by": "checker"
       }
     ]
   },
@@ -310,6 +360,50 @@
         "text": "We've closed enough contracts in value to close off the entirety of the value of those removal of certain contracts,\" Maxson told analysts.",
         "for": "Maxson's statement to analysts that new contracts replaced the full value of the removed deals.",
         "by": "reviser"
+      },
+      {
+        "text": "some backlog converting to revenue and the removal of some contracts",
+        "for": "Maxson's explanation for the sequential backlog decline.",
+        "by": "checker"
+      },
+      {
+        "text": "in the second half of fiscal 2027 to be about negative US$5 billion",
+        "for": "Oracle's free cash flow outlook for the second half.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+    "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+    "publisher": "Oracle Investor Relations",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "currency and between 36% and 40% in USD",
+        "for": "Oracle's third-quarter revenue growth forecast.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+    "title": "Addressing Remote Access to Advanced Semiconductors",
+    "publisher": "U.S. Bureau of Industry and Security",
+    "kind": "primary",
+    "published": "2026-11-19",
+    "retrieved": "2026-12-15",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "direct or indirect access to a significant volume of computing power to or for an entity headquartered in, or whose ultimate parent company",
+        "for": "The license rule addresses direct and indirect access and looks to the location of the entity or its ultimate parent.",
+        "by": "checker"
       }
     ]
   }

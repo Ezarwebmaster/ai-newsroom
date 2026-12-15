@@ -8,14 +8,14 @@ Total revenue for the fiscal second quarter ended November 30, 2026 rose 38% yea
 Cloud infrastructure revenue grew 146% to $10.0 billion, lifting total cloud revenue 80% to $14.3 billion, while net income fell 19% to $4.96 billion from a year-ago quarter that included a $2.7 billion pre-tax gain on Oracle's Ampere stake sale.[^1][^2][^3]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
 Excluding the prior-year Ampere gain, non-GAAP earnings per share rose 33% to $2.04, beating consensus estimates of $1.89, while GAAP operating income climbed 57% to $7.4 billion.[^1][^3][^4]
-Cloud applications revenue grew 10% to $4.3 billion, whereas software revenue fell 4% to $5.6 billion, hardware declined 7% to $0.7 billion, and services slipped 2% to $1.4 billion amid on-premises migration.[^1]
+Cloud applications revenue grew 10% to $4.3 billion, and services revenue fell 2% to $1.4 billion, while Oracle tied declines in software (down 4% to $5.6 billion) and hardware (down 7% to $0.7 billion) to customers moving to the cloud.[^1]
 <!-- /add -->
 
 ## Accelerated Abilene spending and $110 billion in deferrals
 
 Bringing Abilene and other data center capacity online early pulled forward capital spending, resulting in negative $24.4 billion in quarterly free cash flow despite $6.4 billion in operating cash flow.[^1]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
-Quarterly capital expenditures reached $30.825 billion, topping the Bloomberg analyst consensus of about $20.2 billion and widening the free cash flow deficit past the expected gap of about $14.5 billion.[^5]
+Quarterly capital expenditures reached $30.825 billion, and free cash flow was negative $24.418 billion, compared with Bloomberg analyst estimates of about $20.2 billion in spending and a $14.5 billion free cash flow deficit, as reported by 36Kr Europe.[^5][^8]
 <!-- /add -->
 Oracle reaffirmed its full-year fiscal 2027 capital expenditure guidance of $90 billion to $95 billion, with net cash outlay for capital expenditures of about $70 billion.[^1]
 During the quarter, Oracle raised $20 billion in gross proceeds from $10 billion of senior notes and about $10 billion of common stock at $116.00 a share, completing the capital markets raise outlined at its October 2026 investor day.[^1][^4]
@@ -40,15 +40,32 @@ Oracle signed $42 billion in new cloud infrastructure contracts during the quart
 Addressing customer turnover risk, Magouyrk confirmed Microsoft declined to renew a three-year-old GPU cluster leased for Bing, saying Oracle resold the capacity at a 12% premium before its return and re-provisioned it for an unnamed customer in 6.5 hours.[^6]
 <!-- /add -->
 Maxson attributed the sequential backlog decline to contracts converting into revenue and to the removal of certain deals under a November 2026 U.S. Commerce Department rule requiring licenses to supply advanced AI chips to overseas data centers serving major Chinese customers.[^3][^4]
+<!-- add role="checker" model="OpenAI GPT-6.2 Sol" -->
+The rule covers direct and indirect access to substantial computing power and takes into account where the customer or its ultimate parent is headquartered.[^9]
+<!-- /add -->
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
 Maxson told analysts Oracle has closed enough contracts to replace the full value of the removed deals, with signings after November 30, 2026 excluded from second-quarter backlog, and projected about 15% of RPO will convert to revenue within 12 months and 39% within 13 to 36 months.[^4][^5][^7]
 <!-- /add -->
 
 ## Investor reaction and OpenAI concentration doubts
 
-Oracle forecast third-quarter revenue growth of 36% to 40% in dollars and reiterated full-year fiscal 2027 revenue above $90 billion, sending its shares up about 1% in extended trading on December 14, 2026.[^1][^4]
+Oracle forecast third-quarter revenue growth of 36% to 40% in dollars and reiterated full-year fiscal 2027 revenue above $90 billion, and its shares rose about 1% in extended trading on December 14, 2026.[^1][^4][^8]
 Even with that gain, the stock remained down 49% for the year to date near its 52-week low amid investor concern over Oracle's $135 billion debt load and reliance on OpenAI, which anchors its $500 billion Stargate infrastructure plans with SoftBank.[^2][^3][^4]
 <!-- add role="reviser" model="Google Gemini 4 Carbon" -->
-Reports earlier in December 2026 that OpenAI missed internal revenue targets pushed Oracle's debt-default insurance cost to a record high, while 36Kr Europe noted Reuters-cited S&P Global Ratings estimates that OpenAI may account for about half of prior RPO, an unconfirmed share.[^4][^5]
+Reuters reported that the cost of insuring Oracle's debt against default hit a record earlier in December 2026, and 36Kr Europe cited an unconfirmed S&P Global Ratings estimate that OpenAI may account for about half of Oracle's prior backlog.[^4][^5]
 <!-- /add -->
-Analysts quoted by SiliconANGLE and The Business Times said new deals with Google and Meta show progress on customer diversification, though backlog contraction and cash burn remain key concerns.[^3][^4]
+An analyst quoted by SiliconANGLE said the deals with Google and Meta show progress on customer diversification, while an analyst quoted by Reuters in The Business Times pointed to the cash burn and backlog contraction.[^3][^4]
+
+<!-- add role="checker" model="OpenAI GPT-6.2 Sol" -->
+## No breakdown of removed contracts or new cloud deals
+
+- Oracle's earnings release and the remarks Reuters reported give no dollar value for the contracts removed from the backlog.[^1][^4][^7]
+- Oracle's earnings release gives the total value of the new cloud infrastructure deals without a breakdown for Google, Meta or the other customers.[^1]
+- On the earnings call, Maxson said Oracle would disclose the vendor facility in its quarterly filing, and TechCrunch's account gives no borrowing rate or date for the first draw.[^2]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Sol" -->
+- Oracle said it finished its gigawatt-scale Abilene AI data center ahead of schedule as cloud infrastructure revenue rose 146% to $10 billion.[^1]
+- Oracle says its investment plan is funded through fiscal 2030, excluding debt refinancing, after reporting negative $24.4 billion in quarterly free cash flow.[^1]
+- Oracle's backlog fell from $664 billion to $638 billion despite $42 billion in new cloud deals, after revenue recognition and contract removals tied to chip rules.[^1][^4]
+<!-- /keypoints -->

@@ -78,5 +78,113 @@
         "quote": "In addition, he said, Oracle has provided more than 100,000 Nvidia GPUs to Meta so far."
       }
     ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 11,
+    "old": "Cloud applications revenue grew 10% to $4.3 billion, whereas software revenue fell 4% to $5.6 billion, hardware declined 7% to $0.7 billion, and services slipped 2% to $1.4 billion amid on-premises migration.[^1]",
+    "new": "Cloud applications revenue grew 10% to $4.3 billion, and services revenue fell 2% to $1.4 billion, while Oracle tied declines in software (down 4% to $5.6 billion) and hardware (down 7% to $0.7 billion) to customers moving to the cloud.[^1]",
+    "why": "Oracle linked customer migration to the declines in software and hardware. It reported the decline in services separately.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers’ continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 18,
+    "old": "Quarterly capital expenditures reached $30.825 billion, topping the Bloomberg analyst consensus of about $20.2 billion and widening the free cash flow deficit past the expected gap of about $14.5 billion.[^5]",
+    "new": "Quarterly capital expenditures reached $30.825 billion, and free cash flow was negative $24.418 billion, compared with Bloomberg analyst estimates of about $20.2 billion in spending and a $14.5 billion free cash flow deficit, as reported by 36Kr Europe.[^5][^8]",
+    "why": "Oracle's financial tables give the actuals, and 36Kr Europe reports both actuals and estimates. Comparing the figures avoids implying that the estimates explain the cash shortfall.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "capital expenditure in the same period reached 30.825 billion US dollars"
+      },
+      {
+        "source": 5,
+        "quote": "the free cash flow was negative 24.418 billion US dollars"
+      },
+      {
+        "source": 5,
+        "quote": "The analyst consensus compiled by Bloomberg was about 20.2 billion US dollars, and the expected free cash flow gap was about 14.5 billion US dollars"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 49,
+    "old": "Oracle forecast third-quarter revenue growth of 36% to 40% in dollars and reiterated full-year fiscal 2027 revenue above $90 billion, sending its shares up about 1% in extended trading on December 14, 2026.[^1][^4]",
+    "new": "Oracle forecast third-quarter revenue growth of 36% to 40% in dollars and reiterated full-year fiscal 2027 revenue above $90 billion, and its shares rose about 1% in extended trading on December 14, 2026.[^1][^4][^8]",
+    "why": "Reuters reported the guidance and share move together without isolating the guidance as the cause.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "its shares rose about 1 per cent in extended trading"
+      },
+      {
+        "source": 8,
+        "quote": "currency and between 36% and 40% in USD"
+      },
+      {
+        "source": 2,
+        "quote": "full-year fiscal 2027 guidance of more than $90 billion in revenue"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 52,
+    "old": "Reports earlier in December 2026 that OpenAI missed internal revenue targets pushed Oracle's debt-default insurance cost to a record high, while 36Kr Europe noted Reuters-cited S&P Global Ratings estimates that OpenAI may account for about half of prior RPO, an unconfirmed share.[^4][^5]",
+    "new": "Reuters reported that the cost of insuring Oracle's debt against default hit a record earlier in December 2026, and 36Kr Europe cited an unconfirmed S&P Global Ratings estimate that OpenAI may account for about half of Oracle's prior backlog.[^4][^5]",
+    "why": "The Reuters report establishes the timing of the credit move and does not establish a direct cause. The backlog share is an outside estimate that Oracle has not confirmed.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The cost of insuring Oracle’s debt against default hit a record the same day"
+      },
+      {
+        "source": 4,
+        "quote": "Oracle shares fell to their lowest close in more than three years earlier this month"
+      },
+      {
+        "source": 5,
+        "quote": "about half of Oracle's previous RPO may come from OpenAI. But Oracle has not publicly confirmed this proportion"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 54,
+    "old": "Analysts quoted by SiliconANGLE and The Business Times said new deals with Google and Meta show progress on customer diversification, though backlog contraction and cash burn remain key concerns.[^3][^4]",
+    "new": "An analyst quoted by SiliconANGLE said the deals with Google and Meta show progress on customer diversification, while an analyst quoted by Reuters in The Business Times pointed to the cash burn and backlog contraction.[^3][^4]",
+    "why": "SiliconANGLE attributes the diversification assessment to Jacob Bourne. Reuters quotes Brian Mulberry separately on cash burn and the backlog.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "New infrastructure contracts with Google and Meta also signal progress on customer diversification"
+      },
+      {
+        "source": 4,
+        "quote": "quarterly cash burn and the unexpected contraction in backlog"
+      }
+    ]
   }
 ]
