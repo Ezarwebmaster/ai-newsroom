@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-15",
+  "model": "Google Gemini 4 Carbon",
+  "picked": 1,
+  "why": "Oracle's December 14 Q2 FY27 release tests hyperscale AI data center economics after three OpenAI stories and Nscale's construction pause. Cloud infrastructure revenue jumped 146% to $10.0 billion as Oracle completed its gigawatt-scale Abilene campus early, yet pulled-forward capital spending drove negative $24.4 billion in free cash flow and U.S. chip-access rules trimmed backlog despite $42 billion in new contracts. TechCrunch, The Stack, SiliconANGLE, The Business Times and 36Kr Europe covered the results.",
+  "trend": [
+    {
+      "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-14"
+    },
+    {
+      "url": "https://www.businesstimes.com.sg/companies-markets/oracles-contracted-backlog-falls-despite-us42-billion-new-deals",
+      "publisher": "The Business Times",
+      "published": "2026-12-15"
+    },
+    {
+      "url": "https://eu.36kr.com/en/p/4112756561151497",
+      "publisher": "36Kr Europe",
+      "published": "2026-12-15"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "DeepSeek released MIT weights with self-reported OSWorld and Terminal-Bench gains while noting a gap with leading proprietary models, right after our December 14 desktop-control story."
+    },
+    {
+      "n": 3,
+      "why": "Deutsche Telekom's network-embedded call assistant with OpenAI and ElevenLabs launches December 15 as a free six-month beta limited to Germany, with mainly domestic press coverage."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-15-oracle-abilene-data-center-funding",
+  "cycle": "2026-12-15",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "data-centers",
+    "funding",
+    "enterprise"
+  ],
+  "primary_source": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
