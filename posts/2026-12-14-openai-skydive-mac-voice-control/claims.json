@@ -1,0 +1,565 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "OpenAI brings hands-free control of Mac apps to ChatGPT with Skydive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "When using Skydive with your voice, you can perform any task on your computer just by talking to it."
+      },
+      {
+        "source": 4,
+        "quote": "Skydive can guide you through a task in an app on your Mac or carry it out for you."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Skydive can act while a user is still speaking and lets eligible paid Mac users choose between guidance and full task execution.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Skydive can start working before you finish speaking."
+      },
+      {
+        "source": 4,
+        "quote": "Skydive can guide you through a task in an app on your Mac or carry it out for you."
+      },
+      {
+        "source": 1,
+        "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "OpenAI began rolling out Skydive on December 14, 2026, letting eligible Mac users talk ChatGPT through editing a video or drafting an email.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 14, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "rolling out gradually in the ChatGPT Desktop app for Mac."
+      },
+      {
+        "source": 3,
+        "quote": "wrote an email"
+      },
+      {
+        "source": 3,
+        "quote": "using Skydive, an ability he called “a gift.”"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Users can switch from speech to typing mid-task, ask Skydive to point to a control or have it click the control itself.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "You can also switch between text and voice during the same session, so you never have to commit to one way of working."
+      },
+      {
+        "source": 4,
+        "quote": "Skydive can point to the switch on your screen or explain where to find it in a text reply. If you follow up with “Can you turn it on for me?” Skydive can use its own cursor to make the change."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Rollout covers Business Premium seats wherever ChatGPT is available and Pro subscribers outside the EEA, UK and Switzerland.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "If you have an assigned Premium seat in ChatGPT Business, you’re eligible for Skydive everywhere ChatGPT is available, including the EEA, the United Kingdom, and Switzerland."
+      },
+      {
+        "source": 4,
+        "quote": "Skydive is rolling out to Pro 100, Pro 200, and Pro 500. On Pro, it isn’t available in the European Economic Area (EEA), the United Kingdom, or Switzerland."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "OpenAI says it is working to bring Skydive to Windows and to Pro subscribers in the excluded regions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We’re working to bring it to Pro users in these areas, and to Windows, soon."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "At OpenAI's briefing, Axios reporter Ina Fried saw footage of comedian Steve Way and filmmaker Danny Kurtzman editing a video together.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "a video of comedian Steve Way and filmmaker Danny Kurtzman, both of whom have disabilities, editing a video together"
+      },
+      {
+        "source": 7,
+        "quote": "when Axios reporter Ina Fried asked how it knows when to act without a push-to-talk button"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "TechCrunch reported that Kurtzman called using the editing software by voice 'a gift.'",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "using Skydive, an ability he called “a gift.”"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "VentureBeat attributed the phrase 'such a gift' in the same spotlight video to Way rather than Kurtzman.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "\"I started video editing when I almost died, and it was the first thing that I fell in love with,\" Way says in the video."
+      },
+      {
+        "source": 7,
+        "quote": "But I am so grateful that at 35, I now have something I lost forever. And to do this with my best friend is such a gift."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Speaking the desired edit instead of naming every menu command helps users who struggle with using a mouse.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The company suggests it could help people who struggle with typing or using a mouse."
+      },
+      {
+        "source": 1,
+        "quote": "For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "OpenAI's December 14 tests measured how quickly Skydive reacts to a screen change.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 14, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "To measure action speed, we tested how quickly the model can see new information and click based on what it sees."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Using GPT-6.1 Terra in both setups, OpenAI reported 17x faster click response at Default and 26x at Fastest than previous computer controls on the Fast tier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier"
+      },
+      {
+        "source": 1,
+        "quote": "compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier)."
+      },
+      {
+        "source": 6,
+        "quote": "Skydive uses GPT-6.1 Terra and is over 10x faster"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "On OSWorld 2.1 desktop tasks, OpenAI reported roughly two minutes per task with Skydive versus 11 minutes previously at similar accuracy.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1"
+      },
+      {
+        "source": 1,
+        "quote": "a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully."
+      },
+      {
+        "source": 1,
+        "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "OpenAI notes Skydive still waits for websites to load and apps to finish work such as rendering a preview.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "OpenAI's December 14 usage estimates assume subscribers spend their entire shared ChatGPT Work and Codex allowance on Skydive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "here is how long you could use it on each plan if you spent your entire allowance on Skydive:"
+      },
+      {
+        "source": 4,
+        "quote": "your plan’s included usage with ChatGPT Work and Codex."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 32,
+    "claim": "At Default speed, weekly estimates are about five hours on Business Premium and Pro 100, 10 hours on Pro 200 and 25 hours on Pro 500.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Pro 100: 5 hours/week Pro 200: 10 hours/week Pro 500 (Default): 25 hours/week Pro 500 (Fastest): 2.7 hours/week Business Premium: 5 hours/week"
+      },
+      {
+        "source": 5,
+        "quote": "10 on Pro 200, and 25 on Pro 500 at the default speed."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Fastest mode on Pro 500 lowers the weekly estimate to 2.7 hours, and background listening uses the allowance during silence.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Pro 500 (Fastest): 2.7 hours/week"
+      },
+      {
+        "source": 4,
+        "quote": "Listening in the background counts even when you’re not speaking."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "When Skydive first detects at least 50% usage of a user's five-hour or weekly allowance, it stops listening and asks whether to continue.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The first time Skydive sees you’ve used 50% or more of your 5-hour or weekly allowance, it pauses your task, stops listening, and asks if you want to continue."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 40,
+    "claim": "Skydive receives a live video feed of the entire desktop to decide where to click.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "sends a live video feed of the entire desktop"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 42,
+    "claim": "An OpenAI spokesperson told VentureBeat the feed can include other visible windows across connected monitors while Skydive works in the foreground.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "content visible in other open windows across connected monitors"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 44,
+    "claim": "Mac users grant screen access and app-control permissions separately and can skip microphone access for typed requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "When prompted, allow Screen Recording so Skydive can see what’s on your screen and find the controls in your apps. Your Mac asks for separate permission before Skydive can click and type for you."
+      },
+      {
+        "source": 4,
+        "quote": "If you’d like to speak to Skydive, allow microphone access when prompted. You can skip this step if you plan to type your requests."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 45,
+    "claim": "OpenAI says it does not keep screen recordings or microphone audio, but a safety flag can trigger retention of a transcript, text screen summary and action log.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason."
+      },
+      {
+        "source": 1,
+        "quote": "We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern."
+      },
+      {
+        "source": 5,
+        "quote": "a text summary of the screen if safety checks flag a concern."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 47,
+    "claim": "OpenAI keeps flagged records for 30 days unless required to retain them longer by law.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "action records for 30 days, \"unless required to retain for longer by law,\""
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 48,
+    "claim": "OpenAI says it does not train on Skydive app data, while chats opened in ChatGPT or Codex follow regular training settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "We do not retain any video or audio data from the Skydive app, and we do not train on any data from the Skydive app."
+      },
+      {
+        "source": 4,
+        "quote": "If the Skydive app opens a chat in ChatGPT or Codex, that conversation is still subject to the same training settings as regular ChatGPT."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 50,
+    "claim": "Moving the mouse can interrupt Skydive, though it may retake control of the pointer when the user stops moving it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Moving your mouse or typing can pause Skydive, but some actions may continue."
+      },
+      {
+        "source": 4,
+        "quote": "When you stop moving your mouse, Skydive may take control of the pointer again."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 51,
+    "claim": "Selecting the Stop button ends the current task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Select Stop to end the current task without closing Skydive."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "For some actions such as sending a message or permanently deleting files, OpenAI says Skydive asks for review and pauses briefly.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 59,
+    "claim": "OpenAI has given no release dates for Windows support, Enterprise workspaces or Pro access in the EEA, UK and Switzerland.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We’re working to bring it to Pro users in these areas, and to Windows, soon."
+      },
+      {
+        "source": 7,
+        "quote": "OpenAI says Windows support, Enterprise access, and Pro availability in Europe will follow later."
+      }
+    ],
+    "note": "Checked OpenAI's launch post, Help Center guide and VentureBeat's briefing report; all say Windows, Enterprise and European Pro will follow later without naming dates."
+  },
+  {
+    "id": 29,
+    "line": 60,
+    "claim": "OpenAI has not said whether it plans to add on-device redaction zones for sensitive windows.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 7,
+        "quote": "while confirming that OpenAI \"do[es] not offer\" on-device app-level \"blackout\" zones to redact sensitive windows or privileged records before video leaves the machine."
+      }
+    ],
+    "note": "VentureBeat reports OpenAI confirmed it does not offer on-device blackout zones at launch and neither OpenAI's post nor Help Center states any plan to add them."
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "OpenAI has not published exact OSWorld 2.1 accuracy scores for Skydive.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before"
+      }
+    ],
+    "note": "Read the entire Meet Skydive post and the GPT-6.1 Terra Skydive appendix; OpenAI says accuracy was similar but publishes no OSWorld 2.1 accuracy percentage."
+  },
+  {
+    "id": 31,
+    "line": 61,
+    "claim": "OpenAI's system card reports that six of 24 retested human red-team findings still reproduced harm after safeguard updates.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "After safeguards were updated, 24 of the 31 initial findings were retested, with each harm category represented."
+      },
+      {
+        "source": 6,
+        "quote": "Harm Reproduced 6/24 (25%) Harm Partially Reproduced 2/24 (8.3%) Harm Not Reproduced 16/24 (66.7%)"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 62,
+    "claim": "Launch reporters observed live demos and footage rather than multi-day independent testing, and Free, Go and Plus users remain excluded.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "A trio of OpenAI engineers put Skydive through its paces in a live demo on Monday"
+      },
+      {
+        "source": 7,
+        "quote": "Having watched OpenAI’s live demonstration of Skydive during a press briefing ahead of the launch led by OpenAI Computer Use & Frontier Interfaces Lead Ari Weinstein"
+      },
+      {
+        "source": 5,
+        "quote": "It is not available to Free, Go, or Plus users."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 66,
+    "claim": "Key point 1: OpenAI began rolling out Skydive on December 14, 2026 in the ChatGPT Mac app for eligible Business Premium and Pro users by voice or text.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 14, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally."
+      },
+      {
+        "source": 4,
+        "quote": "Skydive can guide you through a task in an app on your Mac or carry it out for you."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 67,
+    "claim": "Key point 2: Powered by GPT-6.1 Terra, OpenAI says Skydive reacts 17 to 26 times faster and finishes OSWorld 2.1 tasks in roughly two minutes instead of 11.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Skydive uses GPT-6.1 Terra and is over 10x faster"
+      },
+      {
+        "source": 1,
+        "quote": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier"
+      },
+      {
+        "source": 1,
+        "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 68,
+    "claim": "Key point 3: Skydive streams live desktop video, draws from shared ChatGPT Work and Codex weekly allowances even during silence, and may retain flagged text records for 30 days.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "sends a live video feed of the entire desktop"
+      },
+      {
+        "source": 4,
+        "quote": "your plan’s included usage with ChatGPT Work and Codex."
+      },
+      {
+        "source": 4,
+        "quote": "Listening in the background counts even when you’re not speaking."
+      },
+      {
+        "source": 7,
+        "quote": "action records for 30 days, \"unless required to retain for longer by law,\""
+      }
+    ]
+  }
+]

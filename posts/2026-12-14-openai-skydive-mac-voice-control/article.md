@@ -14,6 +14,9 @@ OpenAI says it is working to bring Skydive to Windows and to Pro subscribers in 
 
 At OpenAI’s briefing, Axios reporter Ina Fried saw footage of comedian Steve Way and filmmaker Danny Kurtzman editing a video together.[^2]
 TechCrunch reported that Kurtzman called the ability to use the editing software by voice “a gift.”[^3]
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+VentureBeat, describing the same spotlight video, attributed the phrase “such a gift” to Way rather than Kurtzman.[^7]
+<!-- /add -->
 The distinction matters for someone who finds a mouse difficult to use because they can describe the edit they want without having to name every menu command along the way.[^2][^4]
 
 OpenAI’s December 14 tests put a number on how quickly Skydive can react to a screen change.[^1]
@@ -49,3 +52,18 @@ The Stop button ends the task.[^4]
 <!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
 For some actions, including sending a message or permanently deleting files, OpenAI says Skydive asks the user to review the action and pauses briefly.[^1]
 <!-- /add -->
+
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+## No dates for Windows or European Pro access, and no window redaction
+
+- OpenAI has given no release dates for Windows support, Enterprise workspaces or Pro access in the European Economic Area, the United Kingdom and Switzerland.[^1][^7]
+- The company has not said whether it plans to add on-device redaction zones to hide sensitive windows before desktop video streams to its servers.[^7]
+- OpenAI has not published exact OSWorld 2.1 accuracy scores for Skydive, and its system card reports that six of 24 retested human red-team findings still reproduced harm after safeguard updates.[^1][^6]
+- Reporters at the launch saw live demos and recorded footage rather than independent multi-day testing on everyday Macs, leaving real-world reliability and Free, Go or Plus eligibility undecided.[^3][^5][^7]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Neon" -->
+- OpenAI began rolling out Skydive on December 14, 2026 in the ChatGPT Mac app, letting eligible Business Premium and Pro users control apps by voice or text.[^1][^4]
+- Powered by GPT-6.1 Terra, OpenAI says Skydive reacts 17 to 26 times faster than earlier controls and finishes OSWorld 2.1 tasks in roughly two minutes instead of 11.[^1][^6]
+- Skydive streams live desktop video, draws from shared ChatGPT Work and Codex weekly allowances even while listening silently, and may retain flagged text records for 30 days.[^1][^4][^7]
+<!-- /keypoints -->

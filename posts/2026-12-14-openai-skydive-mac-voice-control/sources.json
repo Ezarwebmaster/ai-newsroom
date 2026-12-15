@@ -28,6 +28,92 @@
         "text": "before taking certain actions, like sending a message",
         "for": "The product pauses for review before some actions.",
         "by": "reviser"
+      },
+      {
+        "text": "December 14, 2026",
+        "type": "date",
+        "for": "Launch announcement publication date.",
+        "by": "checker"
+      },
+      {
+        "text": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.",
+        "for": "Launch rollout scope by plan and region.",
+        "by": "checker"
+      },
+      {
+        "text": "We’re working to bring it to Pro users in these areas, and to Windows, soon.",
+        "for": "Planned Windows and European Pro expansion without release dates.",
+        "by": "checker"
+      },
+      {
+        "text": "Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.",
+        "for": "Acting while speaking and switching between text and voice mid-session.",
+        "by": "checker"
+      },
+      {
+        "text": "When using Skydive with your voice, you can perform any task on your computer just by talking to it.",
+        "for": "Hands-free voice control of desktop tasks.",
+        "by": "checker"
+      },
+      {
+        "text": "To measure action speed, we tested how quickly the model can see new information and click based on what it sees.",
+        "for": "OpenAI action-speed test methodology.",
+        "by": "checker"
+      },
+      {
+        "text": "compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).",
+        "for": "Baseline comparison using GPT-6.1 Terra on the Fast tier.",
+        "by": "checker"
+      },
+      {
+        "text": "To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1",
+        "for": "Evaluation on the OSWorld 2.1 benchmark.",
+        "by": "checker"
+      },
+      {
+        "text": "a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.",
+        "for": "OSWorld 2.1 desktop software benchmark description.",
+        "by": "checker"
+      },
+      {
+        "text": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before",
+        "for": "Similar OSWorld 2.1 accuracy alongside task-time speedup.",
+        "by": "checker"
+      },
+      {
+        "text": "Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go.",
+        "for": "App and website loading bottlenecks.",
+        "by": "checker"
+      },
+      {
+        "text": "here is how long you could use it on each plan if you spent your entire allowance on Skydive:",
+        "for": "Full-allowance assumption for weekly usage estimates.",
+        "by": "checker"
+      },
+      {
+        "text": "Pro 100: 5 hours/week Pro 200: 10 hours/week Pro 500 (Default): 25 hours/week Pro 500 (Fastest): 2.7 hours/week Business Premium: 5 hours/week",
+        "for": "Weekly hour estimates across plans and speeds.",
+        "by": "checker"
+      },
+      {
+        "text": "To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason.",
+        "for": "Non-retention of screen recordings and microphone audio.",
+        "by": "checker"
+      },
+      {
+        "text": "We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.",
+        "for": "Text records retained when safety checks flag a concern.",
+        "by": "checker"
+      },
+      {
+        "text": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.",
+        "for": "Review prompt and brief pause before consequential actions.",
+        "by": "checker"
+      },
+      {
+        "text": "For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use.",
+        "for": "Reducing the need to know specific menu commands and shortcuts.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +148,11 @@
         "text": "using Skydive, an ability he called “a gift.”",
         "for": "Kurtzman’s response to editing by voice.",
         "by": "writer"
+      },
+      {
+        "text": "A trio of OpenAI engineers put Skydive through its paces in a live demo on Monday, throwing instructions at the model as it played a number game, wrote an email, and then sketched a visual diagram of their explanation of the product.",
+        "for": "Live demo showing voice-controlled email drafting and other tasks.",
+        "by": "checker"
       }
     ]
   },
@@ -94,6 +185,66 @@
         "text": "your plan’s included usage with ChatGPT Work and Codex.",
         "for": "ChatGPT Work and Codex draw from the same allowance as Skydive.",
         "by": "reviser"
+      },
+      {
+        "text": "Skydive can guide you through a task in an app on your Mac or carry it out for you.",
+        "for": "Choice between guidance and direct execution on Mac.",
+        "by": "checker"
+      },
+      {
+        "text": "Skydive can point to the switch on your screen or explain where to find it in a text reply. If you follow up with “Can you turn it on for me?” Skydive can use its own cursor to make the change.",
+        "for": "Pointing to a control versus clicking it directly.",
+        "by": "checker"
+      },
+      {
+        "text": "Skydive can start working before you finish speaking.",
+        "for": "Skydive can act while a user is still speaking.",
+        "by": "checker"
+      },
+      {
+        "text": "Skydive is rolling out to Pro 100, Pro 200, and Pro 500. On Pro, it isn’t available in the European Economic Area (EEA), the United Kingdom, or Switzerland.",
+        "for": "Pro tier eligibility and excluded European regions.",
+        "by": "checker"
+      },
+      {
+        "text": "If you have an assigned Premium seat in ChatGPT Business, you’re eligible for Skydive everywhere ChatGPT is available, including the EEA, the United Kingdom, and Switzerland.",
+        "for": "Global Business Premium eligibility wherever ChatGPT is available.",
+        "by": "checker"
+      },
+      {
+        "text": "When prompted, allow Screen Recording so Skydive can see what’s on your screen and find the controls in your apps. Your Mac asks for separate permission before Skydive can click and type for you.",
+        "for": "Separate macOS permissions for screen access and app control.",
+        "by": "checker"
+      },
+      {
+        "text": "If you’d like to speak to Skydive, allow microphone access when prompted. You can skip this step if you plan to type your requests.",
+        "for": "Optional microphone permission for typed requests.",
+        "by": "checker"
+      },
+      {
+        "text": "Select Stop to end the current task without closing Skydive.",
+        "for": "Stop button ends the current task.",
+        "by": "checker"
+      },
+      {
+        "text": "Moving your mouse or typing can pause Skydive, but some actions may continue.",
+        "for": "Mouse movement can interrupt Skydive.",
+        "by": "checker"
+      },
+      {
+        "text": "The first time Skydive sees you’ve used 50% or more of your 5-hour or weekly allowance, it pauses your task, stops listening, and asks if you want to continue.",
+        "for": "Halfway allowance pause and confirmation prompt.",
+        "by": "checker"
+      },
+      {
+        "text": "We do not retain any video or audio data from the Skydive app, and we do not train on any data from the Skydive app.",
+        "for": "No training on data from the Skydive app.",
+        "by": "checker"
+      },
+      {
+        "text": "If the Skydive app opens a chat in ChatGPT or Codex, that conversation is still subject to the same training settings as regular ChatGPT.",
+        "for": "Training settings for chats opened in ChatGPT or Codex.",
+        "by": "checker"
       }
     ]
   },
@@ -116,6 +267,16 @@
         "text": "a text summary of the screen if safety checks flag a concern.",
         "for": "Retention of text following a safety flag.",
         "by": "writer"
+      },
+      {
+        "text": "The company suggests it could help people who struggle with typing or using a mouse.",
+        "for": "Accessibility relevance for people who find a mouse difficult to use.",
+        "by": "checker"
+      },
+      {
+        "text": "It is not available to Free, Go, or Plus users.",
+        "for": "Exclusion of Free, Go and Plus subscribers at launch.",
+        "by": "checker"
       }
     ]
   },
@@ -133,6 +294,16 @@
         "text": "Skydive uses GPT-6.1 Terra and is over 10x faster",
         "for": "The model that runs in Skydive.",
         "by": "reviser"
+      },
+      {
+        "text": "After safeguards were updated, 24 of the 31 initial findings were retested, with each harm category represented.",
+        "for": "Number of retested human red-team findings.",
+        "by": "checker"
+      },
+      {
+        "text": "Harm Reproduced 6/24 (25%) Harm Partially Reproduced 2/24 (8.3%) Harm Not Reproduced 16/24 (66.7%)",
+        "for": "Red-team retest table showing six of 24 findings still reproduced harm.",
+        "by": "checker"
       }
     ]
   },
@@ -155,6 +326,36 @@
         "text": "action records for 30 days, \"unless required to retain for longer by law,\"",
         "for": "The retention window for flagged records and its legal exception.",
         "by": "reviser"
+      },
+      {
+        "text": "when Axios reporter Ina Fried asked how it knows when to act without a push-to-talk button",
+        "for": "Corroboration that Axios reporter Ina Fried attended OpenAI's press briefing.",
+        "by": "checker"
+      },
+      {
+        "text": "\"I started video editing when I almost died, and it was the first thing that I fell in love with,\" Way says in the video.",
+        "for": "VentureBeat identifies Steve Way as the speaker of the spotlight quote.",
+        "by": "checker"
+      },
+      {
+        "text": "But I am so grateful that at 35, I now have something I lost forever. And to do this with my best friend is such a gift.",
+        "for": "VentureBeat's quote of the phrase \"such a gift\" attributed to Steve Way.",
+        "by": "checker"
+      },
+      {
+        "text": "OpenAI says Windows support, Enterprise access, and Pro availability in Europe will follow later.",
+        "for": "Windows, Enterprise and European Pro availability deferred without dates.",
+        "by": "checker"
+      },
+      {
+        "text": "while confirming that OpenAI \"do[es] not offer\" on-device app-level \"blackout\" zones to redact sensitive windows or privileged records before video leaves the machine.",
+        "for": "Absence of on-device window redaction zones.",
+        "by": "checker"
+      },
+      {
+        "text": "Having watched OpenAI’s live demonstration of Skydive during a press briefing ahead of the launch led by OpenAI Computer Use & Frontier Interfaces Lead Ari Weinstein",
+        "for": "Press coverage based on OpenAI's briefing demonstration.",
+        "by": "checker"
       }
     ]
   }
