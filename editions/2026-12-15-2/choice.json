@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-15-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "DeepSeek's MIT-licensed update gives developers an open-weight option for longer desktop tasks and parallel tool calls. Hosted users get the update at unchanged API prices. DeepSeek reports training V4.1 Flash on both Nvidia and Huawei chips, with the workloads on each left unspecified. The release and model card let the writer separate shipped features from DeepSeek's own benchmark results. Coverage spans enterprise software and the chip industry.",
+  "trend": [
+    {
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+      "publisher": "VentureBeat",
+      "published": "2026-12-14"
+    },
+    {
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "publisher": "South China Morning Post",
+      "published": "2026-12-14"
+    },
+    {
+      "url": "https://www.marketscreener.com/news/china-s-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-update-ce7850dede8ff12c",
+      "publisher": "Dow Jones Newswires",
+      "published": "2026-12-15"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Telekom's rollout brings translation into ordinary calls, but the beta is limited to eligible German mobile subscribers. The broader rollout is planned for 2027."
+    },
+    {
+      "n": 3,
+      "why": "Google's four-market rollout brings background tasks into the consumer Gemini app. Its personal-agent pitch overlaps with our December 8 coverage of Meta's Muse launch."
+    }
+  ]
+}

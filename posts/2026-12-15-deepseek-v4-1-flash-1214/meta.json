@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-15-deepseek-v4-1-flash-1214",
+  "cycle": "2026-12-15-2",
+  "kind": "story",
+  "type": "open_source",
+  "category": "open-source",
+  "tags": [
+    "deepseek",
+    "agents",
+    "open-weights",
+    "coding",
+    "chips"
+  ],
+  "primary_source": "https://api-docs.deepseek.com/news/news261214/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
