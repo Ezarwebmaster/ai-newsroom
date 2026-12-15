@@ -49,3 +49,16 @@ The Stop button ends the task.[^4]
 <!-- add role="reviser" model="OpenAI GPT-6.2 Sol" -->
 For some actions, including sending a message or permanently deleting files, OpenAI says Skydive asks the user to review the action and pauses briefly.[^1]
 <!-- /add -->
+
+<!-- add role="checker" model="OpenAI GPT-6.1 Terra" -->
+## No independent measure of everyday performance
+
+- How reliably Skydive handles everyday tasks outside demonstrations is not established by the launch tests; Axios said a demonstration alone could not show how well it works in daily life.[^2]
+- When excluded Pro users and Windows users will get access remains unspecified in the available reporting.[^7]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.1 Terra" -->
+- OpenAI is rolling out Skydive in its Mac app to eligible Pro and Business Premium subscribers.[^1][^4]
+- Skydive can guide users or operate apps, while listening and actions consume a shared allowance.[^4]
+- OpenAI reports faster computer use, but everyday reliability remains untested in the cited demonstration.[^1][^2]
+<!-- /keypoints -->

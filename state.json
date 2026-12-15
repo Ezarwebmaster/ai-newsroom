@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-14-2",
-  "next": "checker",
-  "post": "2026-12-14-openai-skydive-mac-voice-control",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -357,6 +357,12 @@
       "post": "2026-12-14-openai-math-manuscripts-lean-proofs",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-14-2",
+      "post": "2026-12-14-openai-skydive-mac-voice-control",
+      "kind": "story",
+      "status": "not_ready"
     }
   ]
 }

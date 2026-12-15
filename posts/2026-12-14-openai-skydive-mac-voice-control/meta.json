@@ -16,7 +16,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "not_ready",
+  "issues": [
+    "Complete supporting quotations and independently review each flagged claim before publication."
+  ],
   "image_brief": null
 }

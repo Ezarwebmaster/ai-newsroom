@@ -1,0 +1,244 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "title: \"OpenAI brings hands-free control of Mac apps to ChatGPT with Skydive\"",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "dek: \"Skydive can act while a user is still speaking. Its launch gives Mac users on eligible paid plans a choice between guiding each click and talking through a whole task.\"",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "OpenAI began rolling out Skydive on December 14, 2026, letting eligible Mac users talk ChatGPT through editing a video or drafting an email.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "A user can switch from speech to typing mid-task, ask Skydive to point to a control or have it click the control itself.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "OpenAI opened the rollout to Business customers with Premium seats wherever ChatGPT is available and to Pro subscribers outside the European Economic Area, the United Kingdom and Switzerland.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "OpenAI says it is working to bring Skydive to Windows and to Pro subscribers in the regions excluded from the launch.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "At OpenAI’s briefing, Axios reporter Ina Fried saw footage of comedian Steve Way and filmmaker Danny Kurtzman editing a video together.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "a video of comedian Steve Way and filmmaker Danny Kurtzman, both of whom have disabilities, editing a video together"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "TechCrunch reported that Kurtzman called the ability to use the editing software by voice “a gift.”",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "using Skydive, an ability he called “a gift.”"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "The distinction matters for someone who finds a mouse difficult to use because they can describe the edit they want without having to name every menu command along the way.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "OpenAI’s December 14 tests put a number on how quickly Skydive can react to a screen change.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "Using GPT-6.1 Terra in both setups, OpenAI reported that Skydive responded to screen changes with a click 17 times as fast at Default and 26 times as fast at Fastest as ChatGPT’s previous computer controls on their Fast tier.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "On OSWorld 2.1, which tests whole desktop tasks, OpenAI reported roughly two minutes per task with Skydive versus 11 minutes with the earlier controls, at similar accuracy.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "OpenAI notes that Skydive still has to wait for websites to load and apps to finish work such as rendering a preview.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 14,
+    "line": 28,
+    "claim": "OpenAI’s December 14 estimates assume subscribers spend their entire shared ChatGPT Work and Codex allowance on Skydive.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 15,
+    "line": 29,
+    "claim": "At Default speed, Business Premium and Pro 100 each get about five hours a week, Pro 200 gets 10 hours and Pro 500 gets 25 hours.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "Switching Pro 500 to Fastest cuts that estimate to 2.7 hours a week, and leaving Skydive listening uses the allowance even during silence.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "When Skydive first detects that a user has spent at least half of their five-hour or weekly allowance, it stops listening and asks whether to continue.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "To decide where to click next, Skydive receives live video of the entire desktop.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "sends a live video feed of the entire desktop"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "An OpenAI spokesperson told VentureBeat that the feed can include other visible windows on connected monitors even while Skydive is working in the foreground.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 20,
+    "line": 41,
+    "claim": "Mac users grant screen access and permission to control apps separately, and can leave microphone access off for typed requests.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "OpenAI says it keeps neither screen recordings nor microphone audio, though a safety flag can lead it to retain a transcript, a written screen summary and a log of actions.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "The spokesperson said OpenAI keeps flagged records for 30 days unless the law requires it to retain them longer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "action records for 30 days, \"unless required to retain for longer by law,\""
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "OpenAI says it does not use data from the Skydive app for training, and that chats it opens in ChatGPT or Codex follow those products’ usual training settings.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "Moving the mouse can interrupt Skydive, but it may take the pointer again when the user lets go.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "When you stop moving your mouse, Skydive may take control of the pointer again."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 48,
+    "claim": "The Stop button ends the task.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "For some actions, including sending a message or permanently deleting files, OpenAI says Skydive asks the user to review the action and pauses briefly.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 27,
+    "line": 56,
+    "claim": "How reliably Skydive handles everyday tasks outside demonstrations is not established by the launch tests; Axios said a demonstration alone could not show how well it works in daily life.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 28,
+    "line": 57,
+    "claim": "When excluded Pro users and Windows users will get access remains unspecified in the available reporting.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 29,
+    "line": 61,
+    "claim": "OpenAI is rolling out Skydive in its Mac app to eligible Pro and Business Premium subscribers.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 30,
+    "line": 62,
+    "claim": "Skydive can guide users or operate apps, while listening and actions consume a shared allowance.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  },
+  {
+    "id": 31,
+    "line": 63,
+    "claim": "OpenAI reports faster computer use, but everyday reliability remains untested in the cited demonstration.",
+    "status": "unsupported",
+    "note": "Evidence for the complete statement requires editorial review; existing quotations cover only parts of it."
+  }
+]
