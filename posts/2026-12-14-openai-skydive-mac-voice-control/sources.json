@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Meet Skydive",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Skydive takes around 2 minutes per task compared to 11 minutes before",
+        "for": "OpenAI’s comparison of end-to-end benchmark times.",
+        "by": "writer"
+      },
+      {
+        "text": "sends a live video feed of the entire desktop",
+        "for": "The extent of screen sharing.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+    "title": "The AI tool that finally lets computers speak human",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "a video of comedian Steve Way and filmmaker Danny Kurtzman, both of whom have disabilities, editing a video together",
+        "for": "Fried saw a filmed collaborative editing session.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "using Skydive, an ability he called “a gift.”",
+        "for": "Kurtzman’s response to editing by voice.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+    "title": "Using Skydive on your Mac",
+    "publisher": "OpenAI Help Center",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Listening in the background counts even when you’re not speaking.",
+        "for": "What consumes usage without a spoken instruction.",
+        "by": "writer"
+      },
+      {
+        "text": "When you stop moving your mouse, Skydive may take control of the pointer again.",
+        "for": "A pause from mouse input can be temporary.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+    "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+    "publisher": "MacRumors",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "10 on Pro 200, and 25 on Pro 500 at the default speed.",
+        "for": "Weekly allowance estimates at default speed.",
+        "by": "writer"
+      },
+      {
+        "text": "a text summary of the screen if safety checks flag a concern.",
+        "for": "Retention of text following a safety flag.",
+        "by": "writer"
+      }
+    ]
+  }
+]
