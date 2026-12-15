@@ -13,6 +13,16 @@
         "text": "V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design.",
         "for": "Self-training ambition.",
         "by": "writer"
+      },
+      {
+        "text": "Now live across Web, App & API, with stronger agentic capabilities and faster task completion.",
+        "for": "Availability of the model.",
+        "by": "reviser"
+      },
+      {
+        "text": "With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D.",
+        "for": "DeepSeek’s description of the video example.",
+        "by": "reviser"
       }
     ]
   },
@@ -35,6 +45,11 @@
         "text": "The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model.",
         "for": "Unchanged API name and price.",
         "by": "writer"
+      },
+      {
+        "text": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time.",
+        "for": "How DeepSeek links parallel calls to speed.",
+        "by": "reviser"
       }
     ]
   },
@@ -62,6 +77,11 @@
         "text": "unmarked scores are cited from their respective official reports.",
         "for": "Comparison conditions.",
         "by": "writer"
+      },
+      {
+        "text": "are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online",
+        "for": "Offline testing conditions for starred OSWorld scores.",
+        "by": "reviser"
       }
     ]
   },
@@ -84,6 +104,16 @@
         "text": "Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays.",
         "for": "Peak pricing conditions.",
         "by": "writer"
+      },
+      {
+        "text": "The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1214 model and billed at the Flash price.",
+        "for": "The older API names also route to the December model.",
+        "by": "reviser"
+      },
+      {
+        "text": "the results they return are appended to the model context and billed as model token usage.",
+        "for": "Results of server-side search and fetch tools count toward the token bill.",
+        "by": "reviser"
       }
     ]
   },
@@ -101,6 +131,60 @@
         "text": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday.",
         "for": "Independent reporting on chip disclosure.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://api-docs.deepseek.com/guides/computer_use/",
+    "title": "Computer Use",
+    "publisher": "DeepSeek",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step.",
+        "for": "Separate roles of the model and the desktop client.",
+        "by": "reviser"
+      },
+      {
+        "text": "DeepSeek Harness (DSH) includes built-in support for Computer Use, which is disabled by default.",
+        "for": "Default setting in DeepSeek Harness.",
+        "by": "reviser"
+      },
+      {
+        "text": "When DSH asks for access, check the app name and click Allow to continue. The agent can only control apps you approve.",
+        "for": "Per-app approvals.",
+        "by": "reviser"
+      },
+      {
+        "text": "Computer Use supports macOS 14 or later and Windows 11 x64. WSL is not supported.",
+        "for": "Supported systems in DeepSeek Harness.",
+        "by": "reviser"
+      },
+      {
+        "text": "Some apps need to be in the foreground, and some require direct control of the mouse and keyboard.",
+        "for": "Limits of background operation.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+    "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+    "publisher": "VentureBeat",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "while on Terminal-Bench 4.1 it rises from 39.2% in 1.46 hours to 61.1% in 0.97 hours.",
+        "for": "VentureBeat’s reading of DeepSeek’s timing chart.",
+        "by": "reviser"
       }
     ]
   }

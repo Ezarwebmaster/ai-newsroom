@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 6,
+    "old": "DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, 2026, adding parallel tool calls and improved desktop computer use to its open-weight model across the web, app and API.[^1][^2]",
+    "new": "DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, 2026, bringing parallel tool calls to its web, app and API offering and improving desktop control through compatible software.[^1][^2][^6]",
+    "why": "The model is available across all three services, while desktop actions require a client that can carry them out.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Now live across Web, App & API, with stronger agentic capabilities and faster task completion."
+      },
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      },
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 14,
+    "old": "The release also targets project building from sparse prompts, including reconstructing dynamic scenes from video in three dimensions.[^1]",
+    "new": "DeepSeek also says the model can build projects from a few prompts and references, including recreating moving scenes from video in three dimensions.[^1]",
+    "why": "The video example is a capability DeepSeek claims and depends on reference material.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 17,
+    "old": "Those are company-reported results, with important evaluation conditions: its coding-agent tests use Claude Code, and the starred desktop scores use an offline subset of 82 tasks.[^3]",
+    "new": "DeepSeek tested the December model’s coding skills with Claude Code and used the same 82 offline OSWorld tasks for all starred scores, including both Flash results.[^3]",
+    "why": "The card specifies the coding software for the December model only and marks both Flash desktop scores as offline.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness."
+      },
+      {
+        "source": 3,
+        "quote": "are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online"
+      }
+    ]
+  }
+]

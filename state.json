@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-15-2",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-15-deepseek-v4-1-flash-1214",
   "history": [
     {
