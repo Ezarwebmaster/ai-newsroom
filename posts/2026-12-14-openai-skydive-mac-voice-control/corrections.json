@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 6,
+    "old": "Mac users can now talk ChatGPT through editing a video or drafting an email after OpenAI introduced Skydive on December 14, 2026.[^1][^2][^3]",
+    "new": "OpenAI began rolling out Skydive on December 14, 2026, letting eligible Mac users talk ChatGPT through editing a video or drafting an email.[^1][^2][^3][^4]",
+    "why": "The Help Center specifies that access is rolling out gradually.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "rolling out gradually in the ChatGPT Desktop app for Mac."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 17,
+    "old": "It reported a 17-fold improvement in the time to see new information and click at Default speed, and a 26-fold improvement at Fastest, against GPT-6.1 Terra using ChatGPT’s previous computer controls on the Fast tier.[^1]",
+    "new": "Using GPT-6.1 Terra in both setups, OpenAI reported that Skydive responded to screen changes with a click 17 times as fast at Default and 26 times as fast at Fastest as ChatGPT’s previous computer controls on their Fast tier.[^1][^6]",
+    "why": "The launch post compares different interfaces using the same model, which the system card identifies as GPT-6.1 Terra for Skydive.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier"
+      },
+      {
+        "source": 6,
+        "quote": "Skydive uses GPT-6.1 Terra and is over 10x faster"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 22,
+    "old": "OpenAI’s December 14 estimates assume subscribers spend their entire shared ChatGPT and Codex allowance on Skydive.[^1]",
+    "new": "OpenAI’s December 14 estimates assume subscribers spend their entire shared ChatGPT Work and Codex allowance on Skydive.[^1][^4]",
+    "why": "The Help Center names ChatGPT Work as the part of ChatGPT that draws from this allowance.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "your plan’s included usage with ChatGPT Work and Codex."
+      }
+    ]
+  }
+]

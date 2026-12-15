@@ -18,6 +18,16 @@
         "text": "sends a live video feed of the entire desktop",
         "for": "The extent of screen sharing.",
         "by": "writer"
+      },
+      {
+        "text": "Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier",
+        "for": "The speed multipliers in the test of response to a new screen state.",
+        "by": "reviser"
+      },
+      {
+        "text": "before taking certain actions, like sending a message",
+        "for": "The product pauses for review before some actions.",
+        "by": "reviser"
       }
     ]
   },
@@ -74,6 +84,16 @@
         "text": "When you stop moving your mouse, Skydive may take control of the pointer again.",
         "for": "A pause from mouse input can be temporary.",
         "by": "writer"
+      },
+      {
+        "text": "rolling out gradually in the ChatGPT Desktop app for Mac.",
+        "for": "Availability is rolling out by account.",
+        "by": "reviser"
+      },
+      {
+        "text": "your plan’s included usage with ChatGPT Work and Codex.",
+        "for": "ChatGPT Work and Codex draw from the same allowance as Skydive.",
+        "by": "reviser"
       }
     ]
   },
@@ -96,6 +116,45 @@
         "text": "a text summary of the screen if safety checks flag a concern.",
         "for": "Retention of text following a safety flag.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+    "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
+    "publisher": "OpenAI Deployment Safety Hub",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Skydive uses GPT-6.1 Terra and is over 10x faster",
+        "for": "The model that runs in Skydive.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+    "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+    "publisher": "VentureBeat",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "content visible in other open windows across connected monitors",
+        "for": "The screen feed also spans visible windows on connected monitors.",
+        "by": "reviser"
+      },
+      {
+        "text": "action records for 30 days, \"unless required to retain for longer by law,\"",
+        "for": "The retention window for flagged records and its legal exception.",
+        "by": "reviser"
       }
     ]
   }
