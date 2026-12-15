@@ -55,3 +55,17 @@ The South China Morning Post places the disclosure in the context of Chinese fir
 The release describes tests of infrastructure engineering and accelerator programming as steps towards recursive self-improvement, including writing kernels for Ascend 950DT chips.[^1]
 DeepSeek says it built internal benchmarks to measure these capabilities, including distributed systems, reinforcement-learning infrastructure and cluster troubleshooting.[^1]
 Its phrase, "key capabilities needed for its own training", describes the intended work; benchmark gains alone do not establish an autonomously self-improving system.[^1]
+<!-- add role="checker" model="OpenAI GPT-6 Astra" -->
+
+## External validation of the training benchmarks is still missing
+
+- The launch announcement labels the infrastructure and kernel evaluations internal; it supplies no independent replication of those results.[^1]
+- Neither the release nor the model card reports a measured improvement in a successor model trained using this checkpoint’s engineering work.[^1][^3]
+- The computer-use guide describes permissions and platform restrictions but supplies no success rate for readers’ own desktop workflows.[^6]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6 Astra" -->
+- DeepSeek released V4.1-Flash-1214 on December 14, 2026, with parallel tool calls, improved desktop use through compatible clients, and MIT-licensed weights.[^2][^3][^6]
+- API names and prices stay unchanged; DeepSeek’s higher benchmark scores reflect its reported tests and differing desktop evaluation conditions.[^2][^3][^4]
+- DeepSeek discloses Nvidia and Ascend training hardware; its internal infrastructure and kernel tests do not establish autonomous self-improvement.[^1][^2]
+<!-- /keypoints -->

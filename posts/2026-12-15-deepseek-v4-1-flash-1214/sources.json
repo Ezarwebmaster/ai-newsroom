@@ -23,6 +23,16 @@
         "text": "With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D.",
         "for": "DeepSeek’s description of the video example.",
         "by": "reviser"
+      },
+      {
+        "text": "though a gap remains with leading proprietary models.",
+        "for": "Company acknowledgement of remaining performance gap.",
+        "by": "checker"
+      },
+      {
+        "text": "To measure these capabilities, we built two internal benchmarks:",
+        "for": "The evaluations are internal, not independent.",
+        "by": "checker"
       }
     ]
   },
@@ -50,6 +60,12 @@
         "text": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time.",
         "for": "How DeepSeek links parallel calls to speed.",
         "by": "reviser"
+      },
+      {
+        "text": "2026-12-14",
+        "for": "Dated release entry.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -82,6 +98,16 @@
         "text": "are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online",
         "for": "Offline testing conditions for starred OSWorld scores.",
         "by": "reviser"
+      },
+      {
+        "text": "Terminal-Bench 4.1 61.1 39.2 56.6 68.2 61.5 66.4",
+        "for": "Terminal-Bench row; first two numeric columns are December and October Flash.",
+        "by": "checker"
+      },
+      {
+        "text": "OSWorld V2.1 83.3* 74.9* 80.0 79.6 75.5* 87.2*",
+        "for": "OSWorld row; stars mark the offline subset.",
+        "by": "checker"
       }
     ]
   },
@@ -131,6 +157,11 @@
         "text": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday.",
         "for": "Independent reporting on chip disclosure.",
         "by": "writer"
+      },
+      {
+        "text": "as Chinese firms rush to reduce their reliance on US technology.",
+        "for": "SCMP context for the hardware collaboration.",
+        "by": "checker"
       }
     ]
   },

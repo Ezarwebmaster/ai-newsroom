@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-15-2",
-  "next": "checker",
-  "post": "2026-12-15-deepseek-v4-1-flash-1214",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -367,6 +367,12 @@
     {
       "cycle": "2026-12-15",
       "post": "2026-12-15-oracle-abilene-data-center-funding",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-15-2",
+      "post": "2026-12-15-deepseek-v4-1-flash-1214",
       "kind": "story",
       "status": "ready"
     }

@@ -17,7 +17,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Performance and training-hardware statements are DeepSeek disclosures; independent replication and the training compute split are not provided.",
+    "Quotation capture sent 20 screenshots; an overlay obscured the launch-page quotations and SCMP showed a robot check. Both pages were readable through web fetch."
+  ],
   "image_brief": null
 }

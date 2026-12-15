@@ -1,0 +1,495 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "\"DeepSeek adds parallel tools and desktop control to V4.1 Flash at unchanged API prices\"",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+      },
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      },
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "\"The MIT-licensed December update targets longer agent tasks. DeepSeek reports gains on terminal and desktop benchmarks and discloses training on Nvidia and Huawei chips.\"",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "This repository and the model weights are licensed under the MIT License."
+      },
+      {
+        "source": 2,
+        "quote": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+      },
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      }
+    ],
+    "note": "Company results, not independently reproduced; terminal and OSWorld rows checked on the model card."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, 2026, bringing parallel tool calls to its web, app and API offering and improving desktop control through compatible software.[^1][^2][^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "2026-12-14"
+      },
+      {
+        "source": 1,
+        "quote": "Now live across Web, App & API, with stronger agentic capabilities and faster task completion."
+      },
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      },
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Developers keep the same API calling method and `deepseek-flash` name rather than migrating to a separate endpoint.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "Even requests under the retired models’ names, `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp`, now reach the December version at Flash rates.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1214 model and billed at the Flash price."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "The model weights are also available on Hugging Face under the MIT License, giving developers a route to run and adapt the release themselves.[^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "This repository and the model weights are licensed under the MIT License."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "DeepSeek says parallel tool calls reduce waits for results and shorten completion time while keeping total output length comparable to the previous checkpoint.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "For example, an agent could look up several files at once instead of waiting for each search to finish before starting the next.[^2]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      }
+    ],
+    "note": "Illustrative explanation of parallel independent searches, not a measured test."
+  },
+  {
+    "id": 9,
+    "line": 20,
+    "claim": "For computer use, the company specifies an agent framework, permissions and clear instructions: the model can then read screens and operate applications in the background.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      },
+      {
+        "source": 6,
+        "quote": "When DSH asks for access, check the app name and click Allow to continue. The agent can only control apps you approve."
+      }
+    ],
+    "note": "Release section Computer Use explicitly requires framework, permissions and instructions and describes background operation."
+  },
+  {
+    "id": 10,
+    "line": 22,
+    "claim": "The model chooses where to click or what to type, and the desktop client performs the action and sends back the result.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 23,
+    "claim": "DeepSeek Harness leaves this feature off by default and asks users to approve each app it controls.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "DeepSeek Harness (DSH) includes built-in support for Computer Use, which is disabled by default."
+      },
+      {
+        "source": 6,
+        "quote": "When DSH asks for access, check the app name and click Allow to continue. The agent can only control apps you approve."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 24,
+    "claim": "It supports macOS 14 or later and Windows 11 x64, and some apps need to stay in the foreground.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Computer Use supports macOS 14 or later and Windows 11 x64. WSL is not supported."
+      },
+      {
+        "source": 6,
+        "quote": "Some apps need to be in the foreground, and some require direct control of the mouse and keyboard."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 27,
+    "claim": "DeepSeek also says the model can build projects from a few prompts and references, including recreating moving scenes from video in three dimensions.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 29,
+    "claim": "DeepSeek's model card reports a Terminal-Bench 4.1 score of 61.1, against 39.2 for the October checkpoint, and an OSWorld V2.1 score of 83.3, against 74.9.[^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Terminal-Bench 4.1 61.1 39.2 56.6 68.2 61.5 66.4"
+      },
+      {
+        "source": 3,
+        "quote": "OSWorld V2.1 83.3* 74.9* 80.0 79.6 75.5* 87.2*"
+      }
+    ],
+    "note": "Read the model-card headers: December first, October second. OSWorld figures both carry stars."
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "The times VentureBeat reported from DeepSeek’s Terminal-Bench 4.1 chart work out to about 58 minutes for the December model and 88 minutes for the October version.[^1][^7]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 7,
+        "quote": "while on Terminal-Bench 4.1 it rises from 39.2% in 1.46 hours to 61.1% in 0.97 hours."
+      }
+    ],
+    "note": "VentureBeat reports 0.97 and 1.46 hours from the company chart: multiplying by 60 gives 58.2 and 87.6 minutes, rounded to 58 and 88."
+  },
+  {
+    "id": 16,
+    "line": 33,
+    "claim": "DeepSeek tested the December model’s coding skills with Claude Code and used the same 82 offline OSWorld tasks for all starred scores, including both Flash results.[^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness."
+      },
+      {
+        "source": 3,
+        "quote": "are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online"
+      }
+    ],
+    "note": "Both Flash OSWorld entries have stars in the model-card table."
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "The card warns that unstarred desktop scores for other models come from their own reports, so the table mixes evaluation conditions.[^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "unmarked scores are cited from their respective official reports."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "DeepSeek says the release still trails leading proprietary models overall.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "though a gap remains with leading proprietary models."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "DeepSeek's price table on December 15, 2026 lists uncached input at $0.15 per million tokens off-peak and $0.30 at peak times; output costs $0.60 and $1.20 per million tokens respectively.[^4]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Model prices are listed per 1M tokens. A token, the smallest unit of text that the model recognizes, can be a word, a number, or even a punctuation mark."
+      }
+    ],
+    "note": "Read Flash column of Models & Pricing on 2026-12-15: cache-miss input OFF-PEAK $0.15, PEAK $0.3; output OFF-PEAK $0.6, PEAK $1.2. Normalized dollar precision and expanded 1M to one million."
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Cached input costs $0.003 per million tokens off-peak and $0.006 at peak times.[^4]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Model prices are listed per 1M tokens. A token, the smallest unit of text that the model recognizes, can be a word, a number, or even a punctuation mark."
+      }
+    ],
+    "note": "Flash cache-hit input table gives $0.003 OFF-PEAK and $0.006 PEAK per 1M input tokens; expanded 1M to one million."
+  },
+  {
+    "id": 21,
+    "line": 41,
+    "claim": "Peak pricing applies from 01:00 to 04:00 and 06:00 to 10:00 UTC on weekdays, excluding Chinese public holidays; other hours receive the lower rates.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays."
+      }
+    ],
+    "note": "The next sentence specifies that all other hours, weekends and Chinese public holidays are off-peak."
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "The listed context window is one million tokens, with maximum output of 384,000 tokens.[^4]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Model prices are listed per 1M tokens. A token, the smallest unit of text that the model recognizes, can be a word, a number, or even a punctuation mark."
+      }
+    ],
+    "note": "Read CONTEXT LENGTH 1M and MAX OUTPUT MAXIMUM: 384K in Models & Pricing; decimal expansion yields 1,000,000 and 384,000 tokens."
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "DeepSeek charges for the tokens that its built-in web search and page retrieval tools add to the conversation, even though the model can call those tools without a separate fee.[^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the results they return are appended to the model context and billed as model token usage."
+      }
+    ],
+    "note": "Full pricing paragraph says server-side calls are no longer separately billed; standalone Search and Fetch APIs have separate prices."
+  },
+  {
+    "id": 24,
+    "line": 49,
+    "claim": "DeepSeek's changelog says V4.1 Flash was jointly trained on Nvidia and Ascend 950DT GPUs.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 51,
+    "claim": "The entry gives neither the Nvidia chip model nor the share of training work each supplier’s hardware handled.[^2]",
+    "status": "absence",
+    "note": "Read the complete December 14 changelog entry; it names NVIDIA and Ascend 950DT but supplies neither Nvidia model nor training-work split."
+  },
+  {
+    "id": 26,
+    "line": 53,
+    "claim": "The South China Morning Post places the disclosure in the context of Chinese firms' efforts to reduce reliance on US technology and DeepSeek's collaboration with Huawei.[^5]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "as Chinese firms rush to reduce their reliance on US technology."
+      }
+    ],
+    "note": "Read SCMP paragraph on the collaboration and reduced US reliance; context is attributed to the outlet."
+  },
+  {
+    "id": 27,
+    "line": 55,
+    "claim": "The release describes tests of infrastructure engineering and accelerator programming as steps towards recursive self-improvement, including writing kernels for Ascend 950DT chips.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design."
+      }
+    ],
+    "note": "Release section Building towards recursive self-improvement names Internal-Ascend-Kernel-Bench and Ascend 950DT accelerators."
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "DeepSeek says it built internal benchmarks to measure these capabilities, including distributed systems, reinforcement-learning infrastructure and cluster troubleshooting.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "To measure these capabilities, we built two internal benchmarks:"
+      }
+    ],
+    "note": "The following release paragraphs enumerate distributed parallelism, communication, RL infrastructure, harness development, storage and cluster troubleshooting."
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "Its phrase, \"key capabilities needed for its own training\", describes the intended work; benchmark gains alone do not establish an autonomously self-improving system.[^1]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design."
+      },
+      {
+        "source": 1,
+        "quote": "To measure these capabilities, we built two internal benchmarks:"
+      }
+    ],
+    "note": "The release describes capability benchmarks and an ambition, not a demonstrated autonomous loop producing an improved successor model."
+  },
+  {
+    "id": 30,
+    "line": 62,
+    "claim": "- The launch announcement labels the infrastructure and kernel evaluations internal; it supplies no independent replication of those results.[^1]",
+    "status": "absence",
+    "note": "Read entire launch announcement: labels two benchmarks internal and reports no independent replication."
+  },
+  {
+    "id": 31,
+    "line": 63,
+    "claim": "- Neither the release nor the model card reports a measured improvement in a successor model trained using this checkpoint’s engineering work.[^1][^3]",
+    "status": "absence",
+    "note": "Read release and model card: neither reports a successor-training experiment using the checkpoint’s work."
+  },
+  {
+    "id": 32,
+    "line": 64,
+    "claim": "- The computer-use guide describes permissions and platform restrictions but supplies no success rate for readers’ own desktop workflows.[^6]",
+    "status": "absence",
+    "note": "Read full guide: permissions, software support and limitations, but no measured success rate on user workflows."
+  },
+  {
+    "id": 33,
+    "line": 68,
+    "claim": "- DeepSeek released V4.1-Flash-1214 on December 14, 2026, with parallel tool calls, improved desktop use through compatible clients, and MIT-licensed weights.[^2][^3][^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "2026-12-14"
+      },
+      {
+        "source": 2,
+        "quote": "With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time."
+      },
+      {
+        "source": 3,
+        "quote": "This repository and the model weights are licensed under the MIT License."
+      },
+      {
+        "source": 6,
+        "quote": "Based on what’s visible in the app window, the model decides where to click, what to type, or when to scroll. The client carries out these actions on your computer and returns the results so the model can determine the next step."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 69,
+    "claim": "- API names and prices stay unchanged; DeepSeek’s higher benchmark scores reflect its reported tests and differing desktop evaluation conditions.[^2][^3][^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model."
+      },
+      {
+        "source": 3,
+        "quote": "unmarked scores are cited from their respective official reports."
+      },
+      {
+        "source": 3,
+        "quote": "are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online"
+      }
+    ],
+    "note": "Numeric benchmark rows checked against the model-card column headings."
+  },
+  {
+    "id": 35,
+    "line": 70,
+    "claim": "- DeepSeek discloses Nvidia and Ascend training hardware; its internal infrastructure and kernel tests do not establish autonomous self-improvement.[^1][^2]",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+      },
+      {
+        "source": 1,
+        "quote": "To measure these capabilities, we built two internal benchmarks:"
+      }
+    ],
+    "note": "Hardware disclosure is explicit; internal benchmark results alone do not demonstrate autonomous self-improvement."
+  }
+]
