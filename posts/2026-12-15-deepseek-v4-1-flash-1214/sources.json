@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+    "publisher": "DeepSeek",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design.",
+        "for": "Self-training ambition.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://api-docs.deepseek.com/updates/",
+    "title": "Change Log",
+    "publisher": "DeepSeek",
+    "kind": "changelog",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214.",
+        "for": "Training chip disclosure.",
+        "by": "writer"
+      },
+      {
+        "text": "The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model.",
+        "for": "Unchanged API name and price.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "title": "DeepSeek-V4.1-Flash-1214",
+    "publisher": "DeepSeek on Hugging Face",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This repository and the model weights are licensed under the MIT License.",
+        "for": "Open weight license.",
+        "by": "writer"
+      },
+      {
+        "text": "Coding-agent benchmarks for DeepSeek-V4.1-Flash-1214 are evaluated using the Claude Code harness.",
+        "for": "Evaluation harness.",
+        "by": "writer"
+      },
+      {
+        "text": "unmarked scores are cited from their respective official reports.",
+        "for": "Comparison conditions.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "title": "Models & Pricing",
+    "publisher": "DeepSeek",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Model prices are listed per 1M tokens. A token, the smallest unit of text that the model recognizes, can be a word, a number, or even a punctuation mark.",
+        "for": "Token pricing units.",
+        "by": "writer"
+      },
+      {
+        "text": "Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays.",
+        "for": "Peak pricing conditions.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+    "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+    "publisher": "South China Morning Post",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-15",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday.",
+        "for": "Independent reporting on chip disclosure.",
+        "by": "writer"
+      }
+    ]
+  }
+]
