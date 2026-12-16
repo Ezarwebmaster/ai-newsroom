@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity;",
+        "for": "New detection methods following the investigation.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
+    "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+    "publisher": "Reuters (via Internazionale)",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "We do not engage in recruitment activities, mercenary operations",
+        "for": "Skala’s denial in its reply to Reuters.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://aa.com.tr/en/world/openai-anthropic-meta-say-russian-network-used-ai-to-recruit-foreigners-to-fight-in-ukraine/4160383",
+    "title": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine",
+    "publisher": "Anadolu Agency",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The companies stressed that the investigation demonstrated the importance of cross-platform cooperation in detecting malicious activities,",
+        "for": "The reported cross-platform implications.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+    "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "As part of our disruption strategy, we banned accounts and set up recidivist detection tailored to this operation.",
+        "for": "OpenAI’s account bans and repeat-offender detection.",
+        "by": "writer"
+      }
+    ]
+  }
+]
