@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 24,
+    "old": "Google product leaders Myriam Hamed Torres and Seth Forsgren wrote: \"Think of Lyria 4 as the Nano Banana for music generation.\"[^2]",
+    "new": "Google product leaders Myriam Hamed Torres and Seth Forsgren framed the launch in a blog post, and VentureBeat quotes them: \"Think of Lyria 4 as the Nano Banana for music generation.\"[^2]",
+    "why": "The primary Google page does not carry this quote; VentureBeat reports it from the blog post, so the attribution now says so.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Think of Lyria 4 as the Nano Banana for music generation."
+      }
+    ]
+  }
+]

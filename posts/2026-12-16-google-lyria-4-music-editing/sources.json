@@ -101,6 +101,11 @@
         "text": "On the API, outputs embed both C2PA provenance metadata and an imperceptible SynthID audio watermark",
         "for": "Provenance metadata on API outputs.",
         "by": "writer"
+      },
+      {
+        "text": "putting a three-minute track at $0.45 and a five-minute song at $0.75",
+        "for": "ElevenLabs cost comparison.",
+        "by": "reviser"
       }
     ]
   },

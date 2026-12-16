@@ -21,13 +21,19 @@ Individual instrument layers can be isolated, replaced or re-orchestrated around
 A third mode moves a finished track into another genre while keeping its melody and rhythm, VentureBeat reported.[^2]
 Lyric translation covers English, Spanish, French, Italian, Portuguese and Japanese while keeping the singer's timbre and melody, Google says.[^1]
 Google tested the model with the Italian electronic duo Mathame and session musicians in Milan, who used it to isolate vocals and arrange instruments, according to Digital Trends.[^3]
-Google product leaders Myriam Hamed Torres and Seth Forsgren wrote: "Think of Lyria 4 as the Nano Banana for music generation."[^2]
+Google product leaders Myriam Hamed Torres and Seth Forsgren framed the launch in a blog post, and VentureBeat quotes them: "Think of Lyria 4 as the Nano Banana for music generation."[^2]
 
 ## Ten cents a song, and every edit is billed again
 
 On the paid tier of the Gemini API, Lyria 4 costs $0.10 per song, billed per request, VentureBeat reported on December 15, 2026.[^2]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Google's announcement does not state a price, so the $0.10 figure is the Gemini API price that VentureBeat reports.[^1][^2]
+<!-- /add -->
 Each further editing, inpainting or stem-swapping turn counts as a separate $0.10 request, and the API has no free tier.[^2]
 VentureBeat set that against ElevenLabs, which bills music generation at $0.15 per minute on its API, and noted that "neither Suno nor Udio offers an official public developer API."[^2]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+VentureBeat calculates that on ElevenLabs a three-minute track costs $0.45 and a five-minute song costs $0.75, so a Lyria 4 song is cheaper per full track.[^2]
+<!-- /add -->
 
 ## Watermarks now, vocal uploads and app editing later
 
@@ -39,3 +45,8 @@ Google says "Every generated or edited track carries an imperceptible SynthID au
 On the API, outputs also embed C2PA provenance metadata, and Google does not claim ownership of the files users generate, VentureBeat reported.[^2]
 A prompt naming an artist is treated as broad inspiration, outputs are filtered against existing content, and the Gemini API blocks prompts that reference certain artists or songs.[^1]
 Google says short tweaks inside a dense mix, fine-grained mixing, complex time-signature shifts and pronunciation in some languages still need work.[^1]
+
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+The audio-quality claims, 48 kHz output and richer vocals up to five minutes, come from Google's announcement, and this story found no independent listening test of them.[^1]
+Google's page does not say how outside parties can check the SynthID watermark, or how well it survives re-recording or heavy processing.[^1]
+<!-- /add -->
