@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "It plans a song before it generates, builds around your own recordings",
+        "for": "How Lyria 4 works compared with single-prompt generation.",
+        "by": "writer"
+      },
+      {
+        "text": "transform a hummed melody or vocal riff into an instrument, or start from a voice recording",
+        "for": "Audio inputs that can steer a track.",
+        "by": "writer"
+      },
+      {
+        "text": "Tracks render in 48kHz audio with richer musicality and vocals across lengths up to five minutes",
+        "for": "Audio quality and maximum track length.",
+        "by": "writer"
+      },
+      {
+        "text": "Select a specific window in a track to rework lyrics or reshape an instrumental passage",
+        "for": "Section editing.",
+        "by": "writer"
+      },
+      {
+        "text": "Isolate, replace, or re-orchestrate individual instrument layers around a vocal or melody",
+        "for": "Stem editing.",
+        "by": "writer"
+      },
+      {
+        "text": "Rolling out today as an early preview for eligible Google AI Ultra subscribers",
+        "for": "Gemini app availability.",
+        "by": "writer"
+      },
+      {
+        "text": "editing capabilities and broader access will be available in the coming months.",
+        "for": "Editing in the Gemini app comes later.",
+        "by": "writer"
+      },
+      {
+        "text": "Every generated or edited track carries an imperceptible SynthID audio watermark",
+        "for": "SynthID watermarking of every track.",
+        "by": "writer"
+      },
+      {
+        "text": "Prompt handling varies by product; on the Gemini API, prompts referencing certain artists or songs are blocked",
+        "for": "Blocking of prompts that name artists or songs on the API.",
+        "by": "writer"
+      },
+      {
+        "text": "Dec 15, 2026",
+        "type": "date",
+        "for": "Release date.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
+    "title": "Google unveils Lyria 4 the 'Nano Banana' of music — and it's available for enterprise use",
+    "publisher": "VentureBeat",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Google prices lyria-4 transparently on the Paid Tier of the Gemini API at $0.10 per song, billed per request",
+        "for": "API price.",
+        "by": "writer"
+      },
+      {
+        "text": "meaning each subsequent editing, inpainting, or stem-swapping turn counts as a separate $0.10 request.",
+        "for": "Each edit is billed as a new request.",
+        "by": "writer"
+      },
+      {
+        "text": "Blocked requests are not billed, and there is no Free Tier on the API.",
+        "for": "No free API tier.",
+        "by": "writer"
+      },
+      {
+        "text": "Think of Lyria 4 as the Nano Banana for music generation.",
+        "for": "Google's comparison with its image-editing models.",
+        "by": "writer"
+      },
+      {
+        "text": "neither Suno nor Udio offers an official public developer API.",
+        "for": "Competitors without a public API.",
+        "by": "writer"
+      },
+      {
+        "text": "On the API, outputs embed both C2PA provenance metadata and an imperceptible SynthID audio watermark",
+        "for": "Provenance metadata on API outputs.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.digitaltrends.com/home-theater/google-lyria-4-ai-music-model-launched/",
+    "title": "Google's new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
+    "publisher": "Digital Trends",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-16",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Back in September, Google brought its Lyria 3.5 music generation model to Gemini,",
+        "for": "The previous model, Lyria 3.5.",
+        "by": "writer"
+      },
+      {
+        "text": "Google actually got together with Italian electronic music duo Mathame and a few session musicians in Milan",
+        "for": "Studio testing with musicians.",
+        "by": "writer"
+      }
+    ]
+  }
+]
