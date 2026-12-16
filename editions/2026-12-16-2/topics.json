@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-16-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Google DeepMind releases Lyria 4 for iterative AI music co-production",
+      "type": "model_launch",
+      "summary": "Google DeepMind introduced Lyria 4 on December 15, 2026, a music generation model built for iterative editing rather than single-prompt outputs. It generates 48 kHz stereo tracks up to five minutes, lets creators rewrite sections or swap instrument stems, and embeds SynthID watermarks across Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "publisher": "Google",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use",
+          "publisher": "VentureBeat",
+          "published": "2026-12-15",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "European Commission proposes Quality Jobs Act banning automated AI firings",
+      "type": "policy",
+      "summary": "On December 15, 2026, the European Commission proposed the Quality Jobs Act, a draft directive barring employers from using algorithms to decide dismissals, contract non-renewals, or disciplinary actions. Covering an estimated 22 percent of EU workers under algorithmic management, it also bans processing brain data, grants human-review rights, and requires approval by Parliament and member states.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+          "publisher": "European Commission",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
+          "publisher": "El País",
+          "published": "2026-12-15",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Nvidia releases Nemotron 3.5 Decision for AI agent choices",
+      "type": "model_launch",
+      "summary": "Nvidia released Nemotron 3.5 Decision, an open-weight 8-billion-parameter model that scores options for routine decisions instead of generating text. Developers can post-train it on their own data; Nvidia presents agent routing and message triage among its applications.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://developer.nvidia.com/blog/?p=126405",
+          "publisher": "NVIDIA",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-15",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
