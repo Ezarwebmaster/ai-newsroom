@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-16",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Google DeepMind releases Lyria 4 for iterative AI music co-production",
+      "type": "model_launch",
+      "summary": "Google DeepMind introduced Lyria 4 on December 15, 2026, a music generation model built for iterative editing rather than single-prompt outputs. It generates 48 kHz stereo tracks up to five minutes, lets creators rewrite sections or swap instrument stems, and embeds SynthID watermarks across Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "publisher": "Google",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.thedeepview.com/articles/google-s-ai-music-push-exposes-a-control-paradox",
+          "publisher": "The Deep View",
+          "published": "2026-12-15",
+          "kind": "press"
+        },
+        {
+          "url": "https://deepmind.google/models/lyria/",
+          "publisher": "Google DeepMind",
+          "published": null,
+          "kind": "docs"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "European Commission proposes Quality Jobs Act banning automated AI firings",
+      "type": "policy",
+      "summary": "On December 15, 2026, the European Commission proposed the Quality Jobs Act, a draft directive barring employers from using algorithms to decide dismissals, contract non-renewals, or disciplinary actions. Covering an estimated 22 percent of EU workers under algorithmic management, it also bans processing brain data, grants human-review rights, and requires approval by Parliament and member states.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+          "publisher": "European Commission",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
+          "publisher": "Al Jazeera",
+          "published": "2026-12-15",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.eubusiness.com/employment/algorithmic-sacking-to-be-banned-under-eus-new-quality-jobs-act/",
+          "publisher": "EUbusiness",
+          "published": "2026-12-15",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Anthropic, OpenAI, and Meta disrupt Russian AI-assisted military recruitment network",
+      "type": "company",
+      "summary": "Anthropic, OpenAI, and Meta disclosed on December 15, 2026, that they detected and disrupted a deceptive recruitment operation run by Moscow-registered Skala Technologies. Using AI models and social platforms, the network targeted foreign job seekers with civilian work offers before funneling them toward Russia's war in Ukraine, and deployed a tracking app called OneClickVisa.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publisher": "Anthropic",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
+          "publisher": "The Kyiv Independent",
+          "published": "2026-12-16",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+          "publisher": "Al Jazeera",
+          "published": "2026-12-16",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
