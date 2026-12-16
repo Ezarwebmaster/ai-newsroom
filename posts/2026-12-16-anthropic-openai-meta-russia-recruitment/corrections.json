@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 7,
+    "old": "The companies’ findings, reported by Reuters and Anadolu Agency, attribute the operation to Moscow-registered Skala Technologies and describe offers of noncombat work that concealed plans for frontline enlistment.[^2][^3]",
+    "new": "Reuters and Anadolu Agency reported that Anthropic and OpenAI linked the operation to Moscow-registered Skala Technologies and described noncombat job offers that concealed plans for frontline enlistment.[^1][^2][^3][^4]",
+    "why": "Reuters specifically attributes the identification of Skala to Anthropic and OpenAI. Meta corroborated the activity on its own platforms.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 16,
+    "old": "The disclosures describe AI used for administration and software development rather than an autonomous recruiting organization.",
+    "new": "Investigators found AI behind both administrative work and some applicant conversations, with human recruiters taking over those conversations.[^1][^3][^4]",
+    "why": "The disclosures describe some recruitment conversations as automated and document a human handoff, alongside back-office activities.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A recruitment manager took over from the bot."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 23,
+    "old": "OpenAI separately says the operators claimed just over 70,000 leads globally, including negative reactions to social posts, while their records suggested about 70 signed recruits since 2025.[^4]",
+    "new": "OpenAI separately says the operators claimed just over 70,000 leads globally, including negative reactions to social posts, while their records suggested they may have signed about 70 recruits since 2025.[^4]",
+    "why": "OpenAI presents the signed-recruit figure as a possibility based on the operators’ records.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "their records suggest that they may have only signed about 70 recruits since 2025"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"The companies link the campaign to Moscow software firm Skala Technologies, which denies recruiting. Their reports describe AI-assisted administration, surveillance apps and limited evidence of completed enlistments.\"",
+    "new": "dek: \"Anthropic and OpenAI link the campaign to Moscow software firm Skala Technologies, which denies recruiting. Their reports describe AI-assisted administration, surveillance apps and limited evidence of completed enlistments.\"",
+    "why": "Name the two companies that attributed the operation to Skala in their own reports.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
+      }
+    ]
+  }
+]
