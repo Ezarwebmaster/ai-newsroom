@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-16-2",
-  "next": "checker",
-  "post": "2026-12-16-google-lyria-4-music-editing",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -379,6 +379,12 @@
     {
       "cycle": "2026-12-16",
       "post": "2026-12-16-anthropic-openai-meta-russia-recruitment",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-16-2",
+      "post": "2026-12-16-google-lyria-4-music-editing",
       "kind": "story",
       "status": "ready"
     }

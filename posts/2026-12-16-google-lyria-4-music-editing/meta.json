@@ -16,7 +16,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Audio-quality claims and the $0.10 price rest on Google's page and VentureBeat; no independent listening test."
+  ],
   "image_brief": null
 }

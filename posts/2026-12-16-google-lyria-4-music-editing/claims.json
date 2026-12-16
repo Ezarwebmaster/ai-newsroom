@@ -1,0 +1,280 @@
+[
+  {
+    "id": 1,
+    "line": 3,
+    "claim": "Released December 15, 2026; $0.10 per request on paid Gemini API.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 15, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Google prices lyria-4 transparently on the Paid Tier of the Gemini API at $0.10 per song, billed per request"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 6,
+    "claim": "Released December 15, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 15, 2026"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 9,
+    "claim": "Lyria 3.5 came to Gemini in September.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Back in September, Google brought its Lyria 3.5 music generation model to Gemini,"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 13,
+    "claim": "Tracks run from 45 seconds to five minutes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "for tracks from 45 seconds up to five minutes"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 14,
+    "claim": "Hummed melody can become an instrument; 5-to-20-second style clip.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "transform a hummed melody or vocal riff into an instrument, or start from a voice recording"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 15,
+    "claim": "48 kHz up to five minutes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Tracks render in 48kHz audio with richer musicality and vocals across lengths up to five minutes"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 28,
+    "claim": "$0.10 per song per request.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Google prices lyria-4 transparently on the Paid Tier of the Gemini API at $0.10 per song, billed per request"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 30,
+    "claim": "Google's page states no price.",
+    "status": "absence",
+    "note": "Read the whole page."
+  },
+  {
+    "id": 9,
+    "line": 32,
+    "claim": "Edits billed as separate $0.10 requests; no free tier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "meaning each subsequent editing, inpainting, or stem-swapping turn counts as a separate $0.10 request."
+      },
+      {
+        "source": 2,
+        "quote": "Blocked requests are not billed, and there is no Free Tier on the API."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 33,
+    "claim": "ElevenLabs $0.15 per minute; Suno and Udio have no official API.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "neither Suno nor Udio offers an official public developer API."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 35,
+    "claim": "ElevenLabs costs $0.45 and $0.75.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "putting a three-minute track at $0.45 and a five-minute song at $0.75"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 45,
+    "claim": "C2PA on API outputs; Google asserts no ownership.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "On the API, outputs embed both C2PA provenance metadata and an imperceptible SynthID audio watermark"
+      },
+      {
+        "source": 2,
+        "quote": "Google does not assert any ownership over that file"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 50,
+    "claim": "No independent listening test found; 48 kHz claim is Google's.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Tracks render in 48kHz audio with richer musicality and vocals across lengths up to five minutes"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 57,
+    "claim": "Editing in the app comes in the coming months, no date.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "editing capabilities and broader access will be available in the coming months."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 58,
+    "claim": "Instrumental-only uploads, no date for vocals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the Gemini API currently supports instrumental uploads only"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 59,
+    "claim": "No price for the business preview in either source.",
+    "status": "absence",
+    "note": "Read the whole page."
+  },
+  {
+    "id": 17,
+    "line": 63,
+    "claim": "Released Dec 15, 2026, plans structure first, edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It plans a song before it generates, builds around your own recordings"
+      },
+      {
+        "source": 1,
+        "quote": "Dec 15, 2026"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 64,
+    "claim": "$0.10 per request, each edit billed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Google prices lyria-4 transparently on the Paid Tier of the Gemini API at $0.10 per song, billed per request"
+      },
+      {
+        "source": 2,
+        "quote": "meaning each subsequent editing, inpainting, or stem-swapping turn counts as a separate $0.10 request."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 65,
+    "claim": "SynthID on every track; app editing later; no independent tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Every generated or edited track carries an imperceptible SynthID audio watermark"
+      },
+      {
+        "source": 1,
+        "quote": "editing capabilities and broader access will be available in the coming months."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 2,
+    "claim": "Users can rework sections and instruments of songs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Select a specific window in a track to rework lyrics or reshape an instrumental passage"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 24,
+    "claim": "The quote is reported by VentureBeat.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Think of Lyria 4 as the Nano Banana for music generation."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 41,
+    "claim": "Gemini app access is an early preview for eligible Google AI Ultra subscribers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Rolling out today as an early preview for eligible Google AI Ultra subscribers"
+      }
+    ]
+  }
+]

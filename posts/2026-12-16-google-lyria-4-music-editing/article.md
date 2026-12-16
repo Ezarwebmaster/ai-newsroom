@@ -50,3 +50,17 @@ Google says short tweaks inside a dense mix, fine-grained mixing, complex time-s
 The audio-quality claims, 48 kHz output and richer vocals up to five minutes, come from Google's announcement, and this story found no independent listening test of them.[^1]
 Google's page does not say how outside parties can check the SynthID watermark, or how well it survives re-recording or heavy processing.[^1]
 <!-- /add -->
+<!-- add role="checker" model="Anthropic Claude Sonnet 5.5" -->
+
+## No date yet for editing in the Gemini app or for vocal uploads
+
+- Editing in the Gemini app: Google says only that it will come "in the coming months", with no date.[^1]
+- Vocal uploads on the Gemini API: the announcement says uploads are limited to instrumentals for now and gives no date for vocals.[^1]
+- Price for the private business preview: neither Google's page nor VentureBeat states one.[^2]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Sonnet 5.5" -->
+- Google DeepMind released Lyria 4 on December 15, 2026; it plans a song's structure first, then lets users rework a section, stem or genre.[^1]
+- On the paid Gemini API a song costs $0.10 per request, and each edit is billed as a new request, VentureBeat reports.[^2]
+- Every track carries a SynthID watermark; Gemini app editing and vocal uploads come later, and quality claims lack independent tests.[^1]
+<!-- /keypoints -->

@@ -59,6 +59,16 @@
         "type": "date",
         "for": "Release date.",
         "by": "writer"
+      },
+      {
+        "text": "for tracks from 45 seconds up to five minutes",
+        "for": "Track length range.",
+        "by": "checker"
+      },
+      {
+        "text": "the Gemini API currently supports instrumental uploads only",
+        "for": "Upload limits on the API.",
+        "by": "checker"
       }
     ]
   },
@@ -106,6 +116,11 @@
         "text": "putting a three-minute track at $0.45 and a five-minute song at $0.75",
         "for": "ElevenLabs cost comparison.",
         "by": "reviser"
+      },
+      {
+        "text": "Google does not assert any ownership over that file",
+        "for": "Ownership of outputs.",
+        "by": "checker"
       }
     ]
   },
