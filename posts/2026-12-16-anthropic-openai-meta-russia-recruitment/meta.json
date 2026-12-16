@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-16-anthropic-openai-meta-russia-recruitment",
+  "cycle": "2026-12-16",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "anthropic",
+    "openai",
+    "meta",
+    "safety"
+  ],
+  "primary_source": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

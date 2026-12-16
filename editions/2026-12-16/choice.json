@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-16",
+  "model": "Google Gemini 4 Carbon",
+  "picked": 3,
+  "why": "Anthropic, OpenAI, and Meta jointly disclosed disrupting an operation attributed to Moscow-registered Skala Technologies that used AI models and social platforms to lure foreign job seekers with false noncombat offers for Russia's war in Ukraine. Backed by Anthropic's threat report with Meta's findings, Skala's denial in press coverage, and concrete recruitment figures, the takedown documents real-world AI and spyware abuse distinct from recent model launches.",
+  "trend": [
+    {
+      "url": "https://aa.com.tr/en/world/openai-anthropic-meta-say-russian-network-used-ai-to-recruit-foreigners-to-fight-in-ukraine/4160383",
+      "publisher": "Anadolu Agency",
+      "published": "2026-12-15"
+    },
+    {
+      "url": "https://www.straitstimes.com/world/europe/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
+      "publisher": "The Straits Times",
+      "published": "2026-12-15"
+    },
+    {
+      "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
+      "publisher": "The Hindu",
+      "published": "2026-12-16"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Google DeepMind's timestamped song planning and stem editing expand Flow Music and the Gemini API, but follow several December model launches with narrower independent coverage."
+    },
+    {
+      "n": 2,
+      "why": "The European Commission's draft directive barring algorithmic dismissals covers an estimated 22 percent of EU workers, but awaits Parliament and Council negotiations before national transposition."
+    }
+  ]
+}
