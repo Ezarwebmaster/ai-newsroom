@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-16-2",
+  "model": "OpenAI GPT-6 Astra",
+  "picked": 1,
+  "why": "Lyria 4 has broad current coverage across technology outlets, a full primary announcement, and an immediate change for creators: editing individual song sections and instruments around their own recordings. Its launch is distinct from our recent YouTube payout-policy story. Report the rollout precisely: Gemini app editing and API vocal uploads are still forthcoming; creative-quality claims remain Google’s.",
+  "trend": [
+    {
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "publisher": "Ars Technica",
+      "published": "2026-12-15"
+    },
+    {
+      "url": "https://www.digitaltrends.com/home-theater/google-lyria-4-ai-music-model-launched/",
+      "publisher": "Digital Trends",
+      "published": "2026-12-15"
+    },
+    {
+      "url": "https://pc.watch.impress.co.jp/docs/news/2165336.html",
+      "publisher": "PC Watch",
+      "published": "2026-12-16"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The Commission’s proposal has substantial workplace implications, but still needs Parliament and Council approval. Save its human-review and dismissal provisions for dedicated policy coverage."
+    },
+    {
+      "n": 3,
+      "why": "Nvidia’s primary release confirms a useful open model for bounded agent choices. Its narrower developer focus yields today’s slot to Lyria’s broader creative workflow change."
+    }
+  ]
+}
