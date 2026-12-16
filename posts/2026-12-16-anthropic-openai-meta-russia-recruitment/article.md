@@ -22,7 +22,7 @@ Both Anthropic and OpenAI say the OneClickVisa app also enabled surveillance of 
 
 ## Contacts are not completed enlistments
 
-Anthropic’s records for September 2026 show about 190 people entering the recruitment pipeline, at least 61 processed for visas, at least 15 recorded as arriving in Russia and one recorded as enlisted.[^1]
+Anthropic says the operation’s records for September 2026 show about 190 people entering the recruitment pipeline, at least 61 processed for visas, at least 15 recorded as arriving in Russia and one recorded as enlisted.[^1]
 OpenAI separately says the operators claimed just over 70,000 leads globally, including negative reactions to social posts, while their records suggested they may have signed about 70 recruits since 2025.[^4]
 These measures cover different stages and periods; neither establishes that every respondent became a soldier.[^1][^4]
 
@@ -42,3 +42,16 @@ OpenAI says it started its investigation after a tip from Anthropic, and AFP rep
 OpenAI says it banned accounts, introduced detection for returning operators and shared findings with other platforms, researchers and authorities.[^4]
 Anthropic says it introduced a dedicated policy and review process for deceptive recruitment.[^1]
 The companies’ reports frame cooperation across providers as necessary because individually routine tasks can conceal an operation’s wider purpose.[^1][^4]
+
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+## How many recruits reached the front line?
+
+- The published records distinguish arrival in Russia from enlistment, but neither report follows the people who arrived through to a confirmed combat deployment.[^1][^4]
+- The companies describe removing accounts, including new ones, but give no count of people who avoided recruitment as a result of those bans.[^1][^4]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- Anthropic, OpenAI and Meta say they removed accounts linked to deceptive offers of noncombat work for Russia’s armed forces.[^1][^2][^3]
+- Anthropic and OpenAI attribute the operation to Skala Technologies, a Moscow software firm that told Reuters it does not recruit.[^1][^2][^4]
+- Anthropic found one recorded September enlistment, while OpenAI says the operation’s records suggest about 70 recruits may have signed since 2025.[^1][^4]
+<!-- /keypoints -->

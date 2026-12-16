@@ -62,5 +62,21 @@
         "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
       }
     ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 25,
+    "old": "Anthropic’s records for September 2026 show about 190 people entering the recruitment pipeline, at least 61 processed for visas, at least 15 recorded as arriving in Russia and one recorded as enlisted.[^1]",
+    "new": "Anthropic says the operation’s records for September 2026 show about 190 people entering the recruitment pipeline, at least 61 processed for visas, at least 15 recorded as arriving in Russia and one recorded as enlisted.[^1]",
+    "why": "Anthropic reviewed records of the operation. The figures are entries in those records, rather than a count Anthropic independently compiled from recruits.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026"
+      }
+    ]
   }
 ]

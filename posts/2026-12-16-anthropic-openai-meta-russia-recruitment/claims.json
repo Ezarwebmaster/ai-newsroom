@@ -1,0 +1,379 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Anthropic, OpenAI and Meta say they disrupted deceptive recruitment for Russia’s war",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "As part of our disruption strategy, we banned accounts and set up recidivist detection tailored to this operation."
+      },
+      {
+        "source": 5,
+        "quote": "Russian firm that used AI tools to power a scam"
+      }
+    ],
+    "note": "Anthropic’s overview identifies all three companies and says each acted on its own services. Meta contributed its account, and OpenAI published separately."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Anthropic and OpenAI link the campaign to Moscow software firm Skala Technologies, which denies recruiting. Their reports describe AI-assisted administration, surveillance apps and limited evidence of completed enlistments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
+      },
+      {
+        "source": 2,
+        "quote": "We do not engage in recruitment activities, mercenary operations"
+      },
+      {
+        "source": 4,
+        "quote": "their records suggest that they may have only signed about 70 recruits since 2025"
+      }
+    ],
+    "note": "Reuters gives the attribution and denial. Both primary reports describe surveillance and administrative uses. Their counts concern the records the investigators saw."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Anthropic, OpenAI and Meta disclosed on December 15, 2026 that they had disrupted accounts used in a campaign they say deceptively recruited foreign job seekers for Russia’s war against Ukraine.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "As part of our disruption strategy, we banned accounts and set up recidivist detection tailored to this operation."
+      },
+      {
+        "source": 5,
+        "quote": "Russian firm that used AI tools to power a scam"
+      }
+    ],
+    "note": "Anthropic dated its overview December 15. Reuters and Anadolu published the same day. Meta contributed to Anthropic’s report."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Reuters and Anadolu Agency reported that Anthropic and OpenAI linked the operation to Moscow-registered Skala Technologies and described noncombat job offers that concealed plans for frontline enlistment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
+      },
+      {
+        "source": 5,
+        "quote": "Russian firm that used AI tools to power a scam"
+      }
+    ],
+    "note": "Reuters names the two companies making the attribution. Anadolu describes registration in Moscow and the alleged intent behind the job offers."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Skala rejected the allegations in an email to Reuters: “We do not engage in recruitment activities”, it said, also denying mercenary operations and deceptive campaigns.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We do not engage in recruitment activities, mercenary operations"
+      }
+    ],
+    "note": "The English-language Reuters text quotes Skala’s email denying recruitment, mercenary operations and deceptive campaigns."
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "The company described itself as a lawful commercial software developer and said it does not control third parties’ use of general-purpose software.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "we do not control or bear responsibility for how third parties"
+      }
+    ],
+    "note": "Reuters reproduces Skala’s description of its lawful commercial business and its argument about client use."
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "OpenAI says the campaign targeted people in about 20 countries and relied on more than 60 technology services, a tally that includes ordinary hosting, messaging and payment services alongside AI tools.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "They found SKALA's infrastructure used over 60 different technology services."
+      }
+    ],
+    "note": "OpenAI’s introduction uses about 20 countries and over 60 services, including hosts, messengers and payment systems. Its geography section says at least 20."
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "Anadolu reported that the companies found offers for drivers, plumbers and technicians promising signing bonuses of up to $15,000 and monthly salaries around $2,500, alongside travel and accommodation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "signing bonuses of up to $15,000, monthly salaries of around $2,500"
+      }
+    ],
+    "note": "Anadolu lists the roles, both amounts and travel and accommodation expenses together. These are advertised figures."
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "Investigators said the offers were deceptive and the bonuses were never intended to be paid in full, according to both Reuters and Anadolu.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "signing bonuses of up to $15,000, monthly salaries of around $2,500"
+      }
+    ],
+    "note": "Anadolu’s paragraph following the advertised payments reports the investigators’ assessment of intent. Reuters also reports that assessment."
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "Investigators found AI behind both administrative work and some applicant conversations, with human recruiters taking over those conversations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A recruitment manager took over from the bot."
+      },
+      {
+        "source": 3,
+        "quote": "develop recruitment software, manage applicant databases and generate administrative documents"
+      }
+    ],
+    "note": "Anthropic’s recruitment diagram shows a human taking over. OpenAI’s account describes a handover and ongoing human conversations."
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "Anadolu reported that Claude and Codex helped develop recruitment software, manage applicant databases and generate administrative documents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "develop recruitment software, manage applicant databases and generate administrative documents"
+      }
+    ],
+    "note": "Anadolu names both products in the paragraph introducing this list."
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "Both Anthropic and OpenAI say the OneClickVisa app also enabled surveillance of applicants, including access to location, call logs and messages; Anadolu reported those findings too.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Live location, camera, microphone, photos, contacts, and call and message logs."
+      }
+    ],
+    "note": "Verified against OpenAI’s app permissions list, Anthropic’s overview and Anadolu’s reporting. The claim describes device access."
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "Anthropic says the operation’s records for September 2026 show about 190 people entering the recruitment pipeline, at least 61 processed for visas, at least 15 recorded as arriving in Russia and one recorded as enlisted.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026"
+      }
+    ],
+    "note": "Anthropic’s section on the operation counts roughly 190 entries, at least 61 visa cases, at least 15 recorded arrivals and one recorded enlistment for September."
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "OpenAI separately says the operators claimed just over 70,000 leads globally, including negative reactions to social posts, while their records suggested they may have signed about 70 recruits since 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "their records suggest that they may have only signed about 70 recruits since 2025"
+      }
+    ],
+    "note": "OpenAI’s executive summary defines leads to include negative responses and qualifies both the operators’ lead tally and its own estimate of signed recruits."
+  },
+  {
+    "id": 15,
+    "line": 27,
+    "claim": "These measures cover different stages and periods; neither establishes that every respondent became a soldier.",
+    "status": "derived",
+    "note": "Compared Anthropic’s September stage counts with OpenAI’s wider period and definition of a lead. The two reports provide no common denominator."
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "Anthropic says it could not verify whether recruits received the promised salaries and found no evidence that the FSB or military commissariat directed or financed Skala, despite records of contact.",
+    "status": "absence",
+    "note": "Anthropic’s military-contract graphic identifies salary payment as unverified. Its section on the FSB and military commissariat reports contact and expressly disclaims evidence of direction or financing."
+  },
+  {
+    "id": 17,
+    "line": 30,
+    "claim": "It also says it has not directly contacted the people targeted.",
+    "status": "absence",
+    "note": "Anthropic states in the overview that it did not contact individuals targeted."
+  },
+  {
+    "id": 18,
+    "line": 32,
+    "claim": "Anthropic says it shared case details with the investigative organization INPACT and notified international human rights organizations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We also informed international human rights organizations about the incident."
+      }
+    ],
+    "note": "Anthropic’s overview names INPACT as a recipient of details and separately describes notifying international rights organizations."
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "Meta’s statement in Anthropic’s report says it removed the network for inauthentic behavior and human exploitation and banned associated WhatsApp accounts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "first detected and began removing this activity from its platforms in early 2026"
+      }
+    ],
+    "note": "Meta’s contribution in Anthropic’s report identifies both policy grounds, removal of the network and the WhatsApp bans. Reuters separately quotes a Meta spokesperson about removals."
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "A Meta spokesperson told Reuters that Meta first detected and began removing the activity in early 2026, before Anthropic identified the Claude accounts in September 2026.",
+    "status": "derived",
+    "note": "Compared the Meta spokesperson’s early-2026 date in Reuters with September 2026 in the opening of Anthropic’s account."
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "OpenAI says it started its investigation after a tip from Anthropic, and AFP reported that the December disclosure was the companies’ first coordinated public exposure of a scam.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The firms said it was their first joint, coordinated public exposure of a scam."
+      }
+    ],
+    "note": "OpenAI’s introduction credits a tip from Anthropic. AFP reports that the companies described this as their first joint public exposure of a scam."
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "OpenAI says it banned accounts, introduced detection for returning operators and shared findings with other platforms, researchers and authorities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "As part of our disruption strategy, we banned accounts and set up recidivist detection tailored to this operation."
+      }
+    ],
+    "note": "OpenAI’s disruption section lists account enforcement and the recipients of its findings, including authorities and researchers."
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "Anthropic says it introduced a dedicated policy and review process for deceptive recruitment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity;"
+      }
+    ],
+    "note": "Anthropic’s response section describes its new policy, detection and review procedure in the sentence following its account of the new detection methods."
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "The companies’ reports frame cooperation across providers as necessary because individually routine tasks can conceal an operation’s wider purpose.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The companies stressed that the investigation demonstrated the importance of cross-platform cooperation in detecting malicious activities,"
+      }
+    ],
+    "note": "Anadolu explicitly attributes this conclusion to the companies. Anthropic and OpenAI each describe the difference between their own visibility and the wider operation."
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "The published records distinguish arrival in Russia from enlistment, but neither report follows the people who arrived through to a confirmed combat deployment.",
+    "status": "absence",
+    "note": "The two reports describe intended frontline service and records of arrival or enlistment. Neither verifies a combat posting for the individuals in those records."
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "The companies describe removing accounts, including new ones, but give no count of people who avoided recruitment as a result of those bans.",
+    "status": "absence",
+    "note": "Both companies describe enforcement measures, but neither supplies a measured number of prevented recruitments."
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "Anthropic, OpenAI and Meta say they removed accounts linked to deceptive offers of noncombat work for Russia’s armed forces.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "As part of our disruption strategy, we banned accounts and set up recidivist detection tailored to this operation."
+      },
+      {
+        "source": 5,
+        "quote": "Russian firm that used AI tools to power a scam"
+      }
+    ],
+    "note": "Anthropic’s overview specifies that each provider acted on the activity it saw. Reuters and Anadolu attribute the account of deceptive job offers to the investigators."
+  },
+  {
+    "id": 28,
+    "line": 55,
+    "claim": "Anthropic and OpenAI attribute the operation to Skala Technologies, a Moscow software firm that told Reuters it does not recruit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company"
+      },
+      {
+        "source": 2,
+        "quote": "We do not engage in recruitment activities, mercenary operations"
+      }
+    ],
+    "note": "Reuters names the labs that made the attribution and reproduces Skala’s reply."
+  },
+  {
+    "id": 29,
+    "line": 56,
+    "claim": "Anthropic found one recorded September enlistment, while OpenAI says the operation’s records suggest about 70 recruits may have signed since 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026"
+      },
+      {
+        "source": 4,
+        "quote": "their records suggest that they may have only signed about 70 recruits since 2025"
+      }
+    ],
+    "note": "Compared the September count in Anthropic’s report and the qualified, multi-year estimate in OpenAI’s executive summary."
+  }
+]

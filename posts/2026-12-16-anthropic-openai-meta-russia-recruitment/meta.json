@@ -16,7 +16,9 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "The enlistment counts come from records the investigators reviewed. Individual deployments and the effect of account removals on recruitment remain unverified."
+  ],
   "image_brief": null
 }

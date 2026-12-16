@@ -18,6 +18,16 @@
         "text": "A recruitment manager took over from the bot.",
         "for": "Human recruiters’ role after the automated conversations.",
         "by": "reviser"
+      },
+      {
+        "text": "Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026",
+        "for": "Provenance and period for the September figures.",
+        "by": "checker"
+      },
+      {
+        "text": "We also informed international human rights organizations about the incident.",
+        "for": "Notification to human rights groups.",
+        "by": "checker"
       }
     ]
   },
@@ -40,6 +50,16 @@
         "text": "Anthropic and OpenAI attributed the campaign to Skala Technologies, a Moscow software company",
         "for": "Which companies attributed the operation to Skala.",
         "by": "reviser"
+      },
+      {
+        "text": "first detected and began removing this activity from its platforms in early 2026",
+        "for": "When Meta began removals, according to its spokesperson.",
+        "by": "checker"
+      },
+      {
+        "text": "we do not control or bear responsibility for how third parties",
+        "for": "Skala’s response about third-party use of software.",
+        "by": "checker"
       }
     ]
   },
@@ -57,6 +77,16 @@
         "text": "The companies stressed that the investigation demonstrated the importance of cross-platform cooperation in detecting malicious activities,",
         "for": "The reported cross-platform implications.",
         "by": "writer"
+      },
+      {
+        "text": "signing bonuses of up to $15,000, monthly salaries of around $2,500",
+        "for": "The compensation that investigators say was advertised.",
+        "by": "checker"
+      },
+      {
+        "text": "develop recruitment software, manage applicant databases and generate administrative documents",
+        "for": "Anadolu’s account of the uses of Claude and Codex.",
+        "by": "checker"
       }
     ]
   },
@@ -79,6 +109,11 @@
         "text": "their records suggest that they may have only signed about 70 recruits since 2025",
         "for": "The uncertainty around the count of signed recruits.",
         "by": "reviser"
+      },
+      {
+        "text": "Live location, camera, microphone, photos, contacts, and call and message logs.",
+        "for": "Access described in the report on the recruitment apps.",
+        "by": "checker"
       }
     ]
   },
@@ -96,6 +131,16 @@
         "text": "They found SKALA's infrastructure used over 60 different technology services.",
         "for": "The scope of the operation across technology services.",
         "by": "reviser"
+      },
+      {
+        "text": "The firms said it was their first joint, coordinated public exposure of a scam.",
+        "for": "AFP attributes the first joint disclosure to the companies.",
+        "by": "checker"
+      },
+      {
+        "text": "Russian firm that used AI tools to power a scam",
+        "for": "AFP’s account of what the companies disclosed.",
+        "by": "checker"
       }
     ]
   }
