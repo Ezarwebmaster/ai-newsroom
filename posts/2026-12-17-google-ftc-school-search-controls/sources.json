@@ -1,0 +1,199 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+    "publisher": "Federal Trade Commission",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.",
+        "for": "Amount of the proposed settlement.",
+        "by": "writer"
+      },
+      {
+        "text": "The COPPA Rule requires companies to notify parents and obtain their consent before making “material” changes in how services collect and use children’s personal information",
+        "for": "When fresh consent is required.",
+        "by": "writer"
+      },
+      {
+        "text": "on by default for children under the age of 13 without adequately notifying parents and schools and obtaining their consent",
+        "for": "The FTC’s allegation about notice and consent.",
+        "by": "writer"
+      },
+      {
+        "text": "The FTC filed the complaint and stipulated final order in the U.S. District Court for the Northern District of California.",
+        "for": "Venue.",
+        "by": "writer"
+      },
+      {
+        "text": "Stipulated orders have the force of law when approved and signed by the District Court judge.",
+        "for": "Judicial approval.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf",
+    "title": "Stipulated Order for Permanent Injunction, Civil Penalty Judgment, and Other Relief",
+    "publisher": "Federal Trade Commission",
+    "kind": "other",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Defendant neither admits nor denies any of the allegations in the Complaint, except as specifically stated in this Order. Only for purposes of this action, Defendant admits the facts necessary to establish jurisdiction.",
+        "for": "Google’s position in the proposed order.",
+        "by": "writer"
+      },
+      {
+        "text": "where the Covered School Administrator has not provided a more granular designation distinguishing Children from older students, designated by the Covered School Administrator as belonging to a user under the age of 18.",
+        "for": "School age groups.",
+        "by": "writer"
+      },
+      {
+        "text": "displays search results in response to a user’s query in the form of links to web pages and accompanying snippets and other previews",
+        "for": "Web mode results.",
+        "by": "writer"
+      },
+      {
+        "text": "“Compliance Date” means 120 days after entry of this Order.",
+        "for": "Starting point for the school deadline.",
+        "by": "writer"
+      },
+      {
+        "text": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter",
+        "for": "Section V deadlines and duration.",
+        "by": "writer"
+      },
+      {
+        "text": "Must not charge higher prices to, otherwise retaliate against, or threaten to take any such actions",
+        "for": "Protection for choosing Web mode.",
+        "by": "writer"
+      },
+      {
+        "text": "$1,000,000,000, which, as Defendant stipulates, has been deposited into the Civil Penalty Fund",
+        "for": "Funds already deposited.",
+        "by": "writer"
+      },
+      {
+        "text": "Such payment must be made from the Civil Penalty Fund within 60 days of entry of this Order",
+        "for": "Transfer deadline.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "title": "Providing schools and parents controls for AI products",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.",
+        "for": "Rollout and remaining tabs.",
+        "by": "writer"
+      },
+      {
+        "text": "Parents will also be able to do the same at home for their kids’ accounts through Family Link.",
+        "for": "Controls at home.",
+        "by": "writer"
+      },
+      {
+        "text": "with controls to choose the right Search experience for student groups they’ve defined, such as grade level.",
+        "for": "Grade-level settings.",
+        "by": "writer"
+      },
+      {
+        "text": "we are piloting Guided Learning in Search, which walks students through problems step-by-step for a range of homework topics in AI Overviews and AI Mode.",
+        "for": "Google’s educational argument.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf",
+    "title": "Complaint for Permanent Injunction, Civil Penalty Judgment, and Other Relief",
+    "publisher": "Federal Trade Commission",
+    "kind": "other",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Indeed, children can (and do) continue to chat with Google’s Gemini-branded foundation models through AI Mode and AI Overviews in Search even where Gemini has been disabled for the child’s K12 GWFE account or Child Supervised Account.",
+        "for": "The gap alleged in paragraph 86.",
+        "by": "writer"
+      },
+      {
+        "text": "Google turned Gemini “on” by default for children",
+        "for": "The FTC’s claim about the default.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "integrated AI features into Google Search for children without giving parents the ability to turn them off.",
+        "for": "The FTC’s allegation about parental controls.",
+        "by": "writer"
+      },
+      {
+        "text": "Google pushed its AI-powered chatbot onto children without obtaining their parents’ consent",
+        "for": "The agency’s claim on consent.",
+        "by": "writer"
+      },
+      {
+        "text": "In November, Google said students using its software in the classroom would not be allowed to access the company’s search engine unless their school system also opted in to using artificial intelligence.",
+        "for": "Previous policy.",
+        "by": "writer"
+      },
+      {
+        "text": "A spokesperson for Los Angeles schools welcomed Google’s move and said the district will review the announcement before determining next steps.",
+        "for": "Los Angeles response.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.latimes.com/california/story/2026-12-16/google-ai-search-ftc-settlement",
+    "title": "Google scraps AI search requirement for schools in $1-billion FTC settlement",
+    "publisher": "Los Angeles Times",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-17",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "it enabled AI tools without clear parental consent.",
+        "for": "FTC allegation.",
+        "by": "writer"
+      },
+      {
+        "text": "L.A. Unified confirmed that, through a third-party contractor, it had turned off the AI Overview",
+        "for": "The district’s workaround.",
+        "by": "writer"
+      }
+    ]
+  }
+]
