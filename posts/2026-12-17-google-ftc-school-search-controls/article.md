@@ -16,7 +16,7 @@ They would lose access to AI Overviews, AI Mode and Lens, the tool that lets stu
 
 That choice reverses a policy Google announced in November 2026, when it said schools would have to accept AI features to keep Search, according to the Associated Press and the Los Angeles Times.[^5][^6]
 <!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
-In Chicago, parent advocates protested the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.[^7]
+In Chicago, parent advocates planned to protest the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.[^7]
 <!-- /add -->
 Los Angeles Unified had already worked with a contractor to disable AI Overviews, the Times reported.[^6]
 A district spokesperson told the AP that Los Angeles welcomed the change and would review it before deciding what to do next.[^5]
@@ -28,7 +28,7 @@ The agency alleges Google enabled Gemini by default for children under 13 withou
 
 In the proposed order, Google “neither admits nor denies” the allegations and acknowledges the facts needed to establish the court’s jurisdiction.[^2]
 <!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
-The proposed order would also require Google to delete personal information collected from children through Gemini, subject to exceptions for parental consent to retention or school-managed deletion.[^1]
+Google would have to make reasonable efforts to delete children’s personal information collected through Gemini, subject to exceptions for consent, exemptions under the privacy rule and school-managed deletion.[^1][^2]
 <!-- /add -->
 Google says it sees educational value in AI and is testing a Guided Learning feature in Search that breaks homework problems into steps.[^3]
 
@@ -49,3 +49,16 @@ For five years, Google could neither charge more nor otherwise penalize families
 The FTC describes the proposed civil penalty as the largest in the history of the children’s privacy rule.[^1][^5]
 Google says in the filing that it has already deposited the $1 billion in a settlement fund.[^2]
 The fund would have to transfer the money to the U.S. Treasury within 60 days of the court entering the order.[^2]
+
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+## When will families see the switch?
+
+- Google gives no launch date for the Family Link setting or schedule showing when it will reach families in each country.[^3]
+- The FTC lists the case as pending, so parents cannot yet use the proposed court timetable to calculate a calendar deadline for their accounts.[^2][^8]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- Google agreed to a $1 billion civil penalty under a proposed FTC settlement that still needs a federal judge’s approval.[^1][^2]
+- Google says schools and families will be able to keep Search while switching off AI Overviews, AI Mode and Lens.[^3]
+- Without an extension, court entry would start a 120-day deadline for school accounts covered by the order and a 210-day deadline for other covered child accounts.[^2]
+<!-- /keypoints -->

@@ -1,0 +1,460 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Google agrees to $1 billion FTC settlement and will let schools switch off AI in Search",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      },
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Schools and parents would be able to keep Google Search while switching off AI Overviews and AI Mode. The proposed court order sets different deadlines for school and family accounts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      },
+      {
+        "source": 3,
+        "quote": "Parents will also be able to do the same at home for their kids’ accounts through Family Link."
+      },
+      {
+        "source": 2,
+        "quote": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The Federal Trade Commission asked a federal court in California on December 16, 2026, to approve a settlement under which Google would pay $1 billion and let schools and parents turn off chatbot features in Search.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The FTC filed the complaint and stipulated final order in the U.S. District Court for the Northern District of California."
+      },
+      {
+        "source": 1,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      },
+      {
+        "source": 2,
+        "quote": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter"
+      }
+    ],
+    "note": "Document 2 in case 5:26-cv-16100 is stamped December 16 in the Northern District of California, San Jose Division."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Google says it will offer the setting to K–12 schools worldwide and to parents through Family Link in the coming months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      },
+      {
+        "source": 3,
+        "quote": "Parents will also be able to do the same at home for their kids’ accounts through Family Link."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "Turning off the standalone Gemini app still left children able to chat with Gemini through Search, the FTC alleged in its complaint.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Indeed, children can (and do) continue to chat with Google’s Gemini-branded foundation models through AI Mode and AI Overviews in Search even where Gemini has been disabled for the child’s K12 GWFE account or Child Supervised Account."
+      },
+      {
+        "source": 5,
+        "quote": "integrated AI features into Google Search for children without giving parents the ability to turn them off."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 13,
+    "claim": "Google says administrators will be able to choose settings by grade level.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "with controls to choose the right Search experience for student groups they’ve defined, such as grade level."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "Students in Web mode would see links and short previews, with tabs for images, videos, news and books alongside web results.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "displays search results in response to a user’s query in the form of links to web pages and accompanying snippets and other previews"
+      },
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "They would lose access to AI Overviews, AI Mode and Lens, the tool that lets students search using a photo.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      }
+    ],
+    "note": "The Times also identifies Lens as a visual search tool."
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "That choice reverses a policy Google announced in November 2026, when it said schools would have to accept AI features to keep Search, according to the Associated Press and the Los Angeles Times.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "In November, Google said students using its software in the classroom would not be allowed to access the company’s search engine unless their school system also opted in to using artificial intelligence."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "In Chicago, parent advocates planned to protest the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "will join activists across the nation Wednesday to protest"
+      },
+      {
+        "source": 7,
+        "quote": "District officials tell Axios they haven't yet determined their response to Google's policy."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Los Angeles Unified had already worked with a contractor to disable AI Overviews, the Times reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "L.A. Unified confirmed that, through a third-party contractor, it had turned off the AI Overview"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "A district spokesperson told the AP that Los Angeles welcomed the change and would review it before deciding what to do next.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "A spokesperson for Los Angeles schools welcomed Google’s move and said the district will review the announcement before determining next steps."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "The FTC says the Children’s Online Privacy Protection Rule requires companies to obtain fresh parental consent when they materially change how they collect or use children’s personal information.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The COPPA Rule requires companies to notify parents and obtain their consent before making “material” changes in how services collect and use children’s personal information"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "The agency alleges Google enabled Gemini by default for children under 13 without adequate notice or parental consent, as the AP and the Times reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "on by default for children under the age of 13 without adequately notifying parents and schools and obtaining their consent"
+      },
+      {
+        "source": 5,
+        "quote": "Google pushed its AI-powered chatbot onto children without obtaining their parents’ consent"
+      },
+      {
+        "source": 6,
+        "quote": "it enabled AI tools without clear parental consent."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 29,
+    "claim": "In the proposed order, Google “neither admits nor denies” the allegations and acknowledges the facts needed to establish the court’s jurisdiction.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Defendant neither admits nor denies any of the allegations in the Complaint, except as specifically stated in this Order. Only for purposes of this action, Defendant admits the facts necessary to establish jurisdiction."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "Google would have to make reasonable efforts to delete children’s personal information collected through Gemini, subject to exceptions for consent, exemptions under the privacy rule and school-managed deletion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "undertake reasonable efforts to Delete all Personal Information Collected from a Child through a Covered Service"
+      },
+      {
+        "source": 1,
+        "quote": "Requires the company to delete any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools"
+      }
+    ],
+    "note": "Section III.A(2) also excepts cases where the rule exempts notice or verifiable consent."
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Google says it sees educational value in AI and is testing a Guided Learning feature in Search that breaks homework problems into steps.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "we are piloting Guided Learning in Search, which walks students through problems step-by-step for a range of homework topics in AI Overviews and AI Mode."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "The order would take effect with a judge’s approval and signature.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Stipulated orders have the force of law when approved and signed by the District Court judge."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "The FTC case page listed the case as pending on December 17, 2026; the filing is a proposed order, not a final judicial finding.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Stipulated orders have the force of law when approved and signed by the District Court judge."
+      },
+      {
+        "source": 8,
+        "quote": "Federal Trade Commission, Plaintiff, v. Google LLC, Defendant."
+      }
+    ],
+    "note": "FTC case page, Case Status field: Pending. The filing is labeled proposed."
+  },
+  {
+    "id": 20,
+    "line": 41,
+    "claim": "Its Search protections would apply to signed-in users whose accounts identify them as under 13.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "where the Covered School Administrator has not provided a more granular designation distinguishing Children from older students, designated by the Covered School Administrator as belonging to a user under the age of 18."
+      },
+      {
+        "source": 1,
+        "quote": "on by default for children under the age of 13 without adequately notifying parents and schools and obtaining their consent"
+      }
+    ],
+    "note": "Definitions B and C on page 3 expressly cover signed-in accounts with a qualifying birth date or school designation."
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "If a school uses only an under-18 designation, those protections would extend to that entire group.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "where the Covered School Administrator has not provided a more granular designation distinguishing Children from older students, designated by the Covered School Administrator as belonging to a user under the age of 18."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "Barring an extension, Google would have 120 days from court entry to offer Web mode for covered school accounts and up to 90 additional days for other covered child accounts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "“Compliance Date” means 120 days after entry of this Order."
+      },
+      {
+        "source": 2,
+        "quote": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "For certain newly created family accounts and accounts at schools newly adopting Workspace for Education, the proposed order would also require affirmative consent before children can access Gemini Apps, with a control to switch access off.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the Child’s Parent or the Covered School Administrator has provided, and not withdrawn, their Affirmative Express Consent through a Supervisory Control"
+      }
+    ],
+    "note": "Section IV.A limits this requirement to parent-created accounts or newly participating schools from the compliance date onward."
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "For five years, Google could neither charge more nor otherwise penalize families or schools for choosing it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter"
+      },
+      {
+        "source": 2,
+        "quote": "Must not charge higher prices to, otherwise retaliate against, or threaten to take any such actions"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "The FTC describes the proposed civil penalty as the largest in the history of the children’s privacy rule.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "Google says in the filing that it has already deposited the $1 billion in a settlement fund.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "$1,000,000,000, which, as Defendant stipulates, has been deposited into the Civil Penalty Fund"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 51,
+    "claim": "The fund would have to transfer the money to the U.S. Treasury within 60 days of the court entering the order.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Such payment must be made from the Civil Penalty Fund within 60 days of entry of this Order"
+      }
+    ],
+    "note": "Section VII.B directs payment to the Treasurer of the United States."
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "Google gives no launch date for the Family Link setting or schedule showing when it will reach families in each country.",
+    "status": "absence",
+    "note": "The announcement gives only a window in months."
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "The FTC lists the case as pending, so parents cannot yet use the proposed court timetable to calculate a calendar deadline for their accounts.",
+    "status": "absence",
+    "note": "The FTC docket lists a proposed order and gives no entry date."
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "Google agreed to a $1 billion civil penalty under a proposed FTC settlement that still needs a federal judge’s approval.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      },
+      {
+        "source": 1,
+        "quote": "Stipulated orders have the force of law when approved and signed by the District Court judge."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "Google says schools and families will be able to keep Search while switching off AI Overviews, AI Mode and Lens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs."
+      },
+      {
+        "source": 3,
+        "quote": "Parents will also be able to do the same at home for their kids’ accounts through Family Link."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "Without an extension, court entry would start a 120-day deadline for school accounts covered by the order and a 210-day deadline for other covered child accounts.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "“Compliance Date” means 120 days after entry of this Order."
+      },
+      {
+        "source": 2,
+        "quote": "by the Compliance Date for accounts for Child Users provisioned by a Covered School, and within 90 days after the Compliance Date for all other accounts for Child Users, and for a period of 5 years thereafter"
+      }
+    ],
+    "note": "Section V: 120 days after court entry plus 90 days gives 210 days for other covered accounts, absent an extension."
+  }
+]

@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 19,
+    "old": "In Chicago, parent advocates protested the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.[^7]",
+    "new": "In Chicago, parent advocates planned to protest the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.[^7]",
+    "why": "Axios reported the plans before the scheduled protest.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "will join activists across the nation Wednesday to protest"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Astra",
+    "kind": "fact",
+    "line": 31,
+    "old": "The proposed order would also require Google to delete personal information collected from children through Gemini, subject to exceptions for parental consent to retention or school-managed deletion.[^1]",
+    "new": "Google would have to make reasonable efforts to delete children’s personal information collected through Gemini, subject to exceptions for consent, exemptions under the privacy rule and school-managed deletion.[^1][^2]",
+    "why": "Section III.A specifies reasonable efforts and includes a separate exception for notice or consent exemptions under the COPPA Rule.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "undertake reasonable efforts to Delete all Personal Information Collected from a Child through a Covered Service"
+      },
+      {
+        "source": 1,
+        "quote": "Requires the company to delete any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools"
+      }
+    ]
+  }
+]
