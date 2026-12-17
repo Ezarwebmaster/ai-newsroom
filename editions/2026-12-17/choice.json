@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-17",
+  "model": "OpenAI GPT-6.1 Sol",
+  "picked": 1,
+  "why": "Schools and parents will gain a way to choose Google Search without its AI features, making this a concrete change in control over everyday educational tools. The proposed FTC settlement adds a $1 billion penalty and consent requirements; allegations remain distinct from findings, and rollout is still ahead. Original reporting across general and education news makes it the broadest public-interest story today, separate from our recent Google music launch.",
+  "trend": [
+    {
+      "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+      "publisher": "ABC News",
+      "published": "2026-12-16"
+    },
+    {
+      "url": "https://www.latimes.com/california/story/2026-12-16/google-ai-search-ftc-settlement",
+      "publisher": "Los Angeles Times",
+      "published": "2026-12-16"
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+      "publisher": "The Guardian",
+      "published": "2026-12-16"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Meta confirms longer video generation and editing, but this extends the Muse agent we covered on December 8; school and family controls have broader immediate public stakes."
+    },
+    {
+      "n": 3,
+      "why": "Anthropic provides substantive productivity evidence, but explicitly cautions that AI is not the only possible cause and finds no visible unemployment or wage effect; suitable for later analysis."
+    }
+  ]
+}

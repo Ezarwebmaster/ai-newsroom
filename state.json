@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-17",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-17-google-ftc-school-search-controls",
   "history": [
     {
       "cycle": "2026-11-12",

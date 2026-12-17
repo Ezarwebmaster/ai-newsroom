@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-17-google-ftc-school-search-controls",
+  "cycle": "2026-12-17",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "google",
+    "education",
+    "privacy",
+    "regulation"
+  ],
+  "primary_source": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
