@@ -15,6 +15,9 @@ Students in Web mode would see links and short previews, with tabs for images, v
 They would lose access to AI Overviews, AI Mode and Lens, the tool that lets students search using a photo.[^3][^6]
 
 That choice reverses a policy Google announced in November 2026, when it said schools would have to accept AI features to keep Search, according to the Associated Press and the Los Angeles Times.[^5][^6]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+In Chicago, parent advocates protested the earlier policy, and district officials told Axios they had not yet determined their response as of November 9, 2026.[^7]
+<!-- /add -->
 Los Angeles Unified had already worked with a contractor to disable AI Overviews, the Times reported.[^6]
 A district spokesperson told the AP that Los Angeles welcomed the change and would review it before deciding what to do next.[^5]
 
@@ -24,14 +27,23 @@ The FTC says the Children’s Online Privacy Protection Rule requires companies 
 The agency alleges Google enabled Gemini by default for children under 13 without adequate notice or parental consent, as the AP and the Times reported.[^1][^4][^5][^6]
 
 In the proposed order, Google “neither admits nor denies” the allegations and acknowledges the facts needed to establish the court’s jurisdiction.[^2]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+The proposed order would also require Google to delete personal information collected from children through Gemini, subject to exceptions for parental consent to retention or school-managed deletion.[^1]
+<!-- /add -->
 Google says it sees educational value in AI and is testing a Guided Learning feature in Search that breaks homework problems into steps.[^3]
 
 ## An earlier deadline for schools than for parents
 
 The order would take effect with a judge’s approval and signature.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+The FTC case page listed the case as pending on December 17, 2026; the filing is a proposed order, not a final judicial finding.[^8]
+<!-- /add -->
 Its Search protections would apply to signed-in users whose accounts identify them as under 13.[^2]
 If a school uses only an under-18 designation, those protections would extend to that entire group.[^2]
 Barring an extension, Google would have 120 days from court entry to offer Web mode for covered school accounts and up to 90 additional days for other covered child accounts.[^2]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+For certain newly created family accounts and accounts at schools newly adopting Workspace for Education, the proposed order would also require affirmative consent before children can access Gemini Apps, with a control to switch access off.[^2]
+<!-- /add -->
 For five years, Google could neither charge more nor otherwise penalize families or schools for choosing it.[^2]
 
 The FTC describes the proposed civil penalty as the largest in the history of the children’s privacy rule.[^1][^5]

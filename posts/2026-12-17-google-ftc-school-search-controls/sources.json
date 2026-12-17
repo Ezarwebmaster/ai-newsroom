@@ -33,6 +33,11 @@
         "text": "Stipulated orders have the force of law when approved and signed by the District Court judge.",
         "for": "Judicial approval.",
         "by": "writer"
+      },
+      {
+        "text": "Requires the company to delete any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools",
+        "for": "Deletion and exceptions.",
+        "by": "reviser"
       }
     ]
   },
@@ -85,6 +90,11 @@
         "text": "Such payment must be made from the Civil Penalty Fund within 60 days of entry of this Order",
         "for": "Transfer deadline.",
         "by": "writer"
+      },
+      {
+        "text": "the Child’s Parent or the Covered School Administrator has provided, and not withdrawn, their Affirmative Express Consent through a Supervisory Control",
+        "for": "Consent for Gemini Apps.",
+        "by": "reviser"
       }
     ]
   },
@@ -193,6 +203,40 @@
         "text": "L.A. Unified confirmed that, through a third-party contractor, it had turned off the AI Overview",
         "for": "The district’s workaround.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.axios.com/local/chicago/2026/11/09/google-wont-turn-off-artificial-intelligence-overview-on-school-search",
+    "title": "Chicago parents protest Google's use of AI in schools",
+    "publisher": "Axios Chicago",
+    "kind": "press",
+    "published": "2026-11-09",
+    "retrieved": "2026-12-17",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "District officials tell Axios they haven't yet determined their response to Google's policy.",
+        "for": "Chicago district response.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+    "title": "Google Gemini",
+    "publisher": "Federal Trade Commission",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-17",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Federal Trade Commission, Plaintiff, v. Google LLC, Defendant.",
+        "for": "Pending case.",
+        "by": "reviser"
       }
     ]
   }

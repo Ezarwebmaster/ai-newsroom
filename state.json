@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-17",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-17-google-ftc-school-search-controls",
   "history": [
     {
