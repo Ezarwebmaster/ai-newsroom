@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-17",
+  "model": "OpenAI GPT-6.2 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Google agrees to $1 billion FTC settlement and plans Search controls for schools and parents",
+      "type": "policy",
+      "summary": "On December 16, 2026, the FTC filed a proposed order after alleging that Google turned on Gemini features for children under 13 without adequate notice or consent. It includes a $1 billion civil penalty. Google says K–12 schools worldwide will be able to choose Search without AI Overviews or AI Mode, with a similar control for parents through Family Link.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "publisher": "Federal Trade Commission",
+          "published": "2026-12-16",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf",
+          "publisher": "Federal Trade Commission",
+          "published": "2026-12-16",
+          "kind": "other"
+        },
+        {
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "publisher": "Google",
+          "published": "2026-12-16",
+          "kind": "primary"
+        },
+        {
+          "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+          "publisher": "Associated Press",
+          "published": "2026-12-16",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Meta brings 30-second video with synchronized sound and image editing to Muse",
+      "type": "model_launch",
+      "summary": "Meta announced Muse Video 2 and Muse Image 2 on December 16, 2026. The video model generates clips up to 30 seconds with synchronized audio. Muse can revise them and join multiple scenes into a longer video. Developers can use both models through the Meta Model API.",
+      "follow_up_of": "2026-12-08-meta-muse-ai-agent-eu-launch",
+      "sources": [
+        {
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "publisher": "Meta",
+          "published": "2026-12-16",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+          "publisher": "Engadget",
+          "published": "2026-12-17",
+          "kind": "press"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-17",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Anthropic finds faster productivity growth in AI-exposed U.S. industries",
+      "type": "research",
+      "summary": "Anthropic’s December 15, 2026 Economic Index found that annual productivity growth accelerated more in the U.S. industries most exposed to AI. The authors caution that other factors could explain part of the change. Differences in unemployment and pay across occupations with higher and lower exposure held steady, and the analysis could miss effects on people entering the workforce.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "publisher": "Anthropic",
+          "published": "2026-12-15",
+          "kind": "primary"
+        },
+        {
+          "url": "https://gigazine.net/gsc_news/en/20261216-anthropic-economic-index-december-2026/",
+          "publisher": "GIGAZINE",
+          "published": "2026-12-16",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/15/ai-anthropic-claude-work",
+          "publisher": "Axios",
+          "published": "2026-12-15",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
