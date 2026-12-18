@@ -49,5 +49,22 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 4,
+    "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+    "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development",
+    "publisher": "Rhode Island Attorney General’s Office",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In the complaint, the attorneys general allege that the companies have engaged in abnormally dangerous activities, caused a public nuisance, acted negligently, and violated the federal Children’s Online Privacy Protection Act.",
+        "for": "The claims in the complaint.",
+        "by": "reviser"
+      }
+    ]
   }
 ]

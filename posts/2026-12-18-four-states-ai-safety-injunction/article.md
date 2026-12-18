@@ -12,6 +12,10 @@ For developers awaiting new models, the proposed safety checks could become a co
 The broader complaint also names entities associated with Alibaba, DeepSeek, Moonshot AI and Z.ai; the announced preliminary motion targets the U.S. companies.[^1]
 New Mexico’s announcement says the lawsuit seeks no financial penalties or restraint of commonly used commercial AI, focusing instead on models capable of large-scale harm through malfunction, misuse or their own actions.[^1]
 The restrictions are requests for court action, rather than obligations imposed by the filing.[^1]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+The Rhode Island attorney general says the complaint alleges negligence, public nuisance, abnormally dangerous activities and violations of the federal children’s online privacy law.[^4]
+The states also ask the court to limit reliance on AI to lead or fully replace people developing high-risk systems unless companies establish that the practice poses no meaningful public-safety risk.[^4]
+<!-- /add -->
 
 ## Outside inspections instead of voluntary assurances
 
@@ -20,6 +24,10 @@ The states want court-approved, company-funded monitors with access to systems, 
 
 NHPR reported that the lawsuit also seeks public safety-incident disclosures and protections against nondisclosure agreements that prevent employees from raising safety concerns.[^3]
 It seeks at least 10% of computing infrastructure for safety research, NHPR reported on December 16, 2026.[^3]
+<!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
+The Rhode Island announcement also says the states seek to secure high-risk systems against replication by other companies and escape from training environments.[^4]
+These are measures the attorneys general want the court to impose; the announcement describes a motion supported by expert and whistleblower declarations, not a judicial finding that the allegations are proven.[^4]
+<!-- /add -->
 
 New Hampshire Attorney General John Formella told reporters competitive pressures prevent companies from putting sufficient precautions in place on their own, NHPR reported.[^3]
 
