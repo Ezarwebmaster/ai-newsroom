@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-18",
+  "model": "OpenAI GPT-6.3 Astra",
+  "picked": 1,
+  "why": "Four states want a federal judge to require independent safety checks before five U.S. corporate groups can train or release new high-risk models. That could change when developers get access to those models. New Mexico’s announcement makes clear that the preliminary injunction request covers only part of a wider lawsuit that also names Chinese companies. This goes beyond the calls for legislation we covered on December 9, 2026. National and local reporting includes responses from both sides.",
+  "trend": [
+    {
+      "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+      "publisher": "The Washington Post",
+      "published": "2026-12-16"
+    },
+    {
+      "url": "https://www.nhpr.org/nh-news/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+      "publisher": "New Hampshire Public Radio",
+      "published": "2026-12-16"
+    },
+    {
+      "url": "https://rhodeislandcurrent.com/2026/12/16/rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-companies-seeking-safeguards/",
+      "publisher": "Rhode Island Current",
+      "published": "2026-12-16"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Anthropic offers up to $100 million to test Claude’s biology predictions. The catalog awaits experimental confirmation, making the first independent results a stronger occasion to revisit it."
+    },
+    {
+      "n": 3,
+      "why": "Mistral 5 Nano and Flash are available to download. Both are previews, and the modified license is of particular interest to a narrower audience of commercial hosts."
+    }
+  ]
+}
