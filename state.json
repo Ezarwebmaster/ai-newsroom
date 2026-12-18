@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-18-2",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-18-louisiana-gas-plants-meta-data-center",
   "history": [
     {
