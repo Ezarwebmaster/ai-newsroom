@@ -24,6 +24,9 @@ The states want court-approved, company-funded monitors with access to systems, 
 
 NHPR reported that the lawsuit also seeks public safety-incident disclosures and protections against nondisclosure agreements that prevent employees from raising safety concerns.[^3]
 It seeks at least 10% of computing infrastructure for safety research, NHPR reported on December 16, 2026.[^3]
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+The complaint specifies this percentage for safety research, while the states’ list of immediate demands in the preliminary motion omits it.[^3][^5]
+<!-- /add -->
 <!-- add role="reviser" model="OpenAI GPT-6.1 Terra" -->
 The Rhode Island announcement also says the states seek to secure high-risk systems against replication by other companies and escape from training environments.[^4]
 These are measures the attorneys general want the court to impose; the announcement describes a motion supported by expert and whistleblower declarations, not a judicial finding that the allegations are proven.[^4]
@@ -38,3 +41,16 @@ The claims remain allegations; the states are asking a court to intervene.[^1]
 
 Anthropic told AP it tests for dangerous capabilities before release, publishes findings and uses independent evaluators; OpenAI said it supports federal regulation and cited training pauses and withheld releases as safety measures.[^2]
 AP reported that the other U.S. defendants and three Chinese companies did not respond; DeepSeek could not be reached.[^2]
+<!-- add role="checker" model="OpenAI GPT-6.2 Astra" -->
+
+## When will the judge hear the states’ request?
+
+- The states asked to present evidence at a hearing, but their December 16 filings give no hearing date.[^5]
+- Cogent Law reported that responses to the motion were due December 30, 2026, leaving the judge to decide whether any interim restrictions should apply.[^5]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.2 Astra" -->
+- Rhode Island, Kentucky, New Mexico and New Hampshire sued AI developers in federal court over safety checks for new high-risk models.[^1][^3]
+- The states seek temporary restrictions on OpenAI, Anthropic, Google, SpaceX and Meta while the broader case also covers Chinese companies.[^1][^5]
+- Under the states’ proposal, the companies would fund independent monitors who could inspect models and interview staff before clearing high-risk systems.[^1][^4]
+<!-- /keypoints -->

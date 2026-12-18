@@ -17,7 +17,10 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Check the docket for any scheduling order or injunction ruling after the cited reports before publication.",
+    "Robot checks blocked screenshots for New Mexico DOJ, AP and Rhode Island AG. Their text was verified separately. NHPR and Cogent Law passages were captured."
+  ],
   "image_brief": null
 }

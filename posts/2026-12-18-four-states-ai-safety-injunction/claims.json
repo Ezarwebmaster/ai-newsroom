@@ -1,0 +1,337 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Four states sue AI companies to seek outside safety checks and limits on high-risk models",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      },
+      {
+        "source": 1,
+        "quote": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta"
+      }
+    ],
+    "note": "Complaint caption names four plaintiffs. Paragraph 13 requests outside assessment and restrictions."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "An expedited injunction request targets U.S. developers, while the broader complaint also names Chinese firms. The states want court-approved monitors to assess safety before new high-risk systems advance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta"
+      },
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      }
+    ],
+    "note": "Compared the defendants listed on the complaint with footnote 10 of the motion. The relief section calls for verification before training and release."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Rhode Island, Kentucky, New Mexico and New Hampshire sued major AI developers in federal court in Rhode Island on December 16, 2026, seeking independent safety oversight and restrictions on training and releasing new high-risk models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      }
+    ],
+    "note": "Confirmed the date, court and four plaintiffs on the complaint file stamp and caption, the requested pause in paragraph 13, and the filing in NHPR’s lead."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Their accompanying motion asks for an expedited preliminary injunction against OpenAI, Anthropic, Google, SpaceX and Meta until independent assessment shows the systems are reasonably safe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta"
+      }
+    ],
+    "note": "The rest of the sentence in the New Mexico release describes independent assessment and the reasonable-safety standard. The motion confirms the targets in footnote 10."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "For developers awaiting new models, the proposed safety checks could become a condition of further development and release if a judge grants the requested relief.",
+    "status": "derived",
+    "note": "A pause until independent verification, as requested in complaint paragraph 13, would condition access to new releases on that verification if ordered."
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "The broader complaint also names entities associated with Alibaba, DeepSeek, Moonshot AI and Z.ai; the announced preliminary motion targets the U.S. companies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta"
+      }
+    ],
+    "note": "Confirmed all four Chinese names in the complaint caption, and the five targets of the immediate request in footnote 10 of the motion."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "New Mexico’s announcement says the lawsuit seeks no financial penalties or restraint of commonly used commercial AI, focusing instead on models capable of large-scale harm through malfunction, misuse or their own actions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "no financial penalties and no restraint of commonly used commercial AI"
+      }
+    ],
+    "note": "The preceding sentence in New Mexico’s announcement identifies the three ways a high-risk model could cause harm."
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "The restrictions are requests for court action, rather than obligations imposed by the filing.",
+    "status": "derived",
+    "note": "Document 2 is a plaintiffs’ motion seeking judicial relief. Filing the motion does not grant that relief."
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "The Rhode Island attorney general says the complaint alleges negligence, public nuisance, abnormally dangerous activities and violations of the federal children’s online privacy law.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "In the complaint, the attorneys general allege that the companies have engaged in abnormally dangerous activities, caused a public nuisance, acted negligently, and violated the federal Children’s Online Privacy Protection Act."
+      }
+    ],
+    "note": "Checked the four counts against the filed complaint."
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "The states also ask the court to limit reliance on AI to lead or fully replace people developing high-risk systems unless companies establish that the practice poses no meaningful public-safety risk.",
+    "status": "derived",
+    "note": "Complaint paragraph 13, item 7, and the relief list in the Rhode Island announcement condition AI-led development on evidence about risk to public safety."
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "The states want court-approved, company-funded monitors with access to systems, personnel and information needed to assess model safety and development practices.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      }
+    ],
+    "note": "Both state releases describe access for safety and development assessments."
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "“AI companies should not be their own safety inspectors,” the attorneys general said.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI companies should not be their own safety inspectors"
+      }
+    ],
+    "note": "New Mexico attributes the joint statement to all four attorneys general."
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "NHPR reported that the lawsuit also seeks public safety-incident disclosures and protections against nondisclosure agreements that prevent employees from raising safety concerns.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "requiring public disclosures of any safety incidents and prohibiting nondisclosure agreements"
+      }
+    ],
+    "note": "NHPR explains that the agreements at issue would prevent employees from discussing safety concerns."
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "It seeks at least 10% of computing infrastructure for safety research, NHPR reported on December 16, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "dedicate at least 10% of computing infrastructure to safety research"
+      }
+    ],
+    "note": "NHPR’s publication date is December 16, 2026. The complaint’s prayer for relief includes the percentage in item 3(e)."
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "The complaint specifies this percentage for safety research, while the states’ list of immediate demands in the preliminary motion omits it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "dedicate at least 10% of computing infrastructure to safety research"
+      },
+      {
+        "source": 5,
+        "quote": "The 10% computing request isn't on that list."
+      }
+    ],
+    "note": "Compared the complaint’s prayer for relief, item 3(e), with the list at the end of Document 2."
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "The Rhode Island announcement also says the states seek to secure high-risk systems against replication by other companies and escape from training environments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "to prevent their replication by other AI companies and their escape from training environments"
+      }
+    ],
+    "note": "The Rhode Island announcement describes these as measures the states seek."
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "These are measures the attorneys general want the court to impose; the announcement describes a motion supported by expert and whistleblower declarations, not a judicial finding that the allegations are proven.",
+    "status": "derived",
+    "note": "The Rhode Island release describes the supporting declarations. Document 2 is a motion filed by plaintiffs, so it records no judicial finding."
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "New Hampshire Attorney General John Formella told reporters competitive pressures prevent companies from putting sufficient precautions in place on their own, NHPR reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "They can't unilaterally put them in place, company by company, because of competitive pressures,"
+      }
+    ],
+    "note": "NHPR quotes Formella’s comments to reporters."
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "AP and NHPR report the states’ allegation that companies are advancing dangerous technology without adequate safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "They can't unilaterally put them in place, company by company, because of competitive pressures,"
+      },
+      {
+        "source": 4,
+        "quote": "In the complaint, the attorneys general allege that the companies have engaged in abnormally dangerous activities, caused a public nuisance, acted negligently, and violated the federal Children’s Online Privacy Protection Act."
+      }
+    ],
+    "note": "Both the AP lead and NHPR’s account attribute the safety allegations to the states."
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "The claims remain allegations; the states are asking a court to intervene.",
+    "status": "derived",
+    "note": "The complaint states the plaintiffs’ allegations. The motion asks the judge to intervene."
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "Anthropic told AP it tests for dangerous capabilities before release, publishes findings and uses independent evaluators; OpenAI said it supports federal regulation and cited training pauses and withheld releases as safety measures.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "invites in independent evaluators to check its work"
+      },
+      {
+        "source": 2,
+        "quote": "not releasing a model because it didn’t meet the company’s safety expectations"
+      }
+    ],
+    "note": "AP also reports Anthropic’s reference to testing and published findings and OpenAI’s statements about training pauses and federal regulation."
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "AP reported that the other U.S. defendants and three Chinese companies did not respond; DeepSeek could not be reached.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The other U.S. companies didn’t respond to requests for comment"
+      }
+    ],
+    "note": "AP’s next clause reports three unanswered requests to Chinese firms, and the next sentence says DeepSeek could not be reached."
+  },
+  {
+    "id": 23,
+    "line": 48,
+    "claim": "The states asked to present evidence at a hearing, but their December 16 filings give no hearing date.",
+    "status": "absence",
+    "note": "The motion requests expedited consideration and an evidentiary hearing, but supplies no hearing date. Cogent Law expressly confines that observation to the December 16 materials."
+  },
+  {
+    "id": 24,
+    "line": 49,
+    "claim": "Cogent Law reported that responses to the motion were due December 30, 2026, leaving the judge to decide whether any interim restrictions should apply.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The court's docket lists responses to the injunction motion as due by December 30, 2026."
+      }
+    ],
+    "note": "The stated deadline is for briefs responding to the request. It does not specify a hearing or decision date."
+  },
+  {
+    "id": 25,
+    "line": 53,
+    "claim": "Rhode Island, Kentucky, New Mexico and New Hampshire sued AI developers in federal court over safety checks for new high-risk models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      }
+    ],
+    "note": "The caption and court stamp of Document 1 confirm the plaintiffs and venue. NHPR and the two attorneys general’s offices report the relief sought."
+  },
+  {
+    "id": 26,
+    "line": 54,
+    "claim": "The states seek temporary restrictions on OpenAI, Anthropic, Google, SpaceX and Meta while the broader case also covers Chinese companies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta"
+      }
+    ],
+    "note": "Cross-checked footnote 10 of the motion and the parties in the complaint caption."
+  },
+  {
+    "id": 27,
+    "line": 55,
+    "claim": "Under the states’ proposal, the companies would fund independent monitors who could inspect models and interview staff before clearing high-risk systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "court-approved, company-funded, monitors with access to the systems, personnel, and information"
+      }
+    ],
+    "note": "Both official releases say the monitors should have access to personnel and systems to verify safety."
+  }
+]

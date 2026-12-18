@@ -13,6 +13,16 @@
         "text": "AI companies should not be their own safety inspectors",
         "for": "The attorneys general’s stated rationale.",
         "by": "writer"
+      },
+      {
+        "text": "The motion, directed at OpenAI, Anthropic, Google, SpaceX, and Meta",
+        "for": "The five companies targeted by the preliminary motion.",
+        "by": "checker"
+      },
+      {
+        "text": "no financial penalties and no restraint of commonly used commercial AI",
+        "for": "Scope of relief.",
+        "by": "checker"
       }
     ]
   },
@@ -30,6 +40,16 @@
         "text": "The other U.S. companies didn’t respond to requests for comment",
         "for": "Right of reply reported by AP.",
         "by": "writer"
+      },
+      {
+        "text": "invites in independent evaluators to check its work",
+        "for": "Anthropic’s description of evaluation.",
+        "by": "checker"
+      },
+      {
+        "text": "not releasing a model because it didn’t meet the company’s safety expectations",
+        "for": "OpenAI’s account of a withheld release.",
+        "by": "checker"
       }
     ]
   },
@@ -47,6 +67,16 @@
         "text": "They can't unilaterally put them in place, company by company, because of competitive pressures,",
         "for": "Formella’s explanation for seeking outside intervention.",
         "by": "writer"
+      },
+      {
+        "text": "dedicate at least 10% of computing infrastructure to safety research",
+        "for": "The minimum allocation sought in the complaint.",
+        "by": "checker"
+      },
+      {
+        "text": "requiring public disclosures of any safety incidents and prohibiting nondisclosure agreements",
+        "for": "Proposed incident reporting and whistleblower protection.",
+        "by": "checker"
       }
     ]
   },
@@ -64,6 +94,38 @@
         "text": "In the complaint, the attorneys general allege that the companies have engaged in abnormally dangerous activities, caused a public nuisance, acted negligently, and violated the federal Children’s Online Privacy Protection Act.",
         "for": "The claims in the complaint.",
         "by": "reviser"
+      },
+      {
+        "text": "court-approved, company-funded, monitors with access to the systems, personnel, and information",
+        "for": "Appointment, funding and access.",
+        "by": "checker"
+      },
+      {
+        "text": "to prevent their replication by other AI companies and their escape from training environments",
+        "for": "Scope of the proposed security measures.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://cogentlaw.com/latest-news/four-states-sue-ai-companies-high-risk-ai",
+    "title": "Four States Sue AI Companies Over High-Risk AI",
+    "publisher": "Cogent Law",
+    "kind": "other",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-18",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "The 10% computing request isn't on that list.",
+        "for": "The preliminary motion omits the percentage specified in the complaint.",
+        "by": "checker"
+      },
+      {
+        "text": "The court's docket lists responses to the injunction motion as due by December 30, 2026.",
+        "for": "The response deadline reported in the docket analysis.",
+        "by": "checker"
       }
     ]
   }
