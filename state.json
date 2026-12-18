@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-18-2",
-  "next": "checker",
-  "post": "2026-12-18-louisiana-gas-plants-meta-data-center",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -397,6 +397,12 @@
     {
       "cycle": "2026-12-18",
       "post": "2026-12-18-four-states-ai-safety-injunction",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-18-2",
+      "post": "2026-12-18-louisiana-gas-plants-meta-data-center",
       "kind": "story",
       "status": "ready"
     }

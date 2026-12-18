@@ -1,0 +1,473 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "The commission voted 4-1 to approve seven gas plants for Meta's Richland Parish data center.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "voted 4-1 on Wednesday to approve Entergy Louisiana’s $16 billion Project Evest, including seven new gas plants"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Entergy says the seven units add about 5,300 MW and the 20-year minimum bill protects other customers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "approximately 5,300 megawatts"
+      },
+      {
+        "source": 1,
+        "quote": "minimum bill obligations for 20 years"
+      }
+    ],
+    "note": "Attributed to Entergy; critics' view from WWNO's Alliance quote."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The 4-1 vote took place on December 16, 2026 and covered seven gas plants and three batteries.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "voted 4-1 Wednesday (Dec. 16)"
+      },
+      {
+        "source": 1,
+        "quote": "seven additional generation units and three batteries"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Entergy said the units provide about 5,300 MW.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "approximately 5,300 megawatts of new generating capacity"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Project Evest costs $16 billion and includes a substation and more than 250 miles of transmission.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "$16 billion Project Evest"
+      },
+      {
+        "source": 2,
+        "quote": "more than 250 miles of new transmission lines"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Evest signed the 20-year contract; Entergy owns the assets in rate base.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The 20-year contract with Entergy was signed by Meta’s subsidiary, Evest."
+      },
+      {
+        "source": 2,
+        "quote": "which will go into the rate base"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "Entergy says 20-year minimum bills ensure Meta revenue exceeds incremental cost.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "minimum bill obligations for 20 years to ensure that revenue received from Meta will exceed the cost of incremental resources"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Hand said the minimum bill applies even if Meta uses no power.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "if they never use one electron"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "Entergy projects more than $4 billion in benefits over two decades and about $100 a year for residential customers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "more than $4 billion in projected benefits"
+      },
+      {
+        "source": 1,
+        "quote": "$4 billion in benefits for other customers over two decades"
+      },
+      {
+        "source": 1,
+        "quote": "roughly $100 per year"
+      }
+    ],
+    "note": "Company projection, attributed to Entergy."
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "Meta contributes $3 million a year to The Power to Care, matched by shareholders.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "annual $3 million contribution from Meta to The Power to Care program, which Entergy shareholders will match"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "Separate approval of the 1.26 GW Cottonwood acquisition, eventually under $1 a month thanks to Meta contributions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "acquire the 1.26 GW gas-fired Cottonwood Generating Facility in Texas"
+      },
+      {
+        "source": 1,
+        "quote": "less than $1 per month"
+      },
+      {
+        "source": 1,
+        "quote": "thanks to Meta contributions"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "WWL: Meta would pay $13 billion for turbines and $3 billion for power lines.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Meta will pay the $13 billion to build the turbines and another $3 billion for the power lines"
+      }
+    ],
+    "note": "WWL's characterization; Utility Dive says Entergy owns the plants in rate base, so readers should treat it as WWL's summary."
+  },
+  {
+    "id": 13,
+    "line": 22,
+    "claim": "Hand said Meta's contribution in aid of construction exceeds $4 billion and customers will never see that cost.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "a contribution in aid of construction that exceeds $4 billion"
+      },
+      {
+        "source": 2,
+        "quote": "a cost that customers will never see"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "Skrmetta said the project is expected to create 55,000 jobs and $2.5 billion in state revenue over two years.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "expected to create 55,000 jobs and $2.5 billion in new state revenue over the next two years"
+      }
+    ],
+    "note": "Projection by the chairman, attributed."
+  },
+  {
+    "id": 15,
+    "line": 30,
+    "claim": "Lewis cast the lone vote against both approvals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the lone dissenter in both decisions"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 33,
+    "claim": "Lewis favored the economic benefits and cited secured commitments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "in favor of the economic benefits presented by Project Evest"
+      },
+      {
+        "source": 2,
+        "quote": "quarterly construction monitoring reports on schedule and cost"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 35,
+    "claim": "Lewis cited a roughly $31 million shortfall and $3.85 billion stranded-asset exposure after the 20-year term.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "roughly around $31 million dollars short of the modeled incremental revenue requirements"
+      },
+      {
+        "source": 2,
+        "quote": "stranded asset exposure of $3.85 billion"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 37,
+    "claim": "Lewis objected to self-building seven gas units on a compressed timeline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "pursued on a compressed timeline to self-build seven combined gas units"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "Sisung, a consultant for staff, acknowledged the shortfall but called it small.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Robert Lane Sisung, a consultant who spoke on behalf of commission staff"
+      },
+      {
+        "source": 2,
+        "quote": "called it a “very small difference”"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "Staff found a $480 million ratepayer benefit even in the worst case.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "$480 million benefit for ratepayers even in the worst-case scenario"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 44,
+    "claim": "More than 60 people signed up to speak; a majority urged rejection, delay or phasing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "more than 60 people signed up to speak"
+      },
+      {
+        "source": 4,
+        "quote": "A majority of the speakers urged commissioners to reject the proposal"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 46,
+    "claim": "The meeting was in Shreveport.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "public comment in Shreveport"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 50,
+    "claim": "The Sierra Club moved on December 16, 2026 to reopen the record.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 2,
+        "quote": "On Wednesday, the Sierra Club moved to reopen the record"
+      }
+    ],
+    "note": "Utility Dive (published Dec. 17, 2026) says Wednesday, the day of the vote, which WWNO dates Dec. 16."
+  },
+  {
+    "id": 24,
+    "line": 54,
+    "claim": "Earthjustice called the approval a rubber stamp and cited the $15 billion cost.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "rubber-stamped"
+      },
+      {
+        "source": 6,
+        "quote": "the $15 billion cost of all the assets"
+      }
+    ],
+    "note": "Earthjustice's $15 billion covers 'all the assets'; Utility Dive and WWL give $16 billion for Project Evest."
+  },
+  {
+    "id": 25,
+    "line": 55,
+    "claim": "The vote followed an eight-month expedited timeline requested by Meta and Entergy.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "expedited eight-month approval timeline requested by Meta"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 58,
+    "claim": "On September 28, 2026 Earthjustice said it was asking a civil court to reverse the commission's rejection of an ALJ order.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Civil District Court for the 19th Judicial District to reverse the LPSC"
+      },
+      {
+        "source": 7,
+        "quote": "order requiring Meta to hand over critical information"
+      }
+    ],
+    "note": "Release dated September 28, 2026 on its page."
+  },
+  {
+    "id": 27,
+    "line": 64,
+    "claim": "Earthjustice estimates Cottonwood at about $4 a month in year one; Entergy gives eventual under $1.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "about $4 per month in the first year after the purchase"
+      },
+      {
+        "source": 1,
+        "quote": "less than $1 per month"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 65,
+    "claim": "Landowners denied intervention asked the 19th Judicial District Court for a preliminary injunction.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The same landowners also asked the 19th Judicial District Court for a preliminary injunction"
+      }
+    ],
+    "note": "No hearing date in any source read."
+  },
+  {
+    "id": 29,
+    "line": 66,
+    "claim": "No source gives an in-service date for the units or the data center.",
+    "status": "absence",
+    "note": "Read Entergy, Utility Dive, WWNO, KALB, WWL and Earthjustice pages; none gives one."
+  },
+  {
+    "id": 30,
+    "line": 70,
+    "claim": "Key point 1: 4-1 vote on December 16, 2026, seven plants, three batteries, about 5,300 MW.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "seven additional generation units and three batteries"
+      },
+      {
+        "source": 1,
+        "quote": "approximately 5,300 megawatts"
+      },
+      {
+        "source": 3,
+        "quote": "voted 4-1 Wednesday (Dec. 16)"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 71,
+    "claim": "Key point 2: Entergy's more than $4 billion projection and staff's $480 million worst-case benefit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "more than $4 billion in projected benefits"
+      },
+      {
+        "source": 2,
+        "quote": "$480 million benefit for ratepayers even in the worst-case scenario"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 72,
+    "claim": "Key point 3: Lewis's dissent figures and opponents' cost-risk warning.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the lone dissenter in both decisions"
+      },
+      {
+        "source": 2,
+        "quote": "stranded asset exposure of $3.85 billion"
+      },
+      {
+        "source": 4,
+        "quote": "residents could be left paying for the plants if Meta changes course"
+      }
+    ]
+  }
+]
