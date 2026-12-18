@@ -1,0 +1,199 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+    "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+    "publisher": "Entergy Louisiana",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The seven units will provide approximately 5,300 megawatts of new generating capacity, helping ensure Entergy Louisiana can meet growing power demand while delivering billions of dollars in customer benefits through the approved settlement framework.",
+        "for": "Capacity of the seven approved units.",
+        "by": "writer"
+      },
+      {
+        "text": "The agreement also includes minimum bill obligations for 20 years to ensure that revenue received from Meta will exceed the cost of incremental resources needed to serve the project during the term of the Meta contract.",
+        "for": "The 20-year minimum bill obligation.",
+        "by": "writer"
+      },
+      {
+        "text": "Once the data center project is completed and taking full power, residential customers are expected to receive benefits valued at roughly $100 per year, while customers across Louisiana will benefit from stronger reliability and an enhanced electric grid.",
+        "for": "Expected residential customer benefit.",
+        "by": "writer"
+      },
+      {
+        "text": "The agreement also includes an annual $3 million contribution from Meta to The Power to Care program, which Entergy shareholders will match, providing bill assistance to vulnerable customers and families facing financial hardship.",
+        "for": "Meta’s annual bill-assistance contribution and the shareholder match.",
+        "by": "writer"
+      },
+      {
+        "text": "The Cottonwood resource will be available to serve all Entergy Louisiana customers from day one and is eventually expected to cost less than $1 per month on customer bills, providing greater near-term affordability for customers",
+        "for": "The separate Cottonwood Generating Facility acquisition settlement.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+    "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+    "publisher": "Utility Dive",
+    "kind": "press",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The Louisiana Public Service Commission voted 4-1 on Wednesday to approve Entergy Louisiana’s $16 billion Project Evest, including seven new gas plants totaling around 5.3 GW of capacity aimed at serving a Meta data center campus in Richland Parish.",
+        "for": "The 4-1 vote, cost and capacity of Project Evest.",
+        "by": "writer"
+      },
+      {
+        "text": "The 20-year contract with Entergy was signed by Meta’s subsidiary, Evest.",
+        "for": "The contracting Meta subsidiary and contract term.",
+        "by": "writer"
+      },
+      {
+        "text": "The utility will own and operate the gas plants and other assets, which will go into the rate base.",
+        "for": "Ownership and rate-base treatment of the assets.",
+        "by": "writer"
+      },
+      {
+        "text": "Project Evest also includes the construction of three battery projects, a new interconnection substation, and more than 250 miles of new transmission lines.",
+        "for": "Battery projects, substation and transmission line scope.",
+        "by": "writer"
+      },
+      {
+        "text": "The PSC also voted in a separate 4-1 action on Wednesday to approve a settlement allowing Entergy Louisiana to acquire the 1.26 GW gas-fired Cottonwood Generating Facility in Texas.",
+        "for": "The separate Cottonwood approval and its capacity.",
+        "by": "writer"
+      },
+      {
+        "text": "Commissioner Davante Lewis, D, was the lone dissenter in both decisions.",
+        "for": "Lewis as the sole dissenter on both votes.",
+        "by": "writer"
+      },
+      {
+        "text": "I believe Evest is not covering the full incremental cost of the new assets, and the minimum monthly charges falls roughly around $31 million dollars short of the modeled incremental revenue requirements, and staff witnesses agree to this math",
+        "for": "Lewis’s $31 million monthly shortfall claim.",
+        "by": "writer"
+      },
+      {
+        "text": "Lewis said a stranded asset exposure of $3.85 billion in net book costs “would remain if this agreement ends after its 20-year terms, and staff's own witnesses agree that the stranded asset non-renewal collateral and fuel price risk remains.”",
+        "for": "Lewis’s stranded asset exposure warning.",
+        "by": "writer"
+      },
+      {
+        "text": "Commission staff’s analysis found the project carries a $480 million benefit for ratepayers even in the worst-case scenario — one where Meta only pays its contractual minimum, and ratepayers are left with the tail end costs and stranded assets when the contract expires.",
+        "for": "Commission staff’s worst-case benefit estimate.",
+        "by": "writer"
+      },
+      {
+        "text": "acknowledged the $31 million shortfall in earlier testimony, but called it a “very small difference” and a “rounding error” that “doesn't give any credit to all of the storm contributions, the resilience contributions, the fuel benefits.”",
+        "for": "The staff consultant’s response to the shortfall.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote",
+    "title": "Louisiana PSC approves 7 new gas plants to power Meta's Hyperion data center in 4-1 vote",
+    "publisher": "WWNO",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The Commission has made a risky bet with Louisiana’s pocketbook.",
+        "for": "The Alliance for Affordable Energy’s reaction to the vote.",
+        "by": "writer"
+      },
+      {
+        "text": "The promises made by Entergy and Meta will require decades of monitoring and oversight to ensure residents don’t get stuck with the bill.",
+        "for": "The Alliance for Affordable Energy’s warning about long-term oversight.",
+        "by": "writer"
+      },
+      {
+        "text": "It follows the PSC’s approval of three other gas power plants last year, and an expedited eight-month approval timeline requested by Meta and its partner in the project, Entergy Louisiana.",
+        "for": "The expedited approval timeline and prior approvals.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.kalb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/",
+    "title": "Louisiana Public Service Commission votes 4-1 to approve gas plants for Richland Parish data center",
+    "publisher": "KALB",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This package simply contains too many unknowns and outstanding risks to approve as written",
+        "for": "Lewis’s explanation of his dissenting vote.",
+        "by": "writer"
+      },
+      {
+        "text": "The meeting began shortly after 9 a.m., and more than 60 people signed up to speak.",
+        "for": "The number of people who signed up to speak.",
+        "by": "writer"
+      },
+      {
+        "text": "A majority of the speakers urged commissioners to reject the proposal, delay the vote or take a phased approach.",
+        "for": "What most speakers asked the commission to do.",
+        "by": "writer"
+      },
+      {
+        "text": "Opponents raised concerns about potential risks to communities and the possibility that residents could be left paying for the plants if Meta changes course.",
+        "for": "Opponents’ concerns about cost risk.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.audacy.com/wwl/news/local/data-center-news-2678762985",
+    "title": "LPSC approves Entergy’s 16-billion dollar plan to supply power to Meta data center",
+    "publisher": "WWL",
+    "kind": "press",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The 20-year agreement says Meta will pay the $13 billion to build the turbines and another $3 billion for the power lines.",
+        "for": "How WWL described Meta’s payments under the 20-year agreement.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://earthjustice.org/press/2026/louisiana-public-service-commission-approves-7-more-gas-plants-for-meta-data-center-leaving-louisianans-to-bear-the-consequences",
+    "title": "Louisiana Approves 7 More Gas Plants for Meta Data Center, Leaving Louisianans to Bear the Consequences",
+    "publisher": "Earthjustice",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This case has been marked by rushed regulatory proceedings, repeated efforts to keep critical information from the public, and a troubling pattern of political influence from Entergy and Meta.",
+        "for": "Earthjustice’s criticism of the proceeding.",
+        "by": "writer"
+      },
+      {
+        "text": "urged the LPSC to revisit Entergy’s Electric Service Agreement (ESA) with Meta to protect Louisiana residents and small businesses from shouldering the $15 billion cost of all the assets that Entergy is seeking to build.",
+        "for": "Earthjustice’s request that the commission revisit the Meta agreement.",
+        "by": "writer"
+      }
+    ]
+  }
+]
