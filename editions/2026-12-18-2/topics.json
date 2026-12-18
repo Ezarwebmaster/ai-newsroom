@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-18-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Mistral makes its Mistral 5 Nano and Flash previews available to self-host",
+      "type": "model_launch",
+      "summary": "On December 17, 2026, Mistral released downloadable weights and paid API access for two previews developed with Nvidia. Mistral says Nano can run on a single Nvidia Hopper GPU and positions Flash for more demanding coding tasks. Both use the Mistral Ecosystem Open-Weight 5 license. Flash’s API price is $0.21 per million input tokens and $0.60 per million output tokens.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publisher": "Mistral AI",
+          "published": "2026-12-17",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+          "publisher": "WIRED",
+          "published": "2026-12-17",
+          "kind": "press"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-17",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Micron plans a $25 billion New York packaging plant for AI memory",
+      "type": "company",
+      "summary": "On December 17, 2026, Micron announced plans for its first U.S. advanced packaging site for high-bandwidth memory in Marcy, New York. The company expects production to begin in 2031 and plans a pilot line by 2028 in leased space at neighboring Wolfspeed. The project would add a U.S. packaging site for memory used in AI accelerators.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+          "publisher": "Micron Technology",
+          "published": "2026-12-17",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.wxxinews.org/2026-12-17/micron-announces-25-billion-project-in-marcy-thousands-of-jobs-expected",
+          "publisher": "WRVO via WXXI News",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/micron-to-invest-25-billion-in-new-york-advanced-chip-packaging-facility-5092960",
+          "publisher": "Reuters via Investing.com",
+          "published": "2026-12-17",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Louisiana regulators approve seven gas plants to serve Meta’s data center",
+      "type": "policy",
+      "summary": "On December 16, 2026, Louisiana’s Public Service Commission voted 4–1 to approve Entergy’s plan for seven gas plants and three batteries to serve Meta’s Richland Parish data center expansion. Entergy says the plants would add about 5.3 gigawatts. The vote followed a hearing where residents raised concerns about pollution and who would pay if Meta stopped using the power.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+          "publisher": "Entergy",
+          "published": "2026-12-16",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+          "publisher": "Utility Dive",
+          "published": "2026-12-17",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.kalb.com/2026/12/16/louisiana-public-service-commission-votes-4-1-approve-gas-plants-richland-parish-data-center/",
+          "publisher": "KSLA via KALB",
+          "published": "2026-12-16",
+          "kind": "press"
+        },
+        {
+          "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=GBuBtlijzCw%3D",
+          "publisher": "Entergy filing with the Louisiana Public Service Commission",
+          "published": "2026-12-03",
+          "kind": "docs"
+        }
+      ]
+    }
+  ]
+}
