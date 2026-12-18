@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+    "title": "Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices",
+    "publisher": "New Mexico Department of Justice",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "AI companies should not be their own safety inspectors",
+        "for": "The attorneys general’s stated rationale.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+    "title": "4 states sue AI companies to require safety measures before release of high-risk models",
+    "publisher": "Associated Press",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The other U.S. companies didn’t respond to requests for comment",
+        "for": "Right of reply reported by AP.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.nhpr.org/nh-news/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+    "title": "They don’t have appropriate precautions: NH among states suing AI companies over safety",
+    "publisher": "New Hampshire Public Radio",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-18",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "They can't unilaterally put them in place, company by company, because of competitive pressures,",
+        "for": "Formella’s explanation for seeking outside intervention.",
+        "by": "writer"
+      }
+    ]
+  }
+]

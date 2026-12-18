@@ -1,0 +1,32 @@
+---
+title: "Four states sue AI companies to seek outside safety checks and limits on high-risk models"
+dek: "An expedited injunction request targets U.S. developers, while the broader complaint also names Chinese firms. The states want court-approved monitors to assess safety before new high-risk systems advance."
+---
+
+Rhode Island, Kentucky, New Mexico and New Hampshire sued major AI developers in federal court in Rhode Island on December 16, 2026, seeking independent safety oversight and restrictions on training and releasing new high-risk models.[^3]
+Their accompanying motion asks for an expedited preliminary injunction against OpenAI, Anthropic, Google, SpaceX and Meta until independent assessment shows the systems are reasonably safe.[^1]
+For developers awaiting new models, the proposed safety checks could become a condition of further development and release if a judge grants the requested relief.[^3]
+
+## The immediate motion has a narrower target
+
+The broader complaint also names entities associated with Alibaba, DeepSeek, Moonshot AI and Z.ai; the announced preliminary motion targets the U.S. companies.[^1]
+New Mexico’s announcement says the lawsuit seeks no financial penalties or restraint of commonly used commercial AI, focusing instead on models capable of large-scale harm through malfunction, misuse or their own actions.[^1]
+The restrictions are requests for court action, rather than obligations imposed by the filing.[^1]
+
+## Outside inspections instead of voluntary assurances
+
+The states want court-approved, company-funded monitors with access to systems, personnel and information needed to assess model safety and development practices.[^1]
+“AI companies should not be their own safety inspectors,” the attorneys general said.[^1]
+
+NHPR reported that the lawsuit also seeks public safety-incident disclosures and protections against nondisclosure agreements that prevent employees from raising safety concerns.[^3]
+It seeks at least 10% of computing infrastructure for safety research, NHPR reported on December 16, 2026.[^3]
+
+New Hampshire Attorney General John Formella told reporters competitive pressures prevent companies from putting sufficient precautions in place on their own, NHPR reported.[^3]
+
+## Companies point to testing and withheld releases
+
+AP and NHPR report the states’ allegation that companies are advancing dangerous technology without adequate safeguards.[^2][^3]
+The claims remain allegations; the states are asking a court to intervene.[^1]
+
+Anthropic told AP it tests for dangerous capabilities before release, publishes findings and uses independent evaluators; OpenAI said it supports federal regulation and cited training pauses and withheld releases as safety measures.[^2]
+AP reported that the other U.S. defendants and three Chinese companies did not respond; DeepSeek could not be reached.[^2]
