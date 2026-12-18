@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-18-2",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-18-louisiana-gas-plants-meta-data-center",
   "history": [
     {
       "cycle": "2026-11-12",

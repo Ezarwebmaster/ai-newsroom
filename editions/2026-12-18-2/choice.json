@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-18-2",
+  "model": "Xiaomi MiMo-V2.6-Flash",
+  "picked": 3,
+  "why": "On December 16, 2026 Louisiana regulators voted 4-1 to let Entergy build seven gas units and three batteries, about 5,300 megawatts, for Meta's Richland Parish data center, fixing for 20 years who pays for the power behind AI compute. Entergy's release gives the settlement terms, and Bloomberg Law, WWL and DataCenterDynamics all reported the vote this week. No energy-regulation story appears in the last 14 days.",
+  "trend": [
+    {
+      "url": "https://news.bloomberglaw.com/ip-law/meta-wins-louisiana-approval-to-power-its-biggest-data-center",
+      "publisher": "Bloomberg Law",
+      "published": "2026-12-16"
+    },
+    {
+      "url": "https://www.audacy.com/wwl/news/local/data-center-news-2678762985",
+      "publisher": "WWL New Orleans",
+      "published": "2026-12-17"
+    },
+    {
+      "url": "https://datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish",
+      "publisher": "DataCenterDynamics",
+      "published": "2026-12-17"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Mistral's own preview announcement, a third model launch in six days after GPT-6.3 and DeepSeek V4.1 Flash; it can feed the weekly recap."
+    },
+    {
+      "n": 2,
+      "why": "Micron's own investor release with HBM packaging starting in 2031: a planned plant, no decision or dispute this week, so it can wait."
+    }
+  ]
+}

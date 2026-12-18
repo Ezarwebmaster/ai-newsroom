@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-18-louisiana-gas-plants-meta-data-center",
+  "cycle": "2026-12-18-2",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "meta",
+    "data-centers",
+    "energy",
+    "regulation"
+  ],
+  "primary_source": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
