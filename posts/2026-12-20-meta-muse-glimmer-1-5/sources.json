@@ -248,5 +248,27 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 7,
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "title": "Muse Glimmer 1.5",
+    "publisher": "Meta",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Speed up inference by using a smaller, faster draft model to propose candidate tokens that the full model verifies.",
+        "for": "How speculative decoding works.",
+        "by": "reviser"
+      },
+      {
+        "text": "Run on your machine with llama.cpp, a C/C++ inference engine that supports CPU, mixed CPU/GPU and full GPU execution.",
+        "for": "Local deployment options.",
+        "by": "reviser"
+      }
+    ]
   }
 ]
