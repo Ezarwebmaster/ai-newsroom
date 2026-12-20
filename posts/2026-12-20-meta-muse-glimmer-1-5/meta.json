@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-20-meta-muse-glimmer-1-5",
+  "cycle": "2026-12-20-3",
+  "kind": "story",
+  "type": "open_source",
+  "category": "open-source",
+  "tags": [
+    "meta",
+    "open-weights",
+    "coding",
+    "agents"
+  ],
+  "primary_source": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-20-3",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "Meta released Apache 2.0 weights for a coding model that can run on supported Macs and single-GPU PCs. For teams deciding whether to run coding tools locally, the immediate question is how much memory and time real tasks take. Atomic Chat compared its own quantized builds, and AI解読局 tested bug fixing, long-context retrieval and memory on an A100. Those reports give the writer a way to assess Meta’s launch claims.",
+  "trend": [
+    {
+      "url": "https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-locally",
+      "publisher": "Atomic Chat",
+      "published": "2026-12-19"
+    },
+    {
+      "url": "https://media.proplyd-ai.com/articles/muse-glimmer/",
+      "publisher": "AI解読局",
+      "published": "2026-12-20"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Google reports expert checks and formal verification. The newsroom covered AI-generated proofs on December 14, so Cogentic can wait for outside assessment of the new results."
+    },
+    {
+      "n": 3,
+      "why": "OpenAI’s study measures oversight among its own researchers. The findings can wait for a story that compares how other teams track the decisions their agents make."
+    }
+  ]
+}
