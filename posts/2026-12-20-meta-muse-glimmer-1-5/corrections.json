@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"Meta's 29.6-billion-parameter multimodal model pairs a 1-million-token context window with 4-bit quantization and a local inference engine, while independent tests on December 18–20, 2026 examine its speed, memory use and accuracy.\"",
+    "new": "dek: \"Meta's 29.6-billion-parameter multimodal model pairs a 1-million-token context window with 4-bit quantization and a local inference engine, while independent tests published on December 19 and 20, 2026 examine its speed, memory use and accuracy.\"",
+    "why": "December 18 is Meta's release date, not a test date; the two independent tests are dated December 19 and 20.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "December 19, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "2026年12月20日"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 7,
+    "old": "Built by Meta Superintelligence Labs on the same 29.6-billion-parameter dense architecture as Muse Glimmer 1.0, it adds a roughly 1.8-billion-parameter perception encoder for text, image and video inputs, has a February 28, 2026 knowledge cutoff and lacks audio support.[^2]",
+    "new": "Built on the Muse Glimmer 1.0 architecture, the model has about 29.6 billion parameters in a dense design, adds a roughly 1.8-billion-parameter perception encoder for text, image and video inputs, has a February 28, 2026 knowledge cutoff and lacks audio support.[^2]",
+    "why": "The card says the model is built on the Muse Glimmer 1.0 architecture; it gives no parameter count for 1.0. No quoted passage names Meta Superintelligence Labs, so that attribution is dropped.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities"
+      },
+      {
+        "source": 2,
+        "quote": "Total Parameters ~29.6B"
+      },
+      {
+        "source": 2,
+        "quote": "Perception encoder ~1.8B param ViT-G/14, 50 layers, width 1536, patch size 14"
+      },
+      {
+        "source": 2,
+        "quote": "Supported modalities Input: text + image + video, Output: text"
+      },
+      {
+        "source": 2,
+        "quote": "Knowledge cutoff 2026-02-28"
+      },
+      {
+        "source": 2,
+        "quote": "Audio input/output is not supported."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 29,
+    "old": "In December 20, 2026 tests on a 40 GB Nvidia A100 using a 4-bit GGUF build, the Japanese outlet AI解読局 measured 167.9 tokens per second with DFlash-2, up from 52.0 without drafting but below the 218.8 tokens per second on Meta's A100 chart.[^4][^1]",
+    "new": "In a test published on December 20, 2026 on a 40 GB Nvidia A100, the Japanese outlet AI解読局 measured 167.9 tokens per second with DFlash-2, up from 52.0 without drafting but below the 218.8 tokens per second on Meta's A100 chart.[^4][^1]",
+    "why": "The outlet dates its article December 20 and gives no separate test day. The quantization of the tested build is not quotable from the page, so it is dropped.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "2026年12月20日"
+      },
+      {
+        "source": 4,
+        "quote": "Glimmer 1.5（DFlash-2あり） 167.9トークン/秒"
+      },
+      {
+        "source": 4,
+        "quote": "Glimmer 1.5（下書きなし） 52.0トークン/秒"
+      },
+      {
+        "source": 4,
+        "quote": "ColabのA100 40GB"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 35,
+    "old": "Meta also open-sourced `muse-inference` on GitHub, a local server using PyTorch, ExecuTorch and Helion that supports Apple silicon on macOS 26.2 or newer and Linux with Nvidia CUDA 13.2 or AMD ROCm 10.0, omitting Windows.[^1][^5]",
+    "new": "Meta also open-sourced `muse-inference` on GitHub, a local server built on ExecuTorch and Helion that supports Apple silicon on macOS 26.2 or newer and Linux with Nvidia CUDA 13.2 or AMD ROCm 10.0, omitting Windows.[^1][^5]",
+    "why": "The muse-inference README names ExecuTorch and Helion; it does not mention PyTorch.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "For CUDA, export directly with ExecuTorch and keep"
+      },
+      {
+        "source": 5,
+        "quote": "The worker uses the model’s Helion prefill kernels"
+      },
+      {
+        "source": 5,
+        "quote": "You need macOS 26.2 or newer on Apple silicon"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 36,
+    "old": "Testing 13 self-made GGUF builds on December 19, 2026, local-app maker Atomic Chat found its 15.22 GB `IQ4_XS` file matched BF16 top tokens 95.668% of the time and reached 68.3 tokens per second on an A100.[^6]",
+    "new": "In a guide published on December 19, 2026, local-app maker Atomic Chat reported that its 13 GGUF builds included a 15.22 GB `IQ4_XS` file that matched BF16 top tokens 95.668% of the time and reached 68.3 tokens per second on an A100.[^6]",
+    "why": "The guide is dated December 19; the sources do not give a separate test day or call the builds self-made beyond saying Atomic quantized them.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "December 19, 2026"
+      },
+      {
+        "source": 6,
+        "quote": "IQ4_XS was the fastest of our 13 files on the A100 at 68.3 tokens per second."
+      },
+      {
+        "source": 6,
+        "quote": "Q4_K_M 16.94 GB 0.01731 95.448% IQ4_XS 15.22 GB 0.01538 95.668%"
+      }
+    ]
+  }
+]

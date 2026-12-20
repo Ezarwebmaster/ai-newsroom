@@ -59,6 +59,21 @@
         "text": "A100 Input tokens 128 A100 Throughput (tok/s) 218.8",
         "for": "Meta's reported A100 decode throughput of 218.8 tokens per second.",
         "by": "writer"
+      },
+      {
+        "text": "now on dev.meta.ai and Hugging Face in full precision, plus two quantized variants and DFlash-2 drafters",
+        "for": "Availability on Hugging Face and dev.meta.ai.",
+        "by": "checker"
+      },
+      {
+        "text": "Muse Glimmer 1.5 (xhigh) Muse Glimmer 1.0 (high) Inkling 2 Mini (xhigh)",
+        "for": "Comparison table headers and reasoning settings.",
+        "by": "checker"
+      },
+      {
+        "text": "checkpoints (INT4 and NVFP4) that reduce the model's memory footprint while closely preserving its original quality",
+        "for": "The INT4 and NVFP4 checkpoints.",
+        "by": "checker"
       }
     ]
   },
@@ -121,6 +136,16 @@
         "text": "We recommend implementing additional guardrails (such as human-in-the-loop confirmation for irreversible actions) when deploying the model in agentic contexts where it can take real-world actions.",
         "for": "Recommendation for human confirmation before irreversible agent actions.",
         "by": "writer"
+      },
+      {
+        "text": "Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities",
+        "for": "Architecture relative to Muse Glimmer 1.0.",
+        "by": "checker"
+      },
+      {
+        "text": "Quantization-aware distillation combined with speculative decoding accelerates inference on supported consumer hardware",
+        "for": "Quantization-aware distillation and DFlash-2 speed-up.",
+        "by": "checker"
       }
     ]
   },
@@ -213,6 +238,16 @@
         "text": "Use x86-64 Linux with glibc 2.34 or newer and an NVIDIA driver that supports CUDA 13.2.",
         "for": "Linux CUDA 13.2 requirement for muse-inference.",
         "by": "writer"
+      },
+      {
+        "text": "For CUDA, export directly with ExecuTorch and keep",
+        "for": "ExecuTorch in muse-inference.",
+        "by": "checker"
+      },
+      {
+        "text": "The worker uses the model’s Helion prefill kernels",
+        "for": "Helion kernels in muse-inference.",
+        "by": "checker"
       }
     ]
   },

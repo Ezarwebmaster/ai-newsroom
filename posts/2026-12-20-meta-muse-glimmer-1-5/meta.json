@@ -16,7 +16,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Meta's AutomationBench-AA score has no version; Artificial Analysis reports v1.5, so the 65.0 comparison may mix versions."
+  ],
   "image_brief": null
 }

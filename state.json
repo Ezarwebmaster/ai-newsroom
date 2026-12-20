@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-20-3",
-  "next": "checker",
-  "post": "2026-12-20-meta-muse-glimmer-1-5",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -421,6 +421,12 @@
     {
       "cycle": "2026-12-20-2",
       "post": "2026-12-20-google-gemini-helium",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-20-3",
+      "post": "2026-12-20-meta-muse-glimmer-1-5",
       "kind": "story",
       "status": "ready"
     }
