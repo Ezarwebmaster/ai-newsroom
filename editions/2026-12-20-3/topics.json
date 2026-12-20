@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-20-3",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Meta releases Muse Glimmer 1.5, an open-weight 30B model for local coding agents",
+      "type": "open_source",
+      "summary": "On December 18, 2026, Meta released Muse Glimmer 1.5, a 30-billion-parameter dense multimodal model that it says delivers best-in-class agentic and coding performance on a single consumer GPU. Weights are on Hugging Face under Apache 2.0, with quantized variants and an open-source local inference package.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "publisher": "Meta AI Research",
+          "published": "2026-12-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+          "publisher": "TestingCatalog",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.unite.ai/meta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus/",
+          "publisher": "Unite.AI",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Google Research says its Gemini-based Cogentic system proved new results on decades-old open problems",
+      "type": "research",
+      "summary": "On December 18, 2026, Google Research said Cogentic, a multi-agent system built on Gemini, proved results in game theory, number theory, combinatorics and complexity, including a polynomial-time 1/5-approximate Nash equilibrium for two-player games. Google says experts checked the proofs or Lean 4 verified them; independent review is still to come.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "publisher": "Google Research",
+          "published": "2026-12-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.40324",
+          "publisher": "arXiv",
+          "published": "2026-09-30",
+          "kind": "paper"
+        },
+        {
+          "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
+          "publisher": "OfficeChai",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "OpenAI study finds researchers could not always say what their Codex agents decided",
+      "type": "research",
+      "summary": "On December 18, 2026, OpenAI published an internal study of AI research done with agents. It says Codex made 16 times as many research design decisions in November as in April, and researchers correctly identified what their agent did on their most important decisions 51 percent of the time, against a 33 percent random baseline.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "publisher": "OpenAI",
+          "published": "2026-12-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+          "publisher": "Interesting Engineering",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/",
+          "publisher": "Unite.AI",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
