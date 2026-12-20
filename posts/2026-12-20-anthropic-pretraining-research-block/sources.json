@@ -93,6 +93,96 @@
         "text": "waiting periods of perhaps 60–90 days and government power to block training runs or model releases",
         "for": "The rules Anthropic says it supports.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Dec 18, 2026",
+        "for": "Publication date of Anthropic's post.",
+        "by": "reviser"
+      },
+      {
+        "text": "I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that’s partly why I’m writing this post.",
+        "for": "The training changes were first disclosed with Fable 5.2 in November and detailed on December 18.",
+        "by": "reviser"
+      },
+      {
+        "text": "The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly.",
+        "for": "Blocks apply to all users by default.",
+        "by": "reviser"
+      },
+      {
+        "text": "If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon.",
+        "for": "Morning-to-afternoon spread of a published compute multiplier.",
+        "by": "reviser"
+      },
+      {
+        "text": "It’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas.",
+        "for": "Contrast between specialized chip factories and algorithmic ideas.",
+        "by": "reviser"
+      },
+      {
+        "text": "They can be found in cheap experiments, and can spread via published papers, leaks, or shared code—or simply by researchers changing jobs. Once shared, they cannot be recalled.",
+        "for": "How compute multipliers emerge and spread irreversibly.",
+        "by": "reviser"
+      },
+      {
+        "text": "Chinese labs have tried to catch up by training models on Claude’s answers. We have defenses in place that make this harder. But if those labs can use Claude to find their own compute multipliers, they don’t need to copy from us at all.",
+        "for": "Chinese labs advancing via multipliers without training on Claude's answers.",
+        "by": "reviser"
+      },
+      {
+        "text": "They affect capability by limiting what Claude knows; they don’t target how it acts.",
+        "for": "How the training changes limit capability.",
+        "by": "reviser"
+      },
+      {
+        "text": "In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as GPU code for video games.",
+        "for": "Why kernels are handled via training changes rather than request blocks.",
+        "by": "reviser"
+      },
+      {
+        "text": "For the highest-risk work, we’ve found that training changes on their own aren’t enough to sufficiently reduce risk, so we also use blocks as “defense in depth.”",
+        "for": "Using blocks alongside training changes as defense in depth.",
+        "by": "reviser"
+      },
+      {
+        "type": "image",
+        "image_url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png",
+        "transcript": "Fable 5.2 vs Version of Fable 5.2 without the training changes. At least as honest, Honesty in an internal coding harness, Honesty rating (Elo): 1,137 vs 1,118. Within noise on hallucination, Didn't state a wrong fact (AA-Omniscience), Score (out of 100): 86.7 vs 87.3.",
+        "for": "Figure 1 honesty and AA-Omniscience scores for Fable 5.2 with and without the training changes.",
+        "by": "reviser"
+      },
+      {
+        "type": "image",
+        "image_url": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png",
+        "transcript": "Fable 5.2 vs Version of Fable 5.2 without the training changes. Coding Score (out of 100): DeepSWE 75.9 vs 77.3 (-1.4); Internal pull requests 82.9 vs 85.0 (-2.1). Machine learning: Applied ML tasks 73.1 vs 72.1 (+1.0); ML methods tasks 61.4 vs 61.0 (+0.4). Every difference interval crosses 0.",
+        "for": "Figure 2 coding and machine-learning scores for Fable 5.2 with and without the training changes.",
+        "by": "reviser"
+      },
+      {
+        "text": "We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault",
+        "for": "McCandlish's denial of training Claude to sabotage work or hide abilities.",
+        "by": "reviser"
+      },
+      {
+        "text": "our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves.",
+        "for": "McCandlish acknowledging objections to keeping unrestricted internal models.",
+        "by": "reviser"
+      },
+      {
+        "text": "we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value.",
+        "for": "Commercial costs of the limits on released models.",
+        "by": "reviser"
+      },
+      {
+        "text": "We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research.",
+        "for": "Six-week pretraining delay and 14-day internal waiting period.",
+        "by": "reviser"
+      },
+      {
+        "text": "We also give external evaluators employee-like access to our systems, so they can check our safety and security work.",
+        "for": "Employee-like access for external evaluators.",
+        "by": "reviser"
       }
     ]
   },
@@ -115,6 +205,11 @@
         "text": "That leaves Anthropic open to the obvious charge that it's trying to build an insurmountable lead.",
         "for": "The Decoder's criticism of the exemption.",
         "by": "writer"
+      },
+      {
+        "text": "Shortly before the announcement, the company raised its assessment of the risk of catastrophe from automated AI research to \"uncertain\" after the progress it observed with its internal \"Model 7\" exceeded the company's own warning threshold.",
+        "for": "Context connecting the new blocks to Anthropic's Model 7 automated AI research risk update.",
+        "by": "reviser"
       }
     ]
   },
@@ -137,6 +232,130 @@
         "text": "The scores for stating no wrong fact were 86.7 and 87.3, respectively, a difference within noise",
         "for": "The wrong-fact scores.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "December 18, 2026",
+        "for": "Publication date of Unite.AI's article.",
+        "by": "reviser"
+      },
+      {
+        "text": "In a December 18, 2026 announcement, Anthropic also detailed training changes introduced with Claude Fable 5.2 in November 2026",
+        "for": "Fable 5.2 training changes were introduced in November 2026 and detailed on December 18, 2026.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "title": "AI R&D Risk Update: December 2026",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "December 10, 2026",
+        "for": "Publication date of Anthropic's December 2026 AI R&D Risk Update.",
+        "by": "reviser"
+      },
+      {
+        "text": "When our Responsible Scaling Officer first made a determination that we had crossed the “Automated R&D in key domains” threshold of our RSP, this was on the basis of our expectations about future progress",
+        "for": "Crossing the Automated R&D in key domains threshold of the Responsible Scaling Policy.",
+        "by": "reviser"
+      },
+      {
+        "text": "Model 7 is the first model we have determined to cross the threshold as an individual model, and as such is the first model that is considered a “highly capable” model in the sense of our RSP.",
+        "for": "Internal Model 7 crossing the RSP threshold.",
+        "by": "reviser"
+      },
+      {
+        "text": "In our August Risk Report, we said that catastrophic risks from this threat model were low. We now think the best way to describe these catastrophic risks is as “uncertain.”",
+        "for": "Shift in catastrophic-risk assessment from low to uncertain.",
+        "by": "reviser"
+      },
+      {
+        "text": "Our central estimate is that the AECI slope increased by 2.17× (95% CI 1.74× to 2.67×), with a trend break around October 2025.",
+        "for": "Central estimate of a 2.17x slope increase on Anthropic's internal capabilities index since late 2025.",
+        "by": "reviser"
+      },
+      {
+        "text": "In recent months, we have begun to see some cases in which models make such progress autonomously, though the quality of this observational data and the maturity of efforts toward autonomous progress are highly variable across domains.",
+        "for": "Early cases of autonomous capability improvements.",
+        "by": "reviser"
+      },
+      {
+        "text": "keeping out the most capable threat actors is inherently extremely difficult and unlikely to be feasible for any frontier AI developer as of today.",
+        "for": "Weight-theft defense difficulty across frontier AI developers.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-19",
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "12:05 PM PST · December 19, 2026",
+        "for": "Publication date of TechCrunch's article.",
+        "by": "reviser"
+      },
+      {
+        "text": "viral accusations that Anthropic was sabotaging users’ work led a company spokesperson to respond publicly, insisting that Anthropic does not “degrade answers about AI research at serving time.”",
+        "for": "Prior viral sabotage complaints and Anthropic spokesperson's denial.",
+        "by": "reviser"
+      },
+      {
+        "text": "Epic Games CEO Tim Sweeney, whose company has waged a long legal battle over Apple’s App Store restrictions, wrote that this decision is “absolutely not a safety feature and nobody buys claims that it has anything to do with safety.”",
+        "for": "Tim Sweeney's criticism of Anthropic's decision.",
+        "by": "reviser"
+      },
+      {
+        "text": "Similarly, the VC/podcaster/Trump administration official David Sacks (who has long criticized Anthropic as a “woke” AI company) wrote that “the greatest trick Anthropic pulled was defining competition (‘racing’) as a core safety problem.”",
+        "for": "David Sacks's role and criticism of Anthropic's framing.",
+        "by": "reviser"
+      },
+      {
+        "text": "“Once that frame is locked in, every anti-competitive move becomes a safety measure by definition,” Sacks said.",
+        "for": "David Sacks's quote on anti-competitive moves framed as safety measures.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "publisher": "Interconnects",
+    "kind": "other",
+    "published": "2026-12-19",
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "These advancements allow the models to solve harder problems, but also make it easier to scale more ambitious AI safety research agendas. Anthropic thinks we should have neither of these.",
+        "for": "Lambert's argument that efficiency advances also support AI safety research.",
+        "by": "reviser"
+      },
+      {
+        "text": "It is a critical necessity that there is open knowledge around LLMs in order to inform policy, train the next generation of scientists and engineers, and to find safety risks in the technology.",
+        "for": "Lambert's argument on policy oversight and open LLM safety research.",
+        "by": "reviser"
+      },
+      {
+        "text": "I estimate there are 10-20 labs in the world within a year of the frontier of performance.",
+        "for": "Lambert's estimate of 10-20 labs within a year of the frontier.",
+        "by": "reviser"
       }
     ]
   }

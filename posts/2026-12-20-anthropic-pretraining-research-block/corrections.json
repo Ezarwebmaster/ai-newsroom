@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 7,
+    "old": "The post, signed by co-founder and Responsible Scaling Officer Sam McCandlish, also disclosed that since Claude Fable 5.2 the company has changed how it trains public models \"in order to slow how quickly each new model improves at LLM research and development\".[^1]",
+    "new": "The post, signed by co-founder and Responsible Scaling Officer Sam McCandlish, also detailed training changes first disclosed with Claude Fable 5.2 in November 2026 \"in order to slow how quickly each new model improves at LLM research and development\".[^1][^3]",
+    "why": "McCandlish wrote that Anthropic had already disclosed the training changes when Fable 5.2 launched in November 2026 without going into detail; the December 18 post details them.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November"
+      },
+      {
+        "source": 3,
+        "quote": "Anthropic also detailed training changes introduced with Claude Fable 5.2 in November 2026"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 28,
+    "old": "In Anthropic's internal evaluation, Fable 5.2 scored 1,137 Elo on honesty against 1,118 for a version trained without the changes, and 86.7 against 87.3 on stating no wrong fact, Unite.AI reported.[^3]",
+    "new": "In Anthropic's published chart, Fable 5.2 scored 1,137 Elo on honesty in an internal coding harness against 1,118 without the changes, and 86.7 out of 100 against 87.3 on AA-Omniscience for stating no wrong fact.[^1][^3]",
+    "why": "Anthropic published these figures directly in Figure 1 of its primary post, specifying an internal coding harness for honesty and a 100-point AA-Omniscience score for hallucination.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Honesty in an internal coding harness, Honesty rating (Elo): 1,137 vs 1,118. Within noise on hallucination, Didn't state a wrong fact (AA-Omniscience), Score (out of 100): 86.7 vs 87.3."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "style",
+    "line": 36,
+    "old": "It says it would prefer binding rules for every frontier developer, with \"waiting periods of perhaps 60–90 days and government power to block training runs or model releases\".[^1]",
+    "new": "Anthropic says it would prefer binding rules for every frontier developer, with \"waiting periods of perhaps 60–90 days and government power to block training runs or model releases\".[^1]",
+    "why": "The preceding sentence's grammatical subject is The Decoder, making 'It' ambiguous; Anthropic is the party calling for binding rules."
+  }
+]
