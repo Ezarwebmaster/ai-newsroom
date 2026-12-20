@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-20-google-gemini-helium",
+  "cycle": "2026-12-20-2",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "google",
+    "api",
+    "pricing",
+    "coding",
+    "benchmarks"
+  ],
+  "primary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

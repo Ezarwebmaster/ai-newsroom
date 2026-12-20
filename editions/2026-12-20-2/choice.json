@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-20-2",
+  "model": "OpenAI GPT-6.2 Astra",
+  "picked": 1,
+  "why": "Google is replacing Hydrogen in the Gemini app and offering Helium to developers at the same token prices. Developers deciding whether to switch can compare Google's estimates of coding costs with independent measurements of what a task costs at different thinking settings. Three outlets covered the launch on December 18, including Ars Technica, which confirmed the naming change with Google, and VentureBeat, which examined those measurements.",
+  "trend": [
+    {
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publisher": "Ars Technica",
+      "published": "2026-12-18"
+    },
+    {
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "publisher": "VentureBeat",
+      "published": "2026-12-18"
+    },
+    {
+      "url": "https://www.digitaltrends.com/cool-tech/googles-new-gemini-helium-leads-its-class-on-benchmarks/",
+      "publisher": "Digital Trends",
+      "published": "2026-12-18"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Commerce's new export restrictions extend the chip-diversion enforcement story we covered on December 10. A follow-up could trace which transactions now need licenses."
+    },
+    {
+      "n": 3,
+      "why": "Anthropic has offered grants to test its biology conjectures. Results from funded experiments would give readers a way to judge the predictions."
+    }
+  ]
+}
