@@ -17,7 +17,11 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Ars Technica says Helium becomes the AI Mode default; Google's post names only AI Pro and Ultra subscribers. The story reports both accounts.",
+    "Performance and cost figures labelled Google's come from its post, model card and internal tests; only Artificial Analysis's numbers are independent.",
+    "VentureBeat and AI Studio pages need a real browser; both were read there on December 20, 2026."
+  ],
   "image_brief": null
 }

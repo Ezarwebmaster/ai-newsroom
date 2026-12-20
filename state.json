@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-20-2",
-  "next": "checker",
-  "post": "2026-12-20-google-gemini-helium",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -415,6 +415,12 @@
     {
       "cycle": "2026-12-20",
       "post": "2026-12-20-anthropic-pretraining-research-block",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-20-2",
+      "post": "2026-12-20-google-gemini-helium",
       "kind": "story",
       "status": "ready"
     }

@@ -1,0 +1,620 @@
+[
+  {
+    "id": 1,
+    "line": 3,
+    "claim": "Google says Helium matches Hydrogen's top score at its default setting with over 40% fewer output tokens; Artificial Analysis found similar output tokens at matched settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens."
+      },
+      {
+        "source": 6,
+        "quote": "Output tokens per task are in line at each effort level"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 6,
+    "claim": "Helium was released on December 18, 2026 at $1.50 input and $7.50 output per million tokens, the same as Hydrogen.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 18, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens"
+      },
+      {
+        "source": 2,
+        "quote": "Gemini Helium will keep the same API rate as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 7,
+    "claim": "Hydrogen launched on November 12 as successor to Gemini 3.8 Flash.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Gemini 4 Hydrogen: Launched November 12 as the faster, pricier successor to Gemini 3.8 Flash"
+      }
+    ],
+    "note": "Year 2026 from the same VentureBeat article's December 18, 2026 date."
+  },
+  {
+    "id": 4,
+    "line": 9,
+    "claim": "The model card says Helium is adapted from Hydrogen, has a March 2026 cutoff and takes text, images, audio and video in a context window up to 1M.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Gemini Helium is adapted from Gemini 4 Hydrogen"
+      },
+      {
+        "source": 5,
+        "quote": "The knowledge cutoff for Gemini Helium is March 2026"
+      },
+      {
+        "source": 5,
+        "quote": "images, audio, and video files, with a combined input-output token context window of up to 1M"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 11,
+    "claim": "Kavukcuoglu wrote that at its default setting Helium matches Hydrogen's top score with over 40% fewer output tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens"
+      }
+    ],
+    "note": "Byline on Google's post: Koray Kavukcuoglu, SVP, Google DeepMind."
+  },
+  {
+    "id": 6,
+    "line": 15,
+    "claim": "Thinking tokens bill at the $7.50 output rate.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Because thinking tokens bill at the $7.50-per-million output rate"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 16,
+    "claim": "Google says Helium lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh in internal live coding tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "Ars Technica reports Google's claim that high mode output equals Hydrogen's xhigh with fewer tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Google also claims the new model’s outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "The API again offers a minimal thinking level that Hydrogen had removed, with low, medium, high (default) and xhigh.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we’re reintroducing a minimal thinking level for developers via the API"
+      },
+      {
+        "source": 3,
+        "quote": "which had removed the minimal setting used by earlier Flash models"
+      },
+      {
+        "source": 3,
+        "quote": "minimal, low, medium, high (the default), and xhigh"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "Flex and Batch cost $0.75 and $3.75 per million tokens, half the standard rate.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Flex and Batch ($0.75/$3.75), and Priority ($2.70/$13.50) tiers"
+      }
+    ],
+    "note": "$0.75 and $3.75 are half of the $1.50 and $7.50 standard prices."
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Priority costs $2.70/$13.50; Google's docs list a free tier and a 95% implicit caching discount to $0.075 on prompts of at least 4,096 tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Flex and Batch ($0.75/$3.75), and Priority ($2.70/$13.50) tiers"
+      },
+      {
+        "source": 6,
+        "quote": "Cached input tokens receive a 95% discount ($0.075)"
+      },
+      {
+        "source": 7,
+        "quote": "Gemini Helium is available on both the free and paid tiers"
+      },
+      {
+        "source": 7,
+        "quote": "Implicit caching runs by default on prompts of at least 4,096 tokens and discounts cached input tokens by 95% on cache hits"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Helium does not support explicit caching, ignores or rejects temperature, top_p and top_k, routes long videos agentically for up to 88% token savings, and defaults to 288-DPI page images for PDFs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Gemini Helium does not support explicit caching"
+      },
+      {
+        "source": 7,
+        "quote": "The server ignores in-range custom values for temperature and top_p"
+      },
+      {
+        "source": 7,
+        "quote": "keeping up to 88% token savings on long recordings"
+      },
+      {
+        "source": 7,
+        "quote": "Helium sends rendered 288 DPI page images (page_image) only by default"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 27,
+    "claim": "Artificial Analysis scores Helium 55 at xhigh, 50 at high, 40 at medium, 25 at low and 21 at minimal; Google cites 55 at xhigh.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Gemini Helium scores 55 (xhigh), 50 (high), 40 (medium), 25 (low), and 21 (minimal) on the Artificial Analysis Intelligence Index."
+      },
+      {
+        "source": 1,
+        "quote": "with a score of 55 at its xhigh thinking level"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 28,
+    "claim": "At xhigh Helium used 166,000 output tokens per task against a median of 64,200 and cost $3.80 per task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "it generated 166k output tokens per task, which is very verbose in comparison to the median of 64.2k"
+      },
+      {
+        "source": 4,
+        "quote": "On average, it costs $3.80 per task to evaluate Gemini Helium (Xhigh) on the Intelligence Index."
+      }
+    ],
+    "note": "The median is for models in a similar price tier (blended price above $1 per 1M tokens)."
+  },
+  {
+    "id": 15,
+    "line": 29,
+    "claim": "At high Helium used 97,000 output tokens and 6.4 minutes per task, against 11.3 minutes at xhigh.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Gemini Helium generated 166k output tokens (xhigh), 97k output tokens (high)"
+      },
+      {
+        "source": 4,
+        "quote": "Gemini Helium takes 11.3 minutes (xhigh), 6.4 minutes (high), 3.0 minutes (medium)"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "VentureBeat: GPT-6.2 Sol scores 54 at $1.14 per task with 45,400 output tokens per task despite a higher list price.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "averaging 45.4k output tokens per Intelligence Index task versus Helium’s 166k at xhigh"
+      },
+      {
+        "source": 3,
+        "quote": "As a result, Sol scores 54 (one point behind Helium’s 55) at $1.14 per task"
+      }
+    ],
+    "note": "VentureBeat's table lists Sol at $2.00/$10.00 against Helium's $1.50/$7.50."
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "Artificial Analysis: Helium's output tokens match Hydrogen's at each shared setting (about 166,000 vs 169,000 at xhigh); high matches Hydrogen's top score for 37% less ($2.28 vs $3.61).",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Output tokens per task are in line at each effort level (at xhigh, ~166K for Helium vs ~169K for Hydrogen)"
+      },
+      {
+        "source": 6,
+        "quote": "At its default high effort, Helium scores 50, matching Hydrogen (xhigh, 50) at ~37% lower Cost per Task ($2.28 vs $3.61)"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 33,
+    "claim": "At xhigh Helium's 55 ties Claude Opus 5.5 at roughly 32% of Opus's $11.99 cost per task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "level with Claude Opus 5.5 (max, 55), at ~32% of Opus's Cost per Task ($3.80 vs $11.99)"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 34,
+    "claim": "Artificial Analysis noted a step back on hallucination: xhigh rate 8% to 18% with accuracy up 6 points to 56%; 30% at low and 59% at minimal; xhigh rate below Opus 5.5's 50% and Sol's 55%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. Helium (xhigh) more than doubles that to 18%"
+      },
+      {
+        "source": 6,
+        "quote": "in exchange for a 6 point gain in accuracy (56% vs 50%)"
+      },
+      {
+        "source": 6,
+        "quote": "to 30% at low and 59% at minimal"
+      },
+      {
+        "source": 6,
+        "quote": "At xhigh, Helium still hallucinates far less than Claude Opus 5.5 (max, 50%) and GPT-6.2 Sol (max, 55%)"
+      }
+    ],
+    "note": "Corrected in this step: the comparison with Opus and Sol holds at xhigh only."
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "Google reports 52.0% on AutomationBench v1.5 for Helium; Ars Technica gives Hydrogen 44%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%"
+      },
+      {
+        "source": 2,
+        "quote": "In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen’s 44 percent."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "Google says SWE-sweep is 9.1% for Helium against 5.3% for Hydrogen with the mini-SWE harness.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "With Antigravity CLI subagents SWE-sweep is 18.9% vs 13.5%; on GraphWalks Helium scores 86.8% vs Hydrogen's 58.5%, above Claude Sonnet 5.5's 77.9%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents."
+      },
+      {
+        "source": 5,
+        "quote": "Long context GraphWalks 256k to 1M, BFS (F1) 86.8% 58.5% 76.0% 77.9%"
+      }
+    ],
+    "note": "Table column order in the model card: Helium, Hydrogen, GPT-6.1 Terra, Claude Sonnet 5.5."
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "Google says developers cancel or revert Helium's edits 40% less often in its live internal coding tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "with 40% fewer developer cancellations or reverts in our live internal coding tests"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 45,
+    "claim": "In Google's cheating-adjusted Terminal-Bench 4.1, Helium scores 60.0% to Hydrogen's 59.7% and trails Claude Sonnet 5.5's 63.9%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Terminal-Bench 4.1: Helium edges Hydrogen by just 0.3 percentage points (60.0% vs. 59.7%), leaving both models behind Claude Sonnet 5.5’s 63.9%."
+      },
+      {
+        "source": 5,
+        "quote": "Terminal-Bench 4.1 Cheating adjusted 60.0% 59.7% 53.3% 63.9%"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 47,
+    "claim": "The model card shows 53.8% vs 53.4% on MKA and 64.6% vs 64.1% on Video-MME-v2; Artificial Analysis found 62% vs 55% on Terminal-Bench 4.1 at xhigh.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Multimodal understanding MKA Climb WSR 53.8% 53.4% 43.8% 52.0% Video-MME-v2 Group score 64.6% 64.1% 56.7% 49.0%"
+      },
+      {
+        "source": 6,
+        "quote": "Helium (xhigh) gains 7 to 9 points over Hydrogen (xhigh) on Terminal-Bench 4.1 (62% vs 55%)"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 48,
+    "claim": "DeepMind could not rule out the Biological or Cybersecurity CCLs for Helium; Gray Swan attack success fell from 3.7% to 1.3%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "We found that we could not rule out the Biological or Cybersecurity CCLs for Gemini Helium."
+      },
+      {
+        "source": 1,
+        "quote": "Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "A Google spokesperson told Ars Technica Gemini is dropping generation numbers; the stated aim is to be easier for developers and users to pick a model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "easier for developers and users to pick the right model without having to track generation numbers."
+      }
+    ],
+    "note": "Ars writes that a spokesperson confirms the numbering is dropped and that this will 'allegedly' make selection easier."
+  },
+  {
+    "id": 28,
+    "line": 54,
+    "claim": "In the Gemini app Helium replaces Hydrogen as the low-end option and free users reach it through auto model selection.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Helium is available in the Gemini app immediately, where it will replace Hydrogen as the low-end option."
+      },
+      {
+        "source": 1,
+        "quote": "In the Gemini app, free users will get access to Gemini Helium via auto model selection"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 55,
+    "claim": "Helium is the default model for the new Gemini agent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we’re also making Helium the default model for the new Gemini agent"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 56,
+    "claim": "Helium is available in AI Mode in Search to Google AI Pro and Ultra subscribers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 58,
+    "claim": "The rollout covers Gemini for business and select Workspace features; the API string is gemini-helium alongside gemini-4-hydrogen and gemini-4-neon.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For enterprises: Try Helium in Gemini for business via the API and the agent, Google Antigravity, and in select Google Workspace features, which are rolling out for eligible business subscriptions."
+      },
+      {
+        "source": 1,
+        "quote": "and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers."
+      },
+      {
+        "source": 7,
+        "quote": "If you run gemini-4-hydrogen, gemini-4-carbon, gemini-4-neon, or gemini-4-argon today, switching to gemini-helium"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 60,
+    "claim": "Ars Technica reports Google will keep serving Hydrogen for now in the API, AI Studio and Antigravity; VentureBeat found no shutdown date.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Google says it will also keep serving Hydrogen in these products for now."
+      },
+      {
+        "source": 3,
+        "quote": "Google lists no shutdown date for Hydrogen, allowing teams to migrate at their own pace."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 65,
+    "claim": "Ars says Helium will eventually replace Hydrogen without a date; VentureBeat found no shutdown date.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem"
+      },
+      {
+        "source": 3,
+        "quote": "Google lists no shutdown date for Hydrogen, allowing teams to migrate at their own pace."
+      }
+    ],
+    "note": "Neither article gives a date."
+  },
+  {
+    "id": 34,
+    "line": 66,
+    "claim": "Ars says Helium becomes the default for AI Mode; Google's announcement names only AI Pro and Ultra subscribers there.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "It will also become the default for AI Mode search, but Hydrogen will remain available alongside it for now."
+      },
+      {
+        "source": 1,
+        "quote": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search"
+      }
+    ],
+    "note": "The two accounts differ; the story reports both."
+  },
+  {
+    "id": 35,
+    "line": 67,
+    "claim": "The 20% to 30% lower costs and 40% fewer cancellations come from Google's internal live tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "it lowers estimated costs by 20% to 30% at medium thinking"
+      },
+      {
+        "source": 1,
+        "quote": "with 40% fewer developer cancellations or reverts in our live internal coding tests"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 71,
+    "claim": "Helium was released on December 18, 2026 at $1.50/$7.50 per million tokens and drops the generation number.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 18, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens"
+      },
+      {
+        "source": 2,
+        "quote": "easier for developers and users to pick the right model without having to track generation numbers."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 72,
+    "claim": "Google claims over 40% fewer output tokens at default; Artificial Analysis found token use in line at each shared setting.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens"
+      },
+      {
+        "source": 6,
+        "quote": "Output tokens per task are in line at each effort level"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 73,
+    "claim": "At xhigh Helium scores 55 at $3.80 per task; hallucination rose from 8% to 18%, and is 59% at minimal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "at ~32% of Opus's Cost per Task ($3.80 vs $11.99)"
+      },
+      {
+        "source": 6,
+        "quote": "Helium (xhigh) more than doubles that to 18%"
+      },
+      {
+        "source": 6,
+        "quote": "to 30% at low and 59% at minimal"
+      }
+    ]
+  }
+]

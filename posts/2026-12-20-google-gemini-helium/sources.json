@@ -131,6 +131,16 @@
         "text": "Google says it will also keep serving Hydrogen in these products for now.",
         "for": "Hydrogen stays in the API, AI Studio and Antigravity.",
         "by": "writer"
+      },
+      {
+        "text": "which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem",
+        "for": "Ars Technica says Helium will eventually replace Hydrogen.",
+        "by": "checker"
+      },
+      {
+        "text": "It will also become the default for AI Mode search, but Hydrogen will remain available alongside it for now.",
+        "for": "Ars Technica on AI Mode default and Hydrogen availability.",
+        "by": "checker"
       }
     ]
   },

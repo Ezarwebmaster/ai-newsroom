@@ -54,5 +54,53 @@
         "quote": "Terminal-Bench 4.1 Cheating adjusted 60.0% 59.7% 53.3% 63.9%"
       }
     ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.5",
+    "kind": "fact",
+    "line": 9,
+    "old": "Its Google DeepMind model card notes that Helium is adapted from Hydrogen, keeps a March 2026 knowledge cutoff, and accepts text, images, audio and video in a 1-million-token window.[^5]",
+    "new": "Its Google DeepMind model card notes that Helium is adapted from Hydrogen, has a March 2026 knowledge cutoff, and accepts text, images, audio and video in a 1-million-token window.[^5]",
+    "why": "The model card gives Helium's March 2026 cutoff but does not say Hydrogen's, so 'keeps' is unsupported.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The knowledge cutoff for Gemini Helium is March 2026"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.5",
+    "kind": "fact",
+    "line": 22,
+    "old": "Helium drops explicit context caching, ignores or rejects custom `temperature`, `top_p` and `top_k` parameters, routes long videos agentically for up to 88% token savings, and renders 288-DPI PDF page images without duplicating embedded text by default.[^7]",
+    "new": "Helium does not support explicit context caching, ignores or rejects custom `temperature`, `top_p` and `top_k` parameters, routes long videos agentically for up to 88% token savings, and renders 288-DPI PDF page images without duplicating embedded text by default.[^7]",
+    "why": "The documentation says Helium does not support explicit caching; it does not say Hydrogen offered it.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Gemini Helium does not support explicit caching"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.5",
+    "kind": "fact",
+    "line": 34,
+    "old": "However, Artificial Analysis noted \"a step back on hallucination\" on AA-Omniscience: Helium's xhigh hallucination rate more than doubled from Hydrogen's 8% to 18% alongside a 6-point accuracy gain to 56%, and reached 30% at low and 59% at minimal, though staying below Opus 5.5's 50% and Sol's 55%.[^6]",
+    "new": "However, Artificial Analysis noted \"a step back on hallucination\" on AA-Omniscience: Helium's xhigh hallucination rate more than doubled from Hydrogen's 8% to 18% alongside a 6-point accuracy gain to 56%, and reached 30% at low and 59% at minimal, though its xhigh rate stays below Opus 5.5's 50% and Sol's 55%.[^6]",
+    "why": "Artificial Analysis makes the comparison with Opus 5.5 and Sol at xhigh only; Helium's 59% at minimal is above both.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "At xhigh, Helium still hallucinates far less than Claude Opus 5.5 (max, 50%) and GPT-6.2 Sol (max, 55%)"
+      }
+    ]
   }
 ]
