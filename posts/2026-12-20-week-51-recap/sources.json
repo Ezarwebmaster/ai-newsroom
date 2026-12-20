@@ -1,0 +1,528 @@
+[
+  {
+    "id": 1,
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "title": "History",
+    "publisher": "OpenAI (GitHub)",
+    "kind": "primary",
+    "published": "2026-12-19",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We have added a total of twelve new manuscripts.",
+        "for": "The twelve manuscripts of December 12.",
+        "by": "recap"
+      },
+      {
+        "text": "December 12, 2026",
+        "for": "Date of the twelve-manuscript batch.",
+        "by": "recap",
+        "type": "date"
+      },
+      {
+        "text": "December 14, 2026",
+        "for": "Date of the Beal batch.",
+        "by": "recap",
+        "type": "date"
+      },
+      {
+        "text": "December 19, 2026",
+        "for": "Date of the elliptic-curve batch.",
+        "by": "recap",
+        "type": "date"
+      },
+      {
+        "text": "They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem, and settle the",
+        "for": "The Beal and Fermat claim.",
+        "by": "recap"
+      },
+      {
+        "text": "Four manuscripts give proofs of the rank conjecture for every elliptic curve over ℚ",
+        "for": "The rank-conjecture claim.",
+        "by": "recap"
+      },
+      {
+        "text": "Three manuscripts give an explicit bound for integer triples in the abc conjecture",
+        "for": "The abc claim.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://math.mit.edu/~drew/abc/",
+    "title": "Checking the abc challenges",
+    "publisher": "MIT Mathematics (Andrew Sutherland)",
+    "kind": "data",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "OpenAI edited the challenge file so that instance search finds the same terms.",
+        "for": "OpenAI changed one challenge file.",
+        "by": "recap"
+      },
+      {
+        "text": "whether they say what the papers claim is a separate question, not settled by these checks.",
+        "for": "The limit of the Lean checks.",
+        "by": "recap"
+      },
+      {
+        "text": "The proofs are unchanged: no module these challenges import was edited",
+        "for": "The checks were rerun.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Meet Skydive",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Skydive can keep up with your pace, and will often start working on the first step of a task",
+        "for": "Skydive acts while the user is still speaking.",
+        "by": "recap"
+      },
+      {
+        "text": "December 14, 2026",
+        "for": "Launch date.",
+        "by": "recap",
+        "type": "date"
+      },
+      {
+        "text": "To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1",
+        "for": "The benchmark used.",
+        "by": "recap"
+      },
+      {
+        "text": "Skydive takes around 2 minutes per task compared to 11 minutes before",
+        "for": "Task time compared with earlier computer use.",
+        "by": "recap"
+      },
+      {
+        "text": "Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows.",
+        "for": "The Windows version.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://api-docs.deepseek.com/updates/",
+    "title": "Change Log",
+    "publisher": "DeepSeek",
+    "kind": "changelog",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs",
+        "for": "Training hardware.",
+        "by": "recap"
+      },
+      {
+        "text": "The API calling method and pricing remain unchanged",
+        "for": "Unchanged API prices.",
+        "by": "recap"
+      },
+      {
+        "text": "the new model uses parallel tool calls to significantly reduce the number of waits for tool results",
+        "for": "Parallel tool calls.",
+        "by": "recap"
+      },
+      {
+        "text": "2026-12-14",
+        "for": "Release date.",
+        "by": "recap",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+    "title": "Oracle Announces Fiscal 2027 Second Quarter Financial Results",
+    "publisher": "Oracle",
+    "kind": "primary",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas",
+        "for": "Abilene completed.",
+        "by": "recap"
+      },
+      {
+        "text": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion",
+        "for": "Cloud infrastructure growth.",
+        "by": "recap"
+      },
+      {
+        "text": "Free cash flow for the quarter was negative $24.4 billion",
+        "for": "Negative free cash flow.",
+        "by": "recap"
+      },
+      {
+        "text": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt",
+        "for": "Funding claim.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "Oracle thumbs its nose at AI bears, says it’s fully funded through 2030 for its AI build-out",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-14",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "It also announced the completion of its gigawatt-scale AI data center campus in Abilene, Texas, ahead of schedule.",
+        "for": "Abilene finished ahead of schedule.",
+        "by": "recap"
+      },
+      {
+        "text": "Oracle reported negative free cash flow of $24.4 billion during the quarter",
+        "for": "Independent report of the cash-flow figure.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+    "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+    "publisher": "Utility Dive",
+    "kind": "press",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The Louisiana Public Service Commission voted 4-1 on Wednesday to approve Entergy Louisiana’s $16 billion Project Evest, including seven new gas plants totaling around 5.3 GW of capacity aimed at serving a Meta data center campus in Richland Parish.",
+        "for": "The vote and the project.",
+        "by": "recap"
+      },
+      {
+        "text": "Commission staff’s analysis found the project carries a $480 million benefit for ratepayers even in the worst-case scenario",
+        "for": "Staff's worst-case benefit.",
+        "by": "recap"
+      },
+      {
+        "text": "one where Meta only pays its contractual minimum",
+        "for": "The worst case defined.",
+        "by": "recap"
+      },
+      {
+        "text": "Commissioner Davante Lewis, D, was the lone dissenter in both decisions.",
+        "for": "Lewis dissented.",
+        "by": "recap"
+      },
+      {
+        "text": "Lewis said a stranded asset exposure of $3.85 billion in net book costs",
+        "for": "Stranded-asset exposure.",
+        "by": "recap"
+      },
+      {
+        "text": "would remain if this agreement ends after its 20-year terms",
+        "for": "When the exposure would remain.",
+        "by": "recap"
+      },
+      {
+        "text": "On Wednesday, the Sierra Club moved to reopen the record in the proceeding.",
+        "for": "Sierra Club motion.",
+        "by": "recap"
+      },
+      {
+        "text": "Dec. 17, 2026",
+        "for": "Article date.",
+        "by": "recap",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "title": "Disrupting deceptive recruitment for Russia’s war",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC",
+        "for": "Attribution to Skala.",
+        "by": "recap"
+      },
+      {
+        "text": "about 190 people entered the recruitment pipeline in September 2026",
+        "for": "Pipeline count.",
+        "by": "recap"
+      },
+      {
+        "text": "One person was recorded as having enlisted in the Russian Armed Forces.",
+        "for": "One recorded enlistment.",
+        "by": "recap"
+      },
+      {
+        "text": "Dec 15, 2026",
+        "for": "Publication date.",
+        "by": "recap",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/",
+    "title": "Disrupting deceptive war recruitment for Russia",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "their records suggest that they may have only signed about 70 recruits since 2025",
+        "for": "OpenAI's recruit estimate.",
+        "by": "recap"
+      },
+      {
+        "text": "we banned accounts and set up recidivist detection tailored to this operation.",
+        "for": "OpenAI removed accounts.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
+    "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+    "publisher": "Reuters (via Internazionale)",
+    "kind": "press",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We do not engage in recruitment activities, mercenary operations, or deceptive campaigns",
+        "for": "Skala's denial.",
+        "by": "recap"
+      },
+      {
+        "text": "first detected and began removing this activity from its platforms in early 2026",
+        "for": "Meta's removal.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "title": "Lyria 4",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-15",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "It plans a song before it generates, builds around your own recordings",
+        "for": "Plans before generating.",
+        "by": "recap"
+      },
+      {
+        "text": "Select a specific window in a track to rework lyrics or reshape an instrumental passage",
+        "for": "Section editing.",
+        "by": "recap"
+      },
+      {
+        "text": "Every generated or edited track carries an imperceptible SynthID audio watermark",
+        "for": "Watermark.",
+        "by": "recap"
+      },
+      {
+        "text": "Rolling out today as an early preview for eligible Google AI Ultra subscribers",
+        "for": "Gemini app access.",
+        "by": "recap"
+      },
+      {
+        "text": "editing capabilities and broader access will be available in the coming months",
+        "for": "Later access.",
+        "by": "recap"
+      },
+      {
+        "text": "Dec 15, 2026",
+        "for": "Release date.",
+        "by": "recap",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law",
+    "publisher": "Federal Trade Commission",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.",
+        "for": "Record penalty.",
+        "by": "recap"
+      },
+      {
+        "text": "on by default for children under the age of 13 without adequately notifying parents and schools and obtaining their consent",
+        "for": "The charge.",
+        "by": "recap"
+      },
+      {
+        "text": "Stipulated orders have the force of law when approved and signed by the District Court judge.",
+        "for": "Needs court approval.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "title": "New controls for AI products in education",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "In the coming months, K-12 school administrators globally can choose a version of Search",
+        "for": "School Search choice.",
+        "by": "recap"
+      },
+      {
+        "text": "that does not have AI Overviews, AI Mode, or Lens",
+        "for": "Features that can be removed.",
+        "by": "recap"
+      },
+      {
+        "text": "Parents will also be able to do the same at home for their kids’ accounts through Family Link.",
+        "for": "Parents' control.",
+        "by": "recap"
+      },
+      {
+        "text": "Dec 16, 2026",
+        "for": "Date of Google's post.",
+        "by": "recap",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
+    "title": "Four states sue American, Chinese AI giants, demand independent safety oversight",
+    "publisher": "Reuters (via The Daily Record)",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "and independent evaluation of the most advanced models should be required by law",
+        "for": "Anthropic's position.",
+        "by": "recap"
+      },
+      {
+        "text": "But we disagree with the claims in this lawsuit",
+        "for": "Anthropic disputes the claims.",
+        "by": "recap"
+      },
+      {
+        "text": "Representatives for the other AI companies did not respond to requests for comment.",
+        "for": "No other response.",
+        "by": "recap"
+      },
+      {
+        "text": "filed on Wednesday in Rhode Island federal court.",
+        "for": "Court.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "url": "https://www.nhpr.org/nh-news/2026-12-16/nh-newhampshire-states-sue-ai-companies-over-safety",
+    "title": "New Hampshire, other states sue AI companies over safety",
+    "publisher": "New Hampshire Public Radio",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The justice departments for New Hampshire, Rhode Island, Kentucky, and New Mexico announced Wednesday",
+        "for": "The four states.",
+        "by": "recap"
+      },
+      {
+        "text": "It asks the court to appoint a third-party independent monitoring system",
+        "for": "Monitors requested.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "url": "https://cogentlaw.com/latest-news/four-states-sue-ai-companies-high-risk-ai",
+    "title": "Four States Sue AI Companies Over High-Risk AI",
+    "publisher": "Cogent Law Group",
+    "kind": "other",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-20",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "It targets OpenAI, Anthropic, Google, SpaceX and Meta.",
+        "for": "The five companies in the motion.",
+        "by": "recap"
+      },
+      {
+        "text": "is not brought against the foreign Defendants, which Plaintiffs are proceeding to serve",
+        "for": "Chinese defendants excluded.",
+        "by": "recap"
+      },
+      {
+        "text": "a request for a hearing and expedited consideration",
+        "for": "Hearing request.",
+        "by": "recap"
+      },
+      {
+        "text": "The court's docket lists responses to the injunction motion as due by December 30, 2026.",
+        "for": "Response deadline.",
+        "by": "recap"
+      },
+      {
+        "text": "neither the filings nor the release sets a hearing date",
+        "for": "No hearing date.",
+        "by": "recap"
+      }
+    ]
+  }
+]

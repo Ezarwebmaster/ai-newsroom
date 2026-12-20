@@ -1,0 +1,614 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Title: proofs awaiting referees, agents acting mid-sentence, a court asked to police frontier AI.",
+    "status": "derived",
+    "note": "Editorial synthesis of the eight sections and nine linked stories; no separate claim of a new event."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Dek: the week's claimed proofs, faster desktop agents, Oracle and Louisiana buildout, and the four-state suit.",
+    "status": "derived",
+    "note": "Editorial synthesis of the eight sections and nine linked stories; no separate claim of a new event."
+  },
+  {
+    "id": 3,
+    "line": 8,
+    "claim": "OpenAI added twelve manuscripts on December 12, 2026, including a claimed abc proof.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We have added a total of twelve new manuscripts."
+      },
+      {
+        "source": 1,
+        "quote": "December 12, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Three manuscripts give an explicit bound for integer triples in the abc conjecture"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 9,
+    "claim": "A December 14 batch claims Beal's conjecture and a new proof of Fermat's Last Theorem; a December 19 batch claims the rank conjecture for every elliptic curve over Q.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 14, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem"
+      },
+      {
+        "source": 1,
+        "quote": "December 19, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Four manuscripts give proofs of the rank conjecture for every elliptic curve over ℚ"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "The MIT audit now reports every abc challenge passes, after OpenAI edited one challenge file.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "OpenAI edited the challenge file so that instance search finds the same terms."
+      },
+      {
+        "source": 2,
+        "quote": "The proofs are unchanged: no module these challenges import was edited"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "Current state of the MIT page is that all challenges pass.",
+    "status": "derived",
+    "note": "The page reads 'Current state: all pass.' (under 8 words, so not stored as a quotation); last updated 2026-12-15."
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Whether the checked statements match the papers is not settled by the checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "whether they say what the papers claim is a separate question, not settled by these checks."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Skydive began rolling out on December 14, 2026 and often starts a task while the user is still describing it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "December 14, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "Skydive can keep up with your pace, and will often start working on the first step of a task"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "On OSWorld 2.1 Skydive takes about 2 minutes per task against 11; a Windows version came on December 18, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "we evaluated it on OSWorld 2.1"
+      },
+      {
+        "source": 3,
+        "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before"
+      },
+      {
+        "source": 3,
+        "quote": "Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "DeepSeek V4.1-Flash-1214 (December 14, 2026) uses parallel tool calls, keeps API prices and was trained on Nvidia and Ascend chips.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "2026-12-14"
+      },
+      {
+        "source": 4,
+        "quote": "the new model uses parallel tool calls to significantly reduce the number of waits for tool results"
+      },
+      {
+        "source": 4,
+        "quote": "The API calling method and pricing remain unchanged"
+      },
+      {
+        "source": 4,
+        "quote": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "Both companies compete on agent speed as well as task completion.",
+    "status": "derived",
+    "note": "Synthesis: OpenAI measures Skydive by time per task; DeepSeek says parallel tool calls shorten end-to-end task time."
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Oracle completed its gigawatt-scale Abilene campus ahead of schedule, announced December 14, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas"
+      },
+      {
+        "source": 6,
+        "quote": "It also announced the completion of its gigawatt-scale AI data center campus in Abilene, Texas, ahead of schedule."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "Cloud infrastructure revenue grew 146% to $10.0 billion; free cash flow was negative $24.4 billion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion"
+      },
+      {
+        "source": 5,
+        "quote": "Free cash flow for the quarter was negative $24.4 billion"
+      },
+      {
+        "source": 6,
+        "quote": "Oracle reported negative free cash flow of $24.4 billion during the quarter"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 24,
+    "claim": "Oracle says it is fully funded for fiscal 2027 through 2030, excluding refinancing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 25,
+    "claim": "The quarter shows growing cloud sales alongside spending ahead of cash.",
+    "status": "derived",
+    "note": "Synthesis of the 146% cloud growth and the negative $24.4 billion free cash flow in the release."
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "The PSC voted 4-1 on December 16, 2026 to approve the $16 billion Project Evest, seven gas plants of about 5.3 GW for Meta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The Louisiana Public Service Commission voted 4-1 on Wednesday to approve Entergy Louisiana’s $16 billion Project Evest"
+      },
+      {
+        "source": 7,
+        "quote": "seven new gas plants totaling around 5.3 GW of capacity"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 29,
+    "claim": "Wednesday of the vote is December 16, 2026.",
+    "status": "derived",
+    "note": "Utility Dive dated Dec. 17, 2026 (a Thursday) reports the vote 'on Wednesday', which is December 16, 2026."
+  },
+  {
+    "id": 18,
+    "line": 30,
+    "claim": "Staff found a $480 million benefit even if Meta pays only its contractual minimum.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Commission staff’s analysis found the project carries a $480 million benefit for ratepayers even in the worst-case scenario"
+      },
+      {
+        "source": 7,
+        "quote": "one where Meta only pays its contractual minimum"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 31,
+    "claim": "Lewis, the lone dissenter, cited $3.85 billion stranded-asset exposure after the 20-year term.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Commissioner Davante Lewis, D, was the lone dissenter in both decisions."
+      },
+      {
+        "source": 7,
+        "quote": "Lewis said a stranded asset exposure of $3.85 billion in net book costs"
+      },
+      {
+        "source": 7,
+        "quote": "would remain if this agreement ends after its 20-year terms"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 32,
+    "claim": "The Sierra Club moved to reopen the record on the day of the vote.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "On Wednesday, the Sierra Club moved to reopen the record in the proceeding."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 36,
+    "claim": "Anthropic, OpenAI and Meta said on December 15, 2026 they removed accounts tied to the recruitment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Dec 15, 2026"
+      },
+      {
+        "source": 9,
+        "quote": "we banned accounts and set up recidivist detection tailored to this operation."
+      },
+      {
+        "source": 10,
+        "quote": "first detected and began removing this activity from its platforms in early 2026"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 37,
+    "claim": "Anthropic assessed with high confidence that Skala Technologies ran the operation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 38,
+    "claim": "Skala denied recruiting, Reuters reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "We do not engage in recruitment activities, mercenary operations, or deceptive campaigns"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 39,
+    "claim": "About 190 people entered the pipeline in September 2026 with one enlistment; OpenAI estimates about 70 recruits since 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "about 190 people entered the recruitment pipeline in September 2026"
+      },
+      {
+        "source": 8,
+        "quote": "One person was recorded as having enlisted in the Russian Armed Forces."
+      },
+      {
+        "source": 9,
+        "quote": "their records suggest that they may have only signed about 70 recruits since 2025"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 40,
+    "claim": "Meta began removing the activity in early 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "first detected and began removing this activity from its platforms in early 2026"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 44,
+    "claim": "Lyria 4, released December 15, 2026, plans a song before generating and lets users rework a selected window.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Dec 15, 2026"
+      },
+      {
+        "source": 11,
+        "quote": "It plans a song before it generates, builds around your own recordings"
+      },
+      {
+        "source": 11,
+        "quote": "Select a specific window in a track to rework lyrics or reshape an instrumental passage"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 45,
+    "claim": "Every track carries a SynthID watermark.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Every generated or edited track carries an imperceptible SynthID audio watermark"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 46,
+    "claim": "Early preview for eligible AI Ultra subscribers; editing and broader access in the coming months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Rolling out today as an early preview for eligible Google AI Ultra subscribers"
+      },
+      {
+        "source": 11,
+        "quote": "editing capabilities and broader access will be available in the coming months"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 47,
+    "claim": "The pitch is control over parts of a song.",
+    "status": "derived",
+    "note": "Synthesis of Google's section, stem and window editing features."
+  },
+  {
+    "id": 30,
+    "line": 51,
+    "claim": "Google will pay a record $1 billion penalty over Gemini being on by default for under-13s without consent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      },
+      {
+        "source": 12,
+        "quote": "on by default for children under the age of 13 without adequately notifying parents and schools and obtaining their consent"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 52,
+    "claim": "On December 16, 2026 Google said schools can choose Search without AI Overviews, AI Mode or Lens; parents via Family Link.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Dec 16, 2026"
+      },
+      {
+        "source": 13,
+        "quote": "In the coming months, K-12 school administrators globally can choose a version of Search"
+      },
+      {
+        "source": 13,
+        "quote": "that does not have AI Overviews, AI Mode, or Lens"
+      },
+      {
+        "source": 13,
+        "quote": "Parents will also be able to do the same at home for their kids’ accounts through Family Link."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 53,
+    "claim": "The order binds only once a judge approves and signs it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "Stipulated orders have the force of law when approved and signed by the District Court judge."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 58,
+    "claim": "Four states sued in Rhode Island federal court on December 16, 2026, asking for independent monitors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 15,
+        "quote": "The justice departments for New Hampshire, Rhode Island, Kentucky, and New Mexico announced Wednesday"
+      },
+      {
+        "source": 14,
+        "quote": "filed on Wednesday in Rhode Island federal court."
+      },
+      {
+        "source": 15,
+        "quote": "It asks the court to appoint a third-party independent monitoring system"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 59,
+    "claim": "The motion targets five U.S. companies, not the Chinese defendants, and asks for a hearing and expedited consideration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 16,
+        "quote": "It targets OpenAI, Anthropic, Google, SpaceX and Meta."
+      },
+      {
+        "source": 16,
+        "quote": "is not brought against the foreign Defendants, which Plaintiffs are proceeding to serve"
+      },
+      {
+        "source": 16,
+        "quote": "a request for a hearing and expedited consideration"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 60,
+    "claim": "Responses are due by December 30, 2026; no hearing date is set.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 16,
+        "quote": "The court's docket lists responses to the injunction motion as due by December 30, 2026."
+      },
+      {
+        "source": 16,
+        "quote": "neither the filings nor the release sets a hearing date"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 61,
+    "claim": "Anthropic backs legally required independent evaluation but disputes the claims; others did not respond.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "and independent evaluation of the most advanced models should be required by law"
+      },
+      {
+        "source": 14,
+        "quote": "But we disagree with the claims in this lawsuit"
+      },
+      {
+        "source": 14,
+        "quote": "Representatives for the other AI companies did not respond to requests for comment."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 62,
+    "claim": "The responses will be the companies' first answer in court to the monitor request.",
+    "status": "derived",
+    "note": "Follows from the December 30, 2026 response deadline and the monitor request; no response has been filed in the sources read."
+  },
+  {
+    "id": 38,
+    "line": 65,
+    "claim": "OpenAI kept posting claimed proofs (Beal, elliptic-curve rank); Lean checks pass but the match with the papers is open.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem"
+      },
+      {
+        "source": 1,
+        "quote": "Four manuscripts give proofs of the rank conjecture for every elliptic curve over ℚ"
+      },
+      {
+        "source": 2,
+        "quote": "whether they say what the papers claim is a separate question, not settled by these checks."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 66,
+    "claim": "Skydive and DeepSeek made agents faster; Oracle's negative $24.4 billion cash flow and Louisiana's 4-1 vote.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Skydive takes around 2 minutes per task compared to 11 minutes before"
+      },
+      {
+        "source": 4,
+        "quote": "the new model uses parallel tool calls to significantly reduce the number of waits for tool results"
+      },
+      {
+        "source": 5,
+        "quote": "Free cash flow for the quarter was negative $24.4 billion"
+      },
+      {
+        "source": 7,
+        "quote": "The Louisiana Public Service Commission voted 4-1 on Wednesday to approve Entergy Louisiana’s $16 billion Project Evest"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 67,
+    "claim": "Google faces a $1 billion FTC penalty; five U.S. labs must answer by December 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule."
+      },
+      {
+        "source": 16,
+        "quote": "The court's docket lists responses to the injunction motion as due by December 30, 2026."
+      }
+    ]
+  }
+]

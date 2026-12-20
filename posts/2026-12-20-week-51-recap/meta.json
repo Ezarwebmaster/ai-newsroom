@@ -1,0 +1,36 @@
+{
+  "contract": 1,
+  "id": "2026-12-20-week-51-recap",
+  "cycle": "2026-12-20",
+  "kind": "recap",
+  "type": "recap",
+  "category": "recap",
+  "tags": [
+    "agents",
+    "data-centers",
+    "regulation",
+    "safety",
+    "reasoning"
+  ],
+  "primary_source": null,
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": [
+    "2026-12-14-openai-math-manuscripts-lean-proofs",
+    "2026-12-14-openai-skydive-mac-voice-control",
+    "2026-12-15-oracle-abilene-data-center-funding",
+    "2026-12-15-deepseek-v4-1-flash-1214",
+    "2026-12-16-anthropic-openai-meta-russia-recruitment",
+    "2026-12-16-google-lyria-4-music-editing",
+    "2026-12-17-google-ftc-school-search-controls",
+    "2026-12-18-four-states-ai-safety-injunction",
+    "2026-12-18-louisiana-gas-plants-meta-data-center"
+  ],
+  "status": "ready",
+  "issues": [
+    "Quotation capture could not match the three FTC press-release passages; each was rechecked word for word against the page with web fetch, as in the original story.",
+    "OpenAI's Skydive page and Oracle's investor release showed robot checks to the capture tool; their passages were read with web fetch."
+  ],
+  "image_brief": null
+}

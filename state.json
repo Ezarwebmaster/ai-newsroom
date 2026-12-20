@@ -405,6 +405,12 @@
       "post": "2026-12-18-louisiana-gas-plants-meta-data-center",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-20",
+      "post": "2026-12-20-week-51-recap",
+      "kind": "recap",
+      "status": "ready"
     }
   ]
 }
