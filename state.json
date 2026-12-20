@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-20-3",
-  "next": "writer",
+  "next": "reviser",
   "post": "2026-12-20-meta-muse-glimmer-1-5",
   "history": [
     {

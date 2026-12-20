@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+    "publisher": "Meta AI Research",
+    "kind": "primary",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 18, 2026",
+        "type": "date",
+        "for": "Release date of Muse Glimmer 1.5.",
+        "by": "writer"
+      },
+      {
+        "text": "Today, we’re introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+        "for": "Meta's launch description and single-consumer-GPU claim.",
+        "by": "writer"
+      },
+      {
+        "text": "We’re releasing Muse Glimmer 1.5 under Apache 2.0.",
+        "for": "Apache 2.0 open-weight license.",
+        "by": "writer"
+      },
+      {
+        "text": "DeepSWE v1.1 Best result. 74.1 4.4 48.2 49.1 63.0",
+        "for": "DeepSWE v1.1 comparison across Muse Glimmer 1.5, Muse Glimmer 1.0, Inkling 2 Mini, Qwen 3.8-27B and Qwen4-35B-A3B.",
+        "by": "writer"
+      },
+      {
+        "text": "Terminal-Bench 4.1-AA Best result. 34.9 0.5 5.6 5.6 21.2",
+        "for": "Terminal-Bench 4.1-AA scores across the five models.",
+        "by": "writer"
+      },
+      {
+        "text": "AutomationBench-AA Best result. 65.0 6.8 41.8 48.2 57.9",
+        "for": "Meta's AutomationBench-AA score of 65.0.",
+        "by": "writer"
+      },
+      {
+        "text": "With 4-bit KV-cache quantization, 32 GB of RAM is enough for a million tokens of context, so you can keep large codebases, long histories, and multi-step agent runs in memory.",
+        "for": "Claim that 32 GB of RAM holds 1 million tokens with 4-bit KV-cache quantization.",
+        "by": "writer"
+      },
+      {
+        "text": "Excludes runtime compute and activation buffers (~2.5–3.5 GiB). 24 GiB GPUs fit 512K context or 1M with vision encoder CPU offloading.",
+        "for": "Excluded 2.5 to 3.5 GiB runtime compute and activation buffer memory.",
+        "by": "writer"
+      },
+      {
+        "text": "Memory for weights + 1M KV cache* ~22.1 GiB ~21.8 GiB % Degradation** 2.0% 1.3%",
+        "for": "Estimated memory for INT4 (22.1 GiB) and NVFP4 (21.8 GiB) weights plus 1M KV cache.",
+        "by": "writer"
+      },
+      {
+        "text": "A100 Input tokens 128 A100 Throughput (tok/s) 218.8",
+        "for": "Meta's reported A100 decode throughput of 218.8 tokens per second.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "title": "meta-models/Muse-Glimmer-1.5-30B · Hugging Face",
+    "publisher": "Meta on Hugging Face",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Model Architecture Dense Causal Transformer with Perception Encoder Total Parameters ~29.6B",
+        "for": "Dense causal transformer architecture and ~29.6B total parameters.",
+        "by": "writer"
+      },
+      {
+        "text": "Perception encoder ~1.8B param ViT-G/14, 50 layers, width 1536, patch size 14",
+        "for": "Roughly 1.8B-parameter perception encoder.",
+        "by": "writer"
+      },
+      {
+        "text": "Max visual tokens per image 4,096 Context length 1M+ Supported modalities Input: text + image + video, Output: text",
+        "for": "Supported text, image and video input modalities with text output.",
+        "by": "writer"
+      },
+      {
+        "text": "Knowledge cutoff 2026-02-28 Optimized for Local Deployments Muse Glimmer 1.5 ships with two quantized schemes",
+        "for": "February 28, 2026 knowledge cutoff and two quantized schemes.",
+        "by": "writer"
+      },
+      {
+        "text": "While optimized for agentic tasks, the model may still make errors in multi-step reasoning, particularly in novel scenarios not well represented in training data. Audio input/output is not supported.",
+        "for": "Lack of audio support.",
+        "by": "writer"
+      },
+      {
+        "text": "The default is xhigh. Use high or xhigh for complex problem solving, coding, and agentic tasks.",
+        "for": "Default reasoning effort setting of xhigh.",
+        "by": "writer"
+      },
+      {
+        "text": "AA-Omniscience v1.1 (AA) -5.9 -32.0 -9.0 -6.0 2.0",
+        "for": "AA-Omniscience v1.1 scores in Meta's model card.",
+        "by": "writer"
+      },
+      {
+        "text": "The model refused 98.3% of jailbreaks on our internal benchmark and 95.8% when aggregating across PolyGuard (cyber subset), RedCode, and CyberBench 2024.",
+        "for": "98.3% cyber jailbreak refusal rate on Meta's internal benchmark.",
+        "by": "writer"
+      },
+      {
+        "text": "Because the model's weights are openly available, safeguards built into the model, including its refusal behavior, can be weakened or removed through fine-tuning or other modifications",
+        "for": "Warning that modifying open weights can weaken refusal safeguards.",
+        "by": "writer"
+      },
+      {
+        "text": "We recommend implementing additional guardrails (such as human-in-the-loop confirmation for irreversible actions) when deploying the model in agentic contexts where it can take real-world actions.",
+        "for": "Recommendation for human confirmation before irreversible agent actions.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+    "title": "Muse Glimmer 1.5 - Intelligence, Performance & Price Analysis | Artificial Analysis",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Muse Glimmer 1.5 (Xhigh) scores 31 on the Artificial Analysis Intelligence Index, placing it well above average among other open weights models with 4B–40B parameters (median: 17).",
+        "for": "Intelligence Index v5.1 score of 31 versus the 17 median for 4B-40B open-weight models.",
+        "by": "writer"
+      },
+      {
+        "text": "When evaluating the Intelligence Index, it generated 74.5k output tokens per task, which is fairly concise in comparison to the median of 87.7k.",
+        "for": "Output tokens per task of 74.5k against the 87.7k median.",
+        "by": "writer"
+      },
+      {
+        "text": "AA-Briefcase v1.1 (1545) AA-Omniscience v1.1 Accuracy (20.90%) AA-Omniscience v1.1 Non-Hallucination Rate (66.08%) AutomationBench-AA v1.5 (54.7%) CritPt v2 (Hard Subset) (38.5%) FrontierCode-AA 2.0 (26.2%)",
+        "for": "Independent scores on AA-Omniscience v1.1, AutomationBench-AA v1.5 and FrontierCode-AA 2.0.",
+        "by": "writer"
+      },
+      {
+        "text": "FrontierPhysics (1.5%) GDP.pdf v1.1 (44.4%) HLE-Diamond (24.7%) MLCR-AA (23.3%) MMMU-Pro (80%) Terminal-Bench 4.1 (34.8%) Terminal-Bench-Science 0.1 (18.1%)",
+        "for": "Independent score of 34.8% on Terminal-Bench 4.1.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://media.proplyd-ai.com/articles/muse-glimmer/",
+    "title": "Muse Glimmer 1.5を実測：100万トークンとQwen4との差｜AI解読局",
+    "publisher": "AI解読局",
+    "kind": "press",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "2026年12月20日",
+        "type": "date",
+        "for": "Publication and test date of AI解読局's evaluation.",
+        "by": "writer"
+      },
+      {
+        "text": "生成の速さ（入力約128トークン・出力1,024トークン） Glimmer 1.5（下書きなし） 52.0トークン/秒 Glimmer 1.5（DFlash-2あり） 167.9トークン/秒 Qwen4-35B-A3B（なし） 82.2トークン/秒 Qwen4-35B-A3B（MTPあり） 113.9トークン/秒",
+        "for": "Measured generation speeds of 52.0 tokens/s without drafting and 167.9 tokens/s with DFlash-2 on an A100.",
+        "by": "writer"
+      },
+      {
+        "text": "Glimmer 1.5（1回目） 5/5 156秒 約1.25万 27手 Glimmer 1.5（2回目） 5/5 186秒 約1.44万 35手 Qwen4-35B-A3B（1回目） 5/5 393秒 約3.16万 36手 Qwen4-35B-A3B（2回目） 5/5 383秒 約3.17万 38手",
+        "for": "Bug-fixing run times and completion counts for Muse Glimmer 1.5 and Qwen4-35B-A3B.",
+        "by": "writer"
+      },
+      {
+        "text": "項目 Muse Glimmer 1.5 Qwen4-35B-A3B 読ませた量 1,008,634トークン（約366万文字） 1,020,082トークン（約353万文字） 6問の正解 6問 6問 読み終わるまで 約28.5分 約10分15秒 GPUの使用量（最大） 約28.8GB 約38.8GB",
+        "for": "1,008,634-token retrieval accuracy, read times (28.5 minutes vs 10 minutes 15 seconds) and peak VRAM (28.8 GB vs 38.8 GB).",
+        "by": "writer"
+      },
+      {
+        "text": "100万トークン分を確保したときのGPUの使用量（Glimmer 1.5） KVキャッシュを全部16ビット 36.9GB Metaの形（13層だけ4ビット） 28.4GB 編集部の実測（ColabのA100 40GB、起動直後のnvidia-smi。画像用の部品・下書きモデル込み）。",
+        "for": "28.4 GB GPU memory at startup with 4-bit KV cache on the 13 global layers.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://github.com/meta-models/muse-inference",
+    "title": "GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer. · GitHub",
+    "publisher": "Meta on GitHub",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "You need macOS 26.2 or newer on Apple silicon, or Linux with an NVIDIA GPU or an AMD GPU supported by ROCm 10.0. Python 3.11+.",
+        "for": "Supported platforms for muse-inference (macOS 26.2+ on Apple silicon or Linux with Nvidia/AMD ROCm 10.0).",
+        "by": "writer"
+      },
+      {
+        "text": "Use x86-64 Linux with glibc 2.34 or newer and an NVIDIA driver that supports CUDA 13.2.",
+        "for": "Linux CUDA 13.2 requirement for muse-inference.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-locally",
+    "title": "How to Run Muse Glimmer 1.5 30B Locally: GGUF, Hardware and Benchmarks - Atomic Chat",
+    "publisher": "Atomic Chat",
+    "kind": "press",
+    "published": "2026-12-19",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 19, 2026",
+        "type": "date",
+        "for": "Publication date of Atomic Chat's quantization guide.",
+        "by": "writer"
+      },
+      {
+        "text": "Q4_K_M 16.94 GB 0.01731 95.448% IQ4_XS 15.22 GB 0.01538 95.668%",
+        "for": "15.22 GB IQ4_XS size and 95.668% top-1 token match with BF16.",
+        "by": "writer"
+      },
+      {
+        "text": "IQ4_XS was the fastest of our 13 files on the A100 at 68.3 tokens per second.",
+        "for": "68.3 tokens per second generation speed for IQ4_XS on an A100.",
+        "by": "writer"
+      },
+      {
+        "text": "On CUDA, use the BF16 projector. We saw this on an H100 with the F16 projector on the GPU, when we asked Q4_K_M what color a solid blue image was. The full BF16 language model repeated characters too. Both got the color right after we moved the F16 projector to the CPU.",
+        "for": "Character repetition bug with the F16 vision projector on CUDA.",
+        "by": "writer"
+      }
+    ]
+  }
+]
