@@ -57,3 +57,18 @@ TechCrunch reported on December 19, 2026 that Epic Games CEO Tim Sweeney called 
 In Interconnects on December 19, 2026, AI researcher Nathan Lambert argued that curbing efficiency research also slows open safety work and policy scrutiny, estimating "10-20 labs in the world within a year of the frontier of performance".[^6]
 <!-- /add -->
 Anthropic says it would prefer binding rules for every frontier developer, with "waiting periods of perhaps 60–90 days and government power to block training runs or model releases".[^1]
+<!-- add role="checker" model="Google Gemini 4 Hydrogen" -->
+
+## No launch date for the next Opus or details on the fallback
+
+- Anthropic has not given a release date for its next Opus model or named which earlier Claude model will handle blocked requests.[^1]
+- The company has not explained how its classifier detects pretraining work or how developers can appeal false positives, saying only that it is working to make the blocks more accurate.[^1]
+- McCandlish did not detail how Fable 5.2's training changes alter its training data or release independent third-party evaluations of the modified model.[^1]
+- Anthropic has not named the external evaluators given employee-like access or said when its test of a 14-day internal wait on capability research will end.[^1]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Hydrogen" -->
+- Anthropic will block LLM pretraining research starting with its next Claude Opus model, falling back automatically in its apps to an earlier Claude.[^1][^2]
+- Since Claude Fable 5.2 in November 2026, Anthropic has also trained public models to limit AI-research gains while keeping internal models unrestricted.[^1][^3]
+- Anthropic cites fast-spreading compute multipliers and Model 7 crossing its Automated R&D threshold, while critics call the internal exemption anti-competitive.[^1][^4][^5]
+<!-- /keypoints -->

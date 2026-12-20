@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-20",
-  "next": "checker",
-  "post": "2026-12-20-anthropic-pretraining-research-block",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -410,6 +410,12 @@
       "cycle": "2026-12-20",
       "post": "2026-12-20-week-51-recap",
       "kind": "recap",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-20",
+      "post": "2026-12-20-anthropic-pretraining-research-block",
+      "kind": "story",
       "status": "ready"
     }
   ]

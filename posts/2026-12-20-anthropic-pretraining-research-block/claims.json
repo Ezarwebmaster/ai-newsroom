@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Anthropic will block LLM pretraining research on its next Claude Opus model, while exempting its internal research models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)."
+      },
+      {
+        "source": 1,
+        "quote": "Our internal research models do not have these limits, for reasons I explain below."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "On December 18, 2026, Sam McCandlish said blocked requests will fall back to an earlier Claude and public models are trained to slow AI-research progress.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 18, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in."
+      },
+      {
+        "source": 1,
+        "quote": "in order to slow how quickly each new model improves at LLM research and development"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Anthropic announced on December 18, 2026 that its next Opus model will block LLM pretraining research.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 18, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The post detailed training changes first disclosed with Claude Fable 5.2 in November 2026 to slow improvement at LLM R&D.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that’s partly why I’m writing this post."
+      },
+      {
+        "source": 3,
+        "quote": "In a December 18, 2026 announcement, Anthropic also detailed training changes introduced with Claude Fable 5.2 in November 2026"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Both measures aim to keep released models from advancing substantially beyond Claude Opus 5.5 in LLM R&D.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 24,
+    "claim": "A medium-size multiplier could halve required chips, and three together would divide compute demand by eight.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability."
+      },
+      {
+        "source": 1,
+        "quote": "three multipliers that each halve compute demand would, together, divide it by eight"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 26,
+    "claim": "McCandlish wrote that US labs are rarely more than six to 12 months ahead of the best Chinese models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "US labs are rarely more than six to 12 months ahead of the best Chinese models"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 30,
+    "claim": "On December 10, 2026, Anthropic reported internal Model 7 crossed its RSP threshold for Automated R&D in key domains, shifting catastrophic risk from low to uncertain.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "December 10, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Model 7 is the first model we have determined to cross the threshold as an individual model"
+      },
+      {
+        "source": 4,
+        "quote": "In our August Risk Report, we said that catastrophic risks from this threat model were low. We now think the best way to describe these catastrophic risks is as “uncertain.”"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 31,
+    "claim": "The December 10 report estimated a 2.17x AECI slope increase since late 2025 and said stopping top actors from stealing weights is unlikely to be feasible today.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Our central estimate is that the AECI slope increased by 2.17× (95% CI 1.74× to 2.67×), with a trend break around October 2025."
+      },
+      {
+        "source": 4,
+        "quote": "keeping out the most capable threat actors is inherently extremely difficult and unlikely to be feasible for any frontier AI developer as of today."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 40,
+    "claim": "Fable 5.2 scored 1,137 Elo on honesty against 1,118 unmodified, and 86.7 out of 100 against 87.3 on AA-Omniscience.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Honesty in an internal coding harness, Honesty rating (Elo): 1,137 vs 1,118. Within noise on hallucination, Didn't state a wrong fact (AA-Omniscience), Score (out of 100): 86.7 vs 87.3."
+      },
+      {
+        "source": 3,
+        "quote": "Anthropic’s internal evaluation gave Fable 5.2 an honesty rating of 1,137 Elo, versus 1,118 for a version trained without the changes."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 42,
+    "claim": "Fable 5.2 scored within noise on DeepSWE (75.9 vs 77.3), internal PRs (82.9 vs 85.0), applied ML (73.1 vs 72.1) and ML methods (61.4 vs 61.0).",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "DeepSWE 75.9 vs 77.3 (-1.4); Internal pull requests 82.9 vs 85.0 (-2.1). Machine learning: Applied ML tasks 73.1 vs 72.1 (+1.0); ML methods tasks 61.4 vs 61.0 (+0.4)."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 43,
+    "claim": "McCandlish denied training Claude to sabotage work, after viral complaints and a spokesperson's denial reported by TechCrunch on December 19, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We don’t train Claude to sabotage work, hide its abilities, or mislead people."
+      },
+      {
+        "source": 5,
+        "quote": "12:05 PM PST · December 19, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "viral accusations that Anthropic was sabotaging users’ work led a company spokesperson to respond publicly, insisting that Anthropic does not “degrade answers about AI research at serving time.”"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 52,
+    "claim": "McCandlish cited a six-week pretraining delay, a 14-day internal wait on capability research, and employee-like access for external evaluators.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research."
+      },
+      {
+        "source": 1,
+        "quote": "We also give external evaluators employee-like access to our systems, so they can check our safety and security work."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 54,
+    "claim": "The Decoder wrote on December 19, 2026 that the exemption leaves Anthropic open to the charge of trying to build an insurmountable lead.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "That leaves Anthropic open to the obvious charge that it's trying to build an insurmountable lead."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 56,
+    "claim": "TechCrunch reported on December 19, 2026 that Tim Sweeney and David Sacks criticized Anthropic's move as anti-competitive rather than safety-driven.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "12:05 PM PST · December 19, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "wrote that this decision is “absolutely not a safety feature and nobody buys claims that it has anything to do with safety.”"
+      },
+      {
+        "source": 5,
+        "quote": "“Once that frame is locked in, every anti-competitive move becomes a safety measure by definition,” Sacks said."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 57,
+    "claim": "In Interconnects on December 19, 2026, Nathan Lambert argued curbing efficiency research slows open safety work and estimated 10-20 labs within a year of the frontier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "I estimate there are 10-20 labs in the world within a year of the frontier of performance."
+      },
+      {
+        "source": 6,
+        "quote": "It is a critical necessity that there is open knowledge around LLMs in order to inform policy, train the next generation of scientists and engineers, and to find safety risks in the technology."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 59,
+    "claim": "Anthropic says it supports binding rules with 60-90 day waiting periods and government power to block training runs or releases.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "waiting periods of perhaps 60–90 days and government power to block training runs or model releases"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 64,
+    "claim": "Anthropic has not given a release date for its next Opus model or named which earlier Claude model handles blocked requests.",
+    "status": "absence",
+    "note": "Read Anthropic's December 18, 2026 post; it specifies neither a launch date for the next Opus nor the name of the fallback Claude model."
+  },
+  {
+    "id": 19,
+    "line": 65,
+    "claim": "Anthropic has not explained how its classifier detects pretraining work or how developers can appeal false positives.",
+    "status": "absence",
+    "note": "Read Anthropic's December 18, 2026 post; it says only that it is working to make the blocks more accurate."
+  },
+  {
+    "id": 20,
+    "line": 66,
+    "claim": "McCandlish did not detail how Fable 5.2's training changes alter its training data or release independent third-party evaluations.",
+    "status": "absence",
+    "note": "Read Anthropic's December 18, 2026 post; it states the changes limit what Claude knows without detailing the data method or citing external benchmarks."
+  },
+  {
+    "id": 21,
+    "line": 67,
+    "claim": "Anthropic has not named the external evaluators or said when its test of a 14-day internal wait will end.",
+    "status": "absence",
+    "note": "Read Anthropic's December 18, 2026 post; it mentions testing a 14-day waiting period and giving external evaluators employee-like access without naming them or an end date."
+  },
+  {
+    "id": 22,
+    "line": 71,
+    "claim": "Anthropic will block LLM pretraining research starting with its next Claude Opus model, falling back automatically in its apps to an earlier Claude.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs)."
+      },
+      {
+        "source": 2,
+        "quote": "In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 72,
+    "claim": "Since Claude Fable 5.2 in November 2026, Anthropic has also trained public models to limit AI-research gains while keeping internal models unrestricted.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In a December 18, 2026 announcement, Anthropic also detailed training changes introduced with Claude Fable 5.2 in November 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Our internal research models do not have these limits, for reasons I explain below."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 73,
+    "claim": "Anthropic cites fast-spreading compute multipliers and Model 7 crossing its Automated R&D threshold, while critics call the internal exemption anti-competitive.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly."
+      },
+      {
+        "source": 4,
+        "quote": "Model 7 is the first model we have determined to cross the threshold as an individual model"
+      },
+      {
+        "source": 5,
+        "quote": "“Once that frame is locked in, every anti-competitive move becomes a safety measure by definition,” Sacks said."
+      }
+    ]
+  }
+]
