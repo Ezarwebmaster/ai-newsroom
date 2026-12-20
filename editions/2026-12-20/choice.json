@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-20",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 3,
+  "why": "Anthropic's own post says the next Opus model will block LLM pretraining research, and that recent public models were trained to improve more slowly at AI R&D, while internal research models stay unrestricted. It changes what developers can do with Claude and is already contested. The primary source is a full post by the company's Responsible Scaling Officer, and independent outlets covered it within a day. No recent story covers this policy.",
+  "trend": [
+    {
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "publisher": "The Decoder",
+      "published": "2026-12-19"
+    },
+    {
+      "url": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-18"
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-expands-claude-safeguards-to-block-pretraining-research/articleshow/136869011.cms",
+      "publisher": "The Economic Times",
+      "published": "2026-12-19"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Gemini Helium is a model swap announced by Google with mostly company-reported efficiency claims; it can feed the weekly recap."
+    },
+    {
+      "n": 2,
+      "why": "The Entity List addition follows the December 10 Megaspeed indictment story; it adds new names but less new for readers. It may feed the recap."
+    }
+  ]
+}
