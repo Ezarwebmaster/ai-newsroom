@@ -69,6 +69,26 @@
         "text": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search",
         "for": "AI Mode availability.",
         "by": "writer"
+      },
+      {
+        "text": "and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents.",
+        "for": "SWE-sweep score with Antigravity CLI parallel subagents.",
+        "by": "reviser"
+      },
+      {
+        "text": "Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen and 3.1%-9.0% with competing models in its class).",
+        "for": "Gray Swan Indirect Prompt Injection Benchmark 2.0 attack success rate.",
+        "by": "reviser"
+      },
+      {
+        "text": "For enterprises: Try Helium in Gemini for business via the API and the agent, Google Antigravity, and in select Google Workspace features, which are rolling out for eligible business subscriptions.",
+        "for": "Enterprise rollout across Gemini for business and select Google Workspace features.",
+        "by": "reviser"
+      },
+      {
+        "text": "and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers.",
+        "for": "Google Workspace rollout for AI Pro and Ultra subscribers.",
+        "by": "reviser"
       }
     ]
   },
@@ -205,6 +225,164 @@
         "text": "Gemini Helium takes 11.3 minutes (xhigh), 6.4 minutes (high), 3.0 minutes (medium)",
         "for": "Time per task.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "title": "Gemini Helium - Model Card",
+    "publisher": "Google DeepMind",
+    "kind": "docs",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Published 18 December 2026",
+        "for": "Publication date of the Gemini Helium model card.",
+        "by": "reviser"
+      },
+      {
+        "text": "Gemini Helium is adapted from Gemini 4 Hydrogen (“Gemini Hydrogen”).",
+        "for": "Helium is adapted from Gemini 4 Hydrogen.",
+        "by": "reviser"
+      },
+      {
+        "text": "Text strings (e.g., a question, a prompt, document(s) to be summarized), images, audio, and video files, with a combined input-output token context window of up to 1M.",
+        "for": "Multimodal inputs and unified 1-million-token context window.",
+        "by": "reviser"
+      },
+      {
+        "text": "The knowledge cutoff for Gemini Helium is March 2026, though in some domains the model’s knowledge may be less up to date.",
+        "for": "March 2026 knowledge cutoff.",
+        "by": "reviser"
+      },
+      {
+        "text": "Terminal-Bench 4.1 Cheating adjusted 60.0% 59.7% 53.3% 63.9%",
+        "for": "Google's cheating-adjusted Terminal-Bench 4.1 scores for Helium, Hydrogen, GPT-6.1 Terra and Claude Sonnet 5.5.",
+        "by": "reviser"
+      },
+      {
+        "text": "Multimodal understanding MKA Climb WSR 53.8% 53.4% 43.8% 52.0% Video-MME-v2 Group score 64.6% 64.1% 56.7% 49.0%",
+        "for": "MKA and Video-MME-v2 multimodal benchmark scores in the model card.",
+        "by": "reviser"
+      },
+      {
+        "text": "Long context GraphWalks 256k to 1M, BFS (F1) 86.8% 58.5% 76.0% 77.9%",
+        "for": "GraphWalks long-context scores for Helium, Hydrogen, GPT-6.1 Terra and Claude Sonnet 5.5.",
+        "by": "reviser"
+      },
+      {
+        "text": "As we could not rule out that Gemini Argon reached the Biological CCL and the Cybersecurity CCL, we conducted targeted critical capability assessments of Gemini Helium in the biological and cyber domains to understand the inherent risk of the model and determine whether it crossed our thresholds.",
+        "for": "Targeted biological and cybersecurity assessments carried over from Gemini Argon.",
+        "by": "reviser"
+      },
+      {
+        "text": "We found that we could not rule out the Biological or Cybersecurity CCLs for Gemini Helium.",
+        "for": "DeepMind could not rule out Biological or Cybersecurity Critical Capability Levels for Helium.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://artificialanalysis.ai/articles/gemini-helium",
+    "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "December 18, 2026",
+        "for": "Publication date of Artificial Analysis's Gemini Helium report.",
+        "by": "reviser"
+      },
+      {
+        "text": "Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol (max, 54), and level with Claude Opus 5.5 (max, 55), at ~32% of Opus's Cost per Task ($3.80 vs $11.99).",
+        "for": "Helium xhigh ties Claude Opus 5.5 at 55 for about 32% of Opus's $11.99 cost per task.",
+        "by": "reviser"
+      },
+      {
+        "text": "At its default high effort, Helium scores 50, matching Hydrogen (xhigh, 50) at ~37% lower Cost per Task ($2.28 vs $3.61)",
+        "for": "Default high effort matches Hydrogen's xhigh score of 50 at 37% lower cost per task ($2.28 vs $3.61).",
+        "by": "reviser"
+      },
+      {
+        "text": "Output tokens per task are in line at each effort level (at xhigh, ~166K for Helium vs ~169K for Hydrogen)",
+        "for": "Output tokens per task match Hydrogen at each shared effort level.",
+        "by": "reviser"
+      },
+      {
+        "text": "Large gains in agentic terminal work: Helium (xhigh) gains 7 to 9 points over Hydrogen (xhigh) on Terminal-Bench 4.1 (62% vs 55%) and Terminal-Bench-Science (59% vs 50%).",
+        "for": "Artificial Analysis's independent Terminal-Bench 4.1 and Terminal-Bench-Science scores.",
+        "by": "reviser"
+      },
+      {
+        "text": "A step back on hallucination: Hydrogen had one of the lowest hallucination rates on AA-Omniscience at 8%. Helium (xhigh) more than doubles that to 18%, higher than any Gemini 4 model at its top effort level, in exchange for a 6 point gain in accuracy (56% vs 50%).",
+        "for": "AA-Omniscience hallucination rate rose from 8% on Hydrogen to 18% on Helium xhigh alongside a 6-point accuracy gain.",
+        "by": "reviser"
+      },
+      {
+        "text": "Helium's hallucination rate rises further at lower effort levels, to 30% at low and 59% at minimal. At xhigh, Helium still hallucinates far less than Claude Opus 5.5 (max, 50%) and GPT-6.2 Sol (max, 55%)",
+        "for": "Hallucination rates at low (30%) and minimal (59%) versus Opus 5.5 (50%) and Sol (55%).",
+        "by": "reviser"
+      },
+      {
+        "text": "Pricing: $1.50/$7.50 per 1M input/output tokens, the same as Gemini 4 Hydrogen. Cached input tokens receive a 95% discount ($0.075)",
+        "for": "Cached input tokens receive a 95% discount to $0.075 per million tokens.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+    "title": "What's new in Gemini Helium - Gemini API | Google AI Studio",
+    "publisher": "Google AI Studio",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Gemini Helium is available on both the free and paid tiers in Google AI Studio and the Gemini API (across both GenerateContent and the Interactions API).",
+        "for": "Available on both free and paid tiers in Google AI Studio and the Gemini API.",
+        "by": "reviser"
+      },
+      {
+        "text": "The server routes short clips statically and long videos agentically so you avoid agentic round-trips on short clips while keeping up to 88% token savings on long recordings.",
+        "for": "Automatic video routing saves up to 88% of tokens on long recordings.",
+        "by": "reviser"
+      },
+      {
+        "text": "When processing options are omitted, Helium sends rendered 288 DPI page images (page_image) only by default instead of extracting embedded PDF text alongside page images—Gemini still reads text visually from those rendered page images.",
+        "for": "Default 288-DPI PDF page-image processing without duplicating extracted text.",
+        "by": "reviser"
+      },
+      {
+        "text": "Gemini Helium does not support explicit caching (cachedContents and caches.create). Remove cached_content fields from requests. Implicit caching runs by default on prompts of at least 4,096 tokens and discounts cached input tokens by 95% on cache hits.",
+        "for": "No explicit caching; implicit caching discounts cached input tokens by 95% on prompts of at least 4,096 tokens.",
+        "by": "reviser"
+      },
+      {
+        "text": "Remove temperature, top_p, and top_k from requests. The server ignores in-range custom values for temperature and top_p (out-of-range values return a 400 validation error), while top_k is not supported in the Interactions API and returns a 400 error regardless of value.",
+        "for": "Custom temperature, top_p and top_k parameters are ignored or rejected.",
+        "by": "reviser"
+      },
+      {
+        "text": "If you run gemini-4-hydrogen, gemini-4-carbon, gemini-4-neon, or gemini-4-argon today, switching to gemini-helium uses the same core request schema with three behavior updates to check:",
+        "for": "Unnumbered gemini-helium API identifier alongside existing gemini-4-* endpoints.",
+        "by": "reviser"
+      },
+      {
+        "text": "Context caching price Free of charge $0.075 Implicit caching only (explicit caching is not supported).",
+        "for": "Implicit context caching price of $0.075 per million tokens.",
+        "by": "reviser"
       }
     ]
   }

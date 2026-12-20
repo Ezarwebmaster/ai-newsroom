@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"Google says Helium needs over 40% fewer output tokens than Gemini 4 Hydrogen at its default setting, while Artificial Analysis measured heavy token use at its top setting.\"",
+    "new": "dek: \"Google says Helium matches Gemini 4 Hydrogen's top score at its default setting with over 40% fewer output tokens, while Artificial Analysis found similar token use at matched settings.\"",
+    "why": "Google claims over 40% fewer output tokens specifically when Helium's default setting matches Hydrogen's top (xhigh) score; Artificial Analysis found similar token counts at matched settings.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens."
+      },
+      {
+        "source": 6,
+        "quote": "Output tokens per task are in line at each effort level (at xhigh, ~166K for Helium vs ~169K for Hydrogen)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 14,
+    "old": "Google also told Ars Technica that Helium's high mode gives outputs equivalent to Hydrogen's xhigh mode with fewer tokens.[^2]",
+    "new": "Google also claims Helium's high mode gives outputs equivalent to Hydrogen's xhigh mode with fewer tokens, Ars Technica reported.[^2]",
+    "why": "Ars Technica wrote that Google 'also claims' this in summarizing the launch claims, rather than reporting a direct statement told to Ars Technica.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Google also claims the new model’s outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Google Gemini 4 Carbon",
+    "kind": "fact",
+    "line": 30,
+    "old": "The gain is small elsewhere: on Terminal-Bench 4.1, Helium leads Hydrogen by 0.3 points and trails Anthropic's Claude Sonnet 5.5, at 63.9%.[^3]",
+    "new": "In Google's cheating-adjusted Terminal-Bench 4.1 table, Helium edges Hydrogen 60.0% to 59.7% and trails Anthropic's Claude Sonnet 5.5 at 63.9%.[^3][^5]",
+    "why": "Attributes the 0.3-point margin (60.0% vs. 59.7%) to Google's cheating-adjusted model-card table and states Helium's score, since Artificial Analysis measured a larger gap.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Terminal-Bench 4.1: Helium edges Hydrogen by just 0.3 percentage points (60.0% vs. 59.7%), leaving both models behind Claude Sonnet 5.5’s 63.9%."
+      },
+      {
+        "source": 5,
+        "quote": "Terminal-Bench 4.1 Cheating adjusted 60.0% 59.7% 53.3% 63.9%"
+      }
+    ]
+  }
+]
