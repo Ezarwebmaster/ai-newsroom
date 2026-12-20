@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "title": "Introducing Gemini Helium",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Dec 18, 2026",
+        "type": "date",
+        "for": "Release date.",
+        "by": "writer"
+      },
+      {
+        "text": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.",
+        "for": "Token prices and context window.",
+        "by": "writer"
+      },
+      {
+        "text": "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+        "for": "Kavukcuoglu's claim on output tokens.",
+        "by": "writer"
+      },
+      {
+        "text": "it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh",
+        "for": "Google's estimated coding cost savings and speed.",
+        "by": "writer"
+      },
+      {
+        "text": "we’re reintroducing a minimal thinking level for developers via the API",
+        "for": "Minimal thinking level returns.",
+        "by": "writer"
+      },
+      {
+        "text": "Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level",
+        "for": "The Intelligence Index score Google cites.",
+        "by": "writer"
+      },
+      {
+        "text": "as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%",
+        "for": "AutomationBench score.",
+        "by": "writer"
+      },
+      {
+        "text": "scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task",
+        "for": "SWE-sweep scores.",
+        "by": "writer"
+      },
+      {
+        "text": "with 40% fewer developer cancellations or reverts in our live internal coding tests",
+        "for": "Cancelled or reverted edits.",
+        "by": "writer"
+      },
+      {
+        "text": "we’re also making Helium the default model for the new Gemini agent",
+        "for": "Default model for the Gemini agent.",
+        "by": "writer"
+      },
+      {
+        "text": "In the Gemini app, free users will get access to Gemini Helium via auto model selection",
+        "for": "Free users in the Gemini app.",
+        "by": "writer"
+      },
+      {
+        "text": "for Google AI Pro and Ultra subscribers in AI Mode in Google Search",
+        "for": "AI Mode availability.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "publisher": "Ars Technica",
+    "kind": "press",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Gemini Helium will keep the same API rate as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens.",
+        "for": "Same prices as Hydrogen.",
+        "by": "writer"
+      },
+      {
+        "text": "Google also claims the new model’s outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens.",
+        "for": "High mode compared with Hydrogen's xhigh.",
+        "by": "writer"
+      },
+      {
+        "text": "In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen’s 44 percent.",
+        "for": "Hydrogen's AutomationBench score.",
+        "by": "writer"
+      },
+      {
+        "text": "easier for developers and users to pick the right model without having to track generation numbers.",
+        "for": "Spokesperson on dropping version numbers.",
+        "by": "writer"
+      },
+      {
+        "text": "Helium is available in the Gemini app immediately, where it will replace Hydrogen as the low-end option.",
+        "for": "Helium replaces Hydrogen in the app.",
+        "by": "writer"
+      },
+      {
+        "text": "Google says it will also keep serving Hydrogen in these products for now.",
+        "for": "Hydrogen stays in the API, AI Studio and Antigravity.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+    "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+    "publisher": "VentureBeat",
+    "kind": "press",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Gemini 4 Hydrogen: Launched November 12 as the faster, pricier successor to Gemini 3.8 Flash",
+        "for": "Hydrogen's launch date.",
+        "by": "writer"
+      },
+      {
+        "text": "Because thinking tokens bill at the $7.50-per-million output rate",
+        "for": "Thinking tokens billed as output.",
+        "by": "writer"
+      },
+      {
+        "text": "which had removed the minimal setting used by earlier Flash models",
+        "for": "Hydrogen had dropped minimal thinking.",
+        "by": "writer"
+      },
+      {
+        "text": "minimal, low, medium, high (the default), and xhigh",
+        "for": "The five thinking levels and the default.",
+        "by": "writer"
+      },
+      {
+        "text": "Flex and Batch ($0.75/$3.75), and Priority ($2.70/$13.50) tiers",
+        "for": "Flex and Batch prices.",
+        "by": "writer"
+      },
+      {
+        "text": "averaging 45.4k output tokens per Intelligence Index task versus Helium’s 166k at xhigh",
+        "for": "GPT-6.2 Sol's token use.",
+        "by": "writer"
+      },
+      {
+        "text": "As a result, Sol scores 54 (one point behind Helium’s 55) at $1.14 per task",
+        "for": "GPT-6.2 Sol's score and cost per task.",
+        "by": "writer"
+      },
+      {
+        "text": "Terminal-Bench 4.1: Helium edges Hydrogen by just 0.3 percentage points (60.0% vs. 59.7%), leaving both models behind Claude Sonnet 5.5’s 63.9%.",
+        "for": "Terminal-Bench 4.1 scores.",
+        "by": "writer"
+      },
+      {
+        "text": "Google lists no shutdown date for Hydrogen, allowing teams to migrate at their own pace.",
+        "for": "No shutdown date for Hydrogen.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://artificialanalysis.ai/models/gemini-helium",
+    "title": "Gemini Helium: Intelligence, Performance & Price Analysis",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": null,
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Gemini Helium scores 55 (xhigh), 50 (high), 40 (medium), 25 (low), and 21 (minimal) on the Artificial Analysis Intelligence Index.",
+        "for": "Index scores at each thinking level.",
+        "by": "writer"
+      },
+      {
+        "text": "it generated 166k output tokens per task, which is very verbose in comparison to the median of 64.2k",
+        "for": "Output tokens per task at xhigh.",
+        "by": "writer"
+      },
+      {
+        "text": "On average, it costs $3.80 per task to evaluate Gemini Helium (Xhigh) on the Intelligence Index.",
+        "for": "Cost per task at xhigh.",
+        "by": "writer"
+      },
+      {
+        "text": "Gemini Helium generated 166k output tokens (xhigh), 97k output tokens (high)",
+        "for": "Output tokens at high.",
+        "by": "writer"
+      },
+      {
+        "text": "Gemini Helium takes 11.3 minutes (xhigh), 6.4 minutes (high), 3.0 minutes (medium)",
+        "for": "Time per task.",
+        "by": "writer"
+      }
+    ]
+  }
+]
