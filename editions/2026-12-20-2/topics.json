@@ -1,0 +1,75 @@
+{
+  "cycle": "2026-12-20-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Google DeepMind releases Gemini Helium to replace Gemini 4 Hydrogen",
+      "type": "model_launch",
+      "summary": "On December 18, 2026, Google DeepMind launched Gemini Helium to replace Gemini 4 Hydrogen in the Gemini API, Google AI Studio, the Gemini app, and Google Search. Google says Helium matches Hydrogen's intelligence while using over 40% fewer output tokens and cutting live coding costs by up to 30%.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publisher": "Google",
+          "published": "2026-12-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+          "publisher": "9to5Google",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "U.S. Commerce Department adds 47 entities to export blacklist over AI chip diversion",
+      "type": "policy",
+      "summary": "On December 18, 2026, the U.S. Bureau of Industry and Security added 47 entities across 12 destinations to its Entity List, imposing license requirements with a presumption of denial. The rule targets firms including a Megaspeed Indonesia subsidiary and Novagate Cloud affiliates over risks of diverting advanced AI chips and remote compute.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "publisher": "Bureau of Industry and Security",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195",
+          "publisher": "Anadolu Agency",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+          "publisher": "Axios",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Anthropic offers grants to test AI-generated biology research candidates",
+      "type": "research",
+      "summary": "Anthropic published a catalog of several hundred AI-assisted biology research candidates and offered up to $100 million in grants to researchers to investigate them. The company says the conjectures have not been confirmed by experiment.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/conjectures",
+          "publisher": "Anthropic",
+          "published": "2026-12-17",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+          "publisher": "Axios",
+          "published": "2026-12-17",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
