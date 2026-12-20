@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "title": "Expanding our safeguards on AI research",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+        "for": "The announcement and its scope.",
+        "by": "writer"
+      },
+      {
+        "text": "in order to slow how quickly each new model improves at LLM research and development",
+        "for": "The training changes since Claude Fable 5.2.",
+        "by": "writer"
+      },
+      {
+        "text": "Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.",
+        "for": "The stated goal of both measures.",
+        "by": "writer"
+      },
+      {
+        "text": "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes",
+        "for": "The areas covered by the blocks.",
+        "by": "writer"
+      },
+      {
+        "text": "Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on RL work.",
+        "for": "What is not blocked yet.",
+        "by": "writer"
+      },
+      {
+        "text": "Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted.",
+        "for": "Work outside the blocks.",
+        "by": "writer"
+      },
+      {
+        "text": "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.",
+        "for": "The fallback.",
+        "by": "writer"
+      },
+      {
+        "text": "won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training",
+        "for": "False positives.",
+        "by": "writer"
+      },
+      {
+        "text": "A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability.",
+        "for": "Compute multipliers and the halving figure.",
+        "by": "writer"
+      },
+      {
+        "text": "three multipliers that each halve compute demand would, together, divide it by eight",
+        "for": "Compounding to one eighth.",
+        "by": "writer"
+      },
+      {
+        "text": "A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours.",
+        "for": "The year-to-hours claim.",
+        "by": "writer"
+      },
+      {
+        "text": "US labs are rarely more than six to 12 months ahead of the best Chinese models",
+        "for": "The lead over Chinese labs.",
+        "by": "writer"
+      },
+      {
+        "text": "We’re also limiting how much each new model improves at developing pretraining methods, AI architectures, and kernels.",
+        "for": "Scope of the training changes.",
+        "by": "writer"
+      },
+      {
+        "text": "to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice",
+        "for": "The June safeguard.",
+        "by": "writer"
+      },
+      {
+        "text": "Our internal research models do not have these limits, for reasons I explain below.",
+        "for": "The internal exemption.",
+        "by": "writer"
+      },
+      {
+        "text": "we can guard it, test the models we build with it, and slow down if we need to",
+        "for": "McCandlish's argument for the exemption.",
+        "by": "writer"
+      },
+      {
+        "text": "waiting periods of perhaps 60–90 days and government power to block training runs or model releases",
+        "for": "The rules Anthropic says it supports.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+    "publisher": "The Decoder",
+    "kind": "press",
+    "published": "2026-12-19",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request. Developers who use the API can opt into the same fallback.",
+        "for": "The fallback in apps and the API.",
+        "by": "writer"
+      },
+      {
+        "text": "That leaves Anthropic open to the obvious charge that it's trying to build an insurmountable lead.",
+        "for": "The Decoder's criticism of the exemption.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+    "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
+    "publisher": "Unite.AI",
+    "kind": "press",
+    "published": "2026-12-18",
+    "retrieved": "2026-12-20",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Anthropic’s internal evaluation gave Fable 5.2 an honesty rating of 1,137 Elo, versus 1,118 for a version trained without the changes.",
+        "for": "The honesty scores.",
+        "by": "writer"
+      },
+      {
+        "text": "The scores for stating no wrong fact were 86.7 and 87.3, respectively, a difference within noise",
+        "for": "The wrong-fact scores.",
+        "by": "writer"
+      }
+    ]
+  }
+]
