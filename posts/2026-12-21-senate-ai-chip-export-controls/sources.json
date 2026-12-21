@@ -139,6 +139,11 @@
         "text": "If no licensing decision is made not later than 120 days after the date on which an application for a license under this section was submitted, the Secretary shall notify the applicant of the status of such application",
         "for": "120-day delayed-application notification requirement under Section 5.",
         "by": "reviser"
+      },
+      {
+        "text": "a certification with necessary supporting data submitted as part of the license application",
+        "for": "The 15-day congressional submission includes a certification filed with the license application.",
+        "by": "checker"
       }
     ]
   },
@@ -215,6 +220,11 @@
         "text": "DECEMBER 20 2026",
         "for": "Publication date of the SiliconANGLE report.",
         "by": "writer"
+      },
+      {
+        "text": "sending the legislation to the House after weeks of hearings on the smuggling of Nvidia Corp. chips to China",
+        "for": "Senate passage followed weeks of hearings on Nvidia chip smuggling.",
+        "by": "checker"
       }
     ]
   },
@@ -253,6 +263,21 @@
         "text": "Dec 20, 2026",
         "for": "Publication date of the Newsweek report.",
         "by": "writer"
+      },
+      {
+        "text": "The bill, sponsored by Republican Senator Tom Cotton of Arkansas, combines several proposals",
+        "for": "Tom Cotton sponsored S. 6088.",
+        "by": "checker"
+      },
+      {
+        "text": "The defense legislation stalled in the Senate amid disagreements over the Iran war and a veto threat from Trump.",
+        "for": "The annual defense bill stalled before S. 6088 passed.",
+        "by": "checker"
+      },
+      {
+        "text": "As this hearing exposes to an even greater extent how Lutnick let China get our most precious chips",
+        "for": "Schumer's criticism of Lutnick, reported by Newsweek.",
+        "by": "checker"
       }
     ]
   },
@@ -461,6 +486,44 @@
         "text": "China has threatened unspecified retaliation if the legislation becomes law.",
         "for": "Beijing's prior warning of unspecified retaliation.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm",
+    "title": "Chip Export Controls: House Adds Senate Bill Curbing China Cloud Rentals to Monday Vote",
+    "publisher": "Tech Times",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Dec 21 2026, 7:39 AM EST",
+        "for": "Publication date of the Tech Times report.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "The updated House floor schedule shows that S.6088, the Export Controls Modernization Act, was added Sunday afternoon.",
+        "for": "S. 6088 itself was added to the House floor schedule.",
+        "by": "checker"
+      },
+      {
+        "text": "If it passes S.6088 unchanged, the bill goes to President Donald Trump.",
+        "for": "Only an unchanged S. 6088 goes to the President.",
+        "by": "checker"
+      },
+      {
+        "text": "Passing only the amended House bills would not do that, because both chambers must approve identical wording.",
+        "for": "The House's separate bills would not reach the President on their own.",
+        "by": "checker"
+      },
+      {
+        "text": "The current Congress ends Jan. 3, 2027, and anything not enacted by then would have to start over.",
+        "for": "Congress's January 3, 2027 end date.",
+        "by": "checker"
       }
     ]
   }

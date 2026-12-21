@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-21-2",
-  "next": "checker",
-  "post": "2026-12-21-senate-ai-chip-export-controls",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -435,6 +435,12 @@
       "post": "2026-12-21-openai-eim1-agent-goal-drift",
       "kind": "story",
       "status": "not_ready"
+    },
+    {
+      "cycle": "2026-12-21-2",
+      "post": "2026-12-21-senate-ai-chip-export-controls",
+      "kind": "story",
+      "status": "ready"
     }
   ]
 }

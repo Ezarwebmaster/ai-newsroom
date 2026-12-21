@@ -15,7 +15,10 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "House vote result unknown at checking time (December 21, 2026, 20:00 UTC); update the story if the House passed S. 6088 before publication.",
+    "Voice of America reads the 50 percent certification as Commerce's own; the bill text makes it a condition submitted with the license application (line 14 corrected)."
+  ],
   "image_brief": null
 }

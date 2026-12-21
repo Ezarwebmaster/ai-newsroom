@@ -22,5 +22,41 @@
         "quote": "Not later than 90 days after the date of the enactment of this Act, the President shall complete an assessment"
       }
     ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 14,
+    "old": "For other covered chips, Commerce must notify oversight committees 15 days before approval and certify that U.S. orders are undelayed and China and Macau shipments stay within 50 percent of U.S. shipments.[^1]",
+    "new": "For other covered chips, Commerce must send oversight committees the license application 15 days before approval, with a certification that U.S. orders are undelayed and China and Macau shipments stay within 50 percent of U.S. shipments.[^1]",
+    "why": "Section 2 makes the certification a license condition submitted as part of the license application that Commerce sends to Congress; the bill does not say Commerce itself certifies.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a certification with necessary supporting data submitted as part of the license application"
+      },
+      {
+        "source": 1,
+        "quote": "Not fewer than 15 days prior to approving any license"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 29,
+    "old": "Reuters reported on December 16, 2026 that Jetten called the MATCH Act a \"bad, bad bill\" to Trump, while Marco Rubio and Jamieson Greer said they would \"look together with the Netherlands at how we can handle this sensibly.\"[^10]",
+    "new": "Reuters reported on December 16, 2026 that Jetten called the MATCH Act a \"bad, bad bill\" to Trump, and said Marco Rubio and Jamieson Greer indicated that, if the bill passes, the administration wanted to \"look together with the Netherlands at how we can handle this sensibly.\"[^10]",
+    "why": "Reuters gives this as Jetten's account of what Rubio and Greer indicated, on condition the bill passes, not as their own statement.",
+    "support": [
+      {
+        "source": 10,
+        "quote": "He said both had indicated that, if the bill passes, the administration wanted to"
+      }
+    ]
   }
 ]

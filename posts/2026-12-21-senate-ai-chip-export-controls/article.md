@@ -11,7 +11,7 @@ Before taking effect, the bill needs House passage and President Donald Trump's 
 
 Section 2 directs the Commerce Department to require individual licenses, with general licenses barred, for covered data-center AI chips going to entities tied to countries of concern, including China, Hong Kong, and Macau.[^1]
 It bars licenses for "restricted integrated circuits" reaching 21,000 in total processing performance or 6,500 gigabytes per second in total DRAM bandwidth, which Voice of America reported would block Nvidia's Blackwell-class processors.[^1][^2]
-For other covered chips, Commerce must notify oversight committees 15 days before approval and certify that U.S. orders are undelayed and China and Macau shipments stay within 50 percent of U.S. shipments.[^1]
+For other covered chips, Commerce must send oversight committees the license application 15 days before approval, with a certification that U.S. orders are undelayed and China and Macau shipments stay within 50 percent of U.S. shipments.[^1]
 <!-- add role="reviser" model="Google Gemini Helium" -->
 Mandatory denials also cover restricted chips destined for Chinese military companies outside countries of concern, while foreign-located entities headquartered in a country of concern face a "presumption of denial."[^1]
 <!-- /add -->
@@ -26,7 +26,7 @@ Commerce and State may jointly grant one 90-day national security waiver extendi
 <!-- /add -->
 Dutch Prime Minister Rob Jetten called the MATCH Act "disproportionate" and "unacceptable" and lobbied the Trump administration against it as ASML faces China limits, SiliconANGLE reported.[^3]
 <!-- add role="reviser" model="Google Gemini Helium" -->
-Reuters reported on December 16, 2026 that Jetten called the MATCH Act a "bad, bad bill" to Trump, while Marco Rubio and Jamieson Greer said they would "look together with the Netherlands at how we can handle this sensibly."[^10]
+Reuters reported on December 16, 2026 that Jetten called the MATCH Act a "bad, bad bill" to Trump, and said Marco Rubio and Jamieson Greer indicated that, if the bill passes, the administration wanted to "look together with the Netherlands at how we can handle this sensibly."[^10]
 Analyst Stephen Sopko told TechTarget unilateral rules on allied tools risk "accelerating the reverse-engineering and local servicing the controls are meant to prevent."[^9]
 <!-- /add -->
 The bill quadruples maximum Export Control Reform Act civil penalties from $300,000 to $1,200,000 or four times the transaction value, sets a 10-year statute of limitations, directs stationing at least 30 overseas export-control officers, and requires a 90-day assessment of foreign "model extraction attacks."[^1][^4]
@@ -52,3 +52,18 @@ House Foreign Affairs Chair Brian Mast expected a December 21, 2026 vote under a
 TechTarget reported House votes were expected around 4 p.m. ET on December 21, 2026, and Reuters noted Beijing had threatened "unspecified retaliation" ahead of Congress's January 3, 2027 term end.[^9][^10]
 <!-- /add -->
 On December 21, 2026, Chinese Foreign Ministry spokesperson Guo Jiakun urged Washington to "stop politicizing and weaponizing trade issues" and vowed to protect Chinese companies' interests, Voice of America reported.[^2]
+<!-- add role="checker" model="Anthropic Claude Opus 5.5" -->
+
+## Whether the House sends Trump S. 6088 itself or five bills of its own
+
+- Tech Times reported that the House added S. 6088 to its December 21, 2026 floor schedule beside five separate bills, and only identical wording from both chambers can reach Trump.[^11]
+- Passing only the amended House bills would return them to the Senate, and anything not enacted before the Congress ends on January 3, 2027 must start over, Tech Times reported.[^11]
+- The result of the House votes expected around 4 p.m. ET on December 21, 2026 was not yet published in the sources read for this story.[^9]
+- No source read for this story carries an Nvidia comment on S. 6088, though Newsweek said it had contacted the company.[^4]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Opus 5.5" -->
+- The Senate passed S. 6088, the Export Controls Modernization Act, by unanimous consent on December 20, 2026; it still needs House passage and Trump's signature.[^1][^2][^4]
+- The bill bars licenses for top AI chips such as Nvidia's Blackwell class to China, requires anti-diversion checks and presses allies on chipmaking tools.[^1][^2]
+- It follows hearings on alleged Nvidia chip smuggling via Megaspeed, which denies wrongdoing; the Netherlands and China object, and House votes were set for December 21, 2026.[^2][^3][^5][^9][^10]
+<!-- /keypoints -->

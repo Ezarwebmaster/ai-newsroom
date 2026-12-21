@@ -1,0 +1,619 @@
+[
+  {
+    "id": 1,
+    "line": 3,
+    "claim": "The Senate passed S. 6088 unanimously on December 20, 2026, with House fast-track votes set for December 21.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Passed the Senate December 20 (legislative day, December 19), 2026."
+      },
+      {
+        "source": 2,
+        "quote": "by unanimous consent after an overnight session"
+      },
+      {
+        "source": 9,
+        "quote": "The House has scheduled the bill for expedited consideration today"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 6,
+    "claim": "The Senate passed S. 6088 by unanimous consent on December 20, 2026, sending it to the House.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Passed the Senate December 20 (legislative day, December 19), 2026."
+      },
+      {
+        "source": 2,
+        "quote": "Senators approved the Export Controls Modernization Act of 2026, S. 6088, by unanimous consent"
+      },
+      {
+        "source": 3,
+        "quote": "sending the legislation to the House"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 7,
+    "claim": "Cotton sponsored S. 6088, which bundles AI OVERWATCH, Chip Security, MATCH, BLADE and penalty measures after the defense bill stalled.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The bill, sponsored by Republican Senator Tom Cotton of Arkansas"
+      },
+      {
+        "source": 4,
+        "quote": "The package includes the AI Overwatch Act, Chip Security Act, MATCH Act, BLADE Act and ECRA Penalty Increase Act."
+      },
+      {
+        "source": 4,
+        "quote": "The defense legislation stalled in the Senate"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "The White House had not said whether Trump would sign it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The White House has not publicly indicated whether Trump would sign the Senate-passed package."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 12,
+    "claim": "Section 2 requires individual licenses, with general licenses barred, for covered chips to entities tied to countries of concern.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The Under Secretary may not issue a general license for the purpose of fulfilling the license requirement in paragraph (1)."
+      }
+    ],
+    "note": "Country of concern is defined in Section 2 to include the Hong Kong and Macau Special Administrative Regions; China is in Country Group D:5."
+  },
+  {
+    "id": 6,
+    "line": 13,
+    "claim": "Licenses are barred for chips at 21,000 TPP or 6,500 GB/s DRAM bandwidth; VOA says this blocks Blackwell-class processors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "total processing performance of 21,000 or more or a total DRAM bandwidth of 6,500 gigabytes per second or more."
+      },
+      {
+        "source": 2,
+        "quote": "including Nvidia’s Blackwell-class processors"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "Commerce sends committees the license application 15 days before approval, with a certification on U.S. orders and a 50 percent China and Macau cap.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not fewer than 15 days prior to approving any license"
+      },
+      {
+        "source": 1,
+        "quote": "a certification with necessary supporting data submitted as part of the license application"
+      },
+      {
+        "source": 1,
+        "quote": "will be not more than 50 percent of the total covered integrated circuits shipped to customers for end use in the United States"
+      }
+    ],
+    "note": "Corrected by the checker: the bill does not say Commerce itself certifies."
+  },
+  {
+    "id": 8,
+    "line": 16,
+    "claim": "Mandatory denials cover Chinese military companies outside countries of concern; foreign-located entities headquartered in a country of concern face a presumption of denial.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "identified as a Chinese military company pursuant section 1260H"
+      },
+      {
+        "source": 1,
+        "quote": "shall review under a presumption of denial any application"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 18,
+    "claim": "Within 60 days, Commerce must require licenses for remote or cloud access by entities tied to countries of concern.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "No later than 60 days after the date of the enactment of this section"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 22,
+    "claim": "Within one year, exported chips need verification mechanisms such as ping-based location checks, without mandated kill switches or geofencing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not later than one year after the date of the enactment of this Act"
+      },
+      {
+        "source": 1,
+        "quote": "ping-based location verification through a trusted landmark server"
+      },
+      {
+        "source": 1,
+        "quote": "such as a kill switch or geofencing mechanism"
+      }
+    ],
+    "note": "Audits, attestations and the ban on mandated physical hardware changes were read in Section 4 of the bill text."
+  },
+  {
+    "id": 11,
+    "line": 23,
+    "claim": "Section 3 gives Commerce and State 150 days on allied equipment controls, including DUV immersion lithography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not later than 150 days after the date of the enactment of this Act"
+      },
+      {
+        "source": 1,
+        "quote": "all deep ultraviolet immersion photolithography machines"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 25,
+    "claim": "One 90-day waiver can extend the 150-day deadline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "may jointly grant a one-time waiver to extend the 150-day deadline for the issuing of controls pursuant to paragraph (1) or paragraph (2) by not more than 90 days"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 27,
+    "claim": "Jetten called the MATCH Act disproportionate and unacceptable and lobbied against it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "has called the MATCH Act “disproportionate” and “unacceptable” and has lobbied President Donald Trump’s administration against it"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 29,
+    "claim": "Reuters reported on December 16, 2026 Jetten's 'bad, bad bill' remark and his account of what Rubio and Greer indicated.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "Wed 16/12/2026"
+      },
+      {
+        "source": 10,
+        "quote": "described the MATCH Act to Trump as a \"bad, bad bill.\""
+      },
+      {
+        "source": 10,
+        "quote": "He said both had indicated that, if the bill passes, the administration wanted to"
+      }
+    ],
+    "note": "Corrected by the checker: Rubio and Greer's position is Jetten's account."
+  },
+  {
+    "id": 15,
+    "line": 30,
+    "claim": "Sopko warned unilateral rules risk accelerating reverse-engineering and local servicing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "risks accelerating the reverse-engineering and local servicing the controls are meant to prevent"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 32,
+    "claim": "Penalties rise from $300,000 to $1,200,000 or four times the transaction value; 10-year limitation; at least 30 officers; 90-day assessment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "by striking ``$300,000'' and inserting ``$1,200,000''"
+      },
+      {
+        "source": 1,
+        "quote": "inserting ``four times the value of the transaction''"
+      },
+      {
+        "source": 1,
+        "quote": "later than 10 years after the date of the violation"
+      },
+      {
+        "source": 1,
+        "quote": "station not less than 30 export control officers"
+      },
+      {
+        "source": 1,
+        "quote": "Not later than 90 days after the date of the enactment of this Act, the President shall complete an assessment"
+      }
+    ],
+    "note": "The transaction-value cap doubles (twice to four times); the dollar cap quadruples."
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "Within 210 days, the report goes to Congress and Entity List additions are weighed; IEEPA sanctions authorized.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not later than 210 days after the date of the enactment of this Act, the President shall submit"
+      },
+      {
+        "source": 1,
+        "quote": "The President may exercise all of the powers granted to the President under the International Emergency Economic Powers Act"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "Section 5 sets a 90-day licensing target and 120-day status notices.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not later than 90 days after the date on which an application for a license under this section is submitted"
+      },
+      {
+        "source": 1,
+        "quote": "If no licensing decision is made not later than 120 days"
+      },
+      {
+        "source": 9,
+        "quote": "It sets a 90-day target for BIS licensing decisions."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 40,
+    "claim": "Passage followed December 2026 hearings on alleged smuggling via Megaspeed and on Commerce enforcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "after weeks of hearings on the smuggling of Nvidia Corp. chips to China"
+      },
+      {
+        "source": 5,
+        "quote": "reportedly diverted to mainland China through Singapore-based Megaspeed"
+      },
+      {
+        "source": 6,
+        "quote": "grilled Commerce Secretary Howard Lutnick on Thursday over a perceived slow-walking of export control enforcement"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 41,
+    "claim": "At a December 3, 2026 hearing Huang acknowledged smuggling while denying knowing violations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "While acknowledging before the Senate Banking Committee on Dec. 3 that computers containing Nvidia chips had been smuggled into China, Huang denied that the company knowingly violated export controls."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 42,
+    "claim": "Megaspeed denied wrongdoing; Newsweek contacted Nvidia and Commerce on December 20, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The company has denied wrongdoing."
+      },
+      {
+        "source": 4,
+        "quote": "Newsweek has contacted Nvidia, the White House, the Commerce Department"
+      },
+      {
+        "source": 4,
+        "quote": "Dec 20, 2026"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 44,
+    "claim": "On November 30, 2026 Nvidia announced Fleet Intelligence for non-U.S. neoclouds (over 100,000 GPUs), global remote access rules and a chief compliance officer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "November 30, 2026"
+      },
+      {
+        "source": 7,
+        "quote": "for non-US Neocloud providers"
+      },
+      {
+        "source": 7,
+        "quote": "covers over 100,000 datacenter GPUs"
+      },
+      {
+        "source": 7,
+        "quote": "NVIDIA is implementing the U.S. Department of Commerce’s new remote access rules worldwide."
+      },
+      {
+        "source": 7,
+        "quote": "NVIDIA has created a new role, chief compliance officer"
+      }
+    ],
+    "note": "Nvidia says it created the role; the release does not say the officer was hired yet."
+  },
+  {
+    "id": 23,
+    "line": 46,
+    "claim": "Lutnick told senators on December 17, 2026 that smuggling happens; Schumer criticized Lutnick and Nvidia.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "came before the same committee on Dec. 17"
+      },
+      {
+        "source": 3,
+        "quote": "“Smuggling happens, OK. It happens,” Lutnick told senators."
+      },
+      {
+        "source": 4,
+        "quote": "how Lutnick let China get our most precious chips"
+      },
+      {
+        "source": 6,
+        "quote": "stop putting your profits over American security"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 48,
+    "claim": "Cotton's December 20, 2026 statement and Moolenaar's December 21, 2026 floor support for S. 6088.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Sen. Tom Cotton (R-Ark.) said in a Dec. 20 statement"
+      },
+      {
+        "source": 8,
+        "quote": "December 21, 2026"
+      },
+      {
+        "source": 8,
+        "quote": "help prevent a Megaspeed scandal from occurring again"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 50,
+    "claim": "Mast expected a Monday, December 21, 2026 vote under a two-thirds rule; Newsweek reported five separate bills.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "We look forward to voting on the package on Monday"
+      },
+      {
+        "source": 5,
+        "quote": "requiring a two-thirds majority vote for passage"
+      },
+      {
+        "source": 4,
+        "quote": "The House is scheduled to consider five separate chip export-control bills Monday"
+      }
+    ],
+    "note": "Monday is December 21, 2026 (Roll Call dated that day)."
+  },
+  {
+    "id": 26,
+    "line": 52,
+    "claim": "House votes expected around 4 p.m. ET on December 21, 2026; Beijing threatened unspecified retaliation; Congress ends January 3, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "with votes expected around 4 p.m. ET"
+      },
+      {
+        "source": 10,
+        "quote": "China has threatened unspecified retaliation if the legislation becomes law."
+      },
+      {
+        "source": 11,
+        "quote": "The current Congress ends Jan. 3, 2027"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "On December 21, 2026 Guo Jiakun urged Washington to stop politicizing trade issues.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Chinese Foreign Ministry spokesperson Guo Jiakun urged Washington on Monday to “stop politicizing and weaponizing trade issues.”"
+      },
+      {
+        "source": 2,
+        "quote": "December 21, 2026 1:21 PM"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 59,
+    "claim": "The House added S. 6088 to its December 21, 2026 schedule beside five bills; only identical wording can reach Trump.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "The updated House floor schedule shows that S.6088, the Export Controls Modernization Act, was added Sunday afternoon."
+      },
+      {
+        "source": 11,
+        "quote": "because both chambers must approve identical wording"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 60,
+    "claim": "House-only bills would not reach the President; the Congress ends January 3, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Passing only the amended House bills would not do that"
+      },
+      {
+        "source": 11,
+        "quote": "The current Congress ends Jan. 3, 2027, and anything not enacted by then would have to start over."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 61,
+    "claim": "The House vote result was not in any source read.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 9,
+        "quote": "with votes expected around 4 p.m. ET"
+      }
+    ],
+    "note": "Checked at about 20:00 UTC (3 p.m. ET) on December 21, 2026; no primary record of a House vote found."
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "No Nvidia comment on S. 6088 in the sources.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Newsweek has contacted Nvidia"
+      }
+    ],
+    "note": "Read all eleven sources; none quotes Nvidia on the bill."
+  },
+  {
+    "id": 32,
+    "line": 66,
+    "claim": "Key point: unanimous Senate passage on December 20, 2026; House passage and signature still needed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Passed the Senate December 20 (legislative day, December 19), 2026."
+      },
+      {
+        "source": 2,
+        "quote": "by unanimous consent"
+      },
+      {
+        "source": 4,
+        "quote": "The White House has not publicly indicated whether Trump would sign"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 67,
+    "claim": "Key point: license ban on top chips incl. Blackwell, anti-diversion checks, allied tool controls.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "including Nvidia’s Blackwell-class processors"
+      },
+      {
+        "source": 1,
+        "quote": "ping-based location verification through a trusted landmark server"
+      },
+      {
+        "source": 1,
+        "quote": "all deep ultraviolet immersion photolithography machines"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 68,
+    "claim": "Key point: hearings on alleged Megaspeed smuggling, denial, Dutch and Chinese objections, December 21 House votes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The company has denied wrongdoing."
+      },
+      {
+        "source": 5,
+        "quote": "reportedly diverted to mainland China through Singapore-based Megaspeed"
+      },
+      {
+        "source": 10,
+        "quote": "\"bad, bad bill.\""
+      },
+      {
+        "source": 2,
+        "quote": "“stop politicizing and weaponizing trade issues.”"
+      },
+      {
+        "source": 9,
+        "quote": "with votes expected around 4 p.m. ET"
+      }
+    ]
+  }
+]
