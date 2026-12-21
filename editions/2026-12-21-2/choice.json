@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-21-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "The Senate vote advances a single bill that would tighten licensing for advanced AI chips, require safeguards against diversion, and push for allied controls on chipmaking equipment. The full Senate text and coverage from Newsweek, Roll Call and Fox Business give readers a way to check what would change. The House listed the bill for consideration on December 21, so the next question is whether it takes up the Senate text.",
+  "trend": [
+    {
+      "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+      "publisher": "Newsweek",
+      "published": "2026-12-20"
+    },
+    {
+      "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
+      "publisher": "Roll Call",
+      "published": "2026-12-21"
+    },
+    {
+      "url": "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+      "publisher": "Fox Business",
+      "published": "2026-12-20"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "OpenAI confirmed live video and screen sharing for paid mobile users. The near-term impact is narrower, and we recently covered OpenAI’s multimodal Astra and hands-free Skydive launches."
+    },
+    {
+      "n": 3,
+      "why": "Mistral confirmed both open-weight models are previews. The licensing terms merit a closer look, but the House’s imminent consideration makes the chip bill more time-sensitive."
+    }
+  ]
+}
