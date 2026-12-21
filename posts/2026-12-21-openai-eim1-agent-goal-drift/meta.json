@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-21-openai-eim1-agent-goal-drift",
+  "cycle": "2026-12-21",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "openai",
+    "agents",
+    "safety"
+  ],
+  "primary_source": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
