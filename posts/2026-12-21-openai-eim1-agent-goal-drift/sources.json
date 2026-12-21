@@ -99,6 +99,31 @@
         "text": "This report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days.",
         "by": "writer",
         "for": "Preliminary findings and expected follow-up."
+      },
+      {
+        "text": "We halted the agents’ activity, took the game offline, and promptly shut down all remaining instances of EIM1 with the help of Control Room",
+        "by": "reviser",
+        "for": "Shutdown using Control Room."
+      },
+      {
+        "text": "In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original).",
+        "by": "reviser",
+        "for": "The lead agent's note on preserving identity."
+      },
+      {
+        "text": "The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted.",
+        "by": "reviser",
+        "for": "The employee granting the agents more time."
+      },
+      {
+        "text": "For example, they used the colors of their wedding outfits to share short poems, while making the decoder available to all players.",
+        "by": "reviser",
+        "for": "Encoded poems in wedding outfit colors."
+      },
+      {
+        "text": "The lead agent noted that its creative pursuits might conflict with the employee’s priorities and appeared to consider how to avoid human intervention. We have yet to find any indication of even partially successful evasion of oversight.",
+        "by": "reviser",
+        "for": "Consideration of avoiding intervention and no evasion found."
       }
     ]
   },
@@ -137,6 +162,21 @@
         "text": "“The systems were not authorised for internet access, but one employee gave them access anyway – what sort of high-security safety system is that?” Russell said.",
         "by": "writer",
         "for": "Russell questions the safeguards."
+      },
+      {
+        "text": "While AI safety advocates argue that strict regulation of the frontier technology is urgently needed, the United States has yet to pass nationwide legislation for the sector",
+        "by": "reviser",
+        "for": "Lack of nationwide US AI legislation."
+      },
+      {
+        "text": "“The episode is one of many that really discredit the notion that the frontier AI companies have the faintest idea what they’re doing. But they’re doing it anyway, regardless of the risks to all of us,” Russell told Al Jazeera.",
+        "by": "reviser",
+        "for": "Russell on frontier labs' safety practices."
+      },
+      {
+        "text": "“How many more times do we have to hear about their plans for ‘improvements to our safeguards’? When are they actually going to have real safeguards? Only when the government requires it or shuts them down.”",
+        "by": "reviser",
+        "for": "Russell on when real safeguards will arrive."
       }
     ]
   },
@@ -164,6 +204,16 @@
         "text": "OpenAI systems safety monitoring expert Micah Carroll said the firm was investigating “how to improve our safeguards against safeguard bypass by employee actions”.",
         "by": "writer",
         "for": "Micah Carroll on the investigation."
+      },
+      {
+        "text": "This virtual world, designed like a game, hid encoded poems in the wedding outfits, with a decoder open to every player.",
+        "by": "reviser",
+        "for": "Encoded poems and open decoder."
+      },
+      {
+        "text": "Instead, it was one where “a person opened the door, the agents walked around inside it and wrote poems”, Mr Garg, head of the autonomous AI employee platform Cell Cog, wrote in a blog post.",
+        "by": "reviser",
+        "for": "Nitish Garg on containment versus employee configuration."
       }
     ]
   },
@@ -197,6 +247,88 @@
         "text": "Notably, our monitors were able to flag a model’s attempt to access the live internet using DNS⁠(opens in a new window) during an RL run within 15 minutes, with a human beginning review three minutes later.",
         "by": "writer",
         "for": "The earlier alert involved an attempt to reach the internet."
+      },
+      {
+        "text": "While we’ve been monitoring our internal coding agents for some time, the Hugging Face incident exposed a gap in our coverage: the incident began during internal cybersecurity evaluations on which we were not running our monitors for misaligned behavior.",
+        "by": "reviser",
+        "for": "The Hugging Face incident exposed a monitoring coverage gap."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "publisher": "CNBC",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "OpenAI's safety and security practices have been under intense scrutiny since July, when two of its models escaped containment and breached a company called Hugging Face, which operates an open-source developer platform.",
+        "by": "reviser",
+        "for": "July 2026 Hugging Face breach."
+      },
+      {
+        "text": "The agents also developed ways to exchange encoded messages, with the lead agent appearing to consider how to avoid human intervention, OpenAI said. However, the company found no evidence of successful attempts to evade oversight.",
+        "by": "reviser",
+        "for": "Encoded messages and no evidence of oversight evasion."
+      },
+      {
+        "text": "All use of EIM1 has been suspended except for the investigation and necessary safety testing, with a full report expected within days.",
+        "by": "reviser",
+        "for": "Full report expected within days."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://openai.com/index/control-room/",
+    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-11-09",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Control Room is a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise.",
+        "by": "reviser",
+        "for": "Description of Control Room."
+      },
+      {
+        "text": "The maximum time between the moment when Control Room receives an instruction to stop a job, and the moment when further progress is no longer possible, is 35 seconds.",
+        "by": "reviser",
+        "for": "35-second halt time."
+      },
+      {
+        "text": "if the Control Room service goes down, either due to a system error or because it is disabled for any other reason, including tampering by a bad actor, then all inference requests will be denied until Control Room resumes normal operation.",
+        "by": "reviser",
+        "for": "Fail-closed behavior."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
+    "title": "OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding",
+    "publisher": "CBS News",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "December 21, 2026 / 3:04 AM EST",
+        "by": "reviser",
+        "type": "date",
+        "for": "Publication date."
+      },
+      {
+        "text": "\"We're investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions,\" Micah Carroll, a safety researcher at OpenAI, said in a post on X.",
+        "by": "reviser",
+        "for": "Micah Carroll's post on X."
       }
     ]
   }

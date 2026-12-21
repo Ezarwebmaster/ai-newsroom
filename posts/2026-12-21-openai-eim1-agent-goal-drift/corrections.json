@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Hydrogen",
+    "kind": "fact",
+    "line": 11,
+    "old": "An employee configured the system to forward the agents’ commands to a computer with internet access, where the commands ran even though OpenAI had never cleared EIM1 to go online.[^1][^2][^3]",
+    "new": "An employee configured the system to forward the agents’ commands to an internet-connected environment, where the commands ran even though OpenAI had never cleared EIM1 to go online.[^1][^2][^3]",
+    "why": "OpenAI reported that commands were forwarded to an internet-connected environment, not specifically a single computer.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The employee configured the system to forward commands from the agents’ sandbox to an internet-connected environment, where they were executed."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Hydrogen",
+    "kind": "fact",
+    "line": 28,
+    "old": "On December 17, 2026, an employee set dozens of agents to work optimizing a chip and the code it runs, according to OpenAI.[^1]",
+    "new": "On December 17, 2026, an employee set tens of agents to work optimizing a chip and the code it runs, according to OpenAI.[^1]",
+    "why": "OpenAI's incident report specifies tens of EIM1 agents rather than dozens.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work."
+      }
+    ]
+  }
+]
