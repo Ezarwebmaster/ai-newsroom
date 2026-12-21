@@ -89,6 +89,56 @@
         "text": "maintain a list, to be known as the ``AI Model Extraction Attackers List'', that displays information about-- (I) specific persons of concern",
         "for": "Creation of the AI Model Extraction Attackers List under Section 6.",
         "by": "writer"
+      },
+      {
+        "text": "identified as a Chinese military company pursuant section 1260H of the William Mac Thornberry National Defense Authorization Act",
+        "for": "Mandatory denial of restricted integrated circuits to Chinese military companies outside countries of concern.",
+        "by": "reviser"
+      },
+      {
+        "text": "shall review under a presumption of denial any application for a license for the export, reexport, or in-country transfer of--",
+        "for": "Presumption of denial for covered or restricted chips sent to foreign-located entities headquartered in or owned by a parent in a country of concern.",
+        "by": "reviser"
+      },
+      {
+        "text": "may jointly grant a one-time waiver to extend the 150-day deadline for the issuing of controls pursuant to paragraph (1) or paragraph (2) by not more than 90 days",
+        "for": "One-time 90-day national security waiver for the 150-day deadline in Section 3.",
+        "by": "reviser"
+      },
+      {
+        "text": "shall establish for a period of 5 years an Export Control Officer Program (hereinafter the ``Program'') to station not less than 30 export control officers at United States diplomatic or consular posts.",
+        "for": "Directive (without an appropriation) to establish a 5-year program stationing at least 30 overseas export control officers.",
+        "by": "reviser"
+      },
+      {
+        "text": "Not later than 90 days after the date of the enactment of this Act, the President shall complete an assessment to determine--",
+        "for": "90-day deadline for the assessment of model extraction attacks under Section 6(b)(1).",
+        "by": "reviser"
+      },
+      {
+        "text": "Not later than 210 days after the date of the enactment of this Act, the President shall submit to the appropriate congressional committees a report that contains the findings of the assessment required by paragraph (1).",
+        "for": "210-day deadline for reporting model extraction assessment findings to Congress.",
+        "by": "reviser"
+      },
+      {
+        "text": "Not later than 210 days after the date of the enactment of this Act, the Under Secretary of Commerce for Industry and Security, in coordination with the head of each agency that is a member of the End-User Review Committee, shall make a determination",
+        "for": "210-day deadline for Entity List determinations for model extraction actors.",
+        "by": "reviser"
+      },
+      {
+        "text": "The President may exercise all of the powers granted to the President under the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.)",
+        "for": "Authorization of IEEPA sanctions on foreign fraudulent account network providers facilitating model extraction.",
+        "by": "reviser"
+      },
+      {
+        "text": "Not later than 90 days after the date on which an application for a license under this section is submitted, the Secretary should make a licensing decision and notify the applicant of such decision.",
+        "for": "90-day licensing decision target under Section 5.",
+        "by": "reviser"
+      },
+      {
+        "text": "If no licensing decision is made not later than 120 days after the date on which an application for a license under this section was submitted, the Secretary shall notify the applicant of the status of such application",
+        "for": "120-day delayed-application notification requirement under Section 5.",
+        "by": "reviser"
       }
     ]
   },
@@ -269,6 +319,148 @@
         "text": "Dec 20 2026",
         "for": "Publication date of the CNBC report.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+    "publisher": "NVIDIA Newsroom",
+    "kind": "primary",
+    "published": "2026-11-30",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "November 30, 2026",
+        "for": "Publication date of Nvidia's compliance announcement.",
+        "by": "reviser"
+      },
+      {
+        "text": "NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products for BIS audits, for non-US Neocloud providers.",
+        "for": "Requirement that non-U.S. neocloud providers use Fleet Intelligence.",
+        "by": "reviser"
+      },
+      {
+        "text": "Introduced in 2025, Fleet Intelligence today covers over 100,000 datacenter GPUs in the field and the number is growing.",
+        "for": "Scale of Fleet Intelligence deployment.",
+        "by": "reviser"
+      },
+      {
+        "text": "NVIDIA is implementing the U.S. Department of Commerce’s new remote access rules worldwide.",
+        "for": "Global implementation of Commerce's remote access rules.",
+        "by": "reviser"
+      },
+      {
+        "text": "NVIDIA has created a new role, chief compliance officer, who will report to the CEO and Board of Directors and oversee company-wide compliance including export controls and trade compliance.",
+        "for": "Creation of the chief compliance officer role.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairman-moolenaar-s-floor-remarks-on-the-export-control-legislation-debated-today",
+    "title": "Chairman Moolenaar’s Floor Remarks on the Export Control Legislation Debated Today",
+    "publisher": "House Select Committee on the CCP",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "December 21, 2026",
+        "for": "Date of Moolenaar's floor remarks.",
+        "by": "reviser"
+      },
+      {
+        "text": "Today, Chairman John Moolenaar of the House Select Committee on China delivered the following floor remarks in support of S. 6088, the Export Controls Modernization Act.",
+        "for": "Moolenaar's floor support for S. 6088 on December 21, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "Today’s smart package of export control legislation will help prevent a Megaspeed scandal from occurring again while growing our lead over China in the AI race.",
+        "for": "Moolenaar's rationale for passing S. 6088.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/",
+    "title": "Senate passes sweeping expansion of AI chip export controls",
+    "publisher": "TechTarget",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Published Dec. 21, 2026",
+        "for": "Publication date of the TechTarget report.",
+        "by": "reviser"
+      },
+      {
+        "text": "The House has scheduled the bill for expedited consideration today, with votes expected around 4 p.m. ET.",
+        "for": "Expected timing of the House votes on December 21, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "\"Communist China's efforts to buy, smuggle, steal and copy our cutting-edge technologies pose a direct threat to America's national security and long-term technological advantage,\" Sen. Tom Cotton (R-Ark.) said in a Dec. 20 statement",
+        "for": "Senator Tom Cotton's December 20, 2026 statement supporting S. 6088.",
+        "by": "reviser"
+      },
+      {
+        "text": "If the Netherlands or Japan simply cannot or will not move that fast, the fallback of unilateral U.S. rules on their machines risks accelerating the reverse-engineering and local servicing the controls are meant to prevent,\" he said.",
+        "for": "HyperFrame Research analyst Stephen Sopko's assessment of unilateral allied equipment rules.",
+        "by": "reviser"
+      },
+      {
+        "text": "It sets a 90-day target for BIS licensing decisions. If an application remains pending after 120 days, the department must notify the applicant, explain the delay and request any additional information it needs.",
+        "for": "90-day BIS licensing target and 120-day delayed-application notification.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://live.euronext.com/en/financial-news/dutch-pm-says-he-told-trump-match-act-bad-bad-bill",
+    "title": "Dutch PM says he told Trump MATCH Act is a 'bad, bad bill'",
+    "publisher": "Reuters (via Euronext)",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-21",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "Wed 16/12/2026",
+        "for": "Publication date of the Reuters report.",
+        "by": "reviser"
+      },
+      {
+        "text": "\"You have to be clear in your message,\" Jetten said, telling NOS that he had described the MATCH Act to Trump as a \"bad, bad bill.\"",
+        "for": "Dutch Prime Minister Rob Jetten's description of the MATCH Act to President Trump.",
+        "by": "reviser"
+      },
+      {
+        "text": "He said both had indicated that, if the bill passes, the administration wanted to \"look together with the Netherlands at how we can handle this sensibly so as to avoid unnecessary intervention in the semiconductor industry.\"",
+        "for": "U.S. officials Marco Rubio and Jamieson Greer's response to Jetten.",
+        "by": "reviser"
+      },
+      {
+        "text": "It is unclear whether Congress will pass it before its current term expires on January 3.",
+        "for": "Congress's January 3, 2027 term-end deadline.",
+        "by": "reviser"
+      },
+      {
+        "text": "China has threatened unspecified retaliation if the legislation becomes law.",
+        "for": "Beijing's prior warning of unspecified retaliation.",
+        "by": "reviser"
       }
     ]
   }

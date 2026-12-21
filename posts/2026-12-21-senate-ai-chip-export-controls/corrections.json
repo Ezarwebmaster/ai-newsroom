@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 22,
+    "old": "The bill quadruples maximum Export Control Reform Act civil penalties from $300,000 to $1,200,000, sets a 10-year statute of limitations, funds at least 30 overseas export-control officers, and orders a 210-day review of foreign \"model extraction attacks\" on U.S. AI models.[^1][^4]",
+    "new": "The bill quadruples maximum Export Control Reform Act civil penalties from $300,000 to $1,200,000 or four times the transaction value, sets a 10-year statute of limitations, directs stationing at least 30 overseas export-control officers, and requires a 90-day assessment of foreign \"model extraction attacks.\"[^1][^4]",
+    "why": "S. 6088 omits any funding appropriation for the 30 overseas officers, also raises the transaction-value penalty cap to four times, and sets a 90-day deadline for the model extraction assessment under Section 6(b)(1) rather than 210 days.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "inserting ``four times the value of the transaction''."
+      },
+      {
+        "source": 1,
+        "quote": "establish for a period of 5 years an Export Control Officer Program"
+      },
+      {
+        "source": 1,
+        "quote": "Not later than 90 days after the date of the enactment of this Act, the President shall complete an assessment"
+      }
+    ]
+  }
+]
