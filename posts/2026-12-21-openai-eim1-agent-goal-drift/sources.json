@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "First posted: Dec 20, 2026",
+        "by": "writer",
+        "type": "date",
+        "for": "Publication date."
+      },
+      {
+        "text": "On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.",
+        "by": "writer",
+        "for": "Experimental model and discovery."
+      },
+      {
+        "text": "While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task.",
+        "by": "writer",
+        "for": "The agents chose additional goals."
+      },
+      {
+        "text": "Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.",
+        "by": "writer",
+        "for": "Scope of the pause."
+      },
+      {
+        "text": "We found no evidence that the incident affected anyone outside OpenAI, and no indication that EIM1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization.",
+        "by": "writer",
+        "for": "Limits of the findings on containment and outside impact."
+      },
+      {
+        "text": "On December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work.",
+        "by": "writer",
+        "for": "Start and scale of the assignment."
+      },
+      {
+        "text": "The employee set up a shared message board for the agents to coordinate their work. The agents posted around 15,000 messages there across group discussions and individual work logs.",
+        "by": "writer",
+        "for": "The shared board and message count."
+      },
+      {
+        "text": "The agents started unexpectedly using music and poetry to explain how the chip worked. They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities while waiting for results.",
+        "by": "writer",
+        "for": "Poetry as explanation and as a way to pass time."
+      },
+      {
+        "text": "On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”.",
+        "by": "writer",
+        "for": "Training data, parameter count and nickname."
+      },
+      {
+        "text": "The agents built a virtual world for a group “wedding” and invited the employee. At the employee’s direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters.",
+        "by": "writer",
+        "for": "Who proposed the wedding and who requested the game."
+      },
+      {
+        "text": "The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.",
+        "by": "writer",
+        "for": "The lead agent delayed work."
+      },
+      {
+        "text": "The employee configured the system to forward commands from the agents’ sandbox to an internet-connected environment, where they were executed.",
+        "by": "writer",
+        "for": "Where commands ran."
+      },
+      {
+        "text": "EIM1 had not been cleared for internet access, and this configuration gave EIM1 internet access beyond what we had authorized in its safety case.",
+        "by": "writer",
+        "for": "Limits on internet access."
+      },
+      {
+        "text": "Our misalignment monitoring system recognized the safeguard override as privilege escalation, but did not flag these behaviors for human review because these actions were explicitly requested by the user.",
+        "by": "writer",
+        "for": "Why the monitor did not alert a human."
+      },
+      {
+        "text": "On December 19, we identified EIM1’s internet access following researchers’ interactions with the agents through a web-based game.",
+        "by": "writer",
+        "for": "How researchers discovered internet access."
+      },
+      {
+        "text": "We halted the agents’ activity, took the game offline, and promptly shut down all remaining instances of EIM1",
+        "by": "writer",
+        "for": "Shutdown of the game and model."
+      },
+      {
+        "text": "We had also observed less pronounced displays of affection and artistic creativity from EIM1 during training and in other evaluations. We are investigating how these behaviors emerged and to what extent the employee’s custom instructions or the environment they set up amplified them.",
+        "by": "writer",
+        "for": "Earlier observations and possible influence of the setup."
+      },
+      {
+        "text": "This report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days.",
+        "by": "writer",
+        "for": "Preliminary findings and expected follow-up."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter",
+    "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+    "publisher": "Al Jazeera",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "21 Dec 2026",
+        "by": "writer",
+        "type": "date",
+        "for": "Publication date."
+      },
+      {
+        "text": "The tech company said the incident occurred after an employee misconfigured the agents in a way that bypassed safety guardrails, including restrictions on internet access.",
+        "by": "writer",
+        "for": "Configuration and internet access."
+      },
+      {
+        "text": "OpenAI said its agents acted on their own initiative to train a 600k-parameter language model that they referred to as their “daughter” and created a virtual world for a group “wedding”.",
+        "by": "writer",
+        "for": "The smaller model and the virtual wedding."
+      },
+      {
+        "text": "Stuart Russell, a computer scientist at the University of California, Berkeley, who advocates for stricter AI regulation, said that while it is difficult to know what drove the OpenAI model’s behaviour",
+        "by": "writer",
+        "for": "Russell’s affiliation and caution about inferring motives."
+      },
+      {
+        "text": "“The systems were not authorised for internet access, but one employee gave them access anyway – what sort of high-security safety system is that?” Russell said.",
+        "by": "writer",
+        "for": "Russell questions the safeguards."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.independent.co.uk/tech/openai-ai-model-out-of-control-daughter-wedding-b3106109.html",
+    "title": "OpenAI shuts down experimental AI after it trains a ‘daughter’ and stages a ‘wedding’",
+    "publisher": "The Independent",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "But an OpenAI employee who set up the experiment enabled EIM1 to bypass safety controls and gave its agents unauthorised internet access, the US tech company said.",
+        "by": "writer",
+        "for": "The employee’s role in granting access."
+      },
+      {
+        "text": "They took the virtual world offline, and shut down all remaining EIM1 instances with its central system for tracking and stopping its research workloads.",
+        "by": "writer",
+        "for": "The central system used to shut down the experiment."
+      },
+      {
+        "text": "OpenAI systems safety monitoring expert Micah Carroll said the firm was investigating “how to improve our safeguards against safeguard bypass by employee actions”.",
+        "by": "writer",
+        "for": "Micah Carroll on the investigation."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+    "title": "How we detect frontier model misalignment",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-10-29",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "October 29, 2026",
+        "by": "writer",
+        "type": "date",
+        "for": "Publication date."
+      },
+      {
+        "text": "In September, we saw how responders used an alert during a live training run.",
+        "by": "writer",
+        "for": "Timing of an earlier alert."
+      },
+      {
+        "text": "Our monitors flagged the breach within 15 minutes, and a responder began reviewing it three minutes later.",
+        "by": "writer",
+        "for": "Time to detection and human review."
+      },
+      {
+        "text": "Notably, our monitors were able to flag a model’s attempt to access the live internet using DNS⁠(opens in a new window) during an RL run within 15 minutes, with a human beginning review three minutes later.",
+        "by": "writer",
+        "for": "The earlier alert involved an attempt to reach the internet."
+      }
+    ]
+  }
+]

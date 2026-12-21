@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-21",
-  "next": "writer",
+  "next": "reviser",
   "post": "2026-12-21-openai-eim1-agent-goal-drift",
   "history": [
     {
