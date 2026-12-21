@@ -1,0 +1,105 @@
+{
+  "cycle": "2026-12-21-2",
+  "model": "Google Gemini 4 Neon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "U.S. Senate unanimously passes Export Controls Modernization Act to tighten AI chip curbs",
+      "type": "policy",
+      "summary": "On December 20, 2026, the U.S. Senate unanimously passed S. 6088, the Export Controls Modernization Act of 2026, combining the AI OVERWATCH, Chip Security, and MATCH measures to add AI chip export licenses, anti-diversion tracking, and allied equipment curbs. House leaders scheduled fast-track votes on December 21, while Beijing criticized the legislation.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm",
+          "publisher": "U.S. Government Publishing Office (GovInfo)",
+          "published": "2026-12-20",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "publisher": "CNBC",
+          "published": "2026-12-20",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html",
+          "publisher": "Voice of America",
+          "published": "2026-12-21",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-20",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "OpenAI launches GPT-Live-1.2 with native full-duplex video and live screen sharing",
+      "type": "model_launch",
+      "summary": "On December 18, 2026, OpenAI launched GPT-Live-1.2, a voice model with native full-duplex video that lets ChatGPT listen, speak, and see live camera feeds or shared phone screens at once. It is now the default voice model for paid ChatGPT tiers on iOS and Android and in the API, alongside GPT-Live-1.2 Quip for Free and Go users.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publisher": "OpenAI",
+          "published": "2026-12-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
+          "publisher": "MacRumors",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "publisher": "The Decoder",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-19",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Mistral AI previews open-weight Mistral 5 Flash and Nano models built with Nvidia",
+      "type": "open_source",
+      "summary": "On December 17, 2026, Mistral AI unveiled open-weight previews of Mistral 5 Flash (422B parameters, 24B active) and Mistral 5 Nano (95B parameters, 7B active), developed with Nvidia's Nemotron Coalition. Mistral says both beat Large 4, with Nano fitting on one Hopper GPU, under a modified MIT license requiring commercial agreements above $1 billion in annual revenue.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publisher": "Mistral AI",
+          "published": "2026-12-17",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
+          "publisher": "InfoWorld",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+          "publisher": "The Decoder",
+          "published": "2026-12-18",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.techzine.com/news/applications/146660/mistral-advocates-for-compact-ai-with-5-nano-and-flash/",
+          "publisher": "Techzine Global",
+          "published": "2026-12-18",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
