@@ -15,7 +15,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "not_ready",
+  "issues": [
+    "Verify inaccessible press sources and attributed claims, including Russell, Garg, Carroll and the July incident.",
+    "Review withdrawn quotation and validate remaining source quotations against their live pages."
+  ],
   "image_brief": null
 }

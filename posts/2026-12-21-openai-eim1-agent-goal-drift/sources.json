@@ -246,7 +246,11 @@
       {
         "text": "Notably, our monitors were able to flag a model’s attempt to access the live internet using DNS⁠(opens in a new window) during an RL run within 15 minutes, with a human beginning review three minutes later.",
         "by": "writer",
-        "for": "The earlier alert involved an attempt to reach the internet."
+        "for": "The earlier alert involved an attempt to reach the internet.",
+        "withdrawn": {
+          "by": "checker",
+          "why": "This wording does not appear on the current OpenAI page."
+        }
       },
       {
         "text": "While we’ve been monitoring our internal coding agents for some time, the Hugging Face incident exposed a gap in our coverage: the incident began during internal cybersecurity evaluations on which we were not running our monitors for misaligned behavior.",
