@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm",
+    "title": "S. 6088 — Export Controls Modernization Act of 2026 (Engrossed in Senate)",
+    "publisher": "U.S. Government Publishing Office (GovInfo)",
+    "kind": "primary",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This Act may be cited as the ``Export Controls Modernization Act of 2026''.",
+        "for": "Short title of S. 6088.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Passed the Senate December 20 (legislative day, December 19), 2026.",
+        "for": "Senate passage date of S. 6088.",
+        "by": "writer"
+      },
+      {
+        "text": "The Under Secretary may not issue a general license for the purpose of fulfilling the license requirement in paragraph (1).",
+        "for": "Prohibition on general licenses for covered integrated circuits.",
+        "by": "writer"
+      },
+      {
+        "text": "total processing performance of 21,000 or more or a total DRAM bandwidth of 6,500 gigabytes per second or more.",
+        "for": "Technical thresholds defining restricted integrated circuits subject to license denial.",
+        "by": "writer"
+      },
+      {
+        "text": "Not fewer than 15 days prior to approving any license for the export, reexport, or in-country transfer of a covered integrated circuit",
+        "for": "15-day advance congressional notification requirement.",
+        "by": "writer"
+      },
+      {
+        "text": "the aggregate shipments of the covered integrated circuit to the People's Republic of China and Macau will be not more than 50 percent of the total covered integrated circuits shipped to customers for end use in the United States of that covered integrated circuit;",
+        "for": "50 percent shipment cap relative to U.S. end-user shipments.",
+        "by": "writer"
+      },
+      {
+        "text": "No later than 60 days after the date of the enactment of this section, the Under Secretary of Commerce for Industry and Security, in consultation with relevant Federal agencies, shall publish final regulations to require a license for access on a purposeful, knowing, reckless, or negligent basis",
+        "for": "60-day deadline for remote and cloud access licensing rules.",
+        "by": "writer"
+      },
+      {
+        "text": "Not later than one year after the date of the enactment of this Act, the Under Secretary, in consultation with the Secretary of State, the Secretary of Defense, and the Secretary of Energy, shall require any covered integrated circuit product that is exported, reexported, or in-country transferred",
+        "for": "One-year deadline for chip security verification mechanisms.",
+        "by": "writer"
+      },
+      {
+        "text": "ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms",
+        "for": "Permitted ping-based location verification mechanism.",
+        "by": "writer"
+      },
+      {
+        "text": "to require any chip security mechanisms that-- (A) may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism;",
+        "for": "Prohibition on mandating kill switches or geofencing.",
+        "by": "writer"
+      },
+      {
+        "text": "Not later than 150 days after the date of the enactment of this Act, and annually thereafter for five years, the Under Secretary of Commerce for Industry and Security shall issue regulations",
+        "for": "150-day deadline for U.S. and allied semiconductor equipment controls.",
+        "by": "writer"
+      },
+      {
+        "text": "all deep ultraviolet immersion photolithography machines (defined as equipment meeting the parameters of Export Control Classification Number 3B993.f.1",
+        "for": "Inclusion of deep ultraviolet immersion photolithography tools.",
+        "by": "writer"
+      },
+      {
+        "text": "by striking ``$300,000'' and inserting ``$1,200,000''; and (B) by striking ``twice the value of the transaction'' and inserting ``four times the value of the transaction''.",
+        "for": "Quadrupled maximum civil penalties under ECRA.",
+        "by": "writer"
+      },
+      {
+        "text": "shall not be entertained if commenced later than 10 years after the date of the violation",
+        "for": "10-year statute of limitations for export control violations.",
+        "by": "writer"
+      },
+      {
+        "text": "station not less than 30 export control officers at United States diplomatic or consular posts.",
+        "for": "Requirement to station at least 30 overseas export control officers.",
+        "by": "writer"
+      },
+      {
+        "text": "maintain a list, to be known as the ``AI Model Extraction Attackers List'', that displays information about-- (I) specific persons of concern",
+        "for": "Creation of the AI Model Extraction Attackers List under Section 6.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html",
+    "title": "US Senate passes bill to tighten AI chip exports to China",
+    "publisher": "Voice of America",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Senators approved the Export Controls Modernization Act of 2026, S. 6088, by unanimous consent after an overnight session.",
+        "for": "Unanimous consent Senate passage of S. 6088.",
+        "by": "writer"
+      },
+      {
+        "text": "would bar licenses for the most advanced chips, including Nvidia’s Blackwell-class processors, for buyers in China and other countries covered by the bill.",
+        "for": "Effect of restricted chip ban on Nvidia Blackwell-class processors.",
+        "by": "writer"
+      },
+      {
+        "text": "House leaders scheduled separate votes Monday on the AI OVERWATCH Act, Chip Security Act and MATCH Act under a fast-track procedure that requires a two-thirds majority of members voting.",
+        "for": "House fast-track vote procedure requiring two-thirds majority.",
+        "by": "writer"
+      },
+      {
+        "text": "Chinese Foreign Ministry spokesperson Guo Jiakun urged Washington on Monday to “stop politicizing and weaponizing trade issues.” He said Beijing would act to protect China’s sovereignty, security and development interests, as well as the interests of Chinese companies.",
+        "for": "Chinese Foreign Ministry response on December 21, 2026.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "December 21, 2026 1:21 PM",
+        "for": "Publication date of the VOA report.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+    "title": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In the Netherlands, where ASML Holding NV would face further limits on its China business, Prime Minister Rob Jetten has called the MATCH Act “disproportionate” and “unacceptable” and has lobbied President Donald Trump’s administration against it.",
+        "for": "Dutch Prime Minister Rob Jetten's opposition to the MATCH Act and ASML impact.",
+        "by": "writer"
+      },
+      {
+        "text": "Megaspeed, a Singapore-based Nvidia customer, is under investigation by U.S. prosecutors over whether it was involved in smuggling Nvidia chips to China. The company has denied wrongdoing.",
+        "for": "Megaspeed investigation and denial of wrongdoing.",
+        "by": "writer"
+      },
+      {
+        "text": "While acknowledging before the Senate Banking Committee on Dec. 3 that computers containing Nvidia chips had been smuggled into China, Huang denied that the company knowingly violated export controls.",
+        "for": "Jensen Huang's December 3, 2026 Senate Banking Committee testimony.",
+        "by": "writer"
+      },
+      {
+        "text": "Commerce Secretary Howard Lutnick, whose department administers export controls, came before the same committee on Dec. 17. “Smuggling happens, OK. It happens,” Lutnick told senators.",
+        "for": "Howard Lutnick's December 17, 2026 testimony.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "DECEMBER 20 2026",
+        "for": "Publication date of the SiliconANGLE report.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+    "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+    "publisher": "Newsweek",
+    "kind": "press",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The package includes the AI Overwatch Act, Chip Security Act, MATCH Act, BLADE Act and ECRA Penalty Increase Act.",
+        "for": "Bills bundled into S. 6088.",
+        "by": "writer"
+      },
+      {
+        "text": "The White House has not publicly indicated whether Trump would sign the Senate-passed package.",
+        "for": "Lack of public White House position on whether Trump would sign S. 6088.",
+        "by": "writer"
+      },
+      {
+        "text": "Newsweek has contacted Nvidia, the White House, the Commerce Department, and the offices of Senator Tom Cotton, House Speaker Mike Johnson, and House Majority Leader Steve Scalise for comment.",
+        "for": "Outreach to Nvidia, White House, and Commerce Department for comment.",
+        "by": "writer"
+      },
+      {
+        "text": "The House is scheduled to consider five separate chip export-control bills Monday under a procedure requiring a two-thirds majority for passage, according to Politico.",
+        "for": "House scheduling of five separate chip export-control bills.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Dec 20, 2026",
+        "for": "Publication date of the Newsweek report.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
+    "title": "This week: House seeks to wrap up its year with curbs on chip exports to China",
+    "publisher": "Roll Call",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Chip security became an end-of-the-year priority after the scandal at Nvidia involving advanced chips being reportedly diverted to mainland China through Singapore-based Megaspeed.",
+        "for": "Second outlet reporting alleged Nvidia chip diversion via Megaspeed.",
+        "by": "writer"
+      },
+      {
+        "text": "\"We look forward to voting on the package on Monday and sending it to President Trump to sign into law,” Mast said in a statement.",
+        "for": "House Foreign Affairs Chair Brian Mast's statement on Monday's vote.",
+        "by": "writer"
+      },
+      {
+        "text": "As with all of the other items on Monday's agenda, the chips package will be considered under suspension of the rules, an expedited process requiring a two-thirds majority vote for passage.",
+        "for": "Suspension of the rules procedure in the House.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "December 21, 2026",
+        "for": "Publication date of the Roll Call report.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "publisher": "CNBC",
+    "kind": "press",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-21",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "passed by unanimous consent after the annual defense bill it was supposed to ride on failed to pass for the first time in over six decades.",
+        "for": "Senate passage after the annual defense bill failed to pass.",
+        "by": "writer"
+      },
+      {
+        "text": "Senators on the banking committee grilled Commerce Secretary Howard Lutnick on Thursday over a perceived slow-walking of export control enforcement.",
+        "for": "Senate Banking Committee scrutiny of Howard Lutnick's export enforcement.",
+        "by": "writer"
+      },
+      {
+        "text": "\"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security,\" Schumer said.",
+        "for": "Senate Democratic Leader Chuck Schumer's criticism of Nvidia.",
+        "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "Dec 20 2026",
+        "for": "Publication date of the CNBC report.",
+        "by": "writer"
+      }
+    ]
+  }
+]
