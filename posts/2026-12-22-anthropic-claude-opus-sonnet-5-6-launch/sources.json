@@ -1,0 +1,141 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "$4 per million input tokens and $20 per million output tokens",
+        "for": "Opus input and output prices.",
+        "by": "writer"
+      },
+      {
+        "text": "$2 per million input tokens and $10 per million output tokens.",
+        "for": "Sonnet input and output prices.",
+        "by": "writer"
+      },
+      {
+        "text": "Dec 21, 2026",
+        "for": "Date of the launch announcement.",
+        "by": "writer",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "publisher": "Anthropic",
+    "kind": "docs",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
+        "for": "The product is in beta on those three plans.",
+        "by": "writer"
+      },
+      {
+        "text": "an early estimate of where a part might bend or break",
+        "for": "The stress test gives an estimate before fabrication.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+    "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+    "publisher": "Amazon Web Services",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Customers have two ways to access both models: Amazon Bedrock and Claude Platform on AWS.",
+        "for": "AWS offers the models through two services.",
+        "by": "writer"
+      },
+      {
+        "text": "working with Anthropic directly, unified with AWS billing and authentication.",
+        "for": "Claude Platform on AWS provides AWS billing and authentication.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+    "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+    "publisher": "9to5Mac",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "up from 42.2% for Sonnet 5.5 and ahead of Opus 5.5 at 47.3%",
+        "for": "Comparison with Sonnet and Opus predecessors on FrontierCode.",
+        "by": "writer"
+      },
+      {
+        "text": "Opus improved from 69.2% to 73%, while Sonnet slipped from 68.8% to 67.9%.",
+        "for": "Opus and Sonnet results moved in opposite directions on Terminal-Bench.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+    "title": "Holiday 2026 usage promotion",
+    "publisher": "Anthropic (Claude Help Center)",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "January 3, 2027 at 4pm PT",
+        "for": "The promotion’s end time and date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "what you use counts half as much toward your five-hour and weekly limits.",
+        "for": "How eligible usage is counted during the promotion.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+    "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "was held back until its safeguards could be strengthened",
+        "for": "Anthropic attributed the Opus release delay to safeguards.",
+        "by": "writer"
+      },
+      {
+        "text": "arguing that it speeds up the concentration of extreme power and capabilities in fewer hands.",
+        "for": "Delangue’s criticism of the pretraining restriction.",
+        "by": "writer"
+      }
+    ]
+  }
+]
