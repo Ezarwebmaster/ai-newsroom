@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 11,
+    "old": "Google Cloud offers an Opus 5.6 fast mode up to 2.5 times faster at $8 and $40 per million input and output tokens.[^1][^6]",
+    "new": "Anthropic says Opus 5.6 fast mode on Google Cloud runs at up to 2.5 times the usual speed and costs $8 per million input tokens and $40 per million output tokens.[^1][^6]",
+    "why": "The speed figure is Anthropic’s upper bound, and the two rates apply separately to input and output.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 20,
+    "old": "Anthropic’s Help Center says 3D Builds imports and exports STL, 3MF and STEP files (without STEP feature history), declines weapons or copyrighted characters and stress-tests single parts without joints, impacts or infill.[^8]",
+    "new": "Anthropic’s Help Center says 3D Builds imports and exports STL, 3MF and STEP files (without STEP feature history) and is designed to decline requests to make weapons or recreate copyrighted characters.[^8]",
+    "why": "The refusals are design goals. The original also overstated the limits of stress tests, which can partly account for infill. A separate sentence explains those limits.",
+    "support": [
+      {
+        "source": 8,
+        "quote": "To work on an existing design, drag a STEP, STL, 3MF, or OBJ file onto an open design."
+      },
+      {
+        "source": 8,
+        "quote": "STEP files include a design's shapes, but not its feature history."
+      },
+      {
+        "source": 8,
+        "quote": "Stress tests check one part at a time, and don't account for joints, tipping, or sudden impacts. They also may not fully account for a print's infill (how solid the inside of the print is)."
+      },
+      {
+        "source": 8,
+        "quote": "Weapons: Claude is designed to decline requests for weapons or weapon parts, including replicas, props, and scale models."
+      },
+      {
+        "source": 8,
+        "quote": "Copyrighted characters: Claude is designed to decline requests to recreate them, and may suggest an original idea instead."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 47,
+    "old": "Accounts or organizations created before 10 a.m. Pacific time on December 21, 2026 qualify, with one manual reset through December 24, 2026 at 11:59 p.m. Pacific time for pre-existing plans.[^1][^5]",
+    "new": "Accounts or organizations must predate 10 a.m. Pacific time on December 21, 2026, and only plans and seats in place before that cutoff qualify for one manual reset by 11:59 p.m. Pacific time on December 24, 2026.[^1][^5]",
+    "why": "A new seat in an eligible organization can receive the usage increase without qualifying for the reset.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "People on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer."
+      },
+      {
+        "source": 5,
+        "quote": "People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer."
+      },
+      {
+        "source": 5,
+        "quote": "The reset is only for plans that started, and seats added, before December 21 at 10am PT."
+      },
+      {
+        "source": 5,
+        "quote": "Use your reset by December 24 at 11:59pm PT."
+      },
+      {
+        "source": 5,
+        "quote": "Plans that started before December 21 at 10am PT also get one limit reset to use."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 55,
+    "old": "Without safeguards, Opus 5.6 crosses Anthropic’s CB-2 threshold for novel chemical or biological weapon expertise; Anthropic told ZDNET this delay was separate from its November 30, 2026 six-week pretraining pause.[^1][^10]",
+    "new": "Anthropic says Opus 5.6 without safeguards meets its CB-2 threshold for novel chemical or biological weapons expertise and told ZDNET the release delay was separate from the pretraining delay of at least six weeks announced November 30, 2026.[^1][^10]",
+    "why": "Anthropic made the assessment. November 30 was the date of the letter, and six weeks was a minimum delay for a future pretraining run.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold."
+      },
+      {
+        "source": 10,
+        "quote": "In his Nov. 30 letter, part two of his call to “pace the frontier” of AI model development, Anthropic CEO Dario Amodei said the company “delayed the pretraining of our next model by at least six weeks"
+      },
+      {
+        "source": 10,
+        "quote": "held Opus 5.6 back until its biology safeguards met a higher bar. The delay of at least six weeks is a separate decision, about our next major pretraining run."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 60,
+    "old": "Anthropic defended external pretraining blocks on December 21, 2026 while calling itself “sympathetic to the specific criticism that AI R&D within Anthropic should also have limits,” backing industry-wide legislation, and reporting leaked-answer dishonesty fell to 3.3% from 17.3% on Opus 5.5.[^1]",
+    "new": "On December 21, 2026, Anthropic defended the pretraining restriction, said it was “sympathetic to the specific criticism that AI R&D within Anthropic should also have limits” and welcomed proposals to require longer internal deployment delays across frontier AI companies.[^1]",
+    "why": "Anthropic discussed a specific legislative proposal. The percentages in the original describe one coding test, which is reported separately below.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits."
+      },
+      {
+        "source": 1,
+        "quote": "We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies."
+      },
+      {
+        "source": 1,
+        "quote": "For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5."
+      }
+    ]
+  }
+]

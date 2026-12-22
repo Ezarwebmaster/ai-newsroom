@@ -94,6 +94,46 @@
         "text": "For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.",
         "for": "Leaked-answer dishonesty rate dropped to 3.3% from 17.3% on Opus 5.5.",
         "by": "reviser"
+      },
+      {
+        "text": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform.",
+        "for": "Cloud and developer availability.",
+        "by": "checker"
+      },
+      {
+        "text": "On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.",
+        "for": "Paid plans and the free default.",
+        "by": "checker"
+      },
+      {
+        "text": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens.",
+        "for": "Unchanged platform pricing.",
+        "by": "checker"
+      },
+      {
+        "text": "Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed.",
+        "for": "The launch and design workflow.",
+        "by": "checker"
+      },
+      {
+        "text": "we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities",
+        "for": "Reason for the release delay.",
+        "by": "checker"
+      },
+      {
+        "text": "We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits.",
+        "for": "Anthropic’s response to criticism.",
+        "by": "checker"
+      },
+      {
+        "text": "When Opus 5.5 takes over in the conversation, users will see a notice.",
+        "for": "How users know a fallback occurred.",
+        "by": "checker"
+      },
+      {
+        "text": "We expect to work quickly to reduce false positives in our new classifiers and, when our full framework is in place, narrow the classifier policy.",
+        "for": "Plans to narrow the safeguards.",
+        "by": "checker"
       }
     ]
   },
@@ -116,6 +156,26 @@
         "text": "an early estimate of where a part might bend or break",
         "for": "The stress test gives an estimate before fabrication.",
         "by": "writer"
+      },
+      {
+        "text": "Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file.",
+        "for": "Design inputs.",
+        "by": "checker"
+      },
+      {
+        "text": "you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs.",
+        "for": "Editing controls.",
+        "by": "checker"
+      },
+      {
+        "text": "Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics.",
+        "for": "Motion simulation.",
+        "by": "checker"
+      },
+      {
+        "text": "Download the files and open them in your 3D printing software, or keep working in another CAD program.",
+        "for": "Printing and CAD workflow.",
+        "by": "checker"
       }
     ]
   },
@@ -138,6 +198,11 @@
         "text": "working with Anthropic directly, unified with AWS billing and authentication.",
         "for": "Claude Platform on AWS provides AWS billing and authentication.",
         "by": "writer"
+      },
+      {
+        "text": "Claude Platform on AWS gives you direct access to Anthropic's native platform experience and capabilities via the AWS Console.",
+        "for": "Native interface.",
+        "by": "checker"
       }
     ]
   },
@@ -160,6 +225,16 @@
         "text": "Opus improved from 69.2% to 73%, while Sonnet slipped from 68.8% to 67.9%.",
         "for": "Opus and Sonnet results moved in opposite directions on Terminal-Bench.",
         "by": "writer"
+      },
+      {
+        "text": "On FrontierCode 2.0, which tests how well AI models can make code changes that are ready to merge without a human editing them, Sonnet 5.6 scored 52.1%.",
+        "for": "Coding result.",
+        "by": "checker"
+      },
+      {
+        "text": "on Terminal-Bench 4.1, which tests how well AI models work from the command line.",
+        "for": "Command-line evaluation.",
+        "by": "checker"
       }
     ]
   },
@@ -208,6 +283,26 @@
         "text": "It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry.",
         "for": "API, usage credits, and partner cloud platforms are excluded.",
         "by": "reviser"
+      },
+      {
+        "text": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
+        "for": "Offer period and plan types.",
+        "by": "checker"
+      },
+      {
+        "text": "People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer.",
+        "for": "Organization cutoff.",
+        "by": "checker"
+      },
+      {
+        "text": "What you've already used stays on your usage bar, and it fills half as fast from there.",
+        "for": "Already recorded usage.",
+        "by": "checker"
+      },
+      {
+        "text": "Plans that started before December 21 at 10am PT also get one limit reset to use.",
+        "for": "Reset entitlement.",
+        "by": "checker"
       }
     ]
   },
@@ -235,6 +330,11 @@
         "text": "On FrontierCode 2.0, a coding benchmark, Opus 5.6 scored 57.6%, ahead of 44.1% for OpenAI Group PBC’s GPT-6.3 Astra and 46.2% for Google LLC’s Gemini 4 Neon.",
         "for": "Opus 5.6 FrontierCode 2.0 score compared with Gemini 4 Neon and GPT-6.3 Astra.",
         "by": "reviser"
+      },
+      {
+        "text": "Replying to McCandlish on X, Hugging Face Inc. Chief Executive Clément Delangue called the move “a very bad decision that makes the world much more unsafe,” arguing that it speeds up the concentration of extreme power and capabilities in fewer hands.",
+        "for": "Attribution of the criticism.",
+        "by": "checker"
       }
     ]
   },
@@ -309,6 +409,11 @@
         "text": "Copyrighted characters: Claude is designed to decline requests to recreate them, and may suggest an original idea instead.",
         "for": "3D Builds declines requests for copyrighted characters.",
         "by": "reviser"
+      },
+      {
+        "text": "Simulations and stress tests are estimates, and a design that passes can still fail.",
+        "for": "Limits of simulated tests.",
+        "by": "checker"
       }
     ]
   },

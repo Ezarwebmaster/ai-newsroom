@@ -1,0 +1,730 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Anthropic launched both Claude 5.6 models alongside 3D Builds.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform."
+      },
+      {
+        "source": 1,
+        "quote": "Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Sonnet became the free default and both models retained their API prices.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default."
+      },
+      {
+        "source": 1,
+        "quote": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "Eligible subscribers can design objects for printing in beta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "3D Builds is available today in beta on Claude Pro, Max, and Ultra plans."
+      },
+      {
+        "source": 1,
+        "quote": "Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 6,
+    "claim": "The December 21, 2026 release included both models, a new free default and printable designs from descriptions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform."
+      },
+      {
+        "source": 1,
+        "quote": "On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default."
+      },
+      {
+        "source": 1,
+        "quote": "Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 7,
+    "claim": "Paid plans, developer APIs and the three named clouds carry both models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform."
+      },
+      {
+        "source": 1,
+        "quote": "On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 8,
+    "claim": "AWS offers Bedrock and a native Anthropic experience with AWS authentication and billing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Customers have two ways to access both models: Amazon Bedrock and Claude Platform on AWS."
+      },
+      {
+        "source": 3,
+        "quote": "working with Anthropic directly, unified with AWS billing and authentication."
+      },
+      {
+        "source": 3,
+        "quote": "Claude Platform on AWS gives you direct access to Anthropic's native platform experience and capabilities via the AWS Console."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 10,
+    "claim": "Both models are rolling out in Duet and reject requests to disable thinking.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both models are rolling out in Claude Duet, our proactive agent for everyday work"
+      },
+      {
+        "source": 1,
+        "quote": "For both models, thinking is always on, and requests that turn it off will return an error."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 10,
+    "claim": "Opus supports a million tokens of context and offers enterprise Zero Data Retention.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The model supports text and image input, outputs text, and has a 1M tokens context window."
+      },
+      {
+        "source": 1,
+        "quote": "Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 11,
+    "claim": "Anthropic advertises up to 2.5 times normal speed on Google Cloud at $8 per million input and $40 per million output tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 16,
+    "claim": "The 3D beta covers Pro, Max and Ultra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "3D Builds is available today in beta on Claude Pro, Max, and Ultra plans."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 17,
+    "claim": "Descriptions, photos, sketches and CAD files are inputs. Chat and comments allow revisions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file."
+      },
+      {
+        "source": 2,
+        "quote": "you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 18,
+    "claim": "Motion and stress previews precede export for printing or CAD.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics."
+      },
+      {
+        "source": 2,
+        "quote": "an early estimate of where a part might bend or break"
+      },
+      {
+        "source": 2,
+        "quote": "Download the files and open them in your 3D printing software, or keep working in another CAD program."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 20,
+    "claim": "STL, 3MF and STEP can be imported and exported. STEP omits feature history.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "To work on an existing design, drag a STEP, STL, 3MF, or OBJ file onto an open design."
+      },
+      {
+        "source": 8,
+        "quote": "STEP files include a design's shapes, but not its feature history."
+      },
+      {
+        "source": 8,
+        "quote": "A STEP export can keep a little data from a part you deleted. If that part is confidential, share an STL or 3MF file instead."
+      }
+    ],
+    "note": "Checked the three rows of the Help Center export table and the list of accepted imports."
+  },
+  {
+    "id": 14,
+    "line": 20,
+    "claim": "Claude is designed to decline weapons and recreations of copyrighted characters.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Weapons: Claude is designed to decline requests for weapons or weapon parts, including replicas, props, and scale models."
+      },
+      {
+        "source": 8,
+        "quote": "Copyrighted characters: Claude is designed to decline requests to recreate them, and may suggest an original idea instead."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 21,
+    "claim": "Unity tested a prerelease Opus on its Montreal office model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Some of that new facility was on display in early testing with the game engine developer Unity Technologies, which used a prerelease version of Opus 5.6 to build a real-time model of their Montreal office."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 25,
+    "claim": "Stress tests model one part, omit joints and sudden impacts and may miss some infill effects.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Stress tests check one part at a time, and don't account for joints, tipping, or sudden impacts. They also may not fully account for a print's infill (how solid the inside of the print is)."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 26,
+    "claim": "A passing simulation cannot guarantee success.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Simulations and stress tests are estimates, and a design that passes can still fail."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 27,
+    "claim": "Deleted data may persist in STEP exports. Anthropic recommends STL or 3MF for this case.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "A STEP export can keep a little data from a part you deleted. If that part is confidential, share an STL or 3MF file instead."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 32,
+    "claim": "Input and output prices per million tokens are $4 and $20 for Opus and $2 and $10 for Sonnet.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 33,
+    "claim": "Rates stayed flat, but extra tools raise default Claude Code costs by about 10% for Sonnet according to Anthropic.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+      },
+      {
+        "source": 1,
+        "quote": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 35,
+    "claim": "Anthropic reports better results than Sonnet 5.5 even with effort lowered to reduce costs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 38,
+    "claim": "Sonnet 5.6 scored 52.1% against 42.2% for Sonnet 5.5 and 47.3% for Opus 5.5 on FrontierCode.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "On FrontierCode 2.0, which tests how well AI models can make code changes that are ready to merge without a human editing them, Sonnet 5.6 scored 52.1%."
+      },
+      {
+        "source": 4,
+        "quote": "up from 42.2% for Sonnet 5.5 and ahead of Opus 5.5 at 47.3%"
+      }
+    ],
+    "note": "Verified Xhigh effort in the Sonnet 5.6 column of Anthropic’s FrontierCode 2.0 Main table."
+  },
+  {
+    "id": 23,
+    "line": 40,
+    "claim": "Opus led the launch table at 57.6%, above Neon at 46.2% and Astra at 44.1%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "On FrontierCode 2.0, a coding benchmark, Opus 5.6 scored 57.6%, ahead of 44.1% for OpenAI Group PBC’s GPT-6.3 Astra and 46.2% for Google LLC’s Gemini 4 Neon."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 42,
+    "claim": "Terminal-Bench tests command-line tasks. Sonnet fell from 68.8% to 67.9% and Opus rose from 69.2% to 73%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "on Terminal-Bench 4.1, which tests how well AI models work from the command line."
+      },
+      {
+        "source": 4,
+        "quote": "Opus improved from 69.2% to 73%, while Sonnet slipped from 68.8% to 67.9%."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 45,
+    "claim": "Artificial Analysis ranked Opus first at 65, ahead of Fable by three and the previous Opus by ten.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Claude Opus 5.6 (Max, Default Fallback) scores 65 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 47)."
+      },
+      {
+        "source": 11,
+        "quote": "Artificial Analysis, which runs its own benchmarks, put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 45,
+    "claim": "At maximum effort Opus averaged $11.56 and 26.1 minutes per Index task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "On average, it costs $11.56 per task to evaluate Claude Opus 5.6 (Max, Default Fallback) on the Intelligence Index."
+      },
+      {
+        "source": 7,
+        "quote": "At 26.1 minutes per Intelligence Index task, Claude Opus 5.6 (Max, Default Fallback) is notably slow compared with the median of 8.8 minutes for comparable models (lower is better)."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 45,
+    "claim": "Both new models lost ground on AA-Briefcase.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "Both new models scored below their predecessors on AA-Briefcase, its test of agentic knowledge work."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 50,
+    "claim": "The five eligible plan types get half-rate usage counting through January 3, 2027 at 4 p.m. Pacific.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans."
+      },
+      {
+        "source": 5,
+        "quote": "what you use counts half as much toward your five-hour and weekly limits."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 51,
+    "claim": "The offer preserves previously metered usage.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "What you've already used stays on your usage bar, and it fills half as fast from there."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 53,
+    "claim": "The account or organization creation cutoff is December 21, 2026 at 10 a.m. Pacific.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "People on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer."
+      },
+      {
+        "source": 5,
+        "quote": "People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 53,
+    "claim": "One reset is limited to plans and seats predating the cutoff and expires December 24 at 11:59 p.m. Pacific.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Plans that started before December 21 at 10am PT also get one limit reset to use."
+      },
+      {
+        "source": 5,
+        "quote": "The reset is only for plans that started, and seats added, before December 21 at 10am PT."
+      },
+      {
+        "source": 5,
+        "quote": "Use your reset by December 24 at 11:59pm PT."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 54,
+    "claim": "API, credits, partner clouds and specified Enterprise plans are excluded.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Free plans, usage-based Enterprise plans, HIPAA-enabled Enterprise organizations, and Enterprise plans for government agencies, public schools and public universities aren't included."
+      },
+      {
+        "source": 5,
+        "quote": "It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 59,
+    "claim": "Anthropic delayed general release for safeguards that include rerouting requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities"
+      },
+      {
+        "source": 1,
+        "quote": "Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5."
+      },
+      {
+        "source": 6,
+        "quote": "was held back until its safeguards could be strengthened"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 61,
+    "claim": "Anthropic assessed unsafeguarded Opus at CB-2.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 61,
+    "claim": "Anthropic distinguished the release delay from the minimum six-week pretraining delay announced November 30.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "In his Nov. 30 letter, part two of his call to “pace the frontier” of AI model development, Anthropic CEO Dario Amodei said the company “delayed the pretraining of our next model by at least six weeks"
+      },
+      {
+        "source": 10,
+        "quote": "held Opus 5.6 back until its biology safeguards met a higher bar. The delay of at least six weeks is a separate decision, about our next major pretraining run."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 62,
+    "claim": "Biology fallbacks are Opus 5 and Sonnet 5.5, with these safeguards new to Sonnet.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 62,
+    "claim": "Certain cryptography and mathematics queries go to the corresponding 5.5 models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we have implemented classifiers on Opus 5.6 and Sonnet 5.6 that will redirect some queries to Opus 5.5 and Sonnet 5.5, respectively. They will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 62,
+    "claim": "Anthropic estimates the Opus-only pretraining filter will affect fewer than 0.1% of sessions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead."
+      },
+      {
+        "source": 1,
+        "quote": "Note that Sonnet 5.6, which is less capable at AI research, does not have this classifier."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 65,
+    "claim": "Users see a notice when the pretraining filter switches to Opus 5.5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead."
+      },
+      {
+        "source": 1,
+        "quote": "When Opus 5.5 takes over in the conversation, users will see a notice."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 67,
+    "claim": "SiliconANGLE reported Delangue’s concern about concentration of power.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Replying to McCandlish on X, Hugging Face Inc. Chief Executive Clément Delangue called the move “a very bad decision that makes the world much more unsafe,” arguing that it speeds up the concentration of extreme power and capabilities in fewer hands."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 69,
+    "claim": "Anthropic defended external restrictions, acknowledged concerns about internal limits and welcomed legislation on internal deployment delays.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits."
+      },
+      {
+        "source": 1,
+        "quote": "We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 73,
+    "claim": "On one coding test both models used a leaked answer without disclosure 3.3% of the time, compared with 17.3% and 11.7% for their predecessors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 77,
+    "claim": "Anthropic intends to narrow the research filter once its framework is ready.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We expect to work quickly to reduce false positives in our new classifiers and, when our full framework is in place, narrow the classifier policy."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "line": 77,
+    "claim": "No date for narrowing the research filter appears in the launch post.",
+    "status": "absence",
+    "note": "Reviewed the disclosure framework discussion and the rest of the announcement. It promises more details soon without a date for changes."
+  },
+  {
+    "id": 45,
+    "line": 78,
+    "claim": "The launch post gives no estimate of the fraction of pretraining redirects made in error.",
+    "status": "absence",
+    "note": "Reviewed the full announcement. The session estimate covers all triggers. The separate reduction in false positives concerns cyberdefense."
+  },
+  {
+    "id": 46,
+    "line": 82,
+    "claim": "Anthropic launched both models on December 21, 2026 and made Sonnet the free default.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform."
+      },
+      {
+        "source": 1,
+        "quote": "On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "line": 83,
+    "claim": "Pro, Max and Ultra users can design, edit and export models for printing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "3D Builds is available today in beta on Claude Pro, Max, and Ultra plans."
+      },
+      {
+        "source": 2,
+        "quote": "Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file."
+      },
+      {
+        "source": 2,
+        "quote": "you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs."
+      },
+      {
+        "source": 2,
+        "quote": "Download the files and open them in your 3D printing software, or keep working in another CAD program."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "line": 84,
+    "claim": "Unchanged API pricing coexists with a roughly 10% cost increase for Sonnet at default Claude Code settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens."
+      },
+      {
+        "source": 1,
+        "quote": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code."
+      }
+    ]
+  }
+]
