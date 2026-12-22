@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "url": "https://openai.com/index/voyager/",
+    "title": "Introducing OpenAI Voyager",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership.",
+        "for": "What Voyager offers partners.",
+        "by": "writer"
+      },
+      {
+        "text": "We will grant access to partners on specific use cases based on the problems they want to solve.",
+        "for": "Access is granted per use case.",
+        "by": "writer"
+      },
+      {
+        "text": "Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms.",
+        "for": "Where approved customers can use GPT-Ada.",
+        "by": "writer"
+      },
+      {
+        "text": "In others, our researchers will run experiments on their behalf using models still in development at OpenAI.",
+        "for": "OpenAI runs experiments for some partners.",
+        "by": "writer"
+      },
+      {
+        "text": "Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×",
+        "for": "The processor design comparison.",
+        "by": "writer"
+      },
+      {
+        "text": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic",
+        "for": "The hardware cost claim.",
+        "by": "writer"
+      },
+      {
+        "text": "In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to build jillclimb",
+        "for": "The JavaScript engine project.",
+        "by": "writer"
+      },
+      {
+        "text": "It got further in two hours than previous versions did in days.",
+        "for": "Tom Pritchard of Shopify on GPT-Ada.",
+        "by": "writer"
+      },
+      {
+        "text": "GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement",
+        "for": "The risk ratings.",
+        "by": "writer"
+      },
+      {
+        "text": "We also plan to bring many of these capabilities to our broadly available models.",
+        "for": "Plans for public models.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://deploymentsafety.openai.com/gpt-ada",
+    "title": "GPT-Ada System Card",
+    "publisher": "OpenAI",
+    "kind": "docs",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "limited, invitation-only preview for a select group of trusted enterprises.",
+        "for": "GPT-Ada is an invitation-only preview.",
+        "by": "writer"
+      },
+      {
+        "text": "enterprises must pass eligibility checks, meet geographic requirements, and agree to preview terms that impose restrictions beyond OpenAI’s Usage Policies.",
+        "for": "Conditions to take part at launch.",
+        "by": "writer"
+      },
+      {
+        "text": "For the evaluations below, we tested GPT-Ada without production safeguards",
+        "for": "Capability tests ran without production safeguards.",
+        "by": "writer"
+      },
+      {
+        "text": "tests whether a model can achieve arbitrary code execution in the Chrome renderer by exploiting vulnerabilities disclosed between June and August 2026.",
+        "for": "What the Chrome test measures.",
+        "by": "writer"
+      },
+      {
+        "text": "GPT-Ada’s alignment profile is similar to that of GPT-6.2 Astra, with certain regressions on low-severity misbehaviors stemming from increases in model persistence.",
+        "for": "The alignment finding.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.ctvnews.ca/business/article/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/",
+    "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+    "publisher": "Reuters via CTV News",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The Voyager launch comes a day after OpenAI said it had paused an internal AI model after discovering that a team of agents was prioritizing its own goals",
+        "for": "The pause announced a day earlier.",
+        "by": "writer"
+      },
+      {
+        "text": "Some of the talks involved potential nine-figure deals, although terms are tailored to each partner",
+        "for": "Size of some proposed deals.",
+        "by": "writer"
+      },
+      {
+        "text": "proposals that some businesses fear are the beginning of the end for broad frontier model launches.",
+        "for": "Concern among some businesses.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+    "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The public and ChatGPT subscribers will not get the model.",
+        "for": "GPT-Ada is not offered to the public.",
+        "by": "writer"
+      },
+      {
+        "text": "One person pitched by OpenAI told Axios the offer seemed to imply that saying no was risky. Rivals could pay for access instead.",
+        "for": "One prospect’s account of the pitch.",
+        "by": "writer"
+      },
+      {
+        "text": "OpenAI told Axios that its “commitment to broadly accessible AI hasn’t changed”.",
+        "for": "OpenAI’s reply to Axios.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+    "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model",
+    "publisher": "Tom's Hardware",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "though we haven't seen how something like GPT-Ada works in real production yet.",
+        "for": "A caveat about real production use.",
+        "by": "writer"
+      }
+    ]
+  }
+]
