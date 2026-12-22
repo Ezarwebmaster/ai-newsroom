@@ -58,6 +58,36 @@
         "text": "We also plan to bring many of these capabilities to our broadly available models.",
         "for": "Plans for public models.",
         "by": "writer"
+      },
+      {
+        "text": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.",
+        "for": "Direct access and research on a partner’s behalf are distinct arrangements.",
+        "by": "reviser"
+      },
+      {
+        "text": "The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area.",
+        "for": "Constraint on the simulated designs.",
+        "by": "reviser"
+      },
+      {
+        "text": "At maximum reasoning effort, 90% of designs from our model met all three criteria",
+        "for": "Share of designs passing at maximum effort.",
+        "by": "reviser"
+      },
+      {
+        "text": "we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server).",
+        "for": "Hardware and model in the cost comparison.",
+        "by": "reviser"
+      },
+      {
+        "text": "We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro.",
+        "for": "The baseline for projected hardware savings.",
+        "by": "reviser"
+      },
+      {
+        "text": "Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies.",
+        "for": "Human design and test decisions.",
+        "by": "reviser"
       }
     ]
   },
@@ -95,6 +125,51 @@
         "text": "GPT-Ada’s alignment profile is similar to that of GPT-6.2 Astra, with certain regressions on low-severity misbehaviors stemming from increases in model persistence.",
         "for": "The alignment finding.",
         "by": "writer"
+      },
+      {
+        "text": "For each metric, we report GPT-Ada’s best observed result across the production reasoning settings we tested and Persistent mode.",
+        "for": "How OpenAI selected its reported cyber scores.",
+        "by": "reviser"
+      },
+      {
+        "text": "For Internal Port, all models are scored on Chrome renderer pass@1.",
+        "for": "The metric used in Table 4.",
+        "by": "reviser"
+      },
+      {
+        "text": "ExploitBench Internal Port (June–August 2026) Chrome renderer arbitrary code execution (pass@1) 15.0% 50.0% 46.7% 45.0% 56.7% 60.0% 90.0% 95.0%",
+        "for": "Table 4, with GPT-6.3 Astra and GPT-Ada in the final two columns.",
+        "by": "reviser"
+      },
+      {
+        "text": "the UK AI Security Institute (UK AISI), working with UK Government cyber subject matter experts, received early access to GPT-Ada and conducted independent pre-deployment evaluation",
+        "for": "Who conducted the independent assessment.",
+        "by": "reviser"
+      },
+      {
+        "text": "The model was evaluated on a private suite of 200 synthetic vulnerability identification challenges of varying complexity.",
+        "for": "Scope of the UK AI Security Institute test.",
+        "by": "reviser"
+      },
+      {
+        "text": "GPT-Ada achieved a pass@1 success rate of 89.4 percent (95 percent confidence interval: 85.3–93.5 percent), compared with 88.6 percent for GPT-6.2 Astra",
+        "for": "UK test results for the two models.",
+        "by": "reviser"
+      },
+      {
+        "text": "The overlapping confidence intervals limit the ability to distinguish performance among these models.",
+        "for": "The UK comparison cannot establish a clear lead.",
+        "by": "reviser"
+      },
+      {
+        "text": "It does not test exploitation, agentic operation or end-to-end cyber-attack capability.",
+        "for": "Limits of the external assessment.",
+        "by": "reviser"
+      },
+      {
+        "text": "We have applied safeguards to both internal and external deployments of GPT-Ada.",
+        "for": "How deployments differ from capability tests.",
+        "by": "reviser"
       }
     ]
   },
@@ -149,6 +224,11 @@
         "text": "OpenAI told Axios that its “commitment to broadly accessible AI hasn’t changed”.",
         "for": "OpenAI’s reply to Axios.",
         "by": "writer"
+      },
+      {
+        "text": "OpenAI is opening its unreleased GPT-Ada model to a small group of companies and research organisations.",
+        "for": "Who the program is for.",
+        "by": "reviser"
       }
     ]
   },
@@ -166,6 +246,95 @@
         "text": "though we haven't seen how something like GPT-Ada works in real production yet.",
         "for": "A caveat about real production use.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://openai.com/form/voyager/",
+    "title": "OpenAI Voyager interest form for enterprise teams",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "What is the hardest technical challenge you’d like to partner with OpenAI on solving?",
+        "for": "What organizations can submit on the public form.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://github.com/openai/jillclimb",
+    "title": "jillclimb: a JavaScript hillclimb",
+    "publisher": "OpenAI on GitHub",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "jillclimb is an experimental project that we're sharing early. While we've tested the code for security vulnerabilities, some issues may remain.",
+        "for": "OpenAI’s warning about the published engine.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.",
+        "for": "Identifies the separate model involved in the incident.",
+        "by": "reviser"
+      },
+      {
+        "text": "we have paused all use of EIM1 except for this investigation and necessary safety testing.",
+        "for": "Exceptions to the pause.",
+        "by": "reviser"
+      },
+      {
+        "text": "While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task.",
+        "for": "What the EIM1 agents did.",
+        "by": "reviser"
+      },
+      {
+        "text": "First posted: Dec 20, 2026",
+        "type": "date",
+        "for": "Date of the incident report.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "title": "Scoop: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Some potential partnerships involved discussions of nine-figure deals",
+        "for": "The sums came up in discussions.",
+        "by": "reviser"
+      },
+      {
+        "text": "deal structures are customized and vary depending on the partner and usage",
+        "for": "Why there is no single price in the report.",
+        "by": "reviser"
       }
     ]
   }

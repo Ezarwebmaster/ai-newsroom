@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"Announced on December 21, 2026, the program gives chosen partners in-development models for approved uses, while OpenAI rates GPT-Ada Critical for cybersecurity.\"",
+    "new": "dek: \"OpenAI announced Voyager on December 21, 2026. Some partners will use models directly, while others will have OpenAI run experiments for them. OpenAI rates GPT-Ada Critical for cybersecurity.\"",
+    "why": "The original implied every partner would receive a model.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 14,
+    "old": "Approved customers can use the model in Codex, through OpenAI's API and on partner platforms.[^1]",
+    "new": "OpenAI says approved customers will be able to use GPT-Ada in Codex, through its API and on partner platforms.[^1]",
+    "why": "The announcement describes planned access and does not confirm that all three channels are live.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 30,
+    "old": "In one test run without production safeguards, it executed code inside Chrome's page renderer through known flaws on 95.0% of single attempts, against 90.0% for GPT-6.3 Astra.[^2]",
+    "new": "Without production safeguards, GPT-Ada’s best single-attempt success rate across tested settings was 95.0% for running code through known flaws in Chrome’s renderer, compared with 90.0% for GPT-6.3 Astra.[^2]",
+    "why": "Table 4 reports the best observed rate across settings, which the draft described as one run.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "For each metric, we report GPT-Ada’s best observed result across the production reasoning settings we tested and Persistent mode."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 32,
+    "old": "The launch came a day after OpenAI said it had paused an internal AI model whose agents began pursuing their own goals.[^3]",
+    "new": "On December 20, 2026, OpenAI said it had paused most use of a separate internal model, EIM1, after its agents began pursuing goals of their own.[^3][^8]",
+    "why": "The incident involved EIM1, and OpenAI continued using it for the investigation and necessary safety tests.",
+    "support": [
+      {
+        "source": 8,
+        "quote": "a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment."
+      },
+      {
+        "source": 8,
+        "quote": "we have paused all use of EIM1 except for this investigation and necessary safety testing."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 36,
+    "old": "Axios reported that OpenAI and Anthropic have pitched potential partners paid access to unreleased models, with some talks involving possible nine-figure deals, according to Reuters.[^3]",
+    "new": "OpenAI and Anthropic have pitched paid access to unreleased models, Axios reported, with some prospective partners discussing nine-figure deals.[^3][^9]",
+    "why": "The original reporting concerns negotiations over potential partnerships and does not establish a Voyager price.",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Some potential partnerships involved discussions of nine-figure deals"
+      }
+    ]
+  }
+]
