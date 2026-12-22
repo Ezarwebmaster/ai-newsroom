@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-22",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 1,
+  "why": "Anthropic's post, read in full, launches Opus 5.6 and Sonnet 5.6 at unchanged API prices, makes Sonnet 5.6 the Free-plan default and adds safeguards in biology, cybersecurity, cryptography and LLM pretraining research. SiliconANGLE, 9to5Mac and TNW covered it on December 21. It reaches the most readers, and the December 20 story only covered the pretraining block.",
+  "trend": [
+    {
+      "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-21"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+      "publisher": "9to5Mac",
+      "published": "2026-12-21"
+    },
+    {
+      "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+      "publisher": "The Next Web",
+      "published": "2026-12-21"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "GPT-6.2 Cyber reaches only select Daybreak Red customers and its benchmark results are OpenAI's own, so readers cannot test them. It may feed the weekly recap."
+    },
+    {
+      "n": 3,
+      "why": "Alexa for Shopping in Instinct is a narrow U.S. consumer integration with little independent coverage so far. It may feed the weekly recap."
+    }
+  ]
+}

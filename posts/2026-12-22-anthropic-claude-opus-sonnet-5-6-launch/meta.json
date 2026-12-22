@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-22-anthropic-claude-opus-sonnet-5-6-launch",
+  "cycle": "2026-12-22",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "anthropic",
+    "multimodal",
+    "coding",
+    "safety"
+  ],
+  "primary_source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
