@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-22-2",
+  "model": "OpenAI GPT-6 Luna",
+  "topics": [
+    {
+      "n": 1,
+      "title": "OpenAI opens Voyager access to its unreleased GPT-Ada model",
+      "type": "product",
+      "summary": "OpenAI introduced Voyager, a program giving selected companies and research organizations access to in-development models, beginning with GPT-Ada. The story could examine the shift toward tightly limited partner access and what OpenAI says the model has done in internal and partner tests.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "publisher": "OpenAI",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-offscript-5098357",
+          "publisher": "Reuters via Investing.com",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "White House task force calls for enforcing existing laws around AI",
+      "type": "policy",
+      "summary": "A White House task force memo says federal agencies should coordinate to apply existing laws to unlawful acts involving AI systems, including agentic systems where legal elements are met. The news is the administration's stated enforcement approach amid debate over whether new AI safeguards are needed.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+          "publisher": "The White House",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+          "publisher": "Associated Press",
+          "published": "2026-12-22",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Researcher reports code execution flaw in AI focused code editors",
+      "type": "research",
+      "summary": "Pluto Security reported that particular versions of several code editors built on VS Code may run code from a project folder before a user approves the workspace. The report concerns inherited handling of a JavaScript debugger setting; vendor versions and patch status vary, so avoid treating every current product build as affected.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "publisher": "Pluto Security",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://developerscodex.com/vs-code-vulnerability-ai-editors/",
+          "publisher": "Developers Codex",
+          "published": "2026-12-22",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
