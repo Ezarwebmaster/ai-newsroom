@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-22-2",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-22-openai-voyager-gpt-ada-access",
   "history": [
     {
       "cycle": "2026-11-12",

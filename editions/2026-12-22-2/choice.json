@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-22-2",
+  "model": "Anthropic Claude Opus 5.6",
+  "picked": 1,
+  "why": "OpenAI is offering a model it does not sell publicly to selected companies, for uses it approves case by case. That changes who can use its newest capabilities, and when. OpenAI's announcement gives results, risk ratings and access terms. Reuters, The Next Web, Tom's Hardware and VentureBeat covered it on December 21, 2026. Most performance figures come from OpenAI, prices are undisclosed, and Axios reports, via The Next Web, that some companies find such offers coercive: claims worth separating.",
+  "trend": [
+    {
+      "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+      "publisher": "The Next Web",
+      "published": "2026-12-21"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+      "publisher": "Tom's Hardware",
+      "published": "2026-12-21"
+    },
+    {
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "publisher": "VentureBeat",
+      "published": "2026-12-21"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The memo restates existing federal powers and says it creates no enforceable right. It asks agencies to consider new rules but adopts none. It may feed the weekly recap."
+    },
+    {
+      "n": 3,
+      "why": "Pluto tested specific macOS builds and names no victim. Devin Desktop and Positron have fixes; other vendors' status may soon change. It may feed the weekly recap."
+    }
+  ]
+}
