@@ -24,6 +24,76 @@
         "for": "Date of the launch announcement.",
         "by": "writer",
         "type": "date"
+      },
+      {
+        "text": "Both models are rolling out in Claude Duet, our proactive agent for everyday work",
+        "for": "Both models are rolling out in Claude Duet.",
+        "by": "reviser"
+      },
+      {
+        "text": "For both models, thinking is always on, and requests that turn it off will return an error.",
+        "for": "Thinking is mandatory in API requests for both 5.6 models.",
+        "by": "reviser"
+      },
+      {
+        "text": "Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform",
+        "for": "Enterprise Zero Data Retention availability for Opus 5.6.",
+        "by": "reviser"
+      },
+      {
+        "text": "Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.",
+        "for": "Fast mode speed and pricing for Opus 5.6 on Google Cloud.",
+        "by": "reviser"
+      },
+      {
+        "text": "To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code.",
+        "for": "Sonnet 5.6 costs around 10% more at default levels in Claude Code.",
+        "by": "reviser"
+      },
+      {
+        "text": "For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.",
+        "for": "Setting Sonnet 5.6 effort to Low reduces costs while beating Sonnet 5.5.",
+        "by": "reviser"
+      },
+      {
+        "text": "One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold.",
+        "for": "Without safeguards, Opus 5.6 meets the CB-2 threshold.",
+        "by": "reviser"
+      },
+      {
+        "text": "Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5.",
+        "for": "Biology fallback models for Opus 5.6 and Sonnet 5.6, and first-time Sonnet application.",
+        "by": "reviser"
+      },
+      {
+        "text": "we have implemented classifiers on Opus 5.6 and Sonnet 5.6 that will redirect some queries to Opus 5.5 and Sonnet 5.5, respectively. They will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms",
+        "for": "Cryptography and advanced mathematics classifiers redirect both models to 5.5.",
+        "by": "reviser"
+      },
+      {
+        "text": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead.",
+        "for": "Pretraining research classifier scope, <0.1% session estimate, and Opus 5.5 fallback.",
+        "by": "reviser"
+      },
+      {
+        "text": "Note that Sonnet 5.6, which is less capable at AI research, does not have this classifier.",
+        "for": "Sonnet 5.6 does not carry the LLM pretraining classifier.",
+        "by": "reviser"
+      },
+      {
+        "text": "we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits.",
+        "for": "Anthropic's response to criticism of internal research exemptions.",
+        "by": "reviser"
+      },
+      {
+        "text": "We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies.",
+        "for": "Anthropic's support for industry-wide legislation on internal deployment delays.",
+        "by": "reviser"
+      },
+      {
+        "text": "For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.",
+        "for": "Leaked-answer dishonesty rate dropped to 3.3% from 17.3% on Opus 5.5.",
+        "by": "reviser"
       }
     ]
   },
@@ -113,6 +183,31 @@
         "text": "what you use counts half as much toward your five-hour and weekly limits.",
         "for": "How eligible usage is counted during the promotion.",
         "by": "writer"
+      },
+      {
+        "text": "People on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer.",
+        "for": "Account creation cutoff for the holiday promotion.",
+        "by": "reviser"
+      },
+      {
+        "text": "The reset is only for plans that started, and seats added, before December 21 at 10am PT.",
+        "for": "Manual reset eligibility for pre-existing plans and seats.",
+        "by": "reviser"
+      },
+      {
+        "text": "Use your reset by December 24 at 11:59pm PT.",
+        "for": "Expiration deadline for the one-time usage reset.",
+        "by": "reviser"
+      },
+      {
+        "text": "Free plans, usage-based Enterprise plans, HIPAA-enabled Enterprise organizations, and Enterprise plans for government agencies, public schools and public universities aren't included.",
+        "for": "Excluded plan types under the holiday promotion.",
+        "by": "reviser"
+      },
+      {
+        "text": "It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry.",
+        "for": "API, usage credits, and partner cloud platforms are excluded.",
+        "by": "reviser"
       }
     ]
   },
@@ -135,6 +230,146 @@
         "text": "arguing that it speeds up the concentration of extreme power and capabilities in fewer hands.",
         "for": "Delangue’s criticism of the pretraining restriction.",
         "by": "writer"
+      },
+      {
+        "text": "On FrontierCode 2.0, a coding benchmark, Opus 5.6 scored 57.6%, ahead of 44.1% for OpenAI Group PBC’s GPT-6.3 Astra and 46.2% for Google LLC’s Gemini 4 Neon.",
+        "for": "Opus 5.6 FrontierCode 2.0 score compared with Gemini 4 Neon and GPT-6.3 Astra.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+    "title": "Claude Opus 5.6 Models - Intelligence, Performance & Price Comparison",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": null,
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The model supports text and image input, outputs text, and has a 1M tokens context window.",
+        "for": "Opus 5.6 supports a 1-million-token context window.",
+        "by": "reviser"
+      },
+      {
+        "text": "Claude Opus 5.6 (Max, Default Fallback) scores 65 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 47).",
+        "for": "Opus 5.6 scores 65 on the Artificial Analysis Intelligence Index at max effort.",
+        "by": "reviser"
+      },
+      {
+        "text": "On average, it costs $11.56 per task to evaluate Claude Opus 5.6 (Max, Default Fallback) on the Intelligence Index.",
+        "for": "Average cost per Intelligence Index task at max effort.",
+        "by": "reviser"
+      },
+      {
+        "text": "At 26.1 minutes per Intelligence Index task, Claude Opus 5.6 (Max, Default Fallback) is notably slow compared with the median of 8.8 minutes for comparable models (lower is better).",
+        "for": "Average time per Intelligence Index task at max effort.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+    "title": "Get started with Claude 3D Builds",
+    "publisher": "Anthropic (Claude Help Center)",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "To work on an existing design, drag a STEP, STL, 3MF, or OBJ file onto an open design.",
+        "for": "3D Builds imports STEP, STL, 3MF, and OBJ files.",
+        "by": "reviser"
+      },
+      {
+        "text": "STEP files include a design's shapes, but not its feature history.",
+        "for": "Exported STEP files omit feature history.",
+        "by": "reviser"
+      },
+      {
+        "text": "A STEP export can keep a little data from a part you deleted. If that part is confidential, share an STL or 3MF file instead.",
+        "for": "3D Builds exports STEP, STL, and 3MF files.",
+        "by": "reviser"
+      },
+      {
+        "text": "Stress tests check one part at a time, and don't account for joints, tipping, or sudden impacts. They also may not fully account for a print's infill (how solid the inside of the print is).",
+        "for": "Limitations of 3D Builds single-part stress tests.",
+        "by": "reviser"
+      },
+      {
+        "text": "Weapons: Claude is designed to decline requests for weapons or weapon parts, including replicas, props, and scale models.",
+        "for": "3D Builds declines requests for weapons.",
+        "by": "reviser"
+      },
+      {
+        "text": "Copyrighted characters: Claude is designed to decline requests to recreate them, and may suggest an original idea instead.",
+        "for": "3D Builds declines requests for copyrighted characters.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Some of that new facility was on display in early testing with the game engine developer Unity Technologies, which used a prerelease version of Opus 5.6 to build a real-time model of their Montreal office.",
+        "for": "Unity Technologies used Opus 5.6 to build a real-time 3D model of its Montreal office.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://www.zdnet.com/article/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+    "publisher": "ZDNET",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In his Nov. 30 letter, part two of his call to “pace the frontier” of AI model development, Anthropic CEO Dario Amodei said the company “delayed the pretraining of our next model by at least six weeks",
+        "for": "The six-week pretraining pause was announced in Dario Amodei's November 30, 2026 letter.",
+        "by": "reviser"
+      },
+      {
+        "text": "held Opus 5.6 back until its biology safeguards met a higher bar. The delay of at least six weeks is a separate decision, about our next major pretraining run.",
+        "for": "Anthropic told ZDNET the Opus 5.6 biology-safeguard hold was separate from its six-week pretraining pause.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "title": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-22",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Artificial Analysis, which runs its own benchmarks, put Opus 5.6 first on its Intelligence Index with 65 points. That is three ahead of Claude Fable 5.2 and 10 ahead of Opus 5.5.",
+        "for": "Opus 5.6 ranked first on the Artificial Analysis Intelligence Index at 65, ahead of Fable 5.2 and Opus 5.5.",
+        "by": "reviser"
+      },
+      {
+        "text": "Both new models scored below their predecessors on AA-Briefcase, its test of agentic knowledge work.",
+        "for": "Both 5.6 models scored below their predecessors on AA-Briefcase.",
+        "by": "reviser"
       }
     ]
   }
