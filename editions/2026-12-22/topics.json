@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-22",
+  "model": "Anthropic Claude Haiku 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with 3D Builds",
+      "type": "model_launch",
+      "summary": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, available today on Claude apps, Amazon Web Services, Google Cloud and Microsoft Foundry. The release adds Claude 3D Builds, a new artifact type that creates and refines 3D models from user instructions, and doubles usage limits on paid plans until January 3.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.invenglobal.com/articles/30314/claude-opus-56-and-sonnet-56-bring-sharper-3d-skills-to-game-devs",
+          "publisher": "Inven Global",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "OpenAI releases GPT-6.2 Cyber to select customers",
+      "type": "model_launch",
+      "summary": "OpenAI releases GPT-6.2 Cyber, a model for finding, validating and patching zero-day vulnerabilities, available only to select Daybreak Red customers, including through Amazon Bedrock. The same customers also get GPT-6.3 Astra with fewer refusals. OpenAI announced it on December 21, 2026.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "publisher": "OpenAI",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+          "publisher": "Fortune",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Amazon brings Alexa for Shopping recommendations into Instinct",
+      "type": "product",
+      "summary": "Starting today, Amazon and Instinct bring Alexa for Shopping to iMessage and RCS in the U.S., letting the Instinct assistant draw product recommendations from Amazon's store. Amazon announced the partnership on December 21, 2026 and presents it as a way to make agentic shopping easier.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "publisher": "Amazon",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://ppc.land/amazon-lets-instinct-in-three-months-after-shutting-muse-out/",
+          "publisher": "PPC Land",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
