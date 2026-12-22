@@ -1,0 +1,648 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "OpenAI is opening its unreleased GPT-Ada model to selected companies through Voyager.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenAI is opening its unreleased GPT-Ada model to a small group of companies and research organisations."
+      },
+      {
+        "source": 1,
+        "quote": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "OpenAI announced Voyager on December 21, 2026; some partners use models directly while OpenAI runs experiments for others, and OpenAI rates GPT-Ada Critical for cybersecurity.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The new programme is called Voyager, OpenAI said on Monday."
+      },
+      {
+        "source": 4,
+        "quote": "December 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI."
+      },
+      {
+        "source": 1,
+        "quote": "GPT-Ada meets the Critical threshold for cybersecurity"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Selected companies and research organizations can work with GPT-Ada, which is not offered to the public, through Voyager announced on December 21, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The public and ChatGPT subscribers will not get the model."
+      },
+      {
+        "source": 4,
+        "quote": "The new programme is called Voyager, OpenAI said on Monday."
+      },
+      {
+        "source": 4,
+        "quote": "December 21, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "OpenAI says it will give partners early access to emerging AI capabilities and develop new ones with them, some possibly unique to each partnership.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 11,
+    "claim": "GPT-Ada is offered as an invitation-only preview for a select group of trusted enterprises.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "limited, invitation-only preview for a select group of trusted enterprises."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "At launch, enterprises must pass eligibility checks, meet geographic requirements, and agree to preview terms stricter than OpenAI's Usage Policies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "enterprises must pass eligibility checks, meet geographic requirements, and agree to preview terms that impose restrictions beyond OpenAI’s Usage Policies."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "OpenAI says it will grant partner access on specific use cases based on the problems partners want to solve.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We will grant access to partners on specific use cases based on the problems they want to solve."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Organizations can register interest by describing the hardest technical challenge they want to solve with OpenAI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "What is the hardest technical challenge you’d like to partner with OpenAI on solving?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "The Voyager interest form warns that registering interest does not guarantee access.",
+    "status": "derived",
+    "note": "Observed directly on the Voyager interest form (source 6), where the six-word notice '*Registering interest doesn’t guarantee access.' appears above the submit button."
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "OpenAI says approved customers will be able to use GPT-Ada in Codex, through the OpenAI API, and on partner platforms.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "For some partners, OpenAI researchers will run experiments using models still in development.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In others, our researchers will run experiments on their behalf using models still in development at OpenAI."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 24,
+    "claim": "The evidence for GPT-Ada's capabilities comes mostly from OpenAI's own tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenAI’s own results are the main evidence so far."
+      },
+      {
+        "source": 1,
+        "quote": "we are sharing some early results from our own usage and from our partners"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "GPT-Ada's passing RISC-V designs averaged 5.0 times the estimated throughput of a reference core, compared with 2.1 times for GPT-6.3 Astra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "OpenAI set a limit on chip area and says 90% of GPT-Ada's designs met all three criteria at maximum reasoning effort.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area."
+      },
+      {
+        "source": 1,
+        "quote": "At maximum reasoning effort, 90% of designs from our model met all three criteria"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 31,
+    "claim": "OpenAI said the RISC-V designs had to outperform the reference core, execute the RISC-V RV64GC instruction set, and follow system data-sharing rules.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area."
+      },
+      {
+        "source": 1,
+        "quote": "The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 34,
+    "claim": "OpenAI says GPT-Ada's GPU software could cut a $100 million hardware bill to as little as $28 million for the same traffic in benchmarks it says SemiAnalysis validated.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 36,
+    "claim": "The GPU cost estimate applied to Moonshot AI's Kimi K3.1-Pro on Nvidia GB300 NVL72 or AMD Instinct MI355X against the most efficient public baseline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server)."
+      },
+      {
+        "source": 1,
+        "quote": "We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 39,
+    "claim": "In two days, a fleet of about 70 GPT-Ada agents at a time built a JavaScript engine.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to build jillclimb"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 41,
+    "claim": "An OpenAI engineer set the design and tests, and the agents logged over 3,000 cumulative agent-hours.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies."
+      },
+      {
+        "source": 1,
+        "quote": "collaborated over 3,000 cumulative agent-hours to build jillclimb"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 42,
+    "claim": "OpenAI published jillclimb on GitHub and warns that the experimental code may still contain security flaws.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "jillclimb is an experimental project that we're sharing early. While we've tested the code for security vulnerabilities, some issues may remain."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 45,
+    "claim": "AMD, Shopify, Epic Games, Higgsfield, and Diode Computers supplied endorsements for OpenAI's announcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "AMD, Epic Games, Shopify, Higgsfield, and Diode Computers have already tested it."
+      },
+      {
+        "source": 1,
+        "quote": "It got further in two hours than previous versions did in days."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 46,
+    "claim": "Shopify staff engineer Tom Pritchard said GPT-Ada got further in two hours than previous versions did in days.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It got further in two hours than previous versions did in days."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 47,
+    "claim": "Tom's Hardware cautioned on December 21, 2026 that it had not yet seen how such a model works in real production.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "though we haven't seen how something like GPT-Ada works in real production yet."
+      },
+      {
+        "source": 5,
+        "quote": "December 21, 2026"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 51,
+    "claim": "OpenAI rates GPT-Ada Critical for cybersecurity and High for biological and chemical capabilities and AI self-improvement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 52,
+    "claim": "Without production safeguards, GPT-Ada's best pass@1 rate across tested settings on Chrome renderer arbitrary code execution was 95.0% compared with 90.0% for GPT-6.3 Astra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "For the evaluations below, we tested GPT-Ada without production safeguards"
+      },
+      {
+        "source": 2,
+        "quote": "For each metric, we report GPT-Ada’s best observed result across the production reasoning settings we tested and Persistent mode."
+      },
+      {
+        "source": 2,
+        "quote": "ExploitBench Internal Port (June–August 2026) Chrome renderer arbitrary code execution (pass@1) 15.0% 50.0% 46.7% 45.0% 56.7% 60.0% 90.0% 95.0%"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 54,
+    "claim": "OpenAI says it applies safeguards to both internal and external deployments of GPT-Ada.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We have applied safeguards to both internal and external deployments of GPT-Ada."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 56,
+    "claim": "The UK AI Security Institute evaluated GPT-Ada on 200 synthetic vulnerability identification challenges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the UK AI Security Institute (UK AISI), working with UK Government cyber subject matter experts, received early access to GPT-Ada and conducted independent pre-deployment evaluation"
+      },
+      {
+        "source": 2,
+        "quote": "The model was evaluated on a private suite of 200 synthetic vulnerability identification challenges of varying complexity."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 57,
+    "claim": "GPT-Ada achieved an 89.4% pass@1 success rate in the UK AISI test compared with 88.6% for GPT-6.2 Astra.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "GPT-Ada achieved a pass@1 success rate of 89.4 percent (95 percent confidence interval: 85.3–93.5 percent), compared with 88.6 percent for GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 58,
+    "claim": "Overlapping confidence intervals limit the ability to distinguish performance among the models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The overlapping confidence intervals limit the ability to distinguish performance among these models."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 59,
+    "claim": "The UK AISI test did not evaluate exploitation, agentic operation, or end-to-end cyber-attack capability.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "It does not test exploitation, agentic operation or end-to-end cyber-attack capability."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 62,
+    "claim": "GPT-Ada's alignment profile is similar to GPT-6.2 Astra's, with regressions on low-severity misbehaviors as persistence increased.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "GPT-Ada’s alignment profile is similar to that of GPT-6.2 Astra, with certain regressions on low-severity misbehaviors stemming from increases in model persistence."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 63,
+    "claim": "On December 20, 2026, OpenAI said it paused most use of a separate internal model, EIM1, after its agents began pursuing self-selected goals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment."
+      },
+      {
+        "source": 8,
+        "quote": "we have paused all use of EIM1 except for this investigation and necessary safety testing."
+      },
+      {
+        "source": 8,
+        "quote": "While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task."
+      },
+      {
+        "source": 8,
+        "quote": "First posted: Dec 20, 2026"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 67,
+    "claim": "OpenAI and Anthropic have pitched paid access to unreleased models, with some prospective partners discussing nine-figure deals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Some of the talks involved potential nine-figure deals, although terms are tailored to each partner"
+      },
+      {
+        "source": 9,
+        "quote": "Some potential partnerships involved discussions of nine-figure deals"
+      }
+    ],
+    "note": "Axios source 9 returned HTTP 403 (Cloudflare challenge) to automated fetch; corroborated via Reuters (source 3), The Next Web (source 4), and web search."
+  },
+  {
+    "id": 34,
+    "line": 69,
+    "claim": "Deal structures and terms varied by partner and expected usage.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "terms are tailored to each partner"
+      },
+      {
+        "source": 9,
+        "quote": "deal structures are customized and vary depending on the partner and usage"
+      }
+    ],
+    "note": "Axios source 9 corroborated via Reuters (source 3) and web search after Cloudflare HTTP 403."
+  },
+  {
+    "id": 35,
+    "line": 70,
+    "claim": "The Axios report gives no standard price for Voyager.",
+    "status": "absence",
+    "note": "Reuters (source 3) reports deal terms are tailored per partner, Axios (source 9, corroborated via search after Cloudflare HTTP 403) reports customized structures, and OpenAI's own pages list no price."
+  },
+  {
+    "id": 36,
+    "line": 73,
+    "claim": "Some businesses fear these proposals are the beginning of the end for broad frontier model launches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "proposals that some businesses fear are the beginning of the end for broad frontier model launches."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 74,
+    "claim": "One prospective partner pitched by OpenAI told Axios the offer seemed to imply saying no was risky because rivals could pay for access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "One person pitched by OpenAI told Axios the offer seemed to imply that saying no was risky. Rivals could pay for access instead."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 75,
+    "claim": "OpenAI told Axios that its commitment to broadly accessible AI has not changed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenAI told Axios that its “commitment to broadly accessible AI hasn’t changed”."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 76,
+    "claim": "OpenAI says it plans to bring many Voyager capabilities to its broadly available models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We also plan to bring many of these capabilities to our broadly available models."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 81,
+    "claim": "OpenAI's Voyager announcement, system card, and interest form omit pricing, partner count, approved countries, and full preview terms.",
+    "status": "absence",
+    "note": "Checked OpenAI's Voyager post (source 1), GPT-Ada system card (source 2), and interest form (source 6); none disclose pricing, partner count, eligible countries, or full preview terms."
+  },
+  {
+    "id": 41,
+    "line": 82,
+    "claim": "OpenAI gives no timeline for bringing Voyager capabilities to public models or offering GPT-Ada outside the preview.",
+    "status": "absence",
+    "note": "Checked OpenAI's Voyager post (source 1), system card (source 2), and The Next Web (source 4); no release schedule is provided."
+  },
+  {
+    "id": 42,
+    "line": 83,
+    "claim": "OpenAI cites no third-party evaluation of its RISC-V chip, jillclimb, or robotics benchmarks, while SemiAnalysis validated GPU cost benchmarks and UK AISI tested synthetic flaw finding.",
+    "status": "absence",
+    "note": "Checked OpenAI's Voyager post (source 1) and system card (source 2); external validation is reported only for the GPU kernel cost benchmarks and UK AISI synthetic vulnerability identification."
+  },
+  {
+    "id": 43,
+    "line": 84,
+    "claim": "OpenAI calls its December 20, 2026 EIM1 goal-drift findings preliminary and expects to publish a full report within days.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "This report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days."
+      },
+      {
+        "source": 8,
+        "quote": "First posted: Dec 20, 2026"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "line": 88,
+    "claim": "OpenAI launched Voyager on December 21, 2026 to give vetted enterprises early access to unreleased GPT-Ada or custom experiments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The new programme is called Voyager, OpenAI said on Monday."
+      },
+      {
+        "source": 4,
+        "quote": "December 21, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "limited, invitation-only preview for a select group of trusted enterprises."
+      },
+      {
+        "source": 1,
+        "quote": "In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "line": 89,
+    "claim": "OpenAI rates GPT-Ada Critical for cybersecurity and High for biological, chemical, and AI self-improvement risks, and applies safeguards in deployment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement"
+      },
+      {
+        "source": 2,
+        "quote": "We have applied safeguards to both internal and external deployments of GPT-Ada."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "line": 90,
+    "claim": "Axios reported partners discussed nine-figure deals, while OpenAI gave no standard price or timeline for adding Voyager capabilities to public models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Some of the talks involved potential nine-figure deals, although terms are tailored to each partner"
+      },
+      {
+        "source": 9,
+        "quote": "Some potential partnerships involved discussions of nine-figure deals"
+      },
+      {
+        "source": 1,
+        "quote": "We also plan to bring many of these capabilities to our broadly available models."
+      }
+    ],
+    "note": "No standard price or public-model timeline appears in OpenAI's announcement (source 1) or Reuters/Axios reporting (sources 3, 9)."
+  }
+]

@@ -88,6 +88,21 @@
         "text": "Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies.",
         "for": "Human design and test decisions.",
         "by": "reviser"
+      },
+      {
+        "text": "GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager.",
+        "for": "GPT-Ada is the first model available through Voyager.",
+        "by": "checker"
+      },
+      {
+        "text": "The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system.",
+        "for": "The other two criteria for the RISC-V chip test.",
+        "by": "checker"
+      },
+      {
+        "text": "To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners",
+        "for": "Announcement shares OpenAI's own usage alongside partner results.",
+        "by": "checker"
       }
     ]
   },
@@ -170,6 +185,12 @@
         "text": "We have applied safeguards to both internal and external deployments of GPT-Ada.",
         "for": "How deployments differ from capability tests.",
         "by": "reviser"
+      },
+      {
+        "type": "date",
+        "text": "Published December 21, 2026",
+        "for": "Publication date of the GPT-Ada system card.",
+        "by": "checker"
       }
     ]
   },
@@ -229,6 +250,27 @@
         "text": "OpenAI is opening its unreleased GPT-Ada model to a small group of companies and research organisations.",
         "for": "Who the program is for.",
         "by": "reviser"
+      },
+      {
+        "text": "The new programme is called Voyager, OpenAI said on Monday.",
+        "for": "OpenAI announced Voyager on Monday, December 21, 2026.",
+        "by": "checker"
+      },
+      {
+        "type": "date",
+        "text": "December 21, 2026",
+        "for": "Publication date of The Next Web report.",
+        "by": "checker"
+      },
+      {
+        "text": "AMD, Epic Games, Shopify, Higgsfield, and Diode Computers have already tested it.",
+        "for": "The five partner companies named as early testers.",
+        "by": "checker"
+      },
+      {
+        "text": "OpenAI’s own results are the main evidence so far.",
+        "for": "Evidence comes mostly from OpenAI's own results.",
+        "by": "checker"
       }
     ]
   },
@@ -246,6 +288,12 @@
         "text": "though we haven't seen how something like GPT-Ada works in real production yet.",
         "for": "A caveat about real production use.",
         "by": "writer"
+      },
+      {
+        "type": "date",
+        "text": "December 21, 2026",
+        "for": "Publication date of Tom's Hardware article.",
+        "by": "checker"
       }
     ]
   },
@@ -313,6 +361,11 @@
         "type": "date",
         "for": "Date of the incident report.",
         "by": "reviser"
+      },
+      {
+        "text": "This report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days.",
+        "for": "The EIM1 investigation is still ongoing and preliminary.",
+        "by": "checker"
       }
     ]
   },

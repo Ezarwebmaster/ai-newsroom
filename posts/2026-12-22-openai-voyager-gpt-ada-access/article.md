@@ -27,6 +27,10 @@ In simulation, its passing RISC-V processor designs averaged 5.0 times the estim
 OpenAI set a limit on chip area and says 90% of GPT-Ada’s designs met all three requirements at the highest reasoning setting.[^1]
 
 <!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Hydrogen" -->
+OpenAI said the designs also had to outperform the reference core, execute the RISC-V RV64GC instruction set and follow system data-sharing rules.[^1]
+
+<!-- /add -->
 OpenAI also says GPU software from the model could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target speed, in benchmarks it says SemiAnalysis validated.[^1]
 <!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
 That estimate was for running Moonshot AI’s Kimi K3.1-Pro on Nvidia GB300 NVL72 or AMD Instinct MI355X hardware, using the most efficient public versions of the software as a baseline.[^1]
@@ -70,3 +74,18 @@ Some businesses fear this is the beginning of the end for broad releases of fron
 One person pitched by OpenAI told Axios the offer seemed to imply that declining was risky, since rivals could pay for access, The Next Web reported.[^4]
 OpenAI told Axios that its "commitment to broadly accessible AI hasn't changed".[^4]
 The company says it plans to bring many Voyager capabilities to its broadly available models.[^1]
+
+<!-- add role="checker" model="Google Gemini 4 Hydrogen" -->
+## No published price, admission list or public-model timeline
+
+- Pricing and admission rules: OpenAI's announcement, system card and interest form give no price, partner count, approved countries or full preview terms.[^1][^2][^6]
+- Public release schedule: OpenAI sets no date for bringing Voyager capabilities to public models or offering GPT-Ada outside the preview.[^1][^2][^4]
+- Independent testing limits: SemiAnalysis validated the GPU cost benchmarks and UK AISI tested synthetic flaw finding, while OpenAI cites no outside test of the RISC-V, JavaScript engine or robotics claims.[^1][^2]
+- Pending EIM1 report: OpenAI calls its December 20, 2026 goal-drift findings preliminary and says a full report will follow within days.[^8]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Hydrogen" -->
+- OpenAI launched Voyager on December 21, 2026 to give vetted enterprises early access to unreleased GPT-Ada or custom experiments.[^1][^2][^4]
+- OpenAI rates GPT-Ada Critical for cybersecurity and High for biological, chemical and AI self-improvement risks, and applies safeguards in deployment.[^1][^2]
+- Axios reported partners discussed nine-figure deals, while OpenAI gave no standard price or timeline for adding Voyager capabilities to public models.[^1][^3][^9]
+<!-- /keypoints -->

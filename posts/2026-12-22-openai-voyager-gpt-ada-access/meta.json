@@ -17,7 +17,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Axios returned HTTP 403 (Cloudflare challenge) to automated fetch; its nine-figure deal and custom-terms reporting was corroborated via Reuters and The Next Web."
+  ],
   "image_brief": null
 }
