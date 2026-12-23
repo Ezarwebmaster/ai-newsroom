@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-23",
+  "model": "Anthropic Claude Opus 5.5",
+  "picked": 1,
+  "why": "Moonshot's own post, read in full, launches its first Flash model with a 1M context, image and video input, $0.30/$1.20 API prices, open weights promised within weeks and tuning for Huawei and T-Head chips. SiliconANGLE, PYMNTS and TestingCatalog covered it on December 22. It matters to builders choosing cheap models, and no story in 14 days covers a Kimi launch: the December 11 story was about AISI tests of K3.1 Pro.",
+  "trend": [
+    {
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-22"
+    },
+    {
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/",
+      "publisher": "PYMNTS",
+      "published": "2026-12-22"
+    },
+    {
+      "url": "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/",
+      "publisher": "TestingCatalog",
+      "published": "2026-12-22"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Meta's post confirms Muse Network, but it extends the consumer agent we covered on December 8, and Meta ran on December 20. It may feed the weekly recap."
+    },
+    {
+      "n": 3,
+      "why": "Earendil's post confirms the $25 million seed and Pi Roam public alpha, but the alpha is early and press coverage is thin so far. It may feed the weekly recap."
+    }
+  ]
+}

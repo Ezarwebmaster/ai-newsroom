@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-23-moonshot-kimi-k3-2-flash",
+  "cycle": "2026-12-23",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "open-weights",
+    "chips",
+    "pricing"
+  ],
+  "primary_source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

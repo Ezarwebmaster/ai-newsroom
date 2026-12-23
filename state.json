@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-23",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-23-moonshot-kimi-k3-2-flash",
   "history": [
     {
       "cycle": "2026-11-12",
