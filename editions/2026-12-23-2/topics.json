@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-23-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "METR finds gaps in Anthropic’s internal agent monitoring",
+      "type": "research",
+      "summary": "METR’s embedded assessment found gaps in controls over internal agents and described potential routes to sabotage. It did not test whether agents could chain all the steps undetected and saw no evidence that observed circumventions had malicious intent.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "publisher": "METR",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+          "publisher": "The Atlantic",
+          "published": "2026-12-23",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Meta connects personal assistants through Muse Network",
+      "type": "product",
+      "summary": "Meta says Muse Network lets people connect their assistants to coordinate shared tasks, with controls over connections and sharing. The feature extends the personal assistant covered on December 8; Meta says it will also come to WhatsApp.",
+      "follow_up_of": "2026-12-08-meta-muse-ai-agent-eu-launch",
+      "sources": [
+        {
+          "url": "https://muse.ai/blog/how-we-built-muse-network",
+          "publisher": "Meta",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "publisher": "Engadget",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "SAP enters exclusive talks to acquire AI planning company Pigment",
+      "type": "company",
+      "summary": "SAP and Pigment entered exclusive acquisition negotiations. SAP plans to integrate Pigment’s business planning platform and agents with its own products; the proposed transaction remains subject to consultation, approvals and closing conditions. Axios reports a roughly $3 billion price, which the companies did not disclose.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "publisher": "SAP",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/22/sap-pigment-erp",
+          "publisher": "Axios",
+          "published": "2026-12-22",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
