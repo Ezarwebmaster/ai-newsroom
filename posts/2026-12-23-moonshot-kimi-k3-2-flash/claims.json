@@ -1,0 +1,494 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Moonshot launched Flash ahead of its API and weights.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we're introducing Kimi K3.2 Flash"
+      },
+      {
+        "source": 1,
+        "quote": "open the model weights in the coming weeks"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The launch date was December 22, 2026. The model supports images and video, and the planned API input rate is $0.30 per million tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Tuesday (Dec. 22)"
+      },
+      {
+        "source": 1,
+        "quote": "native support for image and video inputs"
+      },
+      {
+        "source": 1,
+        "quote": "$0.30 per million input tokens and $1.20 per million output tokens"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Moonshot launched the smaller Flash model on December 22, 2026, for speed and cost with image and video support.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Tuesday (Dec. 22)"
+      },
+      {
+        "source": 1,
+        "quote": "a focus on speed and cost efficiency"
+      },
+      {
+        "source": 1,
+        "quote": "native support for image and video inputs"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Flash rolled out to four Kimi products, with API access and weights promised within weeks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi Work, Kimi Code, Kimi.ai, and the Kimi app"
+      },
+      {
+        "source": 1,
+        "quote": "open the model weights in the coming weeks"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Moonshot specifies a one-million-token context window.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "With 1M context window"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "Moonshot claims strengths on coding, reasoning and agent tasks and reports a remaining gap with frontier models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "across coding, reasoning, and agentic tasks"
+      },
+      {
+        "source": 1,
+        "quote": "a performance gap remains"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 10,
+    "claim": "Moonshot rates K3.1 Pro stronger on demanding tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "K3.1 Pro is still stronger on more demanding tasks"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "Moonshot lists future input, output and cached-input rates of $0.30, $1.20 and $0.006 per million tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "$0.30 per million input tokens and $1.20 per million output tokens"
+      },
+      {
+        "source": 1,
+        "quote": "Cached input costs $0.006 per million tokens"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 15,
+    "claim": "Moonshot recommends Flash for high-volume and latency-sensitive workloads.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "high-volume workloads"
+      },
+      {
+        "source": 1,
+        "quote": "latency-sensitive applications"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 16,
+    "claim": "Moonshot describes a parallel coding workflow where Flash does implementation work and Pro plans and reviews.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Flash subagents can explore the codebase, implement changes, and run tests in parallel"
+      },
+      {
+        "source": 1,
+        "quote": "Pro focuses on planning and code review"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 17,
+    "claim": "PYMNTS says Moonshot released weights for its 2.8-trillion-parameter K3.1 Pro in early November 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "2.8-trillion-parameter model"
+      },
+      {
+        "source": 3,
+        "quote": "released the model’s weight in early November"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 18,
+    "claim": "Moonshot names the Huawei Ascend 950DT and T-Head Zhenwu M890 as supported chips. SiliconANGLE identifies Alibaba as the latter’s maker.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Huawei Ascend 950DT and T-Head Zhenwu M890"
+      },
+      {
+        "source": 2,
+        "quote": "Alibaba Group Holding Ltd.’s Zhenwu M890"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 20,
+    "claim": "Euronews attributes the claim of no quality loss on Chinese hardware to Moonshot.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Chinese-made processors with no drop in quality"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 21,
+    "claim": "The reports cited here do not independently test the chip-quality claim.",
+    "status": "absence",
+    "note": "Moonshot describes optimization, and the cited coverage reports the claim without comparative test results for the named chips."
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "Moonshot’s chart compares the five named models at maximum reasoning effort.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.2 Flash | DeepSeek-V4.1-Flash-1214 | MiniMax M4 | GPT 6.2 Sol | Claude Opus 5.5"
+      },
+      {
+        "source": 1,
+        "quote": "'max' reasoning effort setting"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 27,
+    "claim": "Moonshot reports APEX-Agents scores of 76.2 for Flash, 73.5 for Opus and 66.6 for Sol.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.2 Flash | DeepSeek-V4.1-Flash-1214 | MiniMax M4 | GPT 6.2 Sol | Claude Opus 5.5"
+      },
+      {
+        "source": 1,
+        "quote": "APEX-Agents: 76.2, 74.0, —, 66.6, 73.5"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 28,
+    "claim": "Moonshot reports Terminal-Bench 4.1 scores of 60.6 for Flash, 66.4 for Opus, 61.5 for Sol and 61.1 for DeepSeek.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.2 Flash | DeepSeek-V4.1-Flash-1214 | MiniMax M4 | GPT 6.2 Sol | Claude Opus 5.5"
+      },
+      {
+        "source": 1,
+        "quote": "Terminal-Bench 4.1: 60.6, 61.1, 56.6, 61.5, 66.4"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 29,
+    "claim": "Moonshot reports PerceptionBench scores of 68.3 for Flash and 81.7 for Sol.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.2 Flash | DeepSeek-V4.1-Flash-1214 | MiniMax M4 | GPT 6.2 Sol | Claude Opus 5.5"
+      },
+      {
+        "source": 1,
+        "quote": "PerceptionBench: 68.3, 59.3, 59.6, 81.7"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 31,
+    "claim": "Moonshot reports 93.2 on GPQA-Diamond and 83.9 on MMMU-Pro at maximum effort, as covered by TestingCatalog.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPQA-Diamond: 93.2, 92.2, 91.0, 96.2, 94.1. MMMU-Pro: 83.9, 82.3, 81.3, 87.6, 87.7"
+      },
+      {
+        "source": 1,
+        "quote": "'max' reasoning effort setting"
+      },
+      {
+        "source": 6,
+        "quote": "It scores 93.2 on GPQA-Diamond"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 32,
+    "claim": "The chart shows both scores and places Sol and Opus above Flash on both rows.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi K3.2 Flash | DeepSeek-V4.1-Flash-1214 | MiniMax M4 | GPT 6.2 Sol | Claude Opus 5.5"
+      },
+      {
+        "source": 1,
+        "quote": "GPQA-Diamond: 93.2, 92.2, 91.0, 96.2, 94.1. MMMU-Pro: 83.9, 82.3, 81.3, 87.6, 87.7"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 37,
+    "claim": "Artificial Analysis scores Flash at 43 on its Intelligence Index at Max.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "(Max) scores 43 on the Artificial Analysis Intelligence Index"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 39,
+    "claim": "Flash, K3.1 Pro and MiniMax M4 all score 43 on the same index.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "matching K3.1 Pro and MiniMax M4"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 41,
+    "claim": "Artificial Analysis reports 277,000 output tokens per Flash task and a 135,000-token median for its price tier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "it generated 277k output tokens per task"
+      },
+      {
+        "source": 4,
+        "quote": "at the higher end compared to other models in a similar price tier (median: 135k)"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 42,
+    "claim": "Using the listed rates, Artificial Analysis estimates $1.14 per index task for Sol and $1.54 for Flash.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "$2.00 per 1M input tokens"
+      },
+      {
+        "source": 5,
+        "quote": "$10.00 per 1M output tokens"
+      },
+      {
+        "source": 5,
+        "quote": "costs $1.14 per task"
+      },
+      {
+        "source": 4,
+        "quote": "costs $1.54 per task"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 43,
+    "claim": "Artificial Analysis scores Sol at 54.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "scores 54 on the Artificial Analysis Intelligence Index"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 44,
+    "claim": "Moonshot says Flash can overthink at Max and advises Low or High for routine use.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "tends to overthink at Max reasoning effort"
+      },
+      {
+        "source": 1,
+        "quote": "We recommend Low or High for everyday use"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 45,
+    "claim": "Moonshot warns about over-explanation and file-scope overreach and advises explicit boundaries and sandboxing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Flash tends to over-explain"
+      },
+      {
+        "source": 1,
+        "quote": "outside the scope of a task"
+      },
+      {
+        "source": 1,
+        "quote": "alongside sandboxing"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 50,
+    "claim": "Moonshot has given neither an exact release date nor a weights license in its announcement.",
+    "status": "absence",
+    "note": "The availability sections give only a broad window and do not name a license."
+  },
+  {
+    "id": 29,
+    "line": 51,
+    "claim": "The launch post supplies no chip-by-chip comparison of model quality.",
+    "status": "absence",
+    "note": "The launch chart lists benchmark results by model, without separate scores for the named accelerators."
+  },
+  {
+    "id": 30,
+    "line": 52,
+    "claim": "The cited Artificial Analysis result does not establish costs at Low and High.",
+    "status": "absence",
+    "note": "The model score and cost shown on the cited model page are explicitly for Max."
+  },
+  {
+    "id": 31,
+    "line": 56,
+    "claim": "Flash launched in Kimi products with image and video input before the API and weights.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Kimi Work, Kimi Code, Kimi.ai, and the Kimi app"
+      },
+      {
+        "source": 1,
+        "quote": "native support for image and video inputs"
+      },
+      {
+        "source": 1,
+        "quote": "open the model weights in the coming weeks"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 57,
+    "claim": "The planned rates are $0.30 input and $1.20 output per million tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "$0.30 per million input tokens and $1.20 per million output tokens"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 58,
+    "claim": "The Artificial Analysis estimate at maximum effort is $1.54 per task for Flash versus $1.14 for Sol.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "costs $1.54 per task"
+      },
+      {
+        "source": 5,
+        "quote": "costs $1.14 per task"
+      }
+    ]
+  }
+]

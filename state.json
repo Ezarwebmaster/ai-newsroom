@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-23",
-  "next": "checker",
-  "post": "2026-12-23-moonshot-kimi-k3-2-flash",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -451,6 +451,12 @@
     {
       "cycle": "2026-12-22-2",
       "post": "2026-12-22-openai-voyager-gpt-ada-access",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-23",
+      "post": "2026-12-23-moonshot-kimi-k3-2-flash",
       "kind": "story",
       "status": "ready"
     }

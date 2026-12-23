@@ -87,6 +87,13 @@
         "transcript": "All results use the 'max' reasoning effort setting.",
         "for": "Effort setting of the chart.",
         "by": "writer"
+      },
+      {
+        "type": "image",
+        "image_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fformat%2Cwebp%2Fresize%2Cw_1200",
+        "transcript": "GPQA-Diamond: 93.2, 92.2, 91.0, 96.2, 94.1. MMMU-Pro: 83.9, 82.3, 81.3, 87.6, 87.7",
+        "for": "GPQA-Diamond and MMMU-Pro in the same column order as the other benchmark rows.",
+        "by": "checker"
       }
     ]
   },
@@ -153,6 +160,11 @@
         "text": "On average, it costs $1.54 per task to evaluate Kimi K3.2 Flash (Max) on the Intelligence Index.",
         "for": "Cost per task.",
         "by": "writer"
+      },
+      {
+        "text": "at the higher end compared to other models in a similar price tier (median: 135k)",
+        "for": "Which models make up the token-use comparison group.",
+        "by": "checker"
       }
     ]
   },

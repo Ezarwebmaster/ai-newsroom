@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 10,
+    "old": "Within the Kimi family, K3.1 Pro stays the stronger choice for demanding work.[^1]",
+    "new": "Moonshot says K3.1 Pro remains stronger on demanding tasks within the Kimi family.[^1]",
+    "why": "The judgment about demanding work comes from Moonshot.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "K3.1 Pro is still stronger on more demanding tasks"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 16,
+    "old": "It can also serve as a subagent, exploring a codebase, changing it and running tests in parallel while K3.1 Pro plans and reviews.[^1]",
+    "new": "Moonshot proposes using Flash subagents to explore codebases, make changes and run tests in parallel while K3.1 Pro plans and reviews.[^1]",
+    "why": "The launch post describes a workflow Moonshot recommends.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Flash subagents can explore the codebase, implement changes, and run tests in parallel"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 32,
+    "old": "The chart transcript in Moonshot's post does not include either test, so those two scores rest on the company's own report.[^1]",
+    "new": "Moonshot's published chart includes both tests and shows GPT 6.2 Sol and Claude Opus 5.5 ahead of Flash on each.[^1]",
+    "why": "The two rows are present in the image in the launch post.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "GPQA-Diamond: 93.2, 92.2, 91.0, 96.2, 94.1. MMMU-Pro: 83.9, 82.3, 81.3, 87.6, 87.7"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 41,
+    "old": "The model produced 277,000 output tokens per task there, against a median of 135,000.[^4]",
+    "new": "The model produced 277,000 output tokens per index task, against a median of 135,000 among models in its price tier.[^4]",
+    "why": "The median covers models in the same price tier.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "it generated 277k output tokens per task"
+      },
+      {
+        "source": 4,
+        "quote": "at the higher end compared to other models in a similar price tier (median: 135k)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 42,
+    "old": "GPT-6.2 Sol charges $2 per million input tokens and $10 per million output tokens, yet cost less to evaluate: $1.14 per task, compared with $1.54 for K3.2 Flash.[^4][^5]",
+    "new": "At listed rates of $2 per million input tokens and $10 per million output tokens, Artificial Analysis estimates $1.14 per task for GPT-6.2 Sol versus $1.54 for Kimi K3.2 Flash.[^4][^5]",
+    "why": "The comparison uses the benchmark provider’s estimates and listed rates.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "$2.00 per 1M input tokens"
+      },
+      {
+        "source": 5,
+        "quote": "$10.00 per 1M output tokens"
+      },
+      {
+        "source": 5,
+        "quote": "costs $1.14 per task"
+      },
+      {
+        "source": 4,
+        "quote": "costs $1.54 per task"
+      }
+    ]
+  }
+]
