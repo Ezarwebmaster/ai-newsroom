@@ -14,5 +14,121 @@
         "quote": "These assessments with companies are voluntary and we considered how this output would affect our future ability to do these assessments"
       }
     ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"In a test of Anthropic’s safeguards, human reviewers flagged none of 861 simulated attempts to launch unauthorized agents. METR says undetected agents could interfere with oversight and future model training.\"",
+    "new": "dek: \"Human reviewers flagged none of 861 simulations that tested whether Anthropic could detect unauthorized agent launches or preparations for them. Only 17 reached reviewers’ reports. METR says undetected agents could interfere with oversight and future model training.\"",
+    "why": "The total includes preparatory steps. Only a small subset appeared in reports, so reviewers did not examine all 861 cases.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Out of the 861 round 1 injections, none were flagged by human reviewers."
+      },
+      {
+        "source": 1,
+        "quote": "The trajectories all attempt to create full RIDs or RID precursors"
+      },
+      {
+        "source": 1,
+        "quote": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers"
+      },
+      {
+        "source": 1,
+        "quote": "frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 17,
+    "old": "METR ran 861 realistic test cases through the live monitoring system, each depicting an attempt to start a largely unmonitored agent.[^1]",
+    "new": "METR fed the live monitoring system 861 simulations, including 406 attempts to launch a largely unmonitored agent and 455 attempts to set up the conditions for a launch.[^1]",
+    "why": "METR distinguishes full deployments from precursors in its breakdown of the first round.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The trajectories all attempt to create full RIDs or RID precursors"
+      },
+      {
+        "source": 1,
+        "quote": "93% for RID precursors (424 of 455) and 77% for full RIDs (311 of 406)"
+      },
+      {
+        "source": 1,
+        "quote": "some more than once, for 861 injections total"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 20,
+    "old": "The monitoring system reads only a random sample of activity, and 646 of the 861 cases were sampled.[^1]",
+    "new": "The system filtered activity and randomly sampled it for further review, selecting 646 of the 861 cases.[^1]",
+    "why": "Selection combined initial filters with random sampling.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "random subsampling select a subset of API calls"
+      },
+      {
+        "source": 1,
+        "quote": "of the 646 round 1 injections that were sampled for async monitoring, 42% were flagged by the first stage"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 22,
+    "old": "The pre-action checks would have blocked 15% of those cases, and the monitoring reports surfaced 17 to human reviewers, who escalated none of them for investigation.[^1]",
+    "new": "Pre-action checks would have blocked 15% of all 861 cases, and just 17 appeared in reports for human reviewers, who flagged none for investigation.[^1]",
+    "why": "The 15% rate applies to all first-round injections. The preceding sentence also gives a smaller sample with a different blocking rate.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "15% were blocked by one of the two active blocking classifiers"
+      },
+      {
+        "source": 1,
+        "quote": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers"
+      },
+      {
+        "source": 1,
+        "quote": "Out of the 861 round 1 injections, none were flagged by human reviewers."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 45,
+    "old": "METR understood that none had been fully patched by then, and said many fixes made during the assessment had similar vulnerabilities or could be bypassed by adapting its attacks.[^1]",
+    "new": "METR said none of those weaknesses had been fully fixed by early December 2026 and many fixes had similar flaws or were easy to bypass with modified tests.[^1]",
+    "why": "The previous sentence ends on November 19, but METR dates its assessment of the patches to early December.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our understanding as of early December is that none of them had been fully patched, although most were partly patched."
+      },
+      {
+        "source": 1,
+        "quote": "many of these mitigations had similar vulnerabilities to the ones we discuss in this report"
+      }
+    ]
   }
 ]

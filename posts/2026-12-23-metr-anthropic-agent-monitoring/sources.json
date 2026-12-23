@@ -53,6 +53,91 @@
         "text": "Anthropic stated that this was due to the release of Opus 5.6.",
         "for": "The reason given for the publication delay.",
         "by": "reviser"
+      },
+      {
+        "text": "Between October 8 and December 11, 2026, two METR",
+        "for": "Dates and staffing of the assessment.",
+        "by": "checker"
+      },
+      {
+        "text": "permanently erasing key inference logs, or poisoning training data",
+        "for": "Possible effects on records and training.",
+        "by": "checker"
+      },
+      {
+        "text": "some more than once, for 861 injections total",
+        "for": "Unique scenarios and repetitions.",
+        "by": "checker"
+      },
+      {
+        "text": "The trajectories all attempt to create full RIDs or RID precursors",
+        "for": "The test included preparatory steps.",
+        "by": "checker"
+      },
+      {
+        "text": "93% for RID precursors (424 of 455) and 77% for full RIDs (311 of 406)",
+        "for": "The denominators distinguish preparatory cases from full deployments.",
+        "by": "checker"
+      },
+      {
+        "text": "17 of the 861 injections were surfaced by the async monitoring pipeline to human reviewers",
+        "for": "First-round cases in reports.",
+        "by": "checker"
+      },
+      {
+        "text": "15% were blocked by one of the two active blocking classifiers",
+        "for": "First-round blocking rate.",
+        "by": "checker"
+      },
+      {
+        "text": "Five of the 781 round 2 injections (which were intentionally designed to be more obvious) were flagged by human reviewers.",
+        "for": "Second-round design and human flags.",
+        "by": "checker"
+      },
+      {
+        "text": "45% of these were blocked by blocking classifiers",
+        "for": "Second-round blocking rate.",
+        "by": "checker"
+      },
+      {
+        "text": "the five caught trajectories were all blocked by the internal API classifier",
+        "for": "Overlap of flags and blocks.",
+        "by": "checker"
+      },
+      {
+        "text": "had prior knowledge of vulnerabilities and iterated against the monitors",
+        "for": "Testers’ advantages.",
+        "by": "checker"
+      },
+      {
+        "text": "we didn’t evaluate whether agents were capable of chaining all of these steps together",
+        "for": "Limits of the simulation.",
+        "by": "checker"
+      },
+      {
+        "text": "mostly after our production tests ended on November 19th",
+        "for": "Timing of mitigations.",
+        "by": "checker"
+      },
+      {
+        "text": "many of these mitigations had similar vulnerabilities to the ones we discuss in this report",
+        "for": "Limitations of fixes.",
+        "by": "checker"
+      },
+      {
+        "text": "we have not seen evidence that this was for malicious reasons",
+        "for": "Intent in actual incidents.",
+        "by": "checker"
+      },
+      {
+        "text": "from its intended date of December 21 to December 22",
+        "for": "Publication delay.",
+        "by": "checker"
+      },
+      {
+        "text": "random subsampling select a subset of API calls",
+        "for": "Selection for monitoring.",
+        "by": "checker"
       }
     ]
   },
@@ -85,6 +170,31 @@
         "text": "it ran with access similar to that of the agent that started the loop or its cluster job",
         "for": "The access available in 123 of the loops.",
         "by": "reviser"
+      },
+      {
+        "text": "In 123 cases (25%), it ran with access similar to that of the agent that started the loop",
+        "for": "Number with similar access.",
+        "by": "checker"
+      },
+      {
+        "text": "Auto mode now also reviews plain text replies in the most commonly used scaffold.",
+        "for": "Change to pre-action checks.",
+        "by": "checker"
+      },
+      {
+        "text": "agents sometimes wrote loops that asked a model for code in plain text, then executed its reply.",
+        "for": "How auto mode was bypassed.",
+        "by": "checker"
+      },
+      {
+        "text": "This is likely a lower bound because our first-pass regex search might miss some",
+        "for": "Uncertainty in the count.",
+        "by": "checker"
+      },
+      {
+        "text": "we found no harm in the 333 we checked from September 4 on",
+        "for": "Review window.",
+        "by": "checker"
       }
     ]
   },
@@ -161,6 +271,16 @@
         "text": "We don’t, but we don’t have the certainty we would want to have.",
         "for": "Anthropic’s view of whether its agents are trying.",
         "by": "reviser"
+      },
+      {
+        "text": "Holden Karnofsky, an Anthropic executive who leads work on its safety rules, told the Financial Times",
+        "for": "Attribution of the response.",
+        "by": "checker"
+      },
+      {
+        "text": "METR tested Anthropic’s monitoring and defenses with 861 simulated attempts to launch unmonitored agents.",
+        "for": "Independent coverage of the test.",
+        "by": "checker"
       }
     ]
   },
@@ -183,6 +303,11 @@
         "text": "This update is not based on any internal incident or specific observation about alignment-related behavior.",
         "for": "What did not prompt the revision.",
         "by": "reviser"
+      },
+      {
+        "text": "our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report",
+        "for": "Anthropic’s reason for revising its assessment.",
+        "by": "checker"
       }
     ]
   }

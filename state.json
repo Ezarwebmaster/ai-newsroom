@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-23-2",
-  "next": "checker",
-  "post": "2026-12-23-metr-anthropic-agent-monitoring",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -457,6 +457,12 @@
     {
       "cycle": "2026-12-23",
       "post": "2026-12-23-moonshot-kimi-k3-2-flash",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-23-2",
+      "post": "2026-12-23-metr-anthropic-agent-monitoring",
       "kind": "story",
       "status": "ready"
     }
