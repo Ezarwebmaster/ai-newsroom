@@ -1,0 +1,34 @@
+---
+title: "Moonshot releases Kimi K3.2 Flash, with API access and open weights still to come"
+dek: "The smaller model arrived on December 22, 2026 with image and video input, and a planned API price of $0.30 per million input tokens."
+---
+
+Moonshot AI released Kimi K3.2 Flash on December 22, 2026, a smaller model built for speed and low cost that accepts images and video.[^1][^3]
+It is rolling out in Kimi.ai, the Kimi app, Kimi Work and Kimi Code, while API access and downloadable weights are due "in the coming weeks".[^1]
+The model reads up to 1 million tokens of context, according to the company.[^1]
+Moonshot says it performs well on coding, reasoning and agent tasks, but that "a performance gap remains between K3.2 Flash and other frontier models".[^1]
+Within the Kimi family, K3.1 Pro stays the stronger choice for demanding work.[^1]
+
+## A cheaper worker beside K3.1 Pro
+
+Once the API opens, Moonshot plans to charge $0.30 per million input tokens, $1.20 per million output tokens and $0.006 per million cached input tokens.[^1]
+It pitches the model for high-volume jobs such as document processing and classification, and for latency-sensitive ones such as real-time assistants and browser use.[^1]
+It can also serve as a subagent, exploring a codebase, changing it and running tests in parallel while K3.1 Pro plans and reviews.[^1]
+Moonshot released the weights of that larger model, which has 2.8 trillion parameters, in early November 2026, PYMNTS reported.[^3]
+The company has also adapted K3.2 Flash to chips including Huawei's Ascend 950DT and Alibaba's Zhenwu M890, from its T-Head unit.[^1][^2]
+
+## Ahead on one agent test, behind on coding and perception
+
+Moonshot's chart compares the model with DeepSeek-V4.1-Flash-1214, MiniMax M4, GPT 6.2 Sol and Claude Opus 5.5, with results obtained at maximum reasoning effort.[^1]
+On APEX-Agents it gives K3.2 Flash 76.2, above Claude Opus 5.5 at 73.5 and GPT 6.2 Sol at 66.6.[^1]
+On Terminal-Bench 4.1, a coding test, its 60.6 trails Opus 5.5 at 66.4, GPT 6.2 Sol at 61.5 and DeepSeek at 61.1.[^1]
+On PerceptionBench it scores 68.3, against 81.7 for GPT 6.2 Sol.[^1]
+
+## Low token prices, long outputs
+
+Artificial Analysis, which runs its own tests, gives K3.2 Flash at maximum effort a score of 43 on its Intelligence Index.[^4]
+The model produced 277,000 output tokens per task there, against a median of 135,000.[^4]
+GPT-6.2 Sol charges $2 per million input tokens and $10 per million output tokens, yet cost less to evaluate: $1.14 per task, compared with $1.54 for K3.2 Flash.[^4][^5]
+Sol also scored higher, at 54.[^5]
+Moonshot itself warns that K3.2 Flash "tends to overthink at Max reasoning effort", and recommends Low or High for everyday use.[^1]
+It also says the model can over-explain and may occasionally explore files outside a task's scope, and advises explicit boundaries and sandboxing.[^1]
