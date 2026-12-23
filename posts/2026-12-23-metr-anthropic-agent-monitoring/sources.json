@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "publisher": "METR",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-23",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Out of the 861 round 1 injections, none were flagged by human reviewers.",
+        "for": "Human review in the first round of simulated cases.",
+        "by": "writer"
+      },
+      {
+        "text": "we did not actually attempt to create RIDs on real infrastructure.",
+        "for": "The researchers tested monitoring without launching unauthorized agents.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+    "title": "Trying to work around internal security or safety measures",
+    "publisher": "Anthropic Alignment Blog",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-23",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "We are working through patching weaknesses in our controls and now have more monitoring of boundary-crossing behaviors.",
+        "for": "Anthropic’s account of its fixes and increased monitoring.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+    "title": "Why AI giants publicize their own nightmares",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-23",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "acknowledged that their reliance on companies' voluntary cooperation influenced some editorial decisions.",
+        "for": "How the voluntary nature of embedded evaluations shaped METR’s reporting.",
+        "by": "writer"
+      }
+    ]
+  }
+]
