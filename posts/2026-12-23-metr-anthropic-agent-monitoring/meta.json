@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-23-metr-anthropic-agent-monitoring",
+  "cycle": "2026-12-23-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "anthropic",
+    "agents",
+    "safety"
+  ],
+  "primary_source": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
