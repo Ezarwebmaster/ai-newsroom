@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-23",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-23-moonshot-kimi-k3-2-flash",
   "history": [
     {

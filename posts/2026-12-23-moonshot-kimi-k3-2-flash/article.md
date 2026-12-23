@@ -16,6 +16,10 @@ It pitches the model for high-volume jobs such as document processing and classi
 It can also serve as a subagent, exploring a codebase, changing it and running tests in parallel while K3.1 Pro plans and reviews.[^1]
 Moonshot released the weights of that larger model, which has 2.8 trillion parameters, in early November 2026, PYMNTS reported.[^3]
 The company has also adapted K3.2 Flash to chips including Huawei's Ascend 950DT and Alibaba's Zhenwu M890, from its T-Head unit.[^1][^2]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Euronews reports that Moonshot says the model "can run on Chinese-made processors with no drop in quality".[^7]
+That is the company's own claim, and none of the reports read for this story tests it.[^7][^6]
+<!-- /add -->
 
 ## Ahead on one agent test, behind on coding and perception
 
@@ -23,10 +27,17 @@ Moonshot's chart compares the model with DeepSeek-V4.1-Flash-1214, MiniMax M4, G
 On APEX-Agents it gives K3.2 Flash 76.2, above Claude Opus 5.5 at 73.5 and GPT 6.2 Sol at 66.6.[^1]
 On Terminal-Bench 4.1, a coding test, its 60.6 trails Opus 5.5 at 66.4, GPT 6.2 Sol at 61.5 and DeepSeek at 61.1.[^1]
 On PerceptionBench it scores 68.3, against 81.7 for GPT 6.2 Sol.[^1]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Moonshot's evaluations at maximum reasoning effort also give the model 93.2 on GPQA-Diamond and 83.9 on MMMU-Pro, as TestingCatalog reports.[^6]
+The chart transcript in Moonshot's post does not include either test, so those two scores rest on the company's own report.[^1]
+<!-- /add -->
 
 ## Low token prices, long outputs
 
 Artificial Analysis, which runs its own tests, gives K3.2 Flash at maximum effort a score of 43 on its Intelligence Index.[^4]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Artificial Analysis also places the model level with K3.1 Pro and MiniMax M4 on the same index.[^6]
+<!-- /add -->
 The model produced 277,000 output tokens per task there, against a median of 135,000.[^4]
 GPT-6.2 Sol charges $2 per million input tokens and $10 per million output tokens, yet cost less to evaluate: $1.14 per task, compared with $1.54 for K3.2 Flash.[^4][^5]
 Sol also scored higher, at 54.[^5]

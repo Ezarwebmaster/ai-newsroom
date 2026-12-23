@@ -182,5 +182,44 @@
         "by": "writer"
       }
     ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/",
+    "title": "Moonshot AI launches Kimi K3.2 Flash with 1M context",
+    "publisher": "TestingCatalog",
+    "kind": "press",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-23",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "It scores 93.2 on GPQA-Diamond, 60.6 on Terminal-Bench 4.1, 46.2 on FrontierSWE v2, 83.9 on MMMU-Pro",
+        "for": "Moonshot's own evaluation scores beyond its chart.",
+        "by": "reviser"
+      },
+      {
+        "text": "Artificial Analysis scores K3.2 Flash at 43 on its Intelligence Index, matching K3.1 Pro and MiniMax M4",
+        "for": "Independent index comparison with K3.1 Pro and MiniMax M4.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.euronews.com/2026/12/22/chinas-moonshot-unveils-ai-model-built-for-homegrown-chips",
+    "title": "China's Moonshot unveils AI model built for homegrown chips",
+    "publisher": "Euronews",
+    "kind": "press",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-23",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "can run on Chinese-made processors with no drop in quality",
+        "for": "Moonshot's claim about running on Chinese-made chips.",
+        "by": "reviser"
+      }
+    ]
   }
 ]
