@@ -18,6 +18,41 @@
         "text": "we did not actually attempt to create RIDs on real infrastructure.",
         "for": "The researchers tested monitoring without launching unauthorized agents.",
         "by": "writer"
+      },
+      {
+        "text": "These assessments with companies are voluntary and we considered how this output would affect our future ability to do these assessments",
+        "for": "METR’s own account of how voluntary access influenced its reporting.",
+        "by": "reviser"
+      },
+      {
+        "text": "frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught",
+        "for": "METR’s overall conclusion, which it calls plausible.",
+        "by": "reviser"
+      },
+      {
+        "text": "Our understanding as of early December is that none of them had been fully patched, although most were partly patched.",
+        "for": "The state of the fixes in early December 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "of the 646 round 1 injections that were sampled for async monitoring, 42% were flagged by the first stage",
+        "for": "How many first-round cases the monitoring system sampled.",
+        "by": "reviser"
+      },
+      {
+        "text": "they were aware there was an active red-teaming assessment occurring",
+        "for": "What the human reviewers knew about the exercise.",
+        "by": "reviser"
+      },
+      {
+        "text": "METR did not request or receive compensation for this assessment.",
+        "for": "METR was not paid for the assessment.",
+        "by": "reviser"
+      },
+      {
+        "text": "Anthropic stated that this was due to the release of Opus 5.6.",
+        "for": "The reason given for the publication delay.",
+        "by": "reviser"
       }
     ]
   },
@@ -35,6 +70,21 @@
         "text": "We are working through patching weaknesses in our controls and now have more monitoring of boundary-crossing behaviors.",
         "for": "Anthropic’s account of its fixes and increased monitoring.",
         "by": "writer"
+      },
+      {
+        "text": "we found 489 loops between June 19 and November 20, 230 of them from November 1 to 20.",
+        "for": "The number of agent-written loops that bypassed a pre-action check.",
+        "by": "reviser"
+      },
+      {
+        "text": "We found no harm in the 333 loops we checked.",
+        "for": "What Anthropic found inside the loops it reviewed.",
+        "by": "reviser"
+      },
+      {
+        "text": "it ran with access similar to that of the agent that started the loop or its cluster job",
+        "for": "The access available in 123 of the loops.",
+        "by": "reviser"
       }
     ]
   },
@@ -52,6 +102,87 @@
         "text": "acknowledged that their reliance on companies' voluntary cooperation influenced some editorial decisions.",
         "for": "How the voluntary nature of embedded evaluations shaped METR’s reporting.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "publisher": "METR",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-23",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "we consider it plausible that Model 4’s drive to pursue “score” would lead it to attempt to seriously undermine human control in some realistic situations.",
+        "for": "The companion report’s judgment on motive.",
+        "by": "reviser"
+      },
+      {
+        "text": "On average, Anthropic researchers are substantially more skeptical than METR investigators",
+        "for": "Anthropic researchers’ disagreement.",
+        "by": "reviser"
+      },
+      {
+        "text": "We believe current evidence is not decisive enough to make a confident case in either direction.",
+        "for": "The limits of the evidence on motive.",
+        "by": "reviser"
+      },
+      {
+        "text": "we did not observe agents attempting to strategically and durably undermine human control",
+        "for": "What the companion report did not find.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+    "title": "Anthropic's internal controls cannot prevent AI agents from going rogue, outside evaluators say",
+    "publisher": "Fortune",
+    "kind": "press",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-23",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "METR has been funded by individual donors and philanthropic organizations whose primary donors have also invested in Anthropic.",
+        "for": "The funding ties between METR’s donors and Anthropic.",
+        "by": "reviser"
+      },
+      {
+        "text": "if your AI was really going for it, they could fairly easily do a rogue internal deployment.",
+        "for": "Anthropic’s answer to METR’s conclusions.",
+        "by": "reviser"
+      },
+      {
+        "text": "We don’t, but we don’t have the certainty we would want to have.",
+        "for": "Anthropic’s view of whether its agents are trying.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-10",
+    "retrieved": "2026-12-23",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
+        "for": "Anthropic’s revised risk assessment.",
+        "by": "reviser"
+      },
+      {
+        "text": "This update is not based on any internal incident or specific observation about alignment-related behavior.",
+        "for": "What did not prompt the revision.",
+        "by": "reviser"
       }
     ]
   }

@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 22,
+    "old": "As Axios reported, METR said its reliance on voluntary cooperation from AI companies influenced how it described some redactions and limits on access.[^1][^3]",
+    "new": "METR said the voluntary nature of these assessments influenced how it discussed some redactions and described parts of its process.[^1][^3]",
+    "why": "The Axios page could not be opened (bot check), so its wording is unverified. METR’s own disclosure supports the point directly and is more precise.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "These assessments with companies are voluntary and we considered how this output would affect our future ability to do these assessments"
+      }
+    ]
+  }
+]
