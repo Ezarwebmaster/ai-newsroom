@@ -1,0 +1,69 @@
+{
+  "cycle": "2026-12-24",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Cohere completes Aleph Alpha combination after regulatory approvals",
+      "type": "company",
+      "summary": "Cohere says its combination with Germany’s Aleph Alpha has closed and the combined company will operate under the Cohere name. The deal joins their enterprise and public-sector AI operations; financial terms remain undisclosed.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "publisher": "Cohere",
+          "published": "2026-12-23",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/",
+          "publisher": "TestingCatalog",
+          "published": "2026-12-23",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "OpenAI adds company screening and financial search to ChatGPT for Financial Services",
+      "type": "product",
+      "summary": "OpenAI says its finance product now includes company screening, a financial search index and additional data alongside GPT-6.3 Astra. Eligible financial institutions access the product through sales or their account team.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "publisher": "OpenAI",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://runtimewire.com/article/openai-chatgpt-financial-services-company-screeners",
+          "publisher": "RuntimeWire",
+          "published": "2026-12-22",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "DALPHA raises $35 million to develop models of human behavior",
+      "type": "funding",
+      "summary": "Seoul startup DALPHA says its Series A will fund research, hiring and computing for models intended to simulate responses to business decisions. RuntimeWire reports the company gave no timeline for business access or real-world accuracy figures.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+          "publisher": "DALPHA via PR Newswire",
+          "published": "2026-12-21",
+          "kind": "primary"
+        },
+        {
+          "url": "https://runtimewire.com/article/dalpha-raises-35-million-in-series-a-to-model-how-people-might-react-to-business",
+          "publisher": "RuntimeWire",
+          "published": "2026-12-21",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
