@@ -134,6 +134,16 @@
         "text": "According to Gomez, “Cohere will become a Canadian-German company.”",
         "for": "Gomez on the company's identity.",
         "by": "writer"
+      },
+      {
+        "text": "While Cohere reported $240 million in annual recurring revenue",
+        "for": "Cohere's 2025 revenue.",
+        "by": "reviser"
+      },
+      {
+        "text": "Aleph Alpha had previously generated little revenue and significant losses.",
+        "for": "Aleph Alpha's finances before the deal.",
+        "by": "reviser"
       }
     ]
   },
@@ -161,6 +171,11 @@
         "text": "It will be made in stages, with regular reporting on progress against the company’s commitments",
         "for": "The staged payments.",
         "by": "writer"
+      },
+      {
+        "text": "Commit at least $1.7 billion to additional computing infrastructure in Canada by 2030.",
+        "for": "The computing commitment.",
+        "by": "reviser"
       }
     ]
   },
@@ -193,6 +208,67 @@
         "text": "Cohere declined to say how much of the target is already committed.",
         "for": "The undisclosed amount.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.cio.de/article/4163710/droht-der-ausverkauf-von-europas-ki-2.html",
+    "title": "Droht der Ausverkauf von Europas KI?",
+    "publisher": "CIO",
+    "kind": "press",
+    "published": "2026-04-28",
+    "retrieved": "2026-12-24",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "An dem Zusammenschluss der beiden Unternehmen sollen die bisherigen Cohere-Anteilseigner 90 Prozent halten.",
+        "for": "The expected ownership share.",
+        "by": "reviser"
+      },
+      {
+        "text": "Deutschlands KI-Hoffnung geht also in kanadische Hände über.",
+        "for": "Hill's view that control moves to Canada.",
+        "by": "reviser"
+      },
+      {
+        "text": "Und der Deal hat noch einen Makel. Er scheint primär politisch motiviert zu sein.",
+        "for": "Hill's view that politics drove the deal.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/bmds-zwischenbilanz-2429726",
+    "title": "Bulletin 44-2: Speech by Federal Minister Karsten Wildberger to the Bundestag",
+    "publisher": "German Federal Government",
+    "kind": "primary",
+    "published": "2026-05-07",
+    "retrieved": "2026-12-24",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Aleph Alpha und Cohere, Kanadas führendes KI-Unternehmen, wachsen zu einem deutsch-kanadischen KI-Champion zusammen, mit der Schwarz-Gruppe als souveränem Infrastrukturpartner",
+        "for": "The minister's description of the planned union.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://thenextweb.com/news/cohere-aleph-alpha-merger-20-billion",
+    "title": "Cohere and Aleph Alpha announce merger in Berlin, creating a $20 billion transatlantic AI company",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-04-24",
+    "retrieved": "2026-12-24",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The German government is set to become an anchor customer.",
+        "for": "The government as customer.",
+        "by": "reviser"
       }
     ]
   }
