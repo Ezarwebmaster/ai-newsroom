@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "title": "Verkoop Meta-bril in Nederland verboden",
+    "publisher": "Amsterdam District Court",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-24",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "De voorzieningenrechter verbiedt Meta per direct om de Meta-bril in Nederland aan te bieden.",
+        "for": "The sales ban with immediate effect.",
+        "by": "writer"
+      },
+      {
+        "text": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen.",
+        "for": "The ban on processing recordings and training AI models.",
+        "by": "writer"
+      },
+      {
+        "text": "Dit alles volgt uit twee zaken die de stichtingen Offlimits en Firewall en de Consumentenbond startten tegen Meta en Luxottica",
+        "for": "The parties to the two cases.",
+        "by": "writer"
+      },
+      {
+        "text": "Het is voldoende aannemelijk dat de bril ook wordt gebruikt om anderen onopgemerkt op te nemen",
+        "for": "Covert recording is sufficiently plausible.",
+        "by": "writer"
+      },
+      {
+        "text": "Zo verlagen de discrete vormgeving en de gebrekkige effectiviteit van het ledlampje, dat knippert bij het maken van opnames, de drempel voor onopgemerkt opnemen.",
+        "for": "The design and the LED lower the threshold for covert filming.",
+        "by": "writer"
+      },
+      {
+        "text": "Het gaat hierbij om de verwerking van uploads naar Instagram en/of Facebook (zoals het trainen van een AI-model door Meta)",
+        "for": "The GDPR finding on uploads and AI training.",
+        "by": "writer"
+      },
+      {
+        "text": "Meta heeft niet uitgelegd op grond van welke andere wettelijke grondslag zij deze persoonsgegevens verwerkt.",
+        "for": "No other legal basis explained.",
+        "by": "writer"
+      },
+      {
+        "text": "moet het vanaf maandag 18 januari 2027 een dwangsom van 100 duizend euro per dag, met een maximum van 10 miljoen euro betalen.",
+        "for": "The penalty, its start date and its cap.",
+        "by": "writer"
+      },
+      {
+        "text": "Omdat de stichtingen Offlimits en Firewall de vorderingen tegen brillenfabrikant Luxottica onvoldoende hebben onderbouwd, worden die vorderingen afgewezen.",
+        "for": "The claims against Luxottica dismissed.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601",
+    "title": "ECLI:NL:RBAMS:2026:12601, Rechtbank Amsterdam, C/13/795186 / KG ZA 26-899",
+    "publisher": "Amsterdam District Court (judgment)",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-24",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Zo blijkt bijvoorbeeld uit een artikel van de Telegraaf van 19 augustus 2026 dat honderden vrouwen stiekem met camerabrillen zijn gefilmd",
+        "for": "The De Telegraaf report cited by the court.",
+        "by": "writer"
+      },
+      {
+        "text": "waarbij het beeldmateriaal is gedeeld in een Telegramgroep met 32.000 leden",
+        "for": "The size of the Telegram group.",
+        "by": "writer"
+      },
+      {
+        "text": "zolang daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG of artikel 9 AVG is",
+        "for": "The condition of the data ban.",
+        "by": "writer"
+      },
+      {
+        "text": "gebiedt MPT Ltd om uiterlijk 17 januari 2027 schriftelijk aan Offlimits en Firewall te bevestigen dat en op welke wijze zij heeft voldaan",
+        "for": "The written confirmation due by January 17, 2027.",
+        "by": "writer"
+      },
+      {
+        "text": "veroordeelt MPT Ltd om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen",
+        "for": "The penalty for the sales ban.",
+        "by": "writer"
+      },
+      {
+        "text": "veroordeelt Meta Ierland om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen",
+        "for": "The separate penalty for the data ban.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+    "title": "Dutch court bans Meta from selling its smart glasses over privacy",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-24",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "It covers the Ray-Ban, Oakley, and Meta models listed in the case, including sales through other shops.",
+        "for": "The models and shops covered.",
+        "by": "writer"
+      },
+      {
+        "text": "If a wearer asks Meta AI to describe what they see, the camera captures the scene without it.",
+        "for": "The light stays off for Meta AI captures.",
+        "by": "writer"
+      },
+      {
+        "text": "It argued that a very small number of users cause the harm, and that they alone are responsible.",
+        "for": "Meta's defence on misuse.",
+        "by": "writer"
+      },
+      {
+        "text": "Meta said it removes faces before images from the AI assistant reach its servers.",
+        "for": "Meta's face-removal claim.",
+        "by": "writer"
+      },
+      {
+        "text": "The court’s press summary gives a maximum of €10 million, but the orders set that maximum three times.",
+        "for": "The three penalty caps.",
+        "by": "writer"
+      },
+      {
+        "text": "The third is in a separate ruling on data, won the same day by the consumer group Consumentenbond.",
+        "for": "The third cap in the Consumentenbond ruling.",
+        "by": "writer"
+      },
+      {
+        "text": "The judge refused to make Meta change glasses that people already own.",
+        "for": "Glasses already owned are not affected.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
+    "title": "Meta barred from selling smart glasses in Netherlands over privacy risks",
+    "publisher": "NL Times",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-24",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "by the Offlimits and The Firewall foundations and the Dutch consumer association Consumentenbond",
+        "for": "The organizations that brought the cases.",
+        "by": "writer"
+      },
+      {
+        "text": "They are based on an incorrect assessment of how our products and privacy protections work",
+        "for": "Meta's response.",
+        "by": "writer"
+      },
+      {
+        "text": "can reach a total of 10 million euros. Meta said it will appeal the ruling.",
+        "for": "Meta will appeal.",
+        "by": "writer"
+      },
+      {
+        "text": "The judge makes it very clear that tech companies are not above the law",
+        "for": "Offlimits' reaction.",
+        "by": "writer"
+      },
+      {
+        "text": "The association did not directly advocate for a ban, but wanted Meta adjust their products and the underlying software",
+        "for": "What Consumentenbond had asked for.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+    "publisher": "Reuters via Investing.com",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-24",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others",
+        "for": "The court on Meta's responsibility.",
+        "by": "writer"
+      },
+      {
+        "text": "Meta sells around 18% of its smart glasses in Western Europe, according to technology market research firm Omdia.",
+        "for": "Meta's Western European sales share.",
+        "by": "writer"
+      },
+      {
+        "text": "Private companies like Meta cannot be allowed to introduce a surveillance state by stealth",
+        "for": "The Firewall's reaction.",
+        "by": "writer"
+      }
+    ]
+  }
+]
