@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-24-2",
+  "model": "OpenAI GPT-6.3 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Dutch court bans Meta glasses sales and bars AI training on recordings of Dutch residents",
+      "type": "policy",
+      "summary": "On December 24, 2026, an Amsterdam judge issued an interim order against Meta, finding that the glasses’ recording light gives bystanders too little warning. The sales ban took effect immediately. From January 18, 2027, noncompliance carries a daily penalty of €100,000, capped at €10 million. Meta said it would appeal.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "publisher": "Amsterdam District Court",
+          "published": "2026-12-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+          "publisher": "Reuters via Investing.com",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland",
+          "publisher": "NOS",
+          "published": "2026-12-24",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Cloudflare reports a 3,000% rise in incident response calls as it tracks AI-assisted attacks",
+      "type": "research",
+      "summary": "On December 22, 2026, Cloudflare reported that calls to its incident response team had risen 3,000% since December 1, 2026. It described AI-assisted attacks on development and test systems and urged companies to protect them as closely as live services. The call figures do not establish how many attacks involved AI.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+          "publisher": "Cloudflare",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "publisher": "TechCrunch",
+          "published": "2026-12-23",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Drone maker Quantum Systems reaches an $11 billion valuation in Series D extension",
+      "type": "funding",
+      "summary": "On December 22, 2026, Quantum Systems announced the first close of an extension to its Series D round. The German company plans to scale production of AI systems for autonomous vehicles across air, land and sea. It disclosed neither the amount raised nor the investors and expects to complete the round in early 2027.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://quantum-systems.com/news/quantum-systems-series-d-extension-11-billion/",
+          "publisher": "Quantum Systems",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/drone-maker-quantum-systems-says-fresh-funding-values-it-at-11-billion-ce7850d3df8ff121",
+          "publisher": "Reuters via MarketScreener",
+          "published": "2026-12-22",
+          "kind": "press"
+        },
+        {
+          "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
+          "publisher": "The Next Web",
+          "published": "2026-12-22",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
