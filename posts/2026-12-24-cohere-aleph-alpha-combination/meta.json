@@ -15,7 +15,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Cohere's closing announcement gives no ownership split, headcount or financial terms; the 90% share comes from April reporting."
+  ],
   "image_brief": null
 }

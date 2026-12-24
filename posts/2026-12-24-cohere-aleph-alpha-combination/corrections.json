@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 42,
+    "old": "Schwarz Group also leads Cohere's Series E, a funding round that had its first close on October 29, 2026 and targets up to C$7 billion at a valuation of C$35.7 billion.[^6]",
+    "new": "Schwarz Group also leads Cohere's Series E, a funding round whose first close TNW reported on October 29, 2026 and that targets up to C$7 billion, which Cohere says would value it at C$35.7 billion.[^6]",
+    "why": "TNW reported on October 29, 2026 that the first close had been completed, without dating it, and attributes the C$35.7 billion valuation to Cohere.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Cohere has completed the first close of its Series E round, which it aims to grow to as much as C$7bn."
+      },
+      {
+        "source": 6,
+        "quote": "The Toronto AI company says that would value it at C$35.7bn."
+      }
+    ]
+  }
+]

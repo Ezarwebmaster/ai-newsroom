@@ -43,6 +43,16 @@
         "text": "We will continue investing in Canada and Germany as strategic centers for research, product innovation, and customer engagement.",
         "for": "The commitment to both countries.",
         "by": "writer"
+      },
+      {
+        "text": "deep experience serving public sector and regulated industry customers across Europe",
+        "for": "What Aleph Alpha brings to the combination.",
+        "by": "checker"
+      },
+      {
+        "text": "We are combining Cohere’s enterprise-grade platform, secure deployment capabilities, and global reach",
+        "for": "What Cohere brings to the combination.",
+        "by": "checker"
       }
     ]
   },
@@ -70,6 +80,11 @@
         "text": "Ilhan Scheer, currently Co-CEO of Aleph Alpha, will become Chief Operating Officer of Cohere",
         "for": "Scheer's earlier role.",
         "by": "writer"
+      },
+      {
+        "text": "following the release of our planned partnership in April of this year",
+        "for": "The April announcement.",
+        "by": "checker"
       }
     ]
   },
@@ -97,6 +112,11 @@
         "text": "works with clients like Deutsche Bank, Bosch and SAP",
         "for": "Aleph Alpha's clients.",
         "by": "writer"
+      },
+      {
+        "text": "The deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants.",
+        "for": "The April announcement.",
+        "by": "checker"
       }
     ]
   },
@@ -144,6 +164,26 @@
         "text": "Aleph Alpha had previously generated little revenue and significant losses.",
         "for": "Aleph Alpha's finances before the deal.",
         "by": "reviser"
+      },
+      {
+        "text": "As an existing shareholder in Aleph Alpha, it is already fully onboard with the acquisition.",
+        "for": "Schwarz Group as an existing shareholder.",
+        "by": "checker"
+      },
+      {
+        "text": "Cohere will lead the new entity that will incorporate Aleph Alpha",
+        "for": "Cohere leading the combined company.",
+        "by": "checker"
+      },
+      {
+        "text": "made its strategy and leadership less clear, and left it in a weakened negotiating position",
+        "for": "Aleph Alpha's negotiating position.",
+        "by": "checker"
+      },
+      {
+        "text": "While Cohere reported $240 million in annual recurring revenue in 2025",
+        "for": "The year of Cohere's revenue figure.",
+        "by": "checker"
       }
     ]
   },
@@ -269,6 +309,28 @@
         "text": "The German government is set to become an anchor customer.",
         "for": "The government as customer.",
         "by": "reviser"
+      },
+      {
+        "text": "Cohere’s shareholders are set to receive approximately 90% of the combined company",
+        "for": "The expected ownership share.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://betakit.com/canada-to-invest-up-to-1-6-billion-in-ai-firm-cohere/",
+    "title": "Feds to buy stake in Cohere via planned $7-billion Series E at $36-billion valuation",
+    "publisher": "BetaKit",
+    "kind": "press",
+    "published": "2026-10-29",
+    "retrieved": "2026-12-24",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Cohere has secured most of the target funding, a company spokesperson told BetaKit.",
+        "for": "How much of the Series E target was secured.",
+        "by": "checker"
       }
     ]
   }

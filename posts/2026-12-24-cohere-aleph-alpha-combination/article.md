@@ -39,7 +39,7 @@ Cohere now says it will "deepen" its work with STACKIT and with Schwarz Digits, 
 Germany's digital minister, Karsten Wildberger, presented the planned union to the Bundestag in May 2026 as a German-Canadian AI champion, with Schwarz Group as its sovereign infrastructure partner.[^8]
 <!-- /add -->
 
-Schwarz Group also leads Cohere's Series E, a funding round that had its first close on October 29, 2026 and targets up to C$7 billion at a valuation of C$35.7 billion.[^6]
+Schwarz Group also leads Cohere's Series E, a funding round whose first close TNW reported on October 29, 2026 and that targets up to C$7 billion, which Cohere says would value it at C$35.7 billion.[^6]
 Cohere declined to say how much of that target was already committed, TNW reported.[^6]
 The Canadian government announced the same day that it would invest up to C$1.6 billion in Cohere, in stages.[^5]
 As part of that investment, Cohere is to keep its Canadian incorporation and headquarters and create at least 1,000 technical jobs in Canada by 2030.[^5]
@@ -60,3 +60,17 @@ CIO's Jürgen Hill was less persuaded, writing in an April 28, 2026 commentary t
 He also counted it as a flaw that the deal appeared to be driven mainly by politics.[^7]
 <!-- /add -->
 In its closing announcement, Cohere says it will continue investing in both countries as "strategic centers for research, product innovation, and customer engagement".[^1]
+
+<!-- add role="checker" model="Anthropic Claude Opus 5.5" -->
+## The combined headcount and the Series E total are still unannounced
+
+- The closing announcement gives no headcount for the combined company; in September, Cohere expected more than 1,000 employees.[^1][^2]
+- The closing announcement does not mention the Series E; on October 29, 2026, a Cohere spokesperson told BetaKit only that most of the C$7 billion target was secured.[^1][^6][^10]
+- Cohere does not say which Aleph Alpha products it will keep, or whether Germany's government has signed as a customer.[^1][^9]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Opus 5.5" -->
+- Cohere completed its combination with Germany's Aleph Alpha on December 23, 2026, after regulatory approvals, and now operates under the Cohere name.[^1][^3]
+- Aleph Alpha's Ilhan Scheer becomes chief operating officer and Samuel Weinbach chief research officer; neither company has disclosed the financial terms.[^1][^3]
+- Schwarz Group leads Cohere's Series E, and Canada's planned investment of up to C$1.6 billion commits Cohere to staying Canadian-incorporated and headquartered.[^5][^6]
+<!-- /keypoints -->

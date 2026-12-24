@@ -1,0 +1,556 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Cohere completed its combination with Aleph Alpha and the combined company takes the Cohere name.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has officially completed following all required regulatory approvals"
+      },
+      {
+        "source": 1,
+        "quote": "Operating globally as one combined company under the Cohere brand"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Cohere said on December 23, 2026 that the deal closed after regulatory approvals; two Aleph Alpha executives become COO and CRO; terms undisclosed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has officially completed following all required regulatory approvals"
+      },
+      {
+        "source": 1,
+        "quote": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer"
+      },
+      {
+        "source": 3,
+        "quote": "The firms have not revealed the financial terms or structure of their agreement."
+      }
+    ],
+    "note": "The announcement is dated Dec 23, 2026 on Cohere's blog; The Canadian Press says the report was first published Dec. 23, 2026."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The combination, announced in April, was completed on December 23, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has officially completed following all required regulatory approvals"
+      },
+      {
+        "source": 3,
+        "quote": "The deal was announced in April, as part of an effort to create what the companies called an independent alternative to global tech giants."
+      }
+    ],
+    "note": "Closing date taken from the date of Cohere's announcement (Dec 23, 2026) and The Canadian Press report of the same day."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Cohere cites all required regulatory approvals without naming any authority.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has officially completed following all required regulatory approvals"
+      }
+    ],
+    "note": "Read the whole announcement: no regulator is named."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "The combined company operates globally under the Cohere brand.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Operating globally as one combined company under the Cohere brand"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "The financial terms and structure have not been disclosed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The firms have not revealed the financial terms or structure of their agreement."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "CIO wrote in April 2026 that Cohere's existing shareholders were to hold 90% of the combination.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "An dem Zusammenschluss der beiden Unternehmen sollen die bisherigen Cohere-Anteilseigner 90 Prozent halten."
+      },
+      {
+        "source": 9,
+        "quote": "Cohere’s shareholders are set to receive approximately 90% of the combined company"
+      }
+    ],
+    "note": "CIO's commentary is dated April 28, 2026; TNW (April 24, 2026) gives the same approximate 90% share."
+  },
+  {
+    "id": 8,
+    "line": 12,
+    "claim": "The closing announcement gives no ownership split.",
+    "status": "absence",
+    "note": "Read the whole announcement."
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "Scheer, Aleph Alpha's co-CEO, joins Cohere as COO.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer"
+      },
+      {
+        "source": 2,
+        "quote": "Ilhan Scheer, currently Co-CEO of Aleph Alpha, will become Chief Operating Officer of Cohere"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "Weinbach, an Aleph Alpha co-founder, becomes chief research officer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer"
+      },
+      {
+        "source": 3,
+        "quote": "Samuel Weinbach, Aleph Alpha's co-founder, will serve as chief research officer"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "On September 16, 2026, Cohere said the deal would raise its headcount to more than 1,000 across both continents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The transaction will increase Cohere's employee headcount to more than 1,000 across both continents"
+      }
+    ],
+    "note": "Cohere's agreement post is dated Sep 16, 2026; 'both continents' are North America and Europe."
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "Planned dual headquarters in Berlin and Toronto, with Heidelberg kept as a research center.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "dual-headquartered in Berlin and in Toronto and to keep Aleph Alpha’s Heidelberg office as a research center"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 25,
+    "claim": "Cohere brings its enterprise platform and global reach; Aleph Alpha its public sector and regulated-industry experience in Europe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We are combining Cohere’s enterprise-grade platform, secure deployment capabilities, and global reach"
+      },
+      {
+        "source": 1,
+        "quote": "deep experience serving public sector and regulated industry customers across Europe"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "Aleph Alpha's clients include Deutsche Bank, Bosch and SAP, per The Canadian Press.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "works with clients like Deutsche Bank, Bosch and SAP"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "TNW reported in April that the German government was set to become an anchor customer.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "The German government is set to become an anchor customer."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "Cohere plans to expand deployment across cloud, private cloud, on-premises and air-gapped systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Expanding sovereign deployment options across cloud, VPC, on-premises, and air-gapped environments"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "Cohere promises continuity, scale and deeper capabilities, without detailing Aleph Alpha products.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "this milestone brings continuity, scale, and deeper capabilities"
+      }
+    ],
+    "note": "The announcement names no Aleph Alpha product."
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "Schwarz Group, an existing Aleph Alpha shareholder, pledged €500 million in structured financing, TechCrunch reported in April 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "As an existing shareholder in Aleph Alpha, it is already fully onboard with the acquisition."
+      },
+      {
+        "source": 4,
+        "quote": "it will also become a strategic backer of the newly combined entity with €500 million in structured financing"
+      }
+    ],
+    "note": "TechCrunch article dated April 25, 2026."
+  },
+  {
+    "id": 19,
+    "line": 36,
+    "claim": "Schwarz Group expects the new entity to run on STACKIT.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Schwarz Group expects the new entity to run on STACKIT"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 37,
+    "claim": "Cohere will deepen its collaboration with Schwarz Digits and STACKIT.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We will also deepen our collaboration with Schwarz Digits and STACKIT to advance sovereign AI infrastructure across Europe."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 39,
+    "claim": "Wildberger described the planned union to the Bundestag in May 2026 as a German-Canadian AI champion with Schwarz Group as infrastructure partner.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Aleph Alpha und Cohere, Kanadas führendes KI-Unternehmen, wachsen zu einem deutsch-kanadischen KI-Champion zusammen, mit der Schwarz-Gruppe als souveränem Infrastrukturpartner"
+      }
+    ],
+    "note": "The bulletin dates the Bundestag speech to May 7, 2026."
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "Schwarz Group leads the Series E; TNW reported the first close on October 29, 2026; target up to C$7 billion; Cohere says C$35.7 billion valuation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The companies of Schwarz Group, a large European retailer, lead the Cohere Series E"
+      },
+      {
+        "source": 6,
+        "quote": "Cohere has completed the first close of its Series E round, which it aims to grow to as much as C$7bn."
+      },
+      {
+        "source": 6,
+        "quote": "The Toronto AI company says that would value it at C$35.7bn."
+      }
+    ],
+    "note": "Corrected in this step: TNW does not date the first close itself, and the valuation is Cohere's figure."
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "Cohere declined to say how much of the target is committed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Cohere declined to say how much of the target is already committed."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "Canada announced on October 29, 2026 an investment of up to C$1.6 billion, in stages.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "commitment to making an equity investment of up to $1.6 billion in Cohere"
+      },
+      {
+        "source": 5,
+        "quote": "It will be made in stages, with regular reporting on progress against the company’s commitments"
+      }
+    ],
+    "note": "The release is dated October 29, 2026, the same day as TNW's Series E report. TNW, citing Bloomberg, gives US-dollar equivalents (up to $1.14bn), consistent with C$1.6 billion."
+  },
+  {
+    "id": 25,
+    "line": 45,
+    "claim": "Cohere is to keep its Canadian incorporation and headquarters and create at least 1,000 technical jobs by 2030.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Create at least 1,000 new high-paying Canadian technical jobs by 2030."
+      }
+    ],
+    "note": "The release also lists, verbatim: 'Maintain its Canadian incorporation and Canadian headquarters.' (7 words, too short to store as a quotation)."
+  },
+  {
+    "id": 26,
+    "line": 47,
+    "claim": "At least C$1.7 billion for additional computing infrastructure in Canada by 2030.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Commit at least $1.7 billion to additional computing infrastructure in Canada by 2030."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 52,
+    "claim": "TechCrunch wrote in April 2026 that it is not an alliance between equals, with Cohere leading.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "But similarities aside, this isn’t an alliance between equals."
+      },
+      {
+        "source": 4,
+        "quote": "Cohere will lead the new entity that will incorporate Aleph Alpha"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 53,
+    "claim": "TechCrunch tied Aleph Alpha's weaker negotiating position to its pivot and Andrulis's departure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "A subsequent pivot away from building its own frontier models and the departure of its co-founder and CEO Jonas Andrulis"
+      },
+      {
+        "source": 4,
+        "quote": "made its strategy and leadership less clear, and left it in a weakened negotiating position"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 55,
+    "claim": "Cohere reported $240 million in ARR in 2025; Aleph Alpha had little revenue and significant losses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "While Cohere reported $240 million in annual recurring revenue in 2025"
+      },
+      {
+        "source": 4,
+        "quote": "Aleph Alpha had previously generated little revenue and significant losses."
+      }
+    ],
+    "note": "The ARR figure is Cohere's own, as TechCrunch reports it."
+  },
+  {
+    "id": 30,
+    "line": 57,
+    "claim": "Gomez said Cohere will become a Canadian-German company.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "According to Gomez, “Cohere will become a Canadian-German company.”"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 59,
+    "claim": "Hill wrote in an April 28, 2026 commentary that Germany's AI hope was passing into Canadian hands.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Deutschlands KI-Hoffnung geht also in kanadische Hände über."
+      }
+    ],
+    "note": "The CIO page is labelled Kommentar, by Jürgen Hill, dated 28. Apr. 2026."
+  },
+  {
+    "id": 32,
+    "line": 60,
+    "claim": "Hill called the deal's apparent political motivation a flaw.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Und der Deal hat noch einen Makel. Er scheint primär politisch motiviert zu sein."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 62,
+    "claim": "Cohere will continue investing in Canada and Germany.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We will continue investing in Canada and Germany as strategic centers for research, product innovation, and customer engagement."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 67,
+    "claim": "The closing announcement gives no headcount; in September Cohere expected more than 1,000.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The transaction will increase Cohere's employee headcount to more than 1,000 across both continents"
+      }
+    ],
+    "note": "Read the whole closing announcement: no headcount is given."
+  },
+  {
+    "id": 35,
+    "line": 68,
+    "claim": "The closing announcement does not mention the Series E; on October 29, 2026 a spokesperson told BetaKit most of the C$7 billion target was secured.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Cohere has completed the first close of its Series E round, which it aims to grow to as much as C$7bn."
+      },
+      {
+        "source": 10,
+        "quote": "Cohere has secured most of the target funding, a company spokesperson told BetaKit."
+      }
+    ],
+    "note": "Read the whole closing announcement: the Series E is not mentioned. BetaKit gives no amount; TNW reported the same day that Cohere declined to say how much was committed. No final close found after October 29, 2026."
+  },
+  {
+    "id": 36,
+    "line": 69,
+    "claim": "The closing announcement names no Aleph Alpha product and no government contract.",
+    "status": "absence",
+    "note": "Read the whole closing announcement; TNW's April report of an anchor customer is the latest mention found."
+  },
+  {
+    "id": 37,
+    "line": 73,
+    "claim": "Key point: completion on December 23, 2026 after regulatory approvals, under the Cohere name.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "has officially completed following all required regulatory approvals"
+      },
+      {
+        "source": 1,
+        "quote": "Operating globally as one combined company under the Cohere brand"
+      },
+      {
+        "source": 3,
+        "quote": "The firms have not revealed the financial terms or structure of their agreement."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 74,
+    "claim": "Key point: Scheer COO, Weinbach CRO, terms undisclosed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer"
+      },
+      {
+        "source": 3,
+        "quote": "The firms have not revealed the financial terms or structure of their agreement."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 75,
+    "claim": "Key point: Schwarz leads the Series E; Canada's investment of up to C$1.6 billion comes with incorporation and headquarters commitments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The companies of Schwarz Group, a large European retailer, lead the Cohere Series E"
+      },
+      {
+        "source": 5,
+        "quote": "commitment to making an equity investment of up to $1.6 billion in Cohere"
+      }
+    ],
+    "note": "The release's commitment list includes 'Maintain its Canadian incorporation and Canadian headquarters.'"
+  }
+]
