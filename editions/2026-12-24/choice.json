@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-24",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "The deal now joins Cohere’s enterprise platform with Aleph Alpha’s European public-sector business under one company. For governments and regulated companies that need control over where their AI runs, that changes who can supply it. Cohere confirmed the closing after regulatory approval, and three outlets covered the closing. The announcement leaves the deal terms and timing of product integration open.",
+  "trend": [
+    {
+      "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains",
+      "publisher": "IT Pro",
+      "published": "2026-12-23"
+    },
+    {
+      "url": "https://www.motivationtoronto.ca/articles/cohere-aleph-alpha-toronto-jobs.html",
+      "publisher": "Motivation Toronto",
+      "published": "2026-12-23"
+    },
+    {
+      "url": "https://themarkethour.com/deals/cohere-aleph-alpha-complete-sovereign-ai-merger",
+      "publisher": "The Market Hour",
+      "published": "2026-12-23"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "OpenAI confirmed the screeners and search tools, but the update serves a narrower audience: financial institutions that request access through their account team or sales."
+    },
+    {
+      "n": 3,
+      "why": "DALPHA announced the $35 million round, which funds development. Wait for evidence that its models can predict how people respond to real business decisions."
+    }
+  ]
+}
