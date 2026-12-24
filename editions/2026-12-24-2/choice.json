@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-24-2",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 1,
+  "why": "An Amsterdam court banned Meta glasses sales in the Netherlands and barred Meta from training AI on recordings of Dutch residents, with fines from January 18, 2027. The court's own release is open, and The Next Web, ITdaily and NL Times report it themselves. Nothing in the last 14 days covers it, and Meta's appeal leaves limits to explain.",
+  "trend": [
+    {
+      "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+      "publisher": "The Next Web",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://itdaily.com/news/workplace/meta-glasses-sales-ban-netherlands/",
+      "publisher": "ITdaily",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://nltimes.nl/2026/12/24/meta-barred-selling-smart-glasses-netherlands-privacy-risks",
+      "publisher": "NL Times",
+      "published": "2026-12-24"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Cloudflare's 3,000% figure is its own call count since December 1, with no baseline or absolute numbers; TechCrunch could not get more data. It may feed the weekly recap."
+    },
+    {
+      "n": 3,
+      "why": "Quantum Systems did not disclose the amount raised or the investors, and expects the final closing in early 2027. It may feed the weekly recap."
+    }
+  ]
+}
