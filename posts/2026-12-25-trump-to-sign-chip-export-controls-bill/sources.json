@@ -98,6 +98,36 @@
         "text": "such as through the internet or a cloud computing service, from a",
         "for": "Access includes access through a cloud computing service.",
         "by": "reviser"
+      },
+      {
+        "text": "inserting ``four times the value of the transaction''.",
+        "for": "The transaction-based penalty cap rises to four times the value.",
+        "by": "checker"
+      },
+      {
+        "text": "shall jointly certify, not later than 150 days after the",
+        "for": "The 150-day deadline on allied alignment.",
+        "by": "checker"
+      },
+      {
+        "text": "(A) In general.--Not later than one year after the date of",
+        "for": "The one-year deadline for chip security mechanisms.",
+        "by": "checker"
+      },
+      {
+        "text": "chip security mechanism that enables reliable verification of",
+        "for": "Exported chips must be secured by a mechanism that verifies diversion.",
+        "by": "checker"
+      },
+      {
+        "text": "concern, at an aggregate compute threshold determined by the Under",
+        "for": "The compute threshold for remote access is left to the Under Secretary.",
+        "by": "checker"
+      },
+      {
+        "text": "this section, the Under Secretary of Commerce for Industry and",
+        "for": "The Under Secretary, not the president, holds the licensing powers.",
+        "by": "checker"
       }
     ]
   },
@@ -172,6 +202,11 @@
         "text": "Part of that deal, known as the Busan Agreement, stipulates that the U.S. will not impose new tech restrictions on Beijing.",
         "for": "The Busan Agreement's tech-restriction clause.",
         "by": "reviser"
+      },
+      {
+        "text": "Trump has criticized the package of stricter rules, saying it would hurt the U.S. economy",
+        "for": "Trump on the bill and the economy.",
+        "by": "checker"
       }
     ]
   },
@@ -263,6 +298,102 @@
         "text": "which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips.",
         "for": "Blackwell in the restricted tier, H200 in the covered tier.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+    "title": "Bill status, S. 6088, 119th Congress",
+    "publisher": "U.S. Government Publishing Office (GovInfo)",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "type": "date",
+        "text": "2026-12-21",
+        "for": "Date of the latest action, \"Presented to President.\"",
+        "by": "checker"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0",
+        "for": "The House vote.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "title": "The Constitution of the United States: A Transcription",
+    "publisher": "U.S. National Archives",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law",
+        "for": "The 10-day period for signing or returning a bill.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+    "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+    "publisher": "NBC News",
+    "kind": "press",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027",
+        "for": "The truce runs to July 10, 2027.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
+    "title": "New export controls put global AI chip industry on edge, rattling markets",
+    "publisher": "NBC News",
+    "kind": "press",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "“The law is unnecessary: our export control policy is already very strict and precise.”",
+        "for": "The Dutch prime minister's objection.",
+        "by": "checker"
+      },
+      {
+        "text": "it would extend the reach of U.S. export controls to equipment made by America’s allies and trade partners",
+        "for": "The bill reaches equipment made by allies.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+    "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+    "publisher": "The Korea Times (Reuters)",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "A senior Trump administration official said the chip legislation played no role in the extension, which does not cover export controls.",
+        "for": "The truce extension does not cover export controls.",
+        "by": "checker"
       }
     ]
   }

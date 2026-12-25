@@ -15,7 +15,10 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Trump’s signature had not been reported when checked on December 25, 2026; recheck before publishing, as the 10-day period ends on January 1, 2027.",
+    "NBC News quotes Trump as saying “elite chips”; Reuters transcribes the same remark as “lead chips.”"
+  ],
   "image_brief": null
 }

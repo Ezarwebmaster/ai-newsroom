@@ -1,0 +1,618 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "The House passed the bill 331-0 and Trump says he will sign it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The House then approved it 331-0 on Monday."
+      },
+      {
+        "source": 3,
+        "quote": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Congress sent Trump the bill, he says he will sign it, and China warned of “resolute countermeasures.”",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "sending it to Trump"
+      },
+      {
+        "source": 3,
+        "quote": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News"
+      },
+      {
+        "source": 3,
+        "quote": "“China will respond with resolute countermeasures.”"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Trump said on December 24, 2026 that he will sign the bill.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News"
+      }
+    ],
+    "note": "NBC News, dated December 24, 2026, says he spoke on Thursday."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Senate passage on December 20 by unanimous consent and House passage 331-0 on December 21, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The Senate passed the bill by unanimous consent on Sunday, and the House of Representatives approved it 331-0 the following day"
+      },
+      {
+        "source": 7,
+        "quote": "2026-12-21"
+      },
+      {
+        "source": 7,
+        "quote": "Agreed to by the Yeas and Nays: (2/3 required): 331 - 0"
+      }
+    ],
+    "note": "Sunday and the following day are December 20 and 21, 2026."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Trump’s words to NBC News.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "I think it’s a bill that can cause lots of problems but I’m going to sign it"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "Trump said he would sign “soon, as it gets sent to me.”",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“soon, as it gets sent to me.”"
+      }
+    ],
+    "note": "No signing on the White House news page as read on December 25, 2026."
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Trump said on December 24, 2026 the bill “was just delivered” and that many details are up to the president.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "It was just delivered"
+      },
+      {
+        "source": 6,
+        "quote": "a lot of the details are up to the president"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "S. 6088 was presented to the president on December 21, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "2026-12-21"
+      }
+    ],
+    "note": "The latest action in the file is dated 2026-12-21 and reads \"Presented to President.\""
+  },
+  {
+    "id": 9,
+    "line": 15,
+    "claim": "The 10-day period ends on January 1, 2027.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 8,
+        "quote": "within ten Days (Sundays excepted)"
+      }
+    ],
+    "note": "Counted from December 22, 2026, the day after presentment, leaving out Sunday, December 27."
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Covered and restricted chips sent to entities in a country of concern need a license.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "integrated circuit or a restricted integrated circuit to an entity"
+      },
+      {
+        "source": 1,
+        "quote": "that is located or headquartered in, or the ultimate parent company"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Application and proposed license go to committees 15 days before approval.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Certification to Congress.--Not fewer than 15 days prior to"
+      },
+      {
+        "source": 1,
+        "quote": "appropriate congressional committees a copy of the license application"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Thresholds of 21,000 and 6,500 gigabytes per second.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "total processing performance of 21,000 or more or"
+      },
+      {
+        "source": 1,
+        "quote": "a total DRAM bandwidth of 6,500 gigabytes per second or more."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Licenses for restricted chips to entities located in a country of concern must be denied.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "shall deny all licenses for"
+      },
+      {
+        "source": 1,
+        "quote": "an entity that is located in a country of concern; or"
+      },
+      {
+        "source": 1,
+        "quote": "including the Hong Kong and Macau"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "Blackwell is in the restricted tier and the H200 in the covered tier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 27,
+    "claim": "The 50 percent certification applies to covered-chip licenses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "more than 50 percent of the total covered integrated circuits"
+      },
+      {
+        "source": 1,
+        "quote": "certification with necessary supporting data submitted as part of"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "The ban on Blackwell exports to China is kept for at least 18 months.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "for at least 18 months."
+      }
+    ],
+    "note": "In the text the denial has no end date; only the thresholds can change after 18 months."
+  },
+  {
+    "id": 17,
+    "line": 30,
+    "claim": "Thresholds can change only from 18 months after enactment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "18 months after the date of the enactment of this section, the"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 31,
+    "claim": "Remote-access licensing rules are due within 60 days of enactment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In general.--No later than 60 days after the date of the"
+      },
+      {
+        "source": 1,
+        "quote": "such as through the internet or a cloud computing service, from a"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 34,
+    "claim": "Allies have 150 days to match U.S. equipment controls before U.S. rules are extended.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "shall jointly certify, not later than 150 days after the"
+      },
+      {
+        "source": 10,
+        "quote": "it would extend the reach of U.S. export controls to equipment made by America’s allies"
+      }
+    ],
+    "note": "Section 3 also allows one waiver of up to 90 days."
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "The civil penalty cap rises from $300,000 to $1,200,000.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "by striking ``$300,000'' and inserting ``$1,200,000''"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "Civil actions must be commenced within 10 years.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "entertained if commenced later than 10 years after the date of"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 41,
+    "claim": "The cap applies to violations on or after enactment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "or after the date of the enactment of this Act."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "The transaction-based cap rises from twice to four times the value.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "inserting ``four times the value of the transaction''."
+      }
+    ],
+    "note": "The preceding line of the text strikes \"twice the value of the transaction\"."
+  },
+  {
+    "id": 24,
+    "line": 49,
+    "claim": "A verification mechanism is required within one year of enactment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Not later than one year after the date of"
+      },
+      {
+        "source": 1,
+        "quote": "chip security mechanism that enables reliable verification of"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 51,
+    "claim": "The section does not direct Commerce to require a kill switch or geofencing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "integrated circuit product, such as a kill switch or geofencing"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 55,
+    "claim": "Trump said the package would hurt the U.S. economy.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "saying it would hurt the U.S. economy"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 57,
+    "claim": "Trump’s text message to The Wall Street Journal on December 23, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“The chip market is crashing!” Trump wrote in a text message"
+      },
+      {
+        "source": 3,
+        "quote": "“likely cause a large-scale trade war, and worse,”"
+      }
+    ],
+    "note": "NBC News dates it to the early hours of Wednesday, December 23, 2026."
+  },
+  {
+    "id": 28,
+    "line": 59,
+    "claim": "Trump’s words on elite chips.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“we want to guard our elite chips, but other chips we want to sell.”"
+      }
+    ],
+    "note": "Reuters transcribes the same remark as “our lead chips”."
+  },
+  {
+    "id": 29,
+    "line": 60,
+    "claim": "Trump said he would use presidential discretion.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "he would use the presidential discretion allowed by the bill"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 62,
+    "claim": "ASML closed down 1.5% and Nvidia slightly higher on December 24, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "closed down 1.5%."
+      },
+      {
+        "source": 3,
+        "quote": "closed just slightly higher Thursday"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 65,
+    "claim": "Rob Jetten called the law unnecessary.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "The law is unnecessary: our export control policy is already very strict and precise."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 68,
+    "claim": "The Foreign Ministry’s statement of December 24, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "a serious departure from the common understanding between the two Presidents"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 69,
+    "claim": "The ministry warned of “resolute countermeasures.”",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“China will respond with resolute countermeasures.”"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 71,
+    "claim": "The Commerce Ministry’s statement of December 25, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "\"assuredly take resolute countermeasures\""
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 72,
+    "claim": "China was considering rare earth controls, including a ban.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "China was considering broad new controls on exports of rare earth minerals, including an outright ban"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 75,
+    "claim": "The truce was extended by six months, to July 10, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "six-month extension of the Busan Agreement to July 10, 2027"
+      },
+      {
+        "source": 4,
+        "quote": "to extend a trade truce by six months, to July 10"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 77,
+    "claim": "The Busan Agreement bars new U.S. tech restrictions on Beijing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "stipulates that the U.S. will not impose new tech restrictions on Beijing."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 80,
+    "claim": "The extension does not cover export controls, an official said.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "the extension, which does not cover export controls."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 87,
+    "claim": "Section 2 does not mention the president.",
+    "status": "absence",
+    "note": "Read all of Section 2 of the enrolled bill: the word \"president\" does not appear in it."
+  },
+  {
+    "id": 40,
+    "line": 88,
+    "claim": "The cloud-access threshold is left to the Under Secretary.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "at an aggregate compute threshold determined by the Under"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 89,
+    "claim": "No signing date is given.",
+    "status": "absence",
+    "note": "Read the press reports listed, the bill status file and the White House news page on December 25, 2026."
+  },
+  {
+    "id": 42,
+    "line": 93,
+    "claim": "Trump said on December 24, 2026 he will sign the bill, passed 331-0 and by unanimous consent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News"
+      },
+      {
+        "source": 5,
+        "quote": "The Senate passed the bill by unanimous consent on Sunday, and the House of Representatives approved it 331-0 the following day"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 94,
+    "claim": "Restricted chips are barred; covered chips need 15 days’ notice.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "shall deny all licenses for"
+      },
+      {
+        "source": 1,
+        "quote": "Certification to Congress.--Not fewer than 15 days prior to"
+      },
+      {
+        "source": 6,
+        "quote": "Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "line": 95,
+    "claim": "China’s threat and the truce to July 10, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "\"assuredly take resolute countermeasures\""
+      },
+      {
+        "source": 9,
+        "quote": "to July 10, 2027"
+      }
+    ]
+  }
+]

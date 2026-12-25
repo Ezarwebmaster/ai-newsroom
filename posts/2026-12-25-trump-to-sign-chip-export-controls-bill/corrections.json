@@ -68,5 +68,93 @@
     "old": "NBC News reports that Trump’s decision not to fight Congress over the bill reflects a shift in power, as Democrats prepare to reclaim majorities in the House and Senate next month.[^3]",
     "new": "NBC News reports that Trump’s decision not to fight Congress over the bill reflects a shift in power, as Democrats prepare to reclaim majorities in the House and Senate in January.[^3]",
     "why": "A relative date (\"next month\" in a December 24, 2026 report) made absolute."
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 23,
+    "old": "Each such license must carry a certification that shipments of the chip to China and Macau will be not more than 50 percent of those shipped to customers for end use in the United States.[^1]",
+    "new": "Each license for a covered chip must carry a certification that shipments of the chip to China and Macau will be not more than 50 percent of those shipped to customers for end use in the United States.[^1]",
+    "why": "After the inserted lines on restricted chips, \"each such license\" pointed to licenses that must be denied; the certification applies to covered chips.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "certification with necessary supporting data submitted as part of"
+      },
+      {
+        "source": 1,
+        "quote": "more than 50 percent of the total covered integrated circuits"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 30,
+    "old": "## Fines up to $1,200,000 and a 10-year limit",
+    "new": "## Higher civil fines and a 10-year limit",
+    "why": "$1,200,000 is not a ceiling: the bill also raises the transaction-based cap to four times the value of the transaction.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "inserting ``four times the value of the transaction''."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 36,
+    "old": "## Safeguards the bill rules out",
+    "new": "## Chip tracking, without a mandated kill switch",
+    "why": "The text does not rule these safeguards out; it says the section does not direct Commerce to require them, and it does require tracking.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "integrated circuit product, such as a kill switch or geofencing"
+      },
+      {
+        "source": 1,
+        "quote": "chip security mechanism that enables reliable verification of"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 53,
+    "old": "NBC News reports that China will respond with “resolute countermeasures” if the U.S. does not halt the legislation.[^3]",
+    "new": "The ministry added that China will respond with “resolute countermeasures” if the U.S. does not halt the legislation, NBC News reported.[^3]",
+    "why": "The warning is a statement by China’s Foreign Ministry, not a forecast by NBC News.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "“China will respond with resolute countermeasures.”"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 59,
+    "old": "On December 23, 2026, Trump announced an extension of the trade truce with China by six months, to July 10.[^3][^4]",
+    "new": "On December 23, 2026, Trump announced an extension of the trade truce with China by six months, to July 10, 2027.[^3][^4][^9]",
+    "why": "The end date lacked its year.",
+    "support": [
+      {
+        "source": 9,
+        "quote": "six-month extension of the Busan Agreement to July 10, 2027"
+      }
+    ]
   }
 ]
