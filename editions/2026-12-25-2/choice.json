@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-25-2",
+  "model": "Anthropic Claude Sonnet 5.6",
+  "picked": 2,
+  "why": "The biggest consequences: a chip and equipment export law that Congress passed unanimously now has Trump's pledge to sign, while China warns of countermeasures. New since our December 21 Senate story: the 331-0 House vote, Trump's answer and Beijing's response. The full enrolled text is public.",
+  "trend": [
+    {
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "publisher": "NBC News",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+      "publisher": "Al Jazeera",
+      "published": "2026-12-25"
+    },
+    {
+      "url": "https://www.jpost.com/business-and-innovation/article-919360",
+      "publisher": "Reuters via The Jerusalem Post",
+      "published": "2026-12-25"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "The court listing names the Act and a December 28 mention; the two specific charges come from press reports. That hearing should bring firmer facts."
+    },
+    {
+      "n": 3,
+      "why": "An interim December 23 update to a November 18 report, resting partly on seven unpublished models outsiders cannot inspect. Our previous story already covered OpenAI."
+    }
+  ]
+}

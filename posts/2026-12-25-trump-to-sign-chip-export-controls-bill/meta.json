@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-25-trump-to-sign-chip-export-controls-bill",
+  "cycle": "2026-12-25-2",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "regulation",
+    "chips",
+    "nvidia"
+  ],
+  "primary_source": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+  "follow_up_of": "2026-12-21-senate-ai-chip-export-controls",
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
