@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-25-2",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Megaspeed International faces Singapore criminal charges linked to Nvidia chip probe",
+      "type": "company",
+      "summary": "Singapore court records show cloud firm Megaspeed International is scheduled for a December 28, 2026 mention on two charges under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992. Amid probes into alleged Nvidia chip diversion to China, corporate convictions carry fines up to S$1 million or twice the proceeds' value, whichever is higher.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.judiciary.gov.sg/hearing-list/hearing-list-details/ds-4-100001952658",
+          "publisher": "Singapore Courts",
+          "published": "2026-12-25",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
+          "publisher": "CNA",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+          "publisher": "CBS News",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.jpost.com/international/article-919346",
+          "publisher": "Reuters via The Jerusalem Post",
+          "published": "2026-12-25",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Trump says he will sign AI chip Export Controls Modernization Act after House passes it 331-0",
+      "type": "policy",
+      "summary": "On December 24, 2026, President Donald Trump said he will sign the Export Controls Modernization Act of 2026 (S. 6088) rather than veto it, after the House passed the bill 331-0 on December 21. The enrolled legislation tightens AI chip export licensing, adds anti-diversion safeguards, raises civil fines up to $1.2 million, and sets a 10-year limitations period.",
+      "follow_up_of": "2026-12-21-senate-ai-chip-export-controls",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+          "publisher": "GovInfo",
+          "published": "2026-12-22",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "publisher": "CBS News",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.counselhouse.org/news/congress-sends-trump-an-ai-chip-export-bill-with-diversion-safeguards-fines-up",
+          "publisher": "Counsel House",
+          "published": "2026-12-25",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "OpenAI cites seven unpublished internal models in 22-point capability jump for 2026",
+      "type": "research",
+      "summary": "On December 23, 2026, OpenAI updated its November 18 research acceleration report, adding seven unpublished internal models to its OpenAI ECI capability metric. It reports scores rose roughly 9 points in 2025 and 22 points in 2026, while experiments per active researcher averaged 2.83x the 2025 baseline in late November; independent evaluators cannot inspect the internal models.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "publisher": "OpenAI",
+          "published": "2026-11-18",
+          "kind": "primary"
+        },
+        {
+          "url": "https://dealroom.co/news/184877-openai-reports-22-point-capability-jump-in-2026-citing-seven-hidden-mode/",
+          "publisher": "Dealroom",
+          "published": "2026-12-25",
+          "kind": "press"
+        },
+        {
+          "url": "https://i10x.ai/news/openai-seven-unpublished-internal-models-22-point-eci-jump-2026",
+          "publisher": "i10X",
+          "published": "2026-12-24",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
