@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-24-2",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-24-meta-glasses-dutch-sales-ban",
   "history": [
     {

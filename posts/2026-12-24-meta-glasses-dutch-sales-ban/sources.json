@@ -53,6 +53,16 @@
         "text": "Omdat de stichtingen Offlimits en Firewall de vorderingen tegen brillenfabrikant Luxottica onvoldoende hebben onderbouwd, worden die vorderingen afgewezen.",
         "for": "The claims against Luxottica dismissed.",
         "by": "writer"
+      },
+      {
+        "text": "Hoewel individuele gebruikers verantwoordelijk en aansprakelijk zijn voor onrechtmatige gedragingen, blijft Meta verantwoordelijk voor het aanbieden van de bril zonder voldoende effectieve waarborgen om de privacy van anderen te beschermen.",
+        "for": "The court's statement on Meta's responsibility alongside individual users.",
+        "by": "reviser"
+      },
+      {
+        "text": "Het gevolg hiervan is dat mensen niet meer onbevangen zichzelf kunnen zijn. De onbevangenheid, die centraal staat bij het beschermen van de persoonlijke levenssfeer, wordt daardoor in de kern geraakt.",
+        "for": "The court's reasoning that omnipresent camera glasses undermine spontaneity.",
+        "by": "reviser"
       }
     ]
   },
@@ -95,6 +105,36 @@
         "text": "veroordeelt Meta Ierland om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen",
         "for": "The separate penalty for the data ban.",
         "by": "writer"
+      },
+      {
+        "text": "Het verbod zal voorts worden beperkt tot Meta MPT Ltd, nu zij volgens Meta de enige partij is die de bril aanbiedt in Nederland.",
+        "for": "The sales ban applies specifically to Meta Platforms Technologies Ireland Limited.",
+        "by": "reviser"
+      },
+      {
+        "text": "waarin algemene overwegingen over ‘effective signaling’ staan maar geen conclusie over de effectiviteit van de betreffende ledlamp of een verwijzing naar empirisch onderzoek waar dat uit blijkt.",
+        "for": "Meta provided no empirical study proving the LED indicator's effectiveness.",
+        "by": "reviser"
+      },
+      {
+        "text": "Het rapport van de AP van 18 november 2026 – waarin wél resultaten uit empirisch onderzoek zijn opgenomen – geeft aanleiding om uit te gaan van het tegendeel.",
+        "for": "The court cited the Dutch DPA's November 18, 2026 empirical report against Meta's LED claim.",
+        "by": "reviser"
+      },
+      {
+        "text": "Zij heeft aangevoerd dat Meta Ierland in zijn algemeenheid geen persoonsgegevens van gebruikers in de EER doorgeeft aan entiteiten buiten de EER, met uitzondering van Meta Inc waar zij optreedt als verwerker.",
+        "for": "Meta denied transferring EEA glasses data to third parties outside the EEA except to Meta Inc as processor.",
+        "by": "reviser"
+      },
+      {
+        "text": "Zonder nadere toelichting en onderbouwing hebben Offlimits en Firewall onvoldoende aannemelijk gemaakt dat sprake is van onrechtmatige doorgifte aan Kenia of een ander land.",
+        "for": "The court rejected the Kenya data-transfer claim as insufficiently substantiated.",
+        "by": "reviser"
+      },
+      {
+        "text": "Meta heeft het verweer gevoerd dat nader onderzoek naar, en regulering van, AI-brillen bij uitstek moet worden overgelaten aan de wetgever en de toezichthouder, en niet aan de voorzieningenrechter.",
+        "for": "Meta argued in court that regulating AI glasses should be left to lawmakers and regulators.",
+        "by": "reviser"
       }
     ]
   },
@@ -206,6 +246,139 @@
         "text": "Private companies like Meta cannot be allowed to introduce a surveillance state by stealth",
         "for": "The Firewall's reaction.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://live.euronext.com/en/financial-news/meta-ordered-halt-sales-smart-glasses-netherlands",
+    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+    "publisher": "Reuters via Euronext",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "\"Although individual users are responsible and liable for unlawful conduct, Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" the court said.",
+        "for": "Openly readable Reuters text of the court's statement on Meta's responsibility.",
+        "by": "reviser"
+      },
+      {
+        "text": "Meta sells around 18% of its smart glasses in Western Europe, according to technology market research firm Omdia.",
+        "for": "Openly readable Reuters source for Omdia's 18% Western Europe sales share.",
+        "by": "reviser"
+      },
+      {
+        "text": "\"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" said The Firewall chairman Eric Smit.",
+        "for": "Openly readable Reuters text of Eric Smit's quotation.",
+        "by": "reviser"
+      },
+      {
+        "text": "A spokesperson for the company said it was studying the ruling to understand the implications and could not comment further.",
+        "for": "EssilorLuxottica's response to the ruling.",
+        "by": "reviser"
+      },
+      {
+        "text": "A European Commission spokesperson said it could not comment on a national court ruling, but it was preparing guidance jointly with the European Data Protection Board on how companies can comply with transparency requirements under the EU's AI Act and General Data Protection Regulation.",
+        "for": "Joint European Commission and EDPB guidance in preparation.",
+        "by": "reviser"
+      },
+      {
+        "text": "Smart glasses face a global backlash, including a French probe into covert filming of women, scrutiny in Texas and California and a temporary ban in Pakistan's Punjab province.",
+        "for": "International regulatory scrutiny of smart glasses.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+    "title": "ECLI:NL:RBAMS:2026:12602, Rechtbank Amsterdam, C/13/795193 / KG ZA 26-901",
+    "publisher": "Amsterdam District Court (Consumentenbond judgment)",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "onder meer aan de hand van een onderzoeksrapport van cybersecurity deskundige Mnemonic, waaruit volgt dat gezichten niet worden afgeschermd, alvorens beelden via de AI-assistent naar servers van Meta worden verzonden.",
+        "for": "Consumentenbond cited a Mnemonic cybersecurity report finding faces were not masked before AI assistant uploads.",
+        "by": "reviser"
+      },
+      {
+        "text": "Het toe te wijzen verbod op gegevensverwerking zonder grondslag zal twee weken na de datum van dit vonnis ingaan, zoals gevorderd.",
+        "for": "Consumentenbond's data-processing ban takes effect two weeks after the judgment.",
+        "by": "reviser"
+      },
+      {
+        "text": "gebiedt Meta Ierland om uiterlijk 17 januari 2027 schriftelijk aan de Consumentenbond te bevestigen dat en op welke concrete wijze zij aan het verbod onder 5.1 heeft voldaan, onder overlegging van onderliggende technische documentatie en/of productschermafbeeldingen waaruit dit blijkt",
+        "for": "Meta Ireland must submit technical documentation or product screenshots by January 17, 2027.",
+        "by": "reviser"
+      },
+      {
+        "text": "veroordeelt Meta Ierland om aan de Consumentenbond met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt",
+        "for": "The third €10 million penalty cap in the Consumentenbond judgment.",
+        "by": "reviser"
+      },
+      {
+        "text": "De Consumentenbond heeft meer subsidiaire vorderingen ingesteld voor het geval zou worden geoordeeld dat de gevorderde wijzigingen niet technisch of organisatorisch binnen redelijke termijn te realiseren zijn.",
+        "for": "Consumentenbond sought a conditional sales ban only as a fallback.",
+        "by": "reviser"
+      },
+      {
+        "text": "Het gevorderde onder punt VI sub c zal niet worden toegewezen omdat de Consumentenbond niet aannemelijk heeft gemaakt dat een geluidssignaal een ‘passende maatregel’ is waartoe de AVG verplicht.",
+        "for": "The court rejected Consumentenbond's request for an audible recording alert.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "publisher": "Associated Press via The Guardian",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year.",
+        "for": "Global sales of more than 7 million Ray-Ban Meta smart glasses in 2025.",
+        "by": "reviser"
+      },
+      {
+        "text": "It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations”, including the EU’s General Data Protection Regulation.",
+        "for": "Meta's defense claiming stronger safeguards than smartphones and GDPR compliance.",
+        "by": "reviser"
+      },
+      {
+        "text": "In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places such as healthcare facilities or fitness centres with changing rooms and showers.",
+        "for": "Norway's October 2026 proposal for a temporary ban in sensitive spaces.",
+        "by": "reviser"
+      },
+      {
+        "text": "Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday’s ruling.",
+        "for": "Dutch eyewear retailer Hans Anders suspended sales earlier in 2026.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders",
+    "title": "AP raadt aankoop AI-camerabrillen af: ernstige risico’s voor gebruikers en omstanders",
+    "publisher": "Dutch Data Protection Authority (Autoriteit Persoonsgegevens)",
+    "kind": "primary",
+    "published": "2026-11-19",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Bij vrijwel alle onderzochte camerabrillen waren de opnamelampjes slecht zichtbaar en eenvoudig af te plakken.",
+        "for": "Dutch DPA finding that recording lights on nearly all tested AI camera glasses were poorly visible and easy to cover.",
+        "by": "reviser"
       }
     ]
   }

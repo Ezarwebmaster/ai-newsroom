@@ -1,1 +1,70 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 18,
+    "old": "The court replied that although users are liable for their own conduct, \"Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others\".[^5]",
+    "new": "The court replied that although individual users are responsible and liable for unlawful conduct, \"Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others\".[^1][^5][^6]",
+    "why": "Match the court's wording on individual user liability and cite the court's press release and an openly readable Reuters copy.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Hoewel individuele gebruikers verantwoordelijk en aansprakelijk zijn voor onrechtmatige gedragingen, blijft Meta verantwoordelijk voor het aanbieden van de bril zonder voldoende effectieve waarborgen om de privacy van anderen te beschermen."
+      },
+      {
+        "source": 6,
+        "quote": "Although individual users are responsible and liable for unlawful conduct, Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 33,
+    "old": "Meta sells around 18% of its smart glasses in Western Europe, according to Omdia, Reuters reported.[^5]",
+    "new": "Meta sells around 18% of its smart glasses in Western Europe, according to market research firm Omdia, Reuters reported.[^5][^6]",
+    "why": "Identify Omdia as a market research firm and cite an openly readable copy of the Reuters report.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Meta sells around 18% of its smart glasses in Western Europe, according to technology market research firm Omdia."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 39,
+    "old": "The Firewall's chairman, Eric Smit, said: \"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth.\"[^5]",
+    "new": "The Firewall's chairman, Eric Smit, said: \"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" Reuters reported.[^5][^6]",
+    "why": "Attribute the English wording of Smit's quotation to Reuters and cite an openly readable copy of the dispatch.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Private companies like Meta cannot be allowed to introduce a surveillance state by stealth"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 40,
+    "old": "Consumentenbond had sought changes to the glasses and their software rather than a ban, NL Times reported.[^4]",
+    "new": "Consumentenbond primarily sought data-processing limits and product changes rather than an immediate ban, requesting a sales halt only as a fallback, according to its judgment.[^4][^7]",
+    "why": "The Consumentenbond judgment shows it primarily sought data limits and product adjustments, asking for a conditional sales ban only if changes could not be made in time.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "De Consumentenbond heeft meer subsidiaire vorderingen ingesteld voor het geval zou worden geoordeeld dat de gevorderde wijzigingen niet technisch of organisatorisch binnen redelijke termijn te realiseren zijn."
+      }
+    ]
+  }
+]
