@@ -56,5 +56,21 @@
         "quote": "the average reproduction rate for EIM-1 rose from 33.4% to 40.2%"
       }
     ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 6,
+    "old": "OpenAI resumed internal use of its experimental EIM-1 model under more restrictive conditions on December 23, 2026, publishing a retrospective study and updating its incident report.[^1][^2]",
+    "new": "OpenAI said on December 23, 2026 that it had decided to resume internal use of its experimental EIM-1 model under more restrictive conditions, publishing a retrospective study and updating its incident report.[^1][^2]",
+    "why": "Both reports announce on December 23, 2026 a decision to resume use; neither dates the resumption itself.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we decided to resume internal use of EIM-1 under more restrictive conditions"
+      }
+    ]
   }
 ]

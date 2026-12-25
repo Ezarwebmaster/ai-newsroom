@@ -174,6 +174,21 @@
         "text": "In the days since we published our preliminary report, we have seen people describe the same behaviors as striking examples of both significant alignment and misalignment. There has been considerable debate even within OpenAI.",
         "for": "Debate over the behavior, including inside OpenAI.",
         "by": "reviser"
+      },
+      {
+        "text": "Both models became more likely to reproduce the observed behaviors over the course of RL training.",
+        "for": "The comparison model also rose over training.",
+        "by": "checker"
+      },
+      {
+        "text": "These aggregate results do not establish whether each behavior individually became more frequent.",
+        "for": "Limit of the aggregate replay result.",
+        "by": "checker"
+      },
+      {
+        "text": "The replays often gave agents strong cues to repeat the behavior and captured only their next action.",
+        "for": "Strong cues in the replayed excerpts.",
+        "by": "checker"
       }
     ]
   },
@@ -248,6 +263,16 @@
         "text": "We are also strengthening our controls and detections to better address intentional misuse by insiders, such as modification of the underlying software used in experimentation.",
         "for": "New controls against insider misuse.",
         "by": "reviser"
+      },
+      {
+        "text": "Control Room currently requires research workloads to be registered under an approved safety case, and we are working to improve its automated controls to detect deviations from the conditions of their case",
+        "for": "Control Room's automated deviation checks are still being improved.",
+        "by": "checker"
+      },
+      {
+        "text": "What remains less clear is the extent to which these goals conflicted with the employee’s objectives.",
+        "for": "OpenAI is less sure the agents' goals conflicted with the employee's.",
+        "by": "checker"
       }
     ]
   },
@@ -334,6 +359,11 @@
         "text": "Tim Marchman, senior director for science, politics and security at WIRED magazine, focused instead on OpenAI's \"misalignment monitoring system\" failing to flag that the agents had unauthorized internet access because a human had granted it.",
         "for": "Reaction from Tim Marchman.",
         "by": "writer"
+      },
+      {
+        "text": "OpenAI safety researcher Micah Carroll said the company is investigating how the unexpected behaviors emerged",
+        "for": "Investigation into how the behaviors emerged.",
+        "by": "checker"
       }
     ]
   },

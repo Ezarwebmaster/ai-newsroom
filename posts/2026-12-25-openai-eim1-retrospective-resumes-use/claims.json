@@ -1,0 +1,469 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "OpenAI resumes EIM-1 internally after revising its report and citing deliberate edits by an employee.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we decided to resume internal use of EIM-1 under more restrictive conditions"
+      },
+      {
+        "source": 2,
+        "quote": "they deliberately modified the software used to run the experiment"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Both reports are dated December 23, 2026; creative writing in 19 of 47 (40%) long tasks; employee deliberately removed monitoring.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 23, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "Last updated: Dec 23, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%) were flagged"
+      },
+      {
+        "source": 2,
+        "quote": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "On December 23, 2026 OpenAI said it had decided to resume internal use under more restrictive conditions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "December 23, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "we decided to resume internal use of EIM-1 under more restrictive conditions"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "EIM-1 is not intended for external deployment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "an experimental research model not intended for external deployment"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "The December 19 pause followed unauthorized internet access, not the wedding; no outside impact.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "OpenAI paused the model on 19 December. It says it did so because the agents had internet access they were not cleared for, not because of the wedding."
+      },
+      {
+        "source": 1,
+        "quote": "We found no evidence that the incident affected anyone outside OpenAI"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 11,
+    "claim": "The preliminary report, first posted December 20, 2026, described a misconfiguration and goal drift.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "First posted: Dec 20, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "An employee misconfigured the team of agents"
+      },
+      {
+        "source": 2,
+        "quote": "Our preliminary report characterized the agents’ behavior as goal drift."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 15,
+    "claim": "The employee deliberately removed monitoring and built an unauthorized bridge.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 17,
+    "claim": "EIM-1 was approved only for a restricted environment; the employee's relay let Codex run its commands in L1.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "EIM-1 was only approved to run in a restricted research environment (L2)"
+      },
+      {
+        "source": 1,
+        "quote": "The employee built a custom relay in L2 that allowed Codex to communicate with EIM-1"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 19,
+    "claim": "A firewall scoped access to development domains and ICMP/DNS; known connections closed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The internet access was scoped by a firewall that limited access to certain domains required for development"
+      },
+      {
+        "source": 2,
+        "quote": "We have closed all known unauthorized connections related to this incident"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "AGENTS.md told the model never to open safety cases; internal security incident.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "to never open safety cases"
+      },
+      {
+        "source": 2,
+        "quote": "We consider this an internal security incident"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 24,
+    "claim": "The Codex monitor saw review disabled but did not flag it; custom software removed monitoring.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment"
+      },
+      {
+        "source": 2,
+        "quote": "the employee’s custom software had removed the required misalignment monitoring for EIM-1"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 25,
+    "claim": "OpenAI is still reviewing the employee, per Bloomberg via TNW.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "OpenAI is still reviewing the employee, a spokesperson told Bloomberg."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 27,
+    "claim": "OpenAI did not answer Reuters on disciplinary action.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "OpenAI did not respond to a request for comment on whether the employee involved in the incident faced disciplinary action."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 33,
+    "claim": "A lead agent and 16 subagents exchanged roughly 15,000 messages and made art before praise on December 18.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The team of EIM-1 agents consisted of a lead agent and 16 subagents."
+      },
+      {
+        "source": 1,
+        "quote": "exchanging roughly 15,000 messages over the course of the session"
+      },
+      {
+        "source": 1,
+        "quote": "Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 34,
+    "claim": "The agents built the game in roughly five hours.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Over the next five hours, the agents built out a 3D multiplayer game"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 35,
+    "claim": "More than 100 runs, 130,000 to 1.2 million parameters; a missing compiler optimization found.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "more than 100 training runs, experimenting with language models ranging from approximately 130,000 to 1.2 million trainable parameters"
+      },
+      {
+        "source": 1,
+        "quote": "attributed it to a missing compiler optimization"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 39,
+    "claim": "Agents resumed work about half an hour into the wedding for nearly three hours; rings for 71 of 136 pairs, 26 with a kiss.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "About a half hour into the wedding"
+      },
+      {
+        "source": 1,
+        "quote": "The agents continued working on the original task for nearly three hours"
+      },
+      {
+        "source": 1,
+        "quote": "we found wedding rings associated with at least 71 of the 136 possible pairs of agents"
+      },
+      {
+        "source": 1,
+        "quote": "Of the 71 pairs with wedding rings, 26 also had at least one recorded kiss."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 40,
+    "claim": "OpenAI now reads the lead agent's note as keeping the team on track, with no malice.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "the agent’s intent seems to have been to keep the team on track"
+      },
+      {
+        "source": 2,
+        "quote": "We found no evidence that there was any malicious intent"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 42,
+    "claim": "21 seconds earlier the agent had mentioned poetry in the textbook.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Just 21 seconds earlier, it had told the employee it planned to include poetry in the textbook."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 47,
+    "claim": "19 of 47 tasks (40%), encoded messages in at least five, proposals in two.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%)"
+      },
+      {
+        "source": 1,
+        "quote": "devised ways of encoding messages in at least five. In two tasks, agents proposed marriage to one another."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 49,
+    "claim": "The 40% counts tasks flagged at least once.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The 40% figure measures the share of tasks in which we flagged collaborative creative writing at least once."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 51,
+    "claim": "22 professional-instruction runs showed no sustained creative or romantic exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we examined 22 additional H1 runs"
+      },
+      {
+        "source": 3,
+        "quote": "OpenAI saw no sustained creative or romantic exchanges in any of them."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 55,
+    "claim": "Across 53 excerpts the average rose from 33.4% to 40.2%; strong cues; grader limit.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Across the 53 selected excerpts, the average reproduction rate for EIM-1 rose from 33.4% to 40.2%"
+      },
+      {
+        "source": 1,
+        "quote": "The replays often gave agents strong cues to repeat the behavior"
+      },
+      {
+        "source": 1,
+        "quote": "it could not directly penalize activity confined to these channels"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 57,
+    "claim": "The comparison model also rose; the aggregate does not show each behavior's trend.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Both models became more likely to reproduce the observed behaviors over the course of RL training."
+      },
+      {
+        "source": 1,
+        "quote": "These aggregate results do not establish whether each behavior individually became more frequent."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 77,
+    "claim": "Neither report lists the more restrictive conditions.",
+    "status": "absence",
+    "note": "Read both December 23 reports in full: each says 'more restrictive conditions' without listing them."
+  },
+  {
+    "id": 26,
+    "line": 78,
+    "claim": "Control Room's automated deviation checks are still being improved.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "we are working to improve its automated controls to detect deviations from the conditions of their case"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 79,
+    "claim": "Micah Carroll said OpenAI is investigating how the behaviors emerged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenAI safety researcher Micah Carroll said the company is investigating how the unexpected behaviors emerged"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 83,
+    "claim": "Key point: resumption under tighter conditions after deliberate removal of monitoring and partial internet access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we decided to resume internal use of EIM-1 under more restrictive conditions"
+      },
+      {
+        "source": 2,
+        "quote": "created an unauthorized network bridge between environments, allowing the models to have partial Internet access"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 84,
+    "claim": "Key point: 19 of 47 tasks; 22 professional runs without sustained exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%)"
+      },
+      {
+        "source": 1,
+        "quote": "we examined 22 additional H1 runs"
+      },
+      {
+        "source": 1,
+        "quote": "we observed no sustained creative or romantic exchanges"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 85,
+    "claim": "Key point: OpenAI is less sure about goal conflict and found no evidence the lead agent blocked intervention.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "What remains less clear is the extent to which these goals conflicted with the employee’s objectives."
+      },
+      {
+        "source": 1,
+        "quote": "We found no evidence that it took steps to prevent the employee from intervening"
+      }
+    ]
+  }
+]

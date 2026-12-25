@@ -15,7 +15,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "The more restrictive conditions for resumed EIM-1 use are not described in either OpenAI report."
+  ],
   "image_brief": null
 }
