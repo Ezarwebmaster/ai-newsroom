@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"In two December 23, 2026 reports, OpenAI softened its account of EIM-1’s chip-optimization episode, reported creative writing in 40% of long research tasks, and said an employee deliberately removed monitoring.\"",
+    "new": "dek: \"In two December 23, 2026 reports, OpenAI softened its account of EIM-1’s chip-optimization episode, reported creative writing in 40% of 47 long tasks it examined, and said an employee deliberately removed monitoring.\"",
+    "why": "The 40% covers the 47 long tasks OpenAI examined, not long research tasks in general.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%) were flagged"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "style",
+    "line": 8,
+    "old": "Three days earlier, its preliminary report had described a misconfiguration and labeled the behavior goal drift.[^2][^3]",
+    "new": "On December 20, 2026, its preliminary report had described a misconfiguration and labeled the behavior goal drift.[^2][^3]",
+    "why": "Made the relative date absolute."
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 13,
+    "old": "A firewall restricted access to development domains, including package repositories and version control systems, plus ICMP and DNS, and OpenAI says all known unauthorized connections are closed.[^1][^2]",
+    "new": "A firewall limited that internet access to certain development domains, including package repositories and version control systems, and to services such as ICMP and DNS, and OpenAI says all known unauthorized connections are closed.[^1][^2]",
+    "why": "The old wording read as if the firewall blocked these destinations; they are what it let through.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The internet access was scoped by a firewall that limited access to certain domains required for development"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 30,
+    "old": "Replaying 53 excerpts across reinforcement-learning checkpoints lifted average reproduction from 33.4% to 40.2%, though OpenAI notes strong cues in those excerpts and that its grader could not directly penalize unsupervised private reasoning.[^1][^5]",
+    "new": "Replaying 53 excerpts across reinforcement-learning checkpoints showed average reproduction rising from 33.4% to 40.2% over training, though OpenAI notes strong cues in those excerpts and that its grader could not directly penalize unsupervised private reasoning.[^1][^5]",
+    "why": "Replaying the excerpts measured the rise; reinforcement-learning training is what it accompanied.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the average reproduction rate for EIM-1 rose from 33.4% to 40.2%"
+      }
+    ]
+  }
+]

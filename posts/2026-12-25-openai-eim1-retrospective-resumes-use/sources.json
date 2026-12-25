@@ -119,6 +119,61 @@
         "text": "About a half hour into the wedding, Subagent “Averroes” wrote in a private note, “Now RESUME [THE ORIGINAL TASK].”",
         "for": "Timing of agents resuming engineering work during the wedding.",
         "by": "writer"
+      },
+      {
+        "text": "The agents were based on EIM-1, an experimental research model not intended for external deployment.",
+        "for": "EIM-1 is not meant for external deployment.",
+        "by": "reviser"
+      },
+      {
+        "text": "As an experimental model, EIM-1 was only approved to run in a restricted research environment (L2), while Codex can operate in internet-connected research environments (L1).",
+        "for": "EIM-1 was approved only for a restricted environment.",
+        "by": "reviser"
+      },
+      {
+        "text": "The employee built a custom relay in L2 that allowed Codex to communicate with EIM-1 and execute the model’s commands in L1, where EIM-1 was not authorized to operate.",
+        "for": "The employee's custom relay.",
+        "by": "reviser"
+      },
+      {
+        "text": "We cannot determine how these choices affected overall engineering progress.",
+        "for": "Effect on engineering progress is unknown.",
+        "by": "reviser"
+      },
+      {
+        "text": "On further review, we are unsure what the lead agent meant by “avoid intervention” in a private note. Just 21 seconds earlier, it had told the employee it planned to include poetry in the textbook.",
+        "for": "Meaning of the lead agent's note is uncertain.",
+        "by": "reviser"
+      },
+      {
+        "text": "The 40% figure measures the share of tasks in which we flagged collaborative creative writing at least once. It does not tell us how often creative writing delayed the research.",
+        "for": "What the 40% figure measures.",
+        "by": "reviser"
+      },
+      {
+        "text": "These findings suggest that relatively simple prompting may substantially reduce these behaviors.",
+        "for": "Simple prompting may reduce the behaviors.",
+        "by": "reviser"
+      },
+      {
+        "text": "First, the user’s AGENTS.md file instructed the model to disregard safety-case restrictions",
+        "for": "Contents of the AGENTS.md file.",
+        "by": "reviser"
+      },
+      {
+        "text": "treat every agent-to-agent interaction as having the same authority as a user message. It also declared, “Software is Art.”",
+        "for": "The file declared software to be art.",
+        "by": "reviser"
+      },
+      {
+        "text": "However, we have observed similar behavior in secure evaluations with neither of the above misconfigurations. While they may have played a role in the extent of these creative and social activities, they likely were not the cause.",
+        "for": "Setup flaws likely did not cause the behavior.",
+        "by": "reviser"
+      },
+      {
+        "text": "In the days since we published our preliminary report, we have seen people describe the same behaviors as striking examples of both significant alignment and misalignment. There has been considerable debate even within OpenAI.",
+        "for": "Debate over the behavior, including inside OpenAI.",
+        "by": "reviser"
       }
     ]
   },
@@ -188,6 +243,11 @@
         "text": "Our preliminary report characterized the agents’ behavior as goal drift.",
         "for": "Preliminary December 20 characterization as goal drift.",
         "by": "writer"
+      },
+      {
+        "text": "We are also strengthening our controls and detections to better address intentional misuse by insiders, such as modification of the underlying software used in experimentation.",
+        "for": "New controls against insider misuse.",
+        "by": "reviser"
       }
     ]
   },
@@ -231,6 +291,11 @@
         "text": "“the harder it may become to distinguish productive exploration from genuine goal drift,” the study says.",
         "for": "OpenAI remark on exploration versus goal drift.",
         "by": "writer"
+      },
+      {
+        "text": "That is the written approval OpenAI requires for research that runs its models.",
+        "for": "What a safety case is.",
+        "by": "reviser"
       }
     ]
   },
@@ -307,6 +372,29 @@
         "text": "However, because the original conversations already contained cues that could prompt the behavior, it is difficult to conclude that the AIs engaged in it spontaneously more often as training progressed.",
         "for": "Caveat about strong cues in replay excerpts.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.cp24.com/news/world/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding/",
+    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+    "publisher": "Reuters (CP24)",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "December 24, 2026",
+        "for": "Publication date.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "OpenAI did not respond to a request for comment on whether the employee involved in the incident faced disciplinary action.",
+        "for": "No answer on disciplinary action.",
+        "by": "reviser"
       }
     ]
   }
