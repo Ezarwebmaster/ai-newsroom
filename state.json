@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-25",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-25-openai-eim1-retrospective-resumes-use",
   "history": [
     {
       "cycle": "2026-11-12",
