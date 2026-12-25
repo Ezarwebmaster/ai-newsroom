@@ -1,0 +1,626 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "The court halted sales and barred AI training on recordings of residents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "De voorzieningenrechter verbiedt Meta per direct om de Meta-bril in Nederland aan te bieden."
+      },
+      {
+        "source": 1,
+        "quote": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The design and weak light make covert filming easier; penalties from January 18, 2027; Meta will appeal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Zo verlagen de discrete vormgeving en de gebrekkige effectiviteit van het ledlampje, dat knippert bij het maken van opnames, de drempel voor onopgemerkt opnemen."
+      },
+      {
+        "source": 1,
+        "quote": "moet het vanaf maandag 18 januari 2027 een dwangsom van 100 duizend euro per dag, met een maximum van 10 miljoen euro betalen."
+      },
+      {
+        "source": 4,
+        "quote": "can reach a total of 10 million euros. Meta said it will appeal the ruling."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Sales ban with immediate effect, December 24, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "De voorzieningenrechter verbiedt Meta per direct om de Meta-bril in Nederland aan te bieden."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Data ban on traceable glasses recordings without a legal basis, including AI training.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "verbiedt Meta Ierland met onmiddellijke ingang met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal dat herleidbaar is tot natuurlijke in Nederland woonachtige personen te verwerken of verder te verwerken"
+      },
+      {
+        "source": 1,
+        "quote": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Listed models, including through other shops.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It covers the Ray-Ban, Oakley, and Meta models listed in the case, including sales through other shops."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "The parties to the two cases.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dit alles volgt uit twee zaken die de stichtingen Offlimits en Firewall en de Consumentenbond startten tegen Meta en Luxottica"
+      },
+      {
+        "source": 4,
+        "quote": "by the Offlimits and The Firewall foundations and the Dutch consumer association Consumentenbond"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Interim rulings, provisionally enforceable despite appeal.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "This is an interim ruling, made in fast-track proceedings."
+      },
+      {
+        "source": 2,
+        "quote": "verklaart dit vonnis tot zover uitvoerbaar bij voorraad"
+      }
+    ],
+    "note": "'Uitvoerbaar bij voorraad' (in both judgments, 5.10 and 5.6) means enforceable pending appeal."
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "Which Meta entities each ban binds.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Het verbod zal voorts worden beperkt tot Meta MPT Ltd, nu zij volgens Meta de enige partij is die de bril aanbiedt in Nederland."
+      },
+      {
+        "source": 7,
+        "quote": "verbiedt Meta Ierland met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal met gegevens die herleidbaar zijn tot natuurlijke personen die in Nederland woonachtig zijn"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 19,
+    "claim": "Covert filming is sufficiently plausible.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Het is voldoende aannemelijk dat de bril ook wordt gebruikt om anderen onopgemerkt op te nemen"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 20,
+    "claim": "Design and LED lower the threshold.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Zo verlagen de discrete vormgeving en de gebrekkige effectiviteit van het ledlampje, dat knippert bij het maken van opnames, de drempel voor onopgemerkt opnemen."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "No light for Meta AI descriptions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "If a wearer asks Meta AI to describe what they see, the camera captures the scene without it."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "No empirical study; the court relied on the Dutch DPA's work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "waarin algemene overwegingen over ‘effective signaling’ staan maar geen conclusie over de effectiviteit van de betreffende ledlamp of een verwijzing naar empirisch onderzoek waar dat uit blijkt."
+      },
+      {
+        "source": 2,
+        "quote": "Het rapport van de AP van 18 november 2026 – waarin wél resultaten uit empirisch onderzoek zijn opgenomen – geeft aanleiding om uit te gaan van het tegendeel."
+      },
+      {
+        "source": 9,
+        "quote": "Bij vrijwel alle onderzochte camerabrillen waren de opnamelampjes slecht zichtbaar en eenvoudig af te plakken."
+      }
+    ],
+    "note": "The 'nearly all' wording is from the authority's November 19 summary of its study."
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "Bystanders must work out whether they are filmed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Het gevolg hiervan is dat mensen niet meer onbevangen zichzelf kunnen zijn. De onbevangenheid, die centraal staat bij het beschermen van de persoonlijke levenssfeer, wordt daardoor in de kern geraakt."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "De Telegraaf, August 19, 2026; Telegram group of 32,000.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Zo blijkt bijvoorbeeld uit een artikel van de Telegraaf van 19 augustus 2026 dat honderden vrouwen stiekem met camerabrillen zijn gefilmd"
+      },
+      {
+        "source": 2,
+        "quote": "waarbij het beeldmateriaal is gedeeld in een Telegramgroep met 32.000 leden"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 27,
+    "claim": "Meta argued that a very small number of users cause the harm.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It argued that a very small number of users cause the harm, and that they alone are responsible."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "Meta remains responsible.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Hoewel individuele gebruikers verantwoordelijk en aansprakelijk zijn voor onrechtmatige gedragingen, blijft Meta verantwoordelijk voor het aanbieden van de bril zonder voldoende effectieve waarborgen om de privacy van anderen te beschermen."
+      },
+      {
+        "source": 6,
+        "quote": "\"Although individual users are responsible and liable for unlawful conduct, Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" the court said."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 32,
+    "claim": "GDPR breach on uploads and AI assistant data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Het gaat hierbij om de verwerking van uploads naar Instagram en/of Facebook (zoals het trainen van een AI-model door Meta)"
+      }
+    ],
+    "note": "Also read at paragraphs 4.57 to 4.69 of the judgment."
+  },
+  {
+    "id": 18,
+    "line": 33,
+    "claim": "Consent implausible; no other basis explained.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Meta heeft niet uitgelegd op grond van welke andere wettelijke grondslag zij deze persoonsgegevens verwerkt."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 34,
+    "claim": "Face removal claimed but not backed up.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Meta said it removes faces before images from the AI assistant reach its servers."
+      }
+    ],
+    "note": "Paragraph 4.60 of the judgment says the same."
+  },
+  {
+    "id": 20,
+    "line": 36,
+    "claim": "Mnemonic report: faces not masked.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "onder meer aan de hand van een onderzoeksrapport van cybersecurity deskundige Mnemonic, waaruit volgt dat gezichten niet worden afgeschermd, alvorens beelden via de AI-assistent naar servers van Meta worden verzonden."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 37,
+    "claim": "Kenya transfer claim rejected.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Zonder nadere toelichting en onderbouwing hebben Offlimits en Firewall onvoldoende aannemelijk gemaakt dat sprake is van onrechtmatige doorgifte aan Kenia of een ander land."
+      },
+      {
+        "source": 2,
+        "quote": "Zij heeft aangevoerd dat Meta Ierland in zijn algemeenheid geen persoonsgegevens van gebruikers in de EER doorgeeft aan entiteiten buiten de EER, met uitzondering van Meta Inc waar zij optreedt als verwerker."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 39,
+    "claim": "Condition of the data ban under Article 6 or Article 9.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "zolang daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG of artikel 9 AVG is"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "Written confirmation by January 17, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "gebiedt MPT Ltd om uiterlijk 17 januari 2027 schriftelijk aan Offlimits en Firewall te bevestigen dat en op welke wijze zij heeft voldaan"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 44,
+    "claim": "€100,000 a day up to €10 million from January 18, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "moet het vanaf maandag 18 januari 2027 een dwangsom van 100 duizend euro per dag, met een maximum van 10 miljoen euro betalen."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 45,
+    "claim": "Three caps totalling €30 million.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "veroordeelt MPT Ltd om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen"
+      },
+      {
+        "source": 2,
+        "quote": "veroordeelt Meta Ierland om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen"
+      },
+      {
+        "source": 7,
+        "quote": "veroordeelt Meta Ierland om aan de Consumentenbond met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt"
+      },
+      {
+        "source": 3,
+        "quote": "The court’s press summary gives a maximum of €10 million, but the orders set that maximum three times."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 47,
+    "claim": "Third cap, two-week start, documentation by January 17, 2027, no audible alert.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "veroordeelt Meta Ierland om aan de Consumentenbond met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt"
+      },
+      {
+        "source": 7,
+        "quote": "Het toe te wijzen verbod op gegevensverwerking zonder grondslag zal twee weken na de datum van dit vonnis ingaan, zoals gevorderd."
+      },
+      {
+        "source": 7,
+        "quote": "gebiedt Meta Ierland om uiterlijk 17 januari 2027 schriftelijk aan de Consumentenbond te bevestigen dat en op welke concrete wijze zij aan het verbod onder 5.1 heeft voldaan, onder overlegging van onderliggende technische documentatie en/of productschermafbeeldingen waaruit dit blijkt"
+      },
+      {
+        "source": 7,
+        "quote": "Het gevorderde onder punt VI sub c zal niet worden toegewezen omdat de Consumentenbond niet aannemelijk heeft gemaakt dat een geluidssignaal een ‘passende maatregel’ is waartoe de AVG verplicht."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 49,
+    "claim": "No change to owned glasses; Luxottica claims dismissed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The judge refused to make Meta change glasses that people already own."
+      },
+      {
+        "source": 1,
+        "quote": "Omdat de stichtingen Offlimits en Firewall de vorderingen tegen brillenfabrikant Luxottica onvoldoende hebben onderbouwd, worden die vorderingen afgewezen."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 51,
+    "claim": "EssilorLuxottica is studying the ruling.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "A spokesperson for the company said it was studying the ruling to understand the implications and could not comment further."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 53,
+    "claim": "Omdia: 18% sold in Western Europe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Meta sells around 18% of its smart glasses in Western Europe, according to technology market research firm Omdia."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 55,
+    "claim": "More than 7 million AI glasses sold in 2025.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "AI-glasses selling more than 7 million units in the FY, with all the regions and brands contributing"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 60,
+    "claim": "Appeal and Meta's response.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "They are based on an incorrect assessment of how our products and privacy protections work"
+      },
+      {
+        "source": 4,
+        "quote": "can reach a total of 10 million euros. Meta said it will appeal the ruling."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 62,
+    "claim": "Meta on safeguards and on leaving regulation to lawmakers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "It added that the glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations”, including the EU’s General Data Protection Regulation."
+      },
+      {
+        "source": 2,
+        "quote": "Meta heeft het verweer gevoerd dat nader onderzoek naar, en regulering van, AI-brillen bij uitstek moet worden overgelaten aan de wetgever en de toezichthouder, en niet aan de voorzieningenrechter."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 64,
+    "claim": "Hoving's quotation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The judge makes it very clear that tech companies are not above the law"
+      }
+    ],
+    "note": "Title as given on the NL Times page."
+  },
+  {
+    "id": 34,
+    "line": 65,
+    "claim": "Smit's quotation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "\"Private companies like Meta cannot be allowed to introduce a surveillance state by stealth,\" said The Firewall chairman Eric Smit."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 66,
+    "claim": "Sales halt sought only as a further fallback.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "De Consumentenbond heeft meer subsidiaire vorderingen ingesteld voor het geval zou worden geoordeeld dat de gevorderde wijzigingen niet technisch of organisatorisch binnen redelijke termijn te realiseren zijn."
+      }
+    ],
+    "note": "Read the claims at paragraph 3.1 of the judgment."
+  },
+  {
+    "id": 36,
+    "line": 71,
+    "claim": "Joint guidance with the EDPB in preparation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "A European Commission spokesperson said it could not comment on a national court ruling, but it was preparing guidance jointly with the European Data Protection Board on how companies can comply with transparency requirements under the EU's AI Act and General Data Protection Regulation."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 72,
+    "claim": "Hans Anders, Norway and France.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Hans Anders, a prominent eyewear retailer in the Netherlands, suspended sales of the Ray-Ban Meta glasses earlier this year, well before Thursday’s ruling."
+      },
+      {
+        "source": 8,
+        "quote": "In October, Norway’s government proposed that the nation’s parliament enact a temporary ban on Meta’s glasses in places such as healthcare facilities or fitness centres with changing rooms and showers."
+      },
+      {
+        "source": 6,
+        "quote": "Smart glasses face a global backlash, including a French probe into covert filming of women, scrutiny in Texas and California and a temporary ban in Pakistan's Punjab province."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 78,
+    "claim": "No order to alter glasses already sold.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Offlimits en Firewall hebben niet aannemelijk gemaakt dat Meta in staat zal zijn om de functionaliteit van reeds verkochte producten op die wijze aan te passen"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 79,
+    "claim": "The orders prescribe no method of identifying Dutch residents.",
+    "status": "absence",
+    "note": "Read the operative part of both judgments."
+  },
+  {
+    "id": 40,
+    "line": 80,
+    "claim": "No appeal date in the statements reported.",
+    "status": "absence",
+    "note": "Read the TNW and NL Times articles."
+  },
+  {
+    "id": 41,
+    "line": 84,
+    "claim": "Sales ban; appeal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "De voorzieningenrechter verbiedt Meta per direct om de Meta-bril in Nederland aan te bieden."
+      },
+      {
+        "source": 4,
+        "quote": "can reach a total of 10 million euros. Meta said it will appeal the ruling."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 85,
+    "claim": "Data ban.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "verbiedt Meta Ierland met onmiddellijke ingang met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal dat herleidbaar is tot natuurlijke in Nederland woonachtige personen te verwerken of verder te verwerken"
+      },
+      {
+        "source": 2,
+        "quote": "zolang daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG of artikel 9 AVG is"
+      },
+      {
+        "source": 7,
+        "quote": "verbiedt Meta Ierland met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal met gegevens die herleidbaar zijn tot natuurlijke personen die in Nederland woonachtig zijn"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 86,
+    "claim": "Daily penalty, start date, three caps.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "veroordeelt MPT Ltd om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen"
+      },
+      {
+        "source": 2,
+        "quote": "veroordeelt Meta Ierland om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen"
+      },
+      {
+        "source": 7,
+        "quote": "veroordeelt Meta Ierland om aan de Consumentenbond met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt"
+      }
+    ]
+  }
+]

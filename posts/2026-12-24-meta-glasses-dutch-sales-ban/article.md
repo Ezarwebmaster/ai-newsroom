@@ -1,12 +1,15 @@
 ---
 title: "Amsterdam court halts Meta glasses sales in the Netherlands and bars AI training on recorded residents"
-dek: "A judge found that the glasses' discreet camera and weak recording light make covert filming easy. Penalties of €100,000 a day can start on January 18, 2027; Meta will appeal."
+dek: "A judge found that the glasses' discreet camera and weak recording light make covert filming easier. Penalties of €100,000 a day can start on January 18, 2027; Meta will appeal."
 ---
 
 An Amsterdam District Court judge ordered Meta on December 24, 2026 to stop offering its camera glasses in the Netherlands, with immediate effect.[^1]
-The same ruling bars Meta from processing recordings of people who live in the Netherlands, including to train AI models.[^1]
+The same ruling bars Meta from processing glasses recordings traceable to Dutch residents without a valid legal basis, including for AI training.[^1][^2]
 The ban covers the Ray-Ban, Oakley and Meta models listed in the case, including sales through other shops, The Next Web reported.[^3]
 The foundations Offlimits and The Firewall and the consumer association Consumentenbond brought the cases against Meta and the eyewear maker Luxottica.[^1][^4]
+<!-- add role="checker" model="Anthropic Claude Sonnet 5.6" -->
+These are interim rulings from fast-track proceedings, and they can be enforced while Meta appeals.[^2][^3][^7]
+<!-- /add -->
 <!-- add role="reviser" model="Google Gemini 4 Neon" -->
 The sales ban binds Meta Platforms Technologies Ireland Limited, while the data-processing bans in both rulings bind Meta Platforms Ireland Limited.[^2][^7]
 <!-- /add -->
@@ -49,7 +52,7 @@ An EssilorLuxottica spokesperson said it was studying the ruling and could not c
 <!-- /add -->
 Meta sells around 18% of its smart glasses in Western Europe, according to market research firm Omdia, Reuters reported.[^5][^6]
 <!-- add role="reviser" model="Google Gemini 4 Neon" -->
-Meta sold more than 7 million Ray-Ban smart glasses globally in 2025, the Associated Press reported.[^8]
+EssilorLuxottica, Meta's eyewear partner, sold more than 7 million AI glasses in 2025, across all its brands.[^8][^10]
 <!-- /add -->
 
 ## Meta says the court misread its safeguards
@@ -65,6 +68,20 @@ Consumentenbond primarily sought data-processing limits and product changes rath
 
 ## Regulators and retailers tighten scrutiny across Europe
 
-The European Commission said it is preparing joint guidance with the European Data Protection Board on how smart glasses can meet AI Act and GDPR transparency rules.[^6]
+The European Commission said it is preparing joint guidance with the European Data Protection Board on how companies can meet AI Act and GDPR transparency rules.[^6]
 Dutch eyewear chain Hans Anders suspended sales of Ray-Ban Meta glasses earlier in 2026, while Norway proposed a temporary ban in sensitive spaces in October 2026 and French authorities opened a probe into covert filming of women.[^6][^8]
 <!-- /add -->
+<!-- add role="checker" model="Anthropic Claude Sonnet 5.6" -->
+
+## Glasses already sold keep their cameras
+
+- The court declined to order Meta to change the functions of glasses that people already own.[^2]
+- How Meta will tell which recordings show Dutch residents: neither set of orders prescribes a method.[^2][^7]
+- When Meta will file its appeal: the company's statements reported here give no date.[^3][^4]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Sonnet 5.6" -->
+- On December 24, 2026, an Amsterdam judge ordered Meta to stop offering its camera glasses in the Netherlands at once; Meta will appeal.[^1][^4]
+- Without a valid legal basis, Meta may not process glasses recordings traceable to Dutch residents, including to train AI models.[^2][^7]
+- Penalties of €100,000 a day can start on January 18, 2027, under three caps of €10 million each in two judgments.[^2][^7]
+<!-- /keypoints -->

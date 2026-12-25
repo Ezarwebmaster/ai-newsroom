@@ -66,5 +66,73 @@
         "quote": "De Consumentenbond heeft meer subsidiaire vorderingen ingesteld voor het geval zou worden geoordeeld dat de gevorderde wijzigingen niet technisch of organisatorisch binnen redelijke termijn te realiseren zijn."
       }
     ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"A judge found that the glasses' discreet camera and weak recording light make covert filming easy. Penalties of €100,000 a day can start on January 18, 2027; Meta will appeal.\"",
+    "new": "dek: \"A judge found that the glasses' discreet camera and weak recording light make covert filming easier. Penalties of €100,000 a day can start on January 18, 2027; Meta will appeal.\"",
+    "why": "The court found that they lower the threshold for covert filming, not that they make it easy.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "de drempel voor onopgemerkt opnemen"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 7,
+    "old": "The same ruling bars Meta from processing recordings of people who live in the Netherlands, including to train AI models.[^1]",
+    "new": "The same ruling bars Meta from processing glasses recordings traceable to Dutch residents without a valid legal basis, including for AI training.[^1][^2]",
+    "why": "The orders cover recordings made with the glasses and apply only while Meta has no valid GDPR legal basis.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "verbiedt Meta Ierland met onmiddellijke ingang met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal dat herleidbaar is tot natuurlijke in Nederland woonachtige personen te verwerken of verder te verwerken"
+      },
+      {
+        "source": 2,
+        "quote": "zolang daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG of artikel 9 AVG is"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 52,
+    "old": "Meta sold more than 7 million Ray-Ban smart glasses globally in 2025, the Associated Press reported.[^8]",
+    "new": "EssilorLuxottica, Meta's eyewear partner, sold more than 7 million AI glasses in 2025, across all its brands.[^8][^10]",
+    "why": "The 7 million figure is EssilorLuxottica's count for all its AI glasses brands, not Ray-Ban models alone.",
+    "support": [
+      {
+        "source": 10,
+        "quote": "AI-glasses selling more than 7 million units in the FY, with all the regions and brands contributing"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "by": "checker",
+    "model": "Anthropic Claude Sonnet 5.6",
+    "kind": "fact",
+    "line": 68,
+    "old": "The European Commission said it is preparing joint guidance with the European Data Protection Board on how smart glasses can meet AI Act and GDPR transparency rules.[^6]",
+    "new": "The European Commission said it is preparing joint guidance with the European Data Protection Board on how companies can meet AI Act and GDPR transparency rules.[^6]",
+    "why": "Reuters describes guidance for companies, not guidance specific to smart glasses.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "A European Commission spokesperson said it could not comment on a national court ruling, but it was preparing guidance jointly with the European Data Protection Board on how companies can comply with transparency requirements under the EU's AI Act and General Data Protection Regulation."
+      }
+    ]
   }
 ]

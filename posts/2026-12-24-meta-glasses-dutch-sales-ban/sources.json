@@ -135,6 +135,21 @@
         "text": "Meta heeft het verweer gevoerd dat nader onderzoek naar, en regulering van, AI-brillen bij uitstek moet worden overgelaten aan de wetgever en de toezichthouder, en niet aan de voorzieningenrechter.",
         "for": "Meta argued in court that regulating AI glasses should be left to lawmakers and regulators.",
         "by": "reviser"
+      },
+      {
+        "text": "verklaart dit vonnis tot zover uitvoerbaar bij voorraad",
+        "for": "The foundations' judgment is provisionally enforceable.",
+        "by": "checker"
+      },
+      {
+        "text": "Offlimits en Firewall hebben niet aannemelijk gemaakt dat Meta in staat zal zijn om de functionaliteit van reeds verkochte producten op die wijze aan te passen",
+        "for": "No order to change glasses already sold.",
+        "by": "checker"
+      },
+      {
+        "text": "verbiedt Meta Ierland met onmiddellijke ingang met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal dat herleidbaar is tot natuurlijke in Nederland woonachtige personen te verwerken of verder te verwerken",
+        "for": "The data ban covers recordings made with the glasses that can be traced to Dutch residents.",
+        "by": "checker"
       }
     ]
   },
@@ -182,6 +197,11 @@
         "text": "The judge refused to make Meta change glasses that people already own.",
         "for": "Glasses already owned are not affected.",
         "by": "writer"
+      },
+      {
+        "text": "This is an interim ruling, made in fast-track proceedings.",
+        "for": "The ruling is interim.",
+        "by": "checker"
       }
     ]
   },
@@ -330,6 +350,11 @@
         "text": "Het gevorderde onder punt VI sub c zal niet worden toegewezen omdat de Consumentenbond niet aannemelijk heeft gemaakt dat een geluidssignaal een ‘passende maatregel’ is waartoe de AVG verplicht.",
         "for": "The court rejected Consumentenbond's request for an audible recording alert.",
         "by": "reviser"
+      },
+      {
+        "text": "verbiedt Meta Ierland met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal met gegevens die herleidbaar zijn tot natuurlijke personen die in Nederland woonachtig zijn",
+        "for": "The Consumentenbond data ban covers traceable recordings made with the glasses.",
+        "by": "checker"
       }
     ]
   },
@@ -379,6 +404,23 @@
         "text": "Bij vrijwel alle onderzochte camerabrillen waren de opnamelampjes slecht zichtbaar en eenvoudig af te plakken.",
         "for": "Dutch DPA finding that recording lights on nearly all tested AI camera glasses were poorly visible and easy to cover.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://live.euronext.com/en/products/equities/company-news/2026-02-11-essilorluxottica-q4fy-2025-results-revenue-growing-184-q4",
+    "title": "EssilorLuxottica: Q4/FY 2025 Results - Revenue growing 18.4% in Q4 and 11.2% in the FY",
+    "publisher": "EssilorLuxottica (release on Euronext)",
+    "kind": "primary",
+    "published": "2026-02-11",
+    "retrieved": "2026-12-25",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "AI-glasses selling more than 7 million units in the FY, with all the regions and brands contributing",
+        "for": "AI glasses units sold in 2025, across brands.",
+        "by": "checker"
       }
     ]
   }

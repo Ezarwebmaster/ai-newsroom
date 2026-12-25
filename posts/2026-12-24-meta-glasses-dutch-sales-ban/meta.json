@@ -15,7 +15,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Title and dek shorten the data ban: it applies only while Meta has no valid GDPR legal basis for the recordings.",
+    "The 'poorly visible' wording comes from the data authority's November 19 summary; the judgment also cites its November 18 report."
+  ],
   "image_brief": null
 }
