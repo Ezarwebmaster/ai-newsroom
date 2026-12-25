@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 13,
+    "old": "Exporting, reexporting or transferring a covered integrated circuit will require a license, and general licenses may not be used to meet that requirement.[^1]",
+    "new": "Exporting, reexporting or transferring a covered or restricted integrated circuit to an entity located or headquartered in a country of concern will require a license, and general licenses may not be used to meet that requirement.[^1]",
+    "why": "The license requirement applies to covered and restricted chips sent to entities located or headquartered in a country of concern, not to every export.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "integrated circuit or a restricted integrated circuit to an entity"
+      },
+      {
+        "source": 1,
+        "quote": "that is located or headquartered in, or the ultimate parent company"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 14,
+    "old": "The Under Secretary must certify to Congress at least 15 days before approving such a license.[^1]",
+    "new": "The Under Secretary must send the license application and proposed license to congressional committees at least 15 days before approving a license for a covered chip.[^1]",
+    "why": "The text requires the application and proposed license to be submitted to committees; the certification is a license condition the applicant provides.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Certification to Congress.--Not fewer than 15 days prior to"
+      },
+      {
+        "source": 1,
+        "quote": "appropriate congressional committees a copy of the license application"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "fact",
+    "line": 16,
+    "old": "Shipments of a covered chip to China and Macau may not exceed 50 percent of the total shipped to customers for end use in the United States.[^1]",
+    "new": "Each such license must carry a certification that shipments of the chip to China and Macau will be not more than 50 percent of those shipped to customers for end use in the United States.[^1]",
+    "why": "The 50 percent limit is a certification attached to each license, not a standalone cap in the statute.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "certification with necessary supporting data submitted as part of"
+      },
+      {
+        "source": 1,
+        "quote": "more than 50 percent of the total covered integrated circuits"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.5",
+    "kind": "style",
+    "line": 39,
+    "old": "NBC News reports that Trump’s decision not to fight Congress over the bill reflects a shift in power, as Democrats prepare to reclaim majorities in the House and Senate next month.[^3]",
+    "new": "NBC News reports that Trump’s decision not to fight Congress over the bill reflects a shift in power, as Democrats prepare to reclaim majorities in the House and Senate in January.[^3]",
+    "why": "A relative date (\"next month\" in a December 24, 2026 report) made absolute."
+  }
+]

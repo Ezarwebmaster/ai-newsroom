@@ -48,6 +48,56 @@
         "text": "integrated circuit product, such as a kill switch or geofencing",
         "for": "No chip-security mechanism may be required if it hinders a chip or is a kill switch or geofencing.",
         "by": "writer"
+      },
+      {
+        "text": "integrated circuit or a restricted integrated circuit to an entity",
+        "for": "The license requirement covers covered and restricted chips sent to an entity.",
+        "by": "reviser"
+      },
+      {
+        "text": "that is located or headquartered in, or the ultimate parent company",
+        "for": "The entity must be located or headquartered in a country of concern.",
+        "by": "reviser"
+      },
+      {
+        "text": "appropriate congressional committees a copy of the license application",
+        "for": "The license application is sent to congressional committees.",
+        "by": "reviser"
+      },
+      {
+        "text": "certification with necessary supporting data submitted as part of",
+        "for": "The license conditions include a certification.",
+        "by": "reviser"
+      },
+      {
+        "text": "the Operating Committee for Export Policy, shall deny all licenses for",
+        "for": "Licenses for restricted chips must be denied.",
+        "by": "reviser"
+      },
+      {
+        "text": "an entity that is located in a country of concern; or",
+        "for": "Denial applies to entities located in a country of concern.",
+        "by": "reviser"
+      },
+      {
+        "text": "comprehensive arms embargo, including the Hong Kong and Macau",
+        "for": "Countries of concern include Hong Kong and Macau.",
+        "by": "reviser"
+      },
+      {
+        "text": "18 months after the date of the enactment of this section, the",
+        "for": "Thresholds can be updated only from 18 months after enactment.",
+        "by": "reviser"
+      },
+      {
+        "text": "In general.--No later than 60 days after the date of the",
+        "for": "The 60-day deadline for remote-access licensing rules.",
+        "by": "reviser"
+      },
+      {
+        "text": "such as through the internet or a cloud computing service, from a",
+        "for": "Access includes access through a cloud computing service.",
+        "by": "reviser"
       }
     ]
   },
@@ -97,6 +147,31 @@
         "text": "If the U.S. does not halt the legislation, “China will respond with resolute countermeasures.”",
         "for": "China's warning of countermeasures if the bill is not halted.",
         "by": "writer"
+      },
+      {
+        "text": "“The chip market is crashing!” Trump wrote in a text message to The Wall Street Journal",
+        "for": "Trump's text message to The Wall Street Journal.",
+        "by": "reviser"
+      },
+      {
+        "text": "The new export rules would “likely cause a large-scale trade war, and worse,” he wrote.",
+        "for": "Trump's warning of a trade war.",
+        "by": "reviser"
+      },
+      {
+        "text": "ASML, the Dutch semiconductor equipment giant at the forefront of this issue, closed down 1.5%.",
+        "for": "ASML's share move.",
+        "by": "reviser"
+      },
+      {
+        "text": "closed just slightly higher Thursday after trimming back earlier gains",
+        "for": "Nvidia's share move.",
+        "by": "reviser"
+      },
+      {
+        "text": "Part of that deal, known as the Busan Agreement, stipulates that the U.S. will not impose new tech restrictions on Beijing.",
+        "for": "The Busan Agreement's tech-restriction clause.",
+        "by": "reviser"
       }
     ]
   },
@@ -151,6 +226,43 @@
         "text": "Trump added that he would use the presidential discretion allowed by the bill to decide which chips could be sold.",
         "for": "Trump's remarks on presidential discretion over which chips can be sold.",
         "by": "writer"
+      },
+      {
+        "text": "China will \"assuredly take resolute countermeasures\" if a US export-control bill is enacted into law, the Chinese Commerce Ministry said on Friday.",
+        "for": "China's Commerce Ministry statement of December 25, 2026.",
+        "by": "reviser"
+      },
+      {
+        "text": "Reuters reported on Wednesday that China was considering broad new controls on exports of rare earth minerals, including an outright ban, if Trump signs the legislation into law.",
+        "for": "Reuters report on possible rare earth controls.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+    "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+    "publisher": "ABC News",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-25",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "It was just delivered, but I'll be reading it tonight. I'll be reading it on, shortly before Christmas, and you know I'll sign it.",
+        "for": "Trump says the bill was just delivered and he will sign it.",
+        "by": "reviser"
+      },
+      {
+        "text": "But a lot of the details are up to the president. You know that it says up to the president,",
+        "for": "Trump on presidential discretion.",
+        "by": "reviser"
+      },
+      {
+        "text": "which would include Nvidia's advanced Blackwell chips, and \"covered,\" which includes the older Nvidia H200 chips.",
+        "for": "Blackwell in the restricted tier, H200 in the covered tier.",
+        "by": "reviser"
       }
     ]
   }
