@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+    "title": "S. 6088 — Export Controls Modernization Act of 2026 (Enrolled Bill, full text)",
+    "publisher": "U.S. Government Publishing Office (GovInfo)",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "units with a total processing performance of 21,000 or more or",
+        "for": "Threshold for a restricted integrated circuit: total processing performance.",
+        "by": "writer"
+      },
+      {
+        "text": "a total DRAM bandwidth of 6,500 gigabytes per second or more.",
+        "for": "Threshold for a restricted integrated circuit: DRAM bandwidth.",
+        "by": "writer"
+      },
+      {
+        "text": "Certification to Congress.--Not fewer than 15 days prior to",
+        "for": "The 15-day notice to Congress before a license is approved.",
+        "by": "writer"
+      },
+      {
+        "text": "more than 50 percent of the total covered integrated circuits",
+        "for": "The 50 percent cap on shipments to China and Macau.",
+        "by": "writer"
+      },
+      {
+        "text": "(A) by striking ``$300,000'' and inserting ``$1,200,000''; and",
+        "for": "Civil penalty cap raised from $300,000 to $1,200,000.",
+        "by": "writer"
+      },
+      {
+        "text": "entertained if commenced later than 10 years after the date of",
+        "for": "The 10-year limitations period for civil enforcement.",
+        "by": "writer"
+      },
+      {
+        "text": "or after the date of the enactment of this Act.",
+        "for": "The higher penalty applies to violations committed on or after enactment.",
+        "by": "writer"
+      },
+      {
+        "text": "integrated circuit product, such as a kill switch or geofencing",
+        "for": "No chip-security mechanism may be required if it hinders a chip or is a kill switch or geofencing.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+    "title": "S. 6088 (ENR) - Export Controls Modernization Act of 2026 (GovInfo content details)",
+    "publisher": "U.S. Government Publishing Office (GovInfo)",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "S. 6088 (ENR) - Export Controls Modernization Act of 2026",
+        "for": "Identifies the enrolled bill: S. 6088, Export Controls Modernization Act of 2026.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+    "title": "Trump will sign sweeping export controls bill despite reservations",
+    "publisher": "NBC News",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News by phone from Florida. “I’m not going to do a veto.”",
+        "for": "Trump's statement that he will sign the bill, despite his reservations.",
+        "by": "writer"
+      },
+      {
+        "text": "Trump said he would sign the legislation “soon, as it gets sent to me.”",
+        "for": "Trump's timing for signing the bill once it reaches him.",
+        "by": "writer"
+      },
+      {
+        "text": "Trump told reporters that “we want to guard our elite chips, but other chips we want to sell.”",
+        "for": "Trump's distinction between elite chips and other chips.",
+        "by": "writer"
+      },
+      {
+        "text": "If the U.S. does not halt the legislation, “China will respond with resolute countermeasures.”",
+        "for": "China's warning of countermeasures if the bill is not halted.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+    "publisher": "Al Jazeera",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The bill keeps a ban on exports of Nvidia’s Blackwell chips and similarly powerful processors to China for at least 18 months.",
+        "for": "Al Jazeera's description of the export ban kept by the bill.",
+        "by": "writer"
+      },
+      {
+        "text": "The House then approved it 331-0 on Monday.",
+        "for": "The House vote of 331-0 on Monday, after the Senate passed the bill.",
+        "by": "writer"
+      },
+      {
+        "text": "to extend a trade truce by six months, to July 10",
+        "for": "The six-month extension of the trade truce to July 10.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.jpost.com/business-and-innovation/article-919360",
+    "title": "China threatens retaliation over US bill restricting access to Nvidia AI chips",
+    "publisher": "The Jerusalem Post (Reuters)",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The Senate passed the bill by unanimous consent on Sunday, and the House of Representatives approved it 331-0 the following day, sending it to Trump.",
+        "for": "The Senate and House passage dates, and the bill being sent to Trump.",
+        "by": "writer"
+      },
+      {
+        "text": "a serious departure from the common understanding between the two Presidents",
+        "for": "China's Foreign Ministry statement on the bill.",
+        "by": "writer"
+      },
+      {
+        "text": "Trump added that he would use the presidential discretion allowed by the bill to decide which chips could be sold.",
+        "for": "Trump's remarks on presidential discretion over which chips can be sold.",
+        "by": "writer"
+      }
+    ]
+  }
+]
