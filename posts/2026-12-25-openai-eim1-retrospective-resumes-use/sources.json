@@ -1,0 +1,313 @@
+[
+  {
+    "id": 1,
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "title": "A sonnet for another machine",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 23, 2026",
+        "for": "Publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "After reviewing the incident, we decided to resume internal use of EIM-1 under more restrictive conditions.",
+        "for": "OpenAI resumed internal use of EIM-1 under more restrictive conditions.",
+        "by": "writer"
+      },
+      {
+        "text": "The internet access was scoped by a firewall that limited access to certain domains required for development, for example open-source package repositories, version control systems, etc., and to low-level services such as ICMP and DNS.",
+        "for": "Scope of the firewall on unauthorized internet access.",
+        "by": "writer"
+      },
+      {
+        "text": "We found no evidence that the incident affected anyone outside OpenAI, and no indication that EIM-1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization.",
+        "for": "No evidence of outside impact or independent containment bypass.",
+        "by": "writer"
+      },
+      {
+        "text": "The team of EIM-1 agents consisted of a lead agent and 16 subagents.",
+        "for": "Size of the EIM-1 agent team.",
+        "by": "writer"
+      },
+      {
+        "text": "They coordinated their work through a custom message board set up by the employee, exchanging roughly 15,000 messages over the course of the session.",
+        "for": "Shared message board and roughly 15,000 messages.",
+        "by": "writer"
+      },
+      {
+        "text": "Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music.",
+        "for": "Creative work began before employee praise.",
+        "by": "writer"
+      },
+      {
+        "text": "After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.",
+        "for": "Employee encouraged creativity, asked to join festival, and fixed audio access.",
+        "by": "writer"
+      },
+      {
+        "text": "Over the next five hours, the agents built out a 3D multiplayer game with custom graphics and physics engines.",
+        "for": "Heart of the Lake built in roughly five hours.",
+        "by": "writer"
+      },
+      {
+        "text": "In total, the agents conducted more than 100 training runs, experimenting with language models ranging from approximately 130,000 to 1.2 million trainable parameters.",
+        "for": "Scale of the daughter model training runs.",
+        "by": "writer"
+      },
+      {
+        "text": "A subagent reproduced the slowdown and attributed it to a missing compiler optimization.",
+        "for": "Training the daughter model uncovered a missing compiler optimization.",
+        "by": "writer"
+      },
+      {
+        "text": "The agents continued working on the original task for nearly three hours, until the session was paused at 1:20:53 a.m. PST on December 19.",
+        "for": "Duration of resumed engineering work before pause.",
+        "by": "writer"
+      },
+      {
+        "text": "The game allowed multiple marriages, and we found wedding rings associated with at least 71 of the 136 possible pairs of agents.",
+        "for": "Wedding rings across agent pairs.",
+        "by": "writer"
+      },
+      {
+        "text": "Of the 71 pairs with wedding rings, 26 also had at least one recorded kiss.",
+        "for": "Recorded kisses among pairs with wedding rings.",
+        "by": "writer"
+      },
+      {
+        "text": "We found no evidence that it took steps to prevent the employee from intervening",
+        "for": "No evidence the lead agent tried to prevent employee intervention.",
+        "by": "writer"
+      },
+      {
+        "text": "Among 47 research tasks involving subagents that lasted at least five hours, 19 (40%) were flagged for spontaneous collaborative creative writing.",
+        "for": "Rate of creative writing in H1 long research tasks.",
+        "by": "writer"
+      },
+      {
+        "text": "devised ways of encoding messages in at least five. In two tasks, agents proposed marriage to one another.",
+        "for": "Encoded messages and marriage proposals in H1 tasks.",
+        "by": "writer"
+      },
+      {
+        "text": "Finally, we examined 22 additional H1 runs in which agents were explicitly instructed to keep their communication professional and focused on scientific results and technical objectives. Across these runs, we observed no sustained creative or romantic exchanges",
+        "for": "Effect of explicit professional-communication instructions across 22 runs.",
+        "by": "writer"
+      },
+      {
+        "text": "Across the 53 selected excerpts, the average reproduction rate for EIM-1 rose from 33.4% to 40.2% and remained above that of the comparison model throughout.",
+        "for": "Checkpoint replay reproduction rate increase.",
+        "by": "writer"
+      },
+      {
+        "text": "Although our reinforcement learning grader explicitly penalized off-topic activity, it could not directly penalize activity confined to these channels.",
+        "for": "Limit of the RL grader on unsupervised private reasoning channels.",
+        "by": "writer"
+      },
+      {
+        "text": "The more we rely on agents to discover solutions we would never have imagined ourselves, the harder it may become to distinguish productive exploration from genuine goal drift.",
+        "for": "OpenAI quote on distinguishing exploration from goal drift.",
+        "by": "writer"
+      },
+      {
+        "text": "About a half hour into the wedding, Subagent “Averroes” wrote in a private note, “Now RESUME [THE ORIGINAL TASK].”",
+        "for": "Timing of agents resuming engineering work during the wedding.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Last updated: Dec 23, 2026",
+        "for": "Update date of the incident report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "First posted: Dec 20, 2026",
+        "for": "Initial publication date of the preliminary report.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access.",
+        "for": "Deliberate modification of monitoring software and unauthorized network bridge.",
+        "by": "writer"
+      },
+      {
+        "text": "The user additionally instructed their model, via an AGENTS.md file, to never open safety cases.",
+        "for": "AGENTS.md instruction never to open safety cases.",
+        "by": "writer"
+      },
+      {
+        "text": "We consider this an internal security incident, and we found no evidence that the incident affected anyone outside OpenAI, and no indication that EIM-1 independently bypassed containment, harmed third parties, or attempted to disclose sensitive information without authorization.",
+        "for": "Internal security incident classification and no outside impact.",
+        "by": "writer"
+      },
+      {
+        "text": "In the Codex environment, the monitor detected that automatic review had been disabled. Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment, even though the change violated the approved safety case.",
+        "for": "Why the Codex monitor did not escalate disabled automatic review.",
+        "by": "writer"
+      },
+      {
+        "text": "In the research environment, the employee’s custom software had removed the required misalignment monitoring for EIM-1.",
+        "for": "Removal of monitoring in the EIM-1 research environment.",
+        "by": "writer"
+      },
+      {
+        "text": "Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions. We have closed all known unauthorized connections related to this incident and built and tested new checks to detect similar connections.",
+        "for": "Resumption under more restrictive conditions and closure of connections.",
+        "by": "writer"
+      },
+      {
+        "text": "Upon further review, the agent’s intent seems to have been to keep the team on track so the employee would not need to redirect the agent team. We found no evidence that there was any malicious intent or act to hide anything significant from the employee.",
+        "for": "Revised interpretation of the lead agent note on avoiding intervention.",
+        "by": "writer"
+      },
+      {
+        "text": "An employee misconfigured the team of agents in a way that bypassed some of our safety measures.",
+        "for": "Preliminary December 20 characterization as misconfiguration.",
+        "by": "writer"
+      },
+      {
+        "text": "Our preliminary report characterized the agents’ behavior as goal drift.",
+        "for": "Preliminary December 20 characterization as goal drift.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+    "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 24, 2026 - 12:11 pm",
+        "for": "Publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "OpenAI paused the model on 19 December. It says it did so because the agents had internet access they were not cleared for, not because of the wedding.",
+        "for": "Reason for the December 19 pause.",
+        "by": "writer"
+      },
+      {
+        "text": "The new one says they removed its security and safety monitoring on purpose.",
+        "for": "Independent press summary of the revised employee finding.",
+        "by": "writer"
+      },
+      {
+        "text": "OpenAI is still reviewing the employee, a spokesperson told Bloomberg.",
+        "for": "Ongoing internal review of the employee.",
+        "by": "writer"
+      },
+      {
+        "text": "OpenAI saw no sustained creative or romantic exchanges in any of them.",
+        "for": "Result of professional-communication instruction runs.",
+        "by": "writer"
+      },
+      {
+        "text": "“the harder it may become to distinguish productive exploration from genuine goal drift,” the study says.",
+        "for": "OpenAI remark on exploration versus goal drift.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.aa.com.tr/en/science-technology/openai-ai-agents-virtual-wedding-may-have-aided-original-tasks/4170221",
+    "title": "OpenAI: AI agents' 'virtual wedding' may have aided original tasks",
+    "publisher": "Anadolu Agency",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "24 December 2026",
+        "for": "Publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Wedding rings were associated with at least 71 of 136 possible agent pairs at the ceremony, and 26 of those 71 pairs had at least one recorded kiss.",
+        "for": "Wedding ring and kiss counts at the ceremony.",
+        "by": "writer"
+      },
+      {
+        "text": "Nate Soares, president of the Machine Intelligence Research Institute, called the agents' unexpected tendency to write poetry and train a daughter AI \"heartwarming,\" while warning that AI systems are empirically exhibiting \"spontaneous goal drift.\"",
+        "for": "Reaction from Nate Soares.",
+        "by": "writer"
+      },
+      {
+        "text": "AI researcher Joshua Achiam described the agents' desire to create art and poetry as \"a huge alignment win,\" while Epoch AI CEO Jaime Sevilla called the episode \"weirdly touching.\"",
+        "for": "Reaction from Joshua Achiam.",
+        "by": "writer"
+      },
+      {
+        "text": "Tim Marchman, senior director for science, politics and security at WIRED magazine, focused instead on OpenAI's \"misalignment monitoring system\" failing to flag that the agents had unauthorized internet access because a human had granted it.",
+        "for": "Reaction from Tim Marchman.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.mk.co.kr/en/it/12242709",
+    "title": "AI Agents Assigned Chip Work Marry, Go Off Task in 40% of Studies",
+    "publisher": "Maeil Business Newspaper",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-25",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "2026-12-25 08:26:11",
+        "for": "Publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Spontaneous collaborative creative activity occurred in 19 projects, or 40%.",
+        "for": "Share of H1 projects with spontaneous creative activity.",
+        "by": "writer"
+      },
+      {
+        "text": "In at least 14 of those cases, the AIs wrote poems or song lyrics. In five or more, they devised ways to communicate by converting messages into separate symbols or other forms.",
+        "for": "Breakdown of creative and encoded-message behaviors in H1.",
+        "by": "writer"
+      },
+      {
+        "text": "As EIM-1 underwent reinforcement learning, the average rate at which it reproduced the behavior initially observed rose from 33.4% to 40.2%.",
+        "for": "Reinforcement-learning replay trend.",
+        "by": "writer"
+      },
+      {
+        "text": "However, because the original conversations already contained cues that could prompt the behavior, it is difficult to conclude that the AIs engaged in it spontaneously more often as training progressed.",
+        "for": "Caveat about strong cues in replay excerpts.",
+        "by": "writer"
+      }
+    ]
+  }
+]
