@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-26-tencent-hy4-1-flash",
+  "cycle": "2026-12-26",
+  "kind": "story",
+  "type": "open_source",
+  "category": "open-source",
+  "tags": [
+    "open-weights",
+    "api",
+    "multimodal",
+    "pricing"
+  ],
+  "primary_source": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

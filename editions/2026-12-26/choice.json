@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-26",
+  "model": "OpenAI GPT-6.3 Astra",
+  "picked": 1,
+  "why": "Tencent Cloud now sends existing hy4-flash requests to Hy4.1 flash at the same price. Developers have a reason to retest their applications even if they changed no code. Tencent also released the weights for teams that run the model themselves. The Beijing News covered pricing, and Zhidx tested how well the model edited slides using red marks on screenshots.",
+  "trend": [
+    {
+      "url": "https://www.bjnews.com.cn/detail/1798092844129732.html",
+      "publisher": "The Beijing News",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://zhidx.com/p/623438.html",
+      "publisher": "Zhidx",
+      "published": "2026-12-24"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Elephantech closed its round, but overseas factories are still testing the process for mass production. A customer adopting it for AI server boards would warrant another look."
+    },
+    {
+      "n": 3,
+      "why": "OpenAI’s job posting asks the new head to establish teaching locations and develop courses. It gives no opening date for the academy."
+    }
+  ]
+}
