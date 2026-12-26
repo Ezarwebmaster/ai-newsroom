@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "title": "Hy4.1 flash",
+    "publisher": "Tencent Hunyuan",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens.",
+        "for": "Model inputs and context.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://cloud.tencent.com/announce/detail/2636",
+    "title": "Hy4 flash model upgrade notice",
+    "publisher": "Tencent Cloud",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "模型 ID 不变：升级后，API 请求中的 model 参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。",
+        "for": "Model identifier and routing.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+    "title": "Hy4.1 flash: Tencent open-weights a MoE model",
+    "publisher": "Neural Brew",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The weights are released under the Tencent Hy License 1.0",
+        "for": "License.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://felloai.com/tencent-hy4-flash/",
+    "title": "Hy4.1 Flash: Is Tencent’s Free Open Model Good?",
+    "publisher": "Fello AI",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The token price stayed flat, but Arena's typical cost per task went from $0.03 to $0.06.",
+        "for": "Cost per task.",
+        "by": "writer"
+      }
+    ]
+  }
+]
