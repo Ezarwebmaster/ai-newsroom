@@ -16,6 +16,10 @@ Tencent released standard and quantized INT4 weights, giving developers an optio
 Neural Brew reports that the API price remains $0.07 per million input tokens and $0.281 per million output tokens, matching the previous model.[^3]
 Fello AI notes that the same token price does not necessarily mean the same cost for a completed task: it reports a median of $0.06 for the new model versus $0.03 for its predecessor in Arena data.[^4]
 Those task figures reflect a particular set of measured tasks, not a guarantee of a customer's bill.
+<!-- add role="checker" model="Anthropic Claude Opus 5.6" -->
+In Arena data cited by Fello AI, output rose from 26,900 tokens per task with Hy4 flash to 36,100 with its successor.[^4]
+Tencent's WorkBuddy app advertises a different result, "30%+ fewer tokens", a figure that comes from beta users' feedback rather than a benchmark, according to Fello AI.[^4]
+<!-- /add -->
 
 ## Office work and computer use
 
@@ -33,6 +37,11 @@ Fello AI reports that Arena ranks the model sixth among open models for coding.[
 Fello AI notes that the $0.06 cost per task is the cost across all of Arena's tasks.[^4]
 Fello AI reports that two hosts on OpenRouter were below the list price on December 25, 2026.[^4]
 <!-- /add -->
+<!-- add role="checker" model="Anthropic Claude Opus 5.6" -->
+
+Arena's own pages put a margin of 37 points on the new model's score and 15 on Hy4 flash's 1,057, so the two ranges overlap slightly.[^6][^7]
+For coding tasks alone, Arena lists a median cost of $0.10 per task, Fello AI reports.[^4]
+<!-- /add -->
 
 ## Weights with conditions for large providers
 
@@ -44,3 +53,18 @@ Tencent's license text sets the same two thresholds in Section 10.2: aggregate w
 Section 10.3 exempts internal use only while neither the model, its derivatives nor their outputs are made available to third parties.[^5]
 <!-- /add -->
 Tencent's repository provides deployment guidance for vLLM and SGLang, alongside links to model weights.[^1]
+<!-- add role="checker" model="Anthropic Claude Opus 5.6" -->
+Its sample commands for both split even the INT4 version across eight GPUs.[^1][^3]
+
+## No opt-out listed, and little testing outside Arena
+
+- Tencent Cloud's notice mentions no opt-out, and the price list shows only Hy4.1 flash under the `hy4-flash` name.[^2][^4]
+- The OSWorld 2.1 result had not been independently replicated when Neural Brew published on December 24, 2026.[^3]
+- Artificial Analysis had not scored the model by December 25, 2026, according to Fello AI.[^4]
+<!-- /add -->
+
+<!-- keypoints model="Anthropic Claude Opus 5.6" -->
+- Tencent released Hy4.1 flash's weights on December 24, 2026, and Tencent Cloud now serves the model under the existing `hy4-flash` ID with billing unchanged.[^2][^3]
+- Arena ranks it seventh among open models for agent work, but its median cost per task doubled to $0.06 at the same token prices.[^3][^4]
+- The weights carry Tencent's own license: large providers offering remote access need separate written permission, while strictly internal use is exempt.[^3][^5]
+<!-- /keypoints -->

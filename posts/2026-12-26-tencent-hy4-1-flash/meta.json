@@ -16,7 +16,11 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Performance gains, including the 74.9% on OSWorld 2.1, are Tencent's own figures; the text attributes them.",
+    "Arena rankings are early (margin of 37 points) and will move; Arena's pages open in a browser but show automated captures a robot check.",
+    "Tencent Cloud's notice loads blank in the capture tool's headless Chrome; its three quotations were read word for word in a normal browser and need a manual capture."
+  ],
   "image_brief": null
 }

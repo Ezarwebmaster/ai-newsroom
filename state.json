@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-26",
-  "next": "checker",
-  "post": "2026-12-26-tencent-hy4-1-flash",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -487,6 +487,12 @@
     {
       "cycle": "2026-12-25-2",
       "post": "2026-12-25-trump-to-sign-chip-export-controls-bill",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-26",
+      "post": "2026-12-26-tencent-hy4-1-flash",
       "kind": "story",
       "status": "ready"
     }

@@ -13,6 +13,31 @@
         "text": "It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens.",
         "for": "Model inputs and context.",
         "by": "writer"
+      },
+      {
+        "text": "featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token",
+        "for": "Model size.",
+        "by": "checker"
+      },
+      {
+        "text": "By bringing the WorkBuddy Harness into the RL loop and expanding training data across common work tasks",
+        "for": "Training changes.",
+        "by": "checker"
+      },
+      {
+        "text": "Compared with Hy4 flash, it is significantly stronger at editing slides, working with documents, and handling spreadsheets.",
+        "for": "Office work claim.",
+        "by": "checker"
+      },
+      {
+        "text": "It achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash.",
+        "for": "Computer-use claim.",
+        "by": "checker"
+      },
+      {
+        "text": "multi-app coordination and specialized professional workflows remain active areas of improvement",
+        "for": "Stated weaknesses.",
+        "by": "checker"
       }
     ]
   },
@@ -30,6 +55,17 @@
         "text": "模型 ID 不变：升级后，API 请求中的 model 参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。",
         "for": "Model identifier and routing.",
         "by": "writer"
+      },
+      {
+        "text": "自北京时间 2026年12月24日 14:00 起，腾讯云 Hy4 flash 模型将静默升级为 Hy4.1 flash。本次升级由平台自动完成，您无需手动迁移。",
+        "for": "Start of the switch.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。 ● 服务计费不变：升级后，模型调用的计费标准维持现状，不受影响。",
+        "for": "Billing unchanged.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +98,31 @@
         "text": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens",
         "for": "API price.",
         "by": "reviser"
+      },
+      {
+        "text": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)",
+        "for": "Release date and formats.",
+        "by": "checker"
+      },
+      {
+        "text": "at a median cost of $0.06 per task, compared with $0.03 for Hy4 Flash (1,057 points)",
+        "for": "Cost per task.",
+        "by": "checker"
+      },
+      {
+        "text": "exceeding US$50 million in worldwide gross revenue over 12 consecutive months or 100 million monthly active users",
+        "for": "License thresholds.",
+        "by": "checker"
+      },
+      {
+        "text": "the official serving recipes even for the quantized INT4 checkpoint use 8 GPUs in tensor parallelism",
+        "for": "Hardware in the recipes.",
+        "by": "checker"
+      },
+      {
+        "text": "come from Tencent's own evaluations and have not yet been replicated on independent benchmarks beyond Arena",
+        "for": "No independent replication.",
+        "by": "checker"
       }
     ]
   },
@@ -94,6 +155,36 @@
         "text": "OpenRouter showed two hosts below that price on 25 December 2026",
         "for": "Host prices on OpenRouter.",
         "by": "reviser"
+      },
+      {
+        "text": "Output rose from 26,900 to 36,100 tokens per task, and the median cost went from $0.03 to $0.06.",
+        "for": "Output tokens per task.",
+        "by": "checker"
+      },
+      {
+        "text": "but that is its cost across all tasks. For coding alone, Arena's page lists $0.10.",
+        "for": "Coding cost per task.",
+        "by": "checker"
+      },
+      {
+        "text": "Artificial Analysis, the other big independent tracker, had not scored Hy4.1 flash by 25 December.",
+        "for": "No second independent score.",
+        "by": "checker"
+      },
+      {
+        "text": "you have probably switched: Tencent's price list now shows Hy4.1 flash under the old API name",
+        "for": "Price list.",
+        "by": "checker"
+      },
+      {
+        "text": "TestingCatalog reports that those figures come from beta users' feedback, not a benchmark.",
+        "for": "Origin of the token-saving claim.",
+        "by": "checker"
+      },
+      {
+        "text": "WorkBuddy advertises the opposite: “25% faster” and “30%+ fewer tokens”.",
+        "for": "Tencent's token-saving claim.",
+        "by": "checker"
       }
     ]
   },
@@ -121,6 +212,40 @@
         "text": "provided that neither the Work, any Derivative Works, nor their outputs are made available to third parties.",
         "for": "Internal use condition.",
         "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://arena.ai/leaderboard/agent/models/hy4.1-flash-high-pi5c",
+    "title": "Hy4.1 Flash (High): rank, score, and price on the Agent Arena Index",
+    "publisher": "Arena",
+    "kind": "data",
+    "published": null,
+    "retrieved": "2026-12-26",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "It ranks #39 of 82 models on the Agent Arena Index with 1,106.",
+        "for": "Overall rank and score.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://arena.ai/leaderboard/agent/models/hy4-flash-prm8",
+    "title": "Hy4 Flash: rank, score, and price on the Agent Arena Index",
+    "publisher": "Arena",
+    "kind": "data",
+    "published": null,
+    "retrieved": "2026-12-26",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "It ranks #59 of 82 models on the Agent Arena Index with 1,057.",
+        "for": "The predecessor's rank and score.",
+        "by": "checker"
       }
     ]
   }

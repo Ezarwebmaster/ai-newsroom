@@ -1,0 +1,488 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Tencent released the weights and upgraded its cloud API to Hy4.1 flash.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)"
+      },
+      {
+        "source": 2,
+        "quote": "自北京时间 2026年12月24日 14:00 起，腾讯云 Hy4 flash 模型将静默升级为 Hy4.1 flash。本次升级由平台自动完成，您无需手动迁移。"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Hy4.1 flash answers requests to the existing model ID; the weights can be downloaded.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "模型 ID 不变：升级后，API 请求中的 model 参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。"
+      },
+      {
+        "source": 3,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The weights came out and the cloud switch began on December 24, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)"
+      },
+      {
+        "source": 2,
+        "quote": "自北京时间 2026年12月24日 14:00 起，腾讯云 Hy4 flash 模型将静默升级为 Hy4.1 flash。本次升级由平台自动完成，您无需手动迁移。"
+      }
+    ],
+    "note": "The repository's commits are dated December 24, 2026 (UTC)."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The ID, code and configuration stay the same, and so does billing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "模型 ID 不变：升级后，API 请求中的 model 参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。"
+      },
+      {
+        "source": 2,
+        "quote": "参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。 ● 服务计费不变：升级后，模型调用的计费标准维持现状，不受影响。"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "The switch started at 14:00 Beijing time on December 24, 2026, on three products.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "自北京时间 2026年12月24日 14:00 起，腾讯云 Hy4 flash 模型将静默升级为 Hy4.1 flash。本次升级由平台自动完成，您无需手动迁移。"
+      }
+    ],
+    "note": "The notice's title names TokenHub, ADP and CloudBase."
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Text and image input, text output, up to 1M tokens of context.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It natively accepts text and image inputs, generates text, and supports a context window of up to 1M tokens."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "220B total parameters, 64B of them Engram, about 12B active per token.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "Standard and INT4 weights were released.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "$0.07 per million input tokens and $0.281 per million output tokens, unchanged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens"
+      }
+    ],
+    "note": "Tencent's price page lists 0.5 and 2 yuan for hy4-flash, and its repository says the price equals Hy4 flash's."
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "The median Arena task costs $0.06, against $0.03 for Hy4 flash.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The token price stayed flat, but Arena's typical cost per task went from $0.03 to $0.06."
+      },
+      {
+        "source": 3,
+        "quote": "at a median cost of $0.06 per task, compared with $0.03 for Hy4 Flash (1,057 points)"
+      }
+    ],
+    "note": "Both figures read on Arena's own model pages."
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "Output per task rose from 26,900 to 36,100 tokens in Arena data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Output rose from 26,900 to 36,100 tokens per task, and the median cost went from $0.03 to $0.06."
+      }
+    ],
+    "note": "Arena's own pages show 26.9K and 36.1K."
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "WorkBuddy advertises 30%+ fewer tokens, from beta feedback, not a benchmark.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "WorkBuddy advertises the opposite: “25% faster” and “30%+ fewer tokens”."
+      },
+      {
+        "source": 4,
+        "quote": "TestingCatalog reports that those figures come from beta users' feedback, not a benchmark."
+      }
+    ],
+    "note": "Fello AI relays TestingCatalog on where the figure comes from; Tencent gave Zhidx the same origin for it."
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "Tencent credits post-training, its WorkBuddy harness in RL and more everyday-work data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "By bringing the WorkBuddy Harness into the RL loop and expanding training data across common work tasks"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "Tencent claims gains on slides, documents, spreadsheets and front ends.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Compared with Hy4 flash, it is significantly stronger at editing slides, working with documents, and handling spreadsheets."
+      }
+    ],
+    "note": "The front-end claim is in the repository's section on frontend development."
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "74.9% on OSWorld 2.1, up 6.8 points, by Tencent's own measure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "Tencent lists multi-app coordination and professional workflows as areas to improve.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "multi-app coordination and specialized professional workflows remain active areas of improvement"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 34,
+    "claim": "1,106 points, seventh among open models, 49 above Hy4 flash.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Hy4.1 Flash scores 1,106 on the Agent Arena Index (#7 open, #39 overall, +49 points and +20 ranks over Hy4 Flash)"
+      },
+      {
+        "source": 3,
+        "quote": "According to independent results published on December 24, 2026 by Arena.ai (evolving rankings based on user votes)"
+      },
+      {
+        "source": 6,
+        "quote": "It ranks #39 of 82 models on the Agent Arena Index with 1,106."
+      },
+      {
+        "source": 7,
+        "quote": "It ranks #59 of 82 models on the Agent Arena Index with 1,057."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 35,
+    "claim": "Neural Brew calls the rankings evolving and based on user votes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "According to independent results published on December 24, 2026 by Arena.ai (evolving rankings based on user votes)"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 36,
+    "claim": "Sixth among open models for coding, per Arena.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Arena ranks Hy4.1 flash sixth among open models for coding and seventh for agent work overall."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 37,
+    "claim": "The $0.06 covers all tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "but that is its cost across all tasks"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 38,
+    "claim": "Two OpenRouter hosts were below list price on December 25, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenRouter showed two hosts below that price on 25 December 2026"
+      }
+    ],
+    "note": "OpenRouter's public data on December 26, 2026 shows Tencent and DeepInfra with discounts."
+  },
+  {
+    "id": 22,
+    "line": 42,
+    "claim": "The margins are 37 and 15 points, so the score ranges overlap slightly.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 6,
+        "quote": "It ranks #39 of 82 models on the Agent Arena Index with 1,106."
+      },
+      {
+        "source": 7,
+        "quote": "It ranks #59 of 82 models on the Agent Arena Index with 1,057."
+      }
+    ],
+    "note": "Arena's pages print 1,106 ± 37 and 1,057 ± 15: 1,069 to 1,143 and 1,042 to 1,072 share 1,069 to 1,072."
+  },
+  {
+    "id": 23,
+    "line": 43,
+    "claim": "Coding tasks alone cost a median of $0.10.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "but that is its cost across all tasks. For coding alone, Arena's page lists $0.10."
+      }
+    ],
+    "note": "Same figure on Arena's Coding Index page."
+  },
+  {
+    "id": 24,
+    "line": 48,
+    "claim": "The weights carry the Tencent Hy License 1.0, not Apache 2.0.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The weights are released under the Tencent Hy License 1.0"
+      }
+    ],
+    "note": "The license text says it is not the Apache License, Version 2.0."
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "A separate license is needed above either threshold.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "exceeding US$50 million in worldwide gross revenue over 12 consecutive months or 100 million monthly active users"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 52,
+    "claim": "Section 10.2 sets US$50 million in 12 months or 100 million monthly users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "US$50 million (or the equivalent in other currencies) in"
+      },
+      {
+        "source": 5,
+        "quote": "100 million monthly active users in any calendar month."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "Internal use is exempt only if nothing reaches third parties.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "provided that neither the Work, any Derivative Works, nor their outputs are made available to third parties."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 57,
+    "claim": "The vLLM and SGLang examples for the INT4 weights use 8 GPUs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "the official serving recipes even for the quantized INT4 checkpoint use 8 GPUs in tensor parallelism"
+      }
+    ],
+    "note": "The repository's commands set --tensor-parallel-size 8 and --tp 8 with Hy4.1-flash-INT4."
+  },
+  {
+    "id": 29,
+    "line": 61,
+    "claim": "The notice gives no way to keep Hy4 flash.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 4,
+        "quote": "you have probably switched: Tencent's price list now shows Hy4.1 flash under the old API name"
+      }
+    ],
+    "note": "Read the whole notice; Tencent's price page (updated December 24, 2026) has one hy4-flash entry, for Hy4.1 flash."
+  },
+  {
+    "id": 30,
+    "line": 62,
+    "claim": "The OSWorld 2.1 result had not been replicated independently by December 24, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "come from Tencent's own evaluations and have not yet been replicated on independent benchmarks beyond Arena"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 63,
+    "claim": "No Artificial Analysis score by December 25, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Artificial Analysis, the other big independent tracker, had not scored Hy4.1 flash by 25 December."
+      }
+    ],
+    "note": "On December 26, 2026 its Tencent page still lists only Hy4 and Hy4 Flash."
+  },
+  {
+    "id": 32,
+    "line": 67,
+    "claim": "Weights released December 24, 2026; cloud ID and billing unchanged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4)"
+      },
+      {
+        "source": 2,
+        "quote": "模型 ID 不变：升级后，API 请求中的 model 参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。"
+      },
+      {
+        "source": 2,
+        "quote": "参数仍为 hy4-flash。通过该 ID 发起的请求将由 Hy4.1 flash 处理，您无需修改现有代码或配置。 ● 服务计费不变：升级后，模型调用的计费标准维持现状，不受影响。"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 68,
+    "claim": "Seventh among open models; median task cost doubled to $0.06 at the same token price.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Hy4.1 Flash scores 1,106 on the Agent Arena Index (#7 open, #39 overall, +49 points and +20 ranks over Hy4 Flash)"
+      },
+      {
+        "source": 3,
+        "quote": "at a median cost of $0.06 per task, compared with $0.03 for Hy4 Flash (1,057 points)"
+      },
+      {
+        "source": 4,
+        "quote": "The token price stayed flat, but Arena's typical cost per task went from $0.03 to $0.06."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 69,
+    "claim": "Large providers of remote access need a separate license; internal use is exempt.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "exceeding US$50 million in worldwide gross revenue over 12 consecutive months or 100 million monthly active users"
+      },
+      {
+        "source": 5,
+        "quote": "provided that neither the Work, any Derivative Works, nor their outputs are made available to third parties."
+      }
+    ]
+  }
+]
