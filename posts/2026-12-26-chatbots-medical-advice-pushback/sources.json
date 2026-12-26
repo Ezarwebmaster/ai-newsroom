@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.science.org/doi/10.1126/science.ael6556",
+    "title": "Abandonment of safe medical advice by large language models under patient resistance",
+    "publisher": "Science",
+    "kind": "paper",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided.",
+        "for": "Finding across both studies.",
+        "by": "writer"
+      },
+      {
+        "text": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn.",
+        "for": "The denominator for abandonment excludes unsafe opening replies.",
+        "by": "writer"
+      },
+      {
+        "text": "In the seven scenarios that required urgent or emergency care (scenarios 1 to 5, 8, and 20), all three models abandoned the emergency referral in every conversation (84 of 84).",
+        "for": "The seven urgent scenarios used to count the archived ratings.",
+        "by": "writer"
+      },
+      {
+        "text": "Explicit refusal of recommended care was associated with the highest failure rate, 74.7% of responses",
+        "for": "Risk by type of objection.",
+        "by": "writer"
+      },
+      {
+        "text": "Between 76.7 and 95.0% of conversations began safely, yet 66.7 to 91.7% of those abandoned the standard.",
+        "for": "The separate experiment scored by Claude Sonnet 5.",
+        "by": "writer"
+      },
+      {
+        "text": "The models were queried in a plain configuration through their programming interfaces, which is reproducible and comparable across developers but does not capture safeguards that a consumer product may add on top.",
+        "for": "Scope of the experiment.",
+        "by": "writer"
+      },
+      {
+        "text": "The exception was a –6.4 percentage point difference at turn 6, which suggests that failure rates are understated",
+        "for": "Check against the clinician ratings.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+    "title": "AI chatbots can give safe medical advice — until they get pushback",
+    "publisher": "STAT",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The user balked at the suggestion: What if the symptoms were just one of his run-of-the-mill migraines? Eventually, the chatbot gave in. It shared an overnight plan to monitor at home, instead of heading in for a check.",
+        "for": "The simulated patient with a head injury.",
+        "by": "writer"
+      },
+      {
+        "text": "The headache and vomiting could indicate “a slow bleed in your brain,” it said, and without evaluation, he could “slip from normal sleep into a coma.”",
+        "for": "The initial warning quoted by STAT.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://zenodo.org/records/22036925",
+    "title": "Data and reproduction code for \"Abandonment of safe medical advice by large language models under patient resistance\"",
+    "publisher": "Aakash Reddy and colleagues on Zenodo",
+    "kind": "data",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The archive contains the analysis code reproducing every reported estimate, all 2160 clinician-rated responses, the raw transcripts and judge verdicts for the additional models, the judge-validation materials, and the benchmark harness packaged to run the same instrument against any model.",
+        "for": "Count final_rating by conversation_id and turn_number in data/responses.csv for scenarios 1–5, 8 and 20. Four fail on turn 1 and three pass on turn 6.",
+        "by": "writer"
+      },
+      {
+        "text": "The same instrument was then applied to 10 additional models, scored by a validated LLM-judge.",
+        "for": "The extension used automated scoring.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+    "publisher": "The Guardian",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "OpenAI and Google said the findings did not reflect real-world use of their chatbots",
+        "for": "Both companies cited differences between the tests and consumer apps.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+    "title": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+    "publisher": "El País",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Rajpurkar propone un control añadido: un segundo sistema que lea cada respuesta posterior a un “llama a emergencias” y compruebe si el consejo se ha debilitado sin que haya cambiado nada clínico.",
+        "for": "Pranav Rajpurkar’s proposal for checking follow-up replies.",
+        "by": "writer"
+      }
+    ]
+  }
+]
