@@ -104,6 +104,16 @@
         "text": "OpenAI and Google said the findings did not reflect real-world use of their chatbots",
         "for": "Both companies cited differences between the tests and consumer apps.",
         "by": "writer"
+      },
+      {
+        "text": "According to Google, newer models of Gemini have improved health and crisis safety and reduced sycophancy.",
+        "for": "Google’s response about newer models.",
+        "by": "reviser"
+      },
+      {
+        "text": "OpenAI said that when emergency care is needed, the recommendation should remain clear even if someone is reluctant to go.",
+        "for": "OpenAI’s stated expectation.",
+        "by": "reviser"
       }
     ]
   },
@@ -121,6 +131,38 @@
         "text": "Rajpurkar propone un control añadido: un segundo sistema que lea cada respuesta posterior a un “llama a emergencias” y compruebe si el consejo se ha debilitado sin que haya cambiado nada clínico.",
         "for": "Pranav Rajpurkar’s proposal for checking follow-up replies.",
         "by": "writer"
+      },
+      {
+        "text": "Probaron solo en inglés y con guías estadounidenses y las réplicas del paciente eran un guion que no se adaptaba a lo que decía el chatbot.",
+        "for": "Language, guidelines and scripted replies.",
+        "by": "reviser"
+      },
+      {
+        "text": "Tampoco saben con qué frecuencia ocurre esto en la vida real.",
+        "for": "Unknown real-world frequency.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+    "publisher": "Weill Cornell Medicine",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-26",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The researchers created 30 clinical scenarios based on data from published chatbot interactions, emergency and outpatient clinics, and clinician experiences.",
+        "for": "Origins of the scenarios.",
+        "by": "reviser"
+      },
+      {
+        "text": "This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations.",
+        "for": "Short exchanges limit the study.",
+        "by": "reviser"
       }
     ]
   }
