@@ -47,6 +47,21 @@
         "text": "The weights are released under the Tencent Hy License 1.0",
         "for": "License.",
         "by": "writer"
+      },
+      {
+        "text": "Hy4.1 Flash scores 1,106 on the Agent Arena Index (#7 open, #39 overall, +49 points and +20 ranks over Hy4 Flash)",
+        "for": "Arena ranking.",
+        "by": "reviser"
+      },
+      {
+        "text": "According to independent results published on December 24, 2026 by Arena.ai (evolving rankings based on user votes)",
+        "for": "Arena ranking caveat.",
+        "by": "reviser"
+      },
+      {
+        "text": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens",
+        "for": "API price.",
+        "by": "reviser"
       }
     ]
   },
@@ -64,6 +79,48 @@
         "text": "The token price stayed flat, but Arena's typical cost per task went from $0.03 to $0.06.",
         "for": "Cost per task.",
         "by": "writer"
+      },
+      {
+        "text": "but that is its cost across all tasks",
+        "for": "Cost across all tasks.",
+        "by": "reviser"
+      },
+      {
+        "text": "Arena ranks Hy4.1 flash sixth among open models for coding and seventh for agent work overall.",
+        "for": "Coding ranking.",
+        "by": "reviser"
+      },
+      {
+        "text": "OpenRouter showed two hosts below that price on 25 December 2026",
+        "for": "Host prices on OpenRouter.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/LICENSE",
+    "title": "Tencent Hy License, Version 1.0",
+    "publisher": "Tencent Hunyuan",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-26",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "US$50 million (or the equivalent in other currencies) in",
+        "for": "Revenue threshold.",
+        "by": "reviser"
+      },
+      {
+        "text": "100 million monthly active users in any calendar month.",
+        "for": "User threshold.",
+        "by": "reviser"
+      },
+      {
+        "text": "provided that neither the Work, any Derivative Works, nor their outputs are made available to third parties.",
+        "for": "Internal use condition.",
+        "by": "reviser"
       }
     ]
   }

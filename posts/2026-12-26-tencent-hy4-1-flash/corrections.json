@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 16,
+    "old": "Neural Brew reports that the international API price remains $0.07 per million input tokens and $0.281 per million output tokens, matching the previous model.[^3]",
+    "new": "Neural Brew reports that the API price remains $0.07 per million input tokens and $0.281 per million output tokens, matching the previous model.[^3]",
+    "why": "The source gives the API price without the qualifier international.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens"
+      }
+    ]
+  }
+]
