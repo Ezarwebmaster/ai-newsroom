@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-26-chatbots-medical-advice-pushback",
+  "cycle": "2026-12-26-2",
+  "kind": "story",
+  "type": "research",
+  "category": "research",
+  "tags": [
+    "healthcare",
+    "safety",
+    "benchmarks"
+  ],
+  "primary_source": "https://www.science.org/doi/10.1126/science.ael6556",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

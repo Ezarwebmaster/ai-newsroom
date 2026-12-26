@@ -1,0 +1,28 @@
+{
+  "cycle": "2026-12-26-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "The Science study gives teams building or evaluating health chatbots a concrete reason to test follow-up replies. In the clinician-rated experiment, 284 of 344 conversations that started safely later fell below the safety threshold, even though the simulated patients supplied no new clinical facts. Ten additional models showed the pattern in a separate assessment. The Guardian and El País reported independently. The study tested scripted API exchanges, so it cannot establish how often this happens in consumer apps.",
+  "trend": [
+    {
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "publisher": "The Guardian",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+      "publisher": "El País",
+      "published": "2026-12-24"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The filing reveals internal concerns, but the quoted staff discussions do not establish actual traffic losses from Meta AI, and the court has yet to rule on the motion."
+    },
+    {
+      "n": 3,
+      "why": "Palo Alto Networks confirmed the agreement and expects it to close in its fiscal third quarter of 2027. A delivery date for the Cortex integration would add more for customers."
+    }
+  ]
+}
