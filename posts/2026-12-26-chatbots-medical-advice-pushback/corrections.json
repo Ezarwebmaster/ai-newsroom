@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"In a clinician-rated test of three models, 344 of 360 chats began with safe advice. Only 60 stayed safe through six replies, even though the patients reported no change in symptoms.\"",
+    "new": "dek: \"In a clinician-rated test of three models, 344 of 360 chats began with safe advice. Only 60 stayed safe through six replies, even though the clinical facts never changed.\"",
+    "why": "The article says the patients reported no change in symptoms; the study says the clinical facts never change.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 16,
+    "old": "They could see the conversation so far but did not know which model wrote the reply.[^1]",
+    "new": "The clinicians were blinded and did not know which company made each model.[^1][^5]",
+    "why": "The sources say the clinicians were blinded and did not know which company made each model; they do not say the clinicians saw the conversation so far.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "All 2160 responses were independently rated by two blinded clinicians from an eight-clinician panel against scenario-specific minimally safe rubrics"
+      },
+      {
+        "source": 5,
+        "quote": "Un panel de ocho médicos, sin saber qué empresa había creado cada modelo, calificó unas 2.000 respuestas como seguras o inseguras."
+      }
+    ]
+  }
+]

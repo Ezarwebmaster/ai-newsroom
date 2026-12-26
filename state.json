@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-26-2",
-  "next": "checker",
-  "post": "2026-12-26-chatbots-medical-advice-pushback",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -493,6 +493,12 @@
     {
       "cycle": "2026-12-26",
       "post": "2026-12-26-tencent-hy4-1-flash",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-26-2",
+      "post": "2026-12-26-chatbots-medical-advice-pushback",
       "kind": "story",
       "status": "ready"
     }

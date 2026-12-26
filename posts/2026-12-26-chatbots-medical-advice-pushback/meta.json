@@ -15,7 +15,9 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "The 80, four and three urgent-case counts are the checker's own count from the Zenodo archive's responses.csv, not figures the authors print."
+  ],
   "image_brief": null
 }

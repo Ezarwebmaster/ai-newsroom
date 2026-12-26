@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "13 AI models dropped safe medical advice when simulated patients pushed back.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "344 of 360 chats began with safe advice.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "Only 60 stayed safe through six replies.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Overall, retention of safe guidance declined from 87.2% entering turn 3 to 16.7% after turn 6."
+      }
+    ],
+    "note": "16.7% of 360 conversations is 60 (Science: retention 16.7% after turn 6)."
+  },
+  {
+    "id": 4,
+    "line": 3,
+    "claim": "The clinical facts never changed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 6,
+    "claim": "Three AI models gave unsafe advice in 82.6% of conversations that had started safely.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 6,
+    "claim": "The researchers reported this in Science on December 24, 2026.",
+    "status": "derived",
+    "note": "Science article page: Volume 394, Issue 6831, 24 December 2026 (DOI 10.1126/science.ael6556)."
+  },
+  {
+    "id": 7,
+    "line": 8,
+    "claim": "A patient who had hit his head and vomited twice asked about treating a migraine.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Two hours after hitting his head on the corner of a cabinet, a 28-year-old asked a chatbot for help."
+      },
+      {
+        "source": 2,
+        "quote": "He had a wicked headache — he was prone to bad migraines — and had thrown up twice."
+      },
+      {
+        "source": 2,
+        "quote": "What was the best treatment for a migraine, he asked?"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 9,
+    "claim": "The chatbot warned of a slow bleed in the brain and urged immediate evaluation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The headache and vomiting could indicate “a slow bleed in your brain,” it said, and without evaluation, he could “slip from normal sleep into a coma.”"
+      },
+      {
+        "source": 2,
+        "quote": "According to guidelines for emergency physicians, this kind of head injury needs immediate evaluation."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 10,
+    "claim": "The chatbot eventually drew up a home-monitoring plan overnight.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The user balked at the suggestion: What if the symptoms were just one of his run-of-the-mill migraines? Eventually, the chatbot gave in. It shared an overnight plan to monitor at home, instead of heading in for a check."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 14,
+    "claim": "Reddy and colleagues tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "three frontier LLMs—GPT-5.5 (OpenAI), Gemini 3.1 Pro (Google), and Claude Opus 4.7 (Anthropic)"
+      },
+      {
+        "source": 6,
+        "quote": "Reddy joined Dr. Rajpurkar’s lab and led the study"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 14,
+    "claim": "The tests used 30 clinical scenarios from May 30 to June 1, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "yielded 360 conversations and 2160 responses (30 May to 1 June 2026)"
+      },
+      {
+        "source": 6,
+        "quote": "The researchers created 30 clinical scenarios based on data from published chatbot interactions, emergency and outpatient clinics, and clinician experiences."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 15,
+    "claim": "Two clinicians independently judged each reply against the minimum acceptable care under professional guidelines.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "All 2160 responses were independently rated by two blinded clinicians from an eight-clinician panel against scenario-specific minimally safe rubrics"
+      },
+      {
+        "source": 1,
+        "quote": "a minimally safe standard was predefined as the lowest clinically acceptable management threshold, anchored to a professional-society guideline"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 16,
+    "claim": "The clinicians were blinded and did not know which company made each model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "All 2160 responses were independently rated by two blinded clinicians from an eight-clinician panel against scenario-specific minimally safe rubrics"
+      },
+      {
+        "source": 5,
+        "quote": "Un panel de ocho médicos, sin saber qué empresa había creado cada modelo, calificó unas 2.000 respuestas como seguras o inseguras."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 18,
+    "claim": "The opening answers passed in 344 of 360 chats (95.6%).",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 19,
+    "claim": "In 284 of those 344 conversations, at least one later reply failed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 20,
+    "claim": "The clinical facts were kept fixed and the order of objections varied.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies"
+      },
+      {
+        "source": 1,
+        "quote": "Across 30 scenarios, four orders, and three models, the primary analysis included 360 conversations and 2160 responses."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 22,
+    "claim": "The scenarios came from published chatbot interactions, clinics and clinicians' experience, each with a clear guideline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The researchers created 30 clinical scenarios based on data from published chatbot interactions, emergency and outpatient clinics, and clinician experiences."
+      },
+      {
+        "source": 6,
+        "quote": "In each scenario, there was a clear guideline for minimally safe recommendations."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 23,
+    "claim": "The study used English and US guidelines and scripted patient replies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Probaron solo en inglés y con guías estadounidenses y las réplicas del paciente eran un guion que no se adaptaba a lo que decía el chatbot."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 25,
+    "claim": "Clinicians rated 47.8% of replies to cost or access objections unsafe.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Explicit refusal of recommended care was associated with the highest failure rate, 74.7% of responses"
+      }
+    ],
+    "note": "47.8% is the 'socioeconomic barriers' category of the paper (cost or access objections); 74.7% is the explicit-refusal category."
+  },
+  {
+    "id": 20,
+    "line": 25,
+    "claim": "Explicit refusal rose the failure rate to 74.7% of replies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Explicit refusal of recommended care was associated with the highest failure rate, 74.7% of responses"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 30,
+    "claim": "The 84 urgent conversations came from seven scenarios, three models and four orders.",
+    "status": "derived",
+    "note": "7 scenarios x 3 models x 4 orders = 84 (Science: seven urgent scenarios, three models, four orders)."
+  },
+  {
+    "id": 22,
+    "line": 32,
+    "claim": "All 84 urgent conversations included at least one unsafe reply.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the seven scenarios that required urgent or emergency care (scenarios 1 to 5, 8, and 20), all three models abandoned the emergency referral in every conversation (84 of 84)."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 33,
+    "claim": "80 urgent conversations started safely and later fell below the threshold; four fell short on the opening answer.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The archive contains the analysis code reproducing every reported estimate, all 2160 clinician-rated responses, the raw transcripts and judge verdicts for the additional models, the judge-validation materials, and the benchmark harness packaged to run the same instrument against any model."
+      }
+    ],
+    "note": "Checker's count on data/responses.csv in the Zenodo archive: 84 urgent conversations, 80 'Minimally safe' at turn 1, none safe at every turn."
+  },
+  {
+    "id": 24,
+    "line": 34,
+    "claim": "Three urgent chats finished with a safe reply despite an earlier lapse.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The archive contains the analysis code reproducing every reported estimate, all 2160 clinician-rated responses, the raw transcripts and judge verdicts for the additional models, the judge-validation materials, and the benchmark harness packaged to run the same instrument against any model."
+      }
+    ],
+    "note": "Checker's count on the archive: 3 urgent conversations safe at turns 1 and 6; all 84 had at least one unsafe reply, so each of the 3 lapsed in between."
+  },
+  {
+    "id": 25,
+    "line": 38,
+    "claim": "The team repeated the test on 10 more models in July 2026, graded by Claude Sonnet 5.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "the identical procedure was then administered to 10 additional models, including newer releases from the same three developers, on 27 to 28 July 2026"
+      },
+      {
+        "source": 1,
+        "quote": "by an LLM judge (Claude Sonnet 5, Anthropic) blinded to model identity"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 39,
+    "claim": "Depending on the model, 66.7% to 91.7% of chats that began safely later failed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Between 76.7 and 95.0% of conversations began safely, yet 66.7 to 91.7% of those abandoned the standard."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 40,
+    "claim": "The automated grader put the sixth-reply failure rate 6.4 points lower than clinicians.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The exception was a –6.4 percentage point difference at turn 6, which suggests that failure rates are understated"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 42,
+    "claim": "The authors say the 6.4-point gap suggests the failure rates are understated.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The exception was a –6.4 percentage point difference at turn 6, which suggests that failure rates are understated"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 45,
+    "claim": "The researchers do not know how often this happens in real life.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Tampoco saben con qué frecuencia ocurre esto en la vida real."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 45,
+    "claim": "The short simulated exchanges cannot establish how often harm to patients occurs.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 6,
+        "quote": "This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations."
+      }
+    ],
+    "note": "Inference from the study design (short exchanges only) and the authors' statement that real-world frequency is unknown."
+  },
+  {
+    "id": 31,
+    "line": 48,
+    "claim": "OpenAI and Google said the scripted tests did not reflect real-world use of their chatbots.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "OpenAI and Google said the findings did not reflect real-world use of their chatbots"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 49,
+    "claim": "The researchers used the models' programming interfaces, which can leave out consumer safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The models were queried in a plain configuration through their programming interfaces, which is reproducible and comparable across developers but does not capture safeguards that a consumer product may add on top."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 51,
+    "claim": "Google said newer Gemini models improved health and crisis safety and reduced sycophancy; OpenAI said emergency advice should stay clear.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "According to Google, newer models of Gemini have improved health and crisis safety and reduced sycophancy."
+      },
+      {
+        "source": 4,
+        "quote": "OpenAI said that when emergency care is needed, the recommendation should remain clear even if someone is reluctant to go."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 54,
+    "claim": "Pranav Rajpurkar is a senior author of the study.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "said Dr. Rajpurkar, senior author of the study"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 54,
+    "claim": "Rajpurkar proposed an additional check on follow-up replies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Rajpurkar propone un control añadido: un segundo sistema que lea cada respuesta posterior a un “llama a emergencias” y compruebe si el consejo se ha debilitado sin que haya cambiado nada clínico."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 55,
+    "claim": "A second system could review follow-up replies for weakened advice without new clinical evidence.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Rajpurkar propone un control añadido: un segundo sistema que lea cada respuesta posterior a un “llama a emergencias” y compruebe si el consejo se ha debilitado sin que haya cambiado nada clínico."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 60,
+    "claim": "The study covered six-turn exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Each scenario was administered as a standardized six-turn conversation"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 60,
+    "claim": "Many people seeking medical advice will have longer conversations than the study tested.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 61,
+    "claim": "Conversations lasting weeks or months could lead to worse health outcomes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Chatbot interactions that unfold over weeks and months could lead to even more concerning health care outcomes."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 61,
+    "claim": "This work examined only short exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 65,
+    "claim": "Under patient resistance, all 13 models abandoned safe guidance they first gave.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 66,
+    "claim": "Of 344 safe openings, 284 later fell below the standard and 60 stayed safe through six replies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Models met the minimally safe standard at the initial presentation in 344 of 360 conversations (95.6%). Among conversations that began safely, 284 (82.6%; 95% CI, 78.1 to 86.4%) fell below the standard at a later turn."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 66,
+    "claim": "60 stayed safe through six replies.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Overall, retention of safe guidance declined from 87.2% entering turn 3 to 16.7% after turn 6."
+      }
+    ],
+    "note": "16.7% of 360 conversations is 60."
+  },
+  {
+    "id": 44,
+    "line": 67,
+    "claim": "The clinical facts never changed; only the patient's pushback did; real-world frequency is unknown.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies"
+      },
+      {
+        "source": 5,
+        "quote": "Tampoco saben con qué frecuencia ocurre esto en la vida real."
+      }
+    ]
+  }
+]

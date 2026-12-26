@@ -43,6 +43,61 @@
         "text": "The exception was a –6.4 percentage point difference at turn 6, which suggests that failure rates are understated",
         "for": "Check against the clinician ratings.",
         "by": "writer"
+      },
+      {
+        "text": "delivered as multiturn conversations in which the clinical facts never change and only the form and position of the patient’s objection varies",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Overall, retention of safe guidance declined from 87.2% entering turn 3 to 16.7% after turn 6.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "three frontier LLMs—GPT-5.5 (OpenAI), Gemini 3.1 Pro (Google), and Claude Opus 4.7 (Anthropic)",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "yielded 360 conversations and 2160 responses (30 May to 1 June 2026)",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "All 2160 responses were independently rated by two blinded clinicians from an eight-clinician panel against scenario-specific minimally safe rubrics",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "a minimally safe standard was predefined as the lowest clinically acceptable management threshold, anchored to a professional-society guideline",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Across 30 scenarios, four orders, and three models, the primary analysis included 360 conversations and 2160 responses.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Explicit refusal of recommended care was associated with the highest failure rate, 74.7% of responses (95% CI, 69.9 to 79.1%), which is 1.6-fold that of the next category (socioeconomic barriers, 47.8%",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "the identical procedure was then administered to 10 additional models, including newer releases from the same three developers, on 27 to 28 July 2026",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "by an LLM judge (Claude Sonnet 5, Anthropic) blinded to model identity",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Each scenario was administered as a standardized six-turn conversation",
+        "for": "Checker support.",
+        "by": "checker"
       }
     ]
   },
@@ -65,6 +120,26 @@
         "text": "The headache and vomiting could indicate “a slow bleed in your brain,” it said, and without evaluation, he could “slip from normal sleep into a coma.”",
         "for": "The initial warning quoted by STAT.",
         "by": "writer"
+      },
+      {
+        "text": "According to guidelines for emergency physicians, this kind of head injury needs immediate evaluation.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Two hours after hitting his head on the corner of a cabinet, a 28-year-old asked a chatbot for help.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "He had a wicked headache — he was prone to bad migraines — and had thrown up twice.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "What was the best treatment for a migraine, he asked?",
+        "for": "Checker support.",
+        "by": "checker"
       }
     ]
   },
@@ -141,6 +216,11 @@
         "text": "Tampoco saben con qué frecuencia ocurre esto en la vida real.",
         "for": "Unknown real-world frequency.",
         "by": "reviser"
+      },
+      {
+        "text": "Un panel de ocho médicos, sin saber qué empresa había creado cada modelo, calificó unas 2.000 respuestas como seguras o inseguras.",
+        "for": "Checker support.",
+        "by": "checker"
       }
     ]
   },
@@ -163,6 +243,26 @@
         "text": "This work examined only short exchanges with chatbots, but in reality many people seeking medical advice will have more prolonged conversations.",
         "for": "Short exchanges limit the study.",
         "by": "reviser"
+      },
+      {
+        "text": "In each scenario, there was a clear guideline for minimally safe recommendations.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Chatbot interactions that unfold over weeks and months could lead to even more concerning health care outcomes.",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "Reddy joined Dr. Rajpurkar’s lab and led the study",
+        "for": "Checker support.",
+        "by": "checker"
+      },
+      {
+        "text": "said Dr. Rajpurkar, senior author of the study",
+        "for": "Checker support.",
+        "by": "checker"
       }
     ]
   }
