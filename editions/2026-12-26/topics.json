@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-26",
+  "model": "OpenAI GPT-6.2 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Tencent releases Hy4.1 flash weights and switches its existing cloud API to the new model",
+      "type": "open_source",
+      "summary": "Tencent released weights for Hy4.1 flash, a model that accepts images and text. On December 24, Tencent Cloud began routing requests for hy4-flash to the new model at the same price. Developers using that model ID receive the upgrade without changing their code.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "publisher": "Tencent Hunyuan",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://cloud.tencent.com/announce/detail/2636",
+          "publisher": "Tencent Cloud",
+          "published": "2026-12-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ithome.com/1/046/799.htm",
+          "publisher": "IT Home",
+          "published": "2026-12-24",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Elephantech closes ¥11.1 billion Series F as it exits flexible circuits for AI server hardware",
+      "type": "funding",
+      "summary": "Elephantech plans to close its Nagoya factory and expand production of equipment for AI server circuit boards. Its December 24 financing announcement includes roughly ¥2.7 billion in future investment commitments. Overseas factories are testing the equipment for use in mass production.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://elephantech.com/en/news/press_release_20261224/",
+          "publisher": "Elephantech",
+          "published": "2026-12-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972",
+          "publisher": "DealStreetAsia",
+          "published": "2026-12-24",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "OpenAI seeks a founding leader for its AI Transformation Academy",
+      "type": "company",
+      "summary": "OpenAI is recruiting a leader to establish teaching sites and design courses that organizations can adapt and teach themselves. The job description outlines a plan to train executives and the employees who help colleagues adopt AI. It gives no opening date.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://openai.com/careers/global-head-of-ai-transformation-academy-san-francisco/",
+          "publisher": "OpenAI",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.businessinsider.com/openai-transformation-academy-job-posting-reveals-2026-12",
+          "publisher": "Business Insider",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.financialexpress.com/world-news/us-news/up-to-405k-salary-equity-inside-openais-new-academy-hiring-push-after-ai-wedding/4419154/",
+          "publisher": "The Financial Express",
+          "published": "2026-12-25",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
