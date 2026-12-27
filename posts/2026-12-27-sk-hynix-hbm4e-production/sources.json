@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+    "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+    "publisher": "SK hynix",
+    "kind": "primary",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "we can supply production-grade units for qualification to multiple global customers",
+        "for": "Justin Kim on why production starts before volume shipments.",
+        "by": "writer"
+      },
+      {
+        "text": "speeds exceeding 16Gbps per pin and improves power efficiency by more than 20%",
+        "for": "The manufacturer's speed and efficiency claims.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+    "title": "SK hynix begins mass production of HBM4E",
+    "publisher": "The Korea Times",
+    "kind": "press",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "ahead of its original schedule of early next year to proactively respond to changing customer demand.",
+        "for": "The earlier production schedule.",
+        "by": "writer"
+      },
+      {
+        "text": "optimizing the balance between memory capacity, bandwidth, power efficiency and cost",
+        "for": "The design priorities behind demand for shorter stacks.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://view.asiae.co.kr/en/article/2026122709175511215",
+    "title": "SK hynix Begins Early Mass Production of 7th-Generation \"HBM4E\"",
+    "publisher": "The Asia Business Daily",
+    "kind": "press",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "In June, the company supplied samples of 12-layer HBM4E (48 GB) and also prepared the 8-layer product in advance",
+        "for": "Parallel development of the two capacities.",
+        "by": "writer"
+      }
+    ]
+  }
+]
