@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"Customers can now test production units of the shorter memory stack. SK hynix says it will time larger shipments to their accelerator launches.\"",
+    "new": "dek: \"SK hynix says it can supply production units of the shorter stack for testing and will time larger shipments to accelerator launches.\"",
+    "why": "Attribute availability of production units for qualification to SK hynix rather than stating it as independently confirmed.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we can supply production-grade units for qualification to multiple global customers"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "style",
+    "line": 8,
+    "old": "Moving the date forward gives customers time to test chips from the production line in their own systems.[^1]",
+    "new": "SK hynix says moving the date forward gives customers time to test chips from the production line in their own systems.[^1]",
+    "why": "Attribute SK hynix's stated rationale for accelerating production rather than presenting it as an established fact."
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 20,
+    "old": "Rival Samsung Electronics shipped the industry’s first 12-layer HBM4E samples a month earlier, in May 2026, after becoming the first to mass-produce HBM4 in February 2026, Yonhap News Agency and The Korea Herald reported.[^4][^6]",
+    "new": "Rival Samsung Electronics shipped the industry’s first 12-layer HBM4E samples a month earlier, in May 2026, The Korea Herald and Yonhap News Agency reported, after becoming the first to mass-produce HBM4 in February 2026, Yonhap added.[^4][^6]",
+    "why": "The Korea Herald reports Samsung's May 2026 12-layer HBM4E samples, while only Yonhap News Agency reports Samsung's February 2026 HBM4 mass production.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Samsung Electronics was the first to supply 12-layer HBM4E samples in May, a month ahead of SK hynix"
+      },
+      {
+        "source": 6,
+        "quote": "Samsung Electronics became the first in the industry to mass-produce and supply HBM4 chips in February, followed by shipments of the industry's first 12-layer HBM4E samples to major global customers in May."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "style",
+    "line": 43,
+    "old": "Counterpoint Research forecasts Samsung’s global HBM shipment share rising from 31 percent in 2026 to 40 percent in 2027, overtaking SK hynix as it slips from 46 percent to 37 percent, The Korea Herald reported.[^4]",
+    "new": "Counterpoint Research forecasts Samsung’s global HBM shipment share rising from 31 percent in 2026 to 40 percent in 2027, overtaking SK hynix as SK hynix slips from 46 percent to 37 percent, The Korea Herald reported.[^4]",
+    "why": "Replace the ambiguous pronoun \"it\" with \"SK hynix\"."
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 44,
+    "old": "TrendForce projects a steeper revenue shift, with Samsung up from 34 percent to 40 percent and SK hynix down from 45 percent to 32 percent, noting in a December 24, 2026 report that SK hynix’s “long-standing strategic partnership and supply arrangements with Nvidia have resulted in slightly lower HBM4 pricing compared with other suppliers.”[^4]",
+    "new": "TrendForce projects a wider gap in revenue share, with Samsung up from 34 percent to 40 percent and SK hynix down from 45 percent to 32 percent, noting in a December 24, 2026 report that SK hynix’s “long-standing strategic partnership and supply arrangements with Nvidia have resulted in slightly lower HBM4 pricing compared with other suppliers.”[^4]",
+    "why": "Match The Korea Herald's wording; Samsung's projected gain is smaller in TrendForce's revenue forecast (6 points) than Counterpoint's shipment forecast (9 points), while the 2027 gap is wider (8 points vs. 3).",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Market researcher TrendForce projects a wider gap in revenue share"
+      }
+    ]
+  }
+]

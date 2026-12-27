@@ -14,7 +14,12 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "SK hynix's speed and power-efficiency figures lack independent verification; its press release disclaims independent verification.",
+    "Omdia, Counterpoint Research, and TrendForce figures are relayed through press reports rather than the researchers' original reports.",
+    "Samsung's February 2026 HBM4 milestone and October 2026 earnings call schedule are sourced only to Yonhap News Agency.",
+    "SK hynix discloses no output volumes, yields, customer names, prices, or commercial shipment dates for eight-layer HBM4E."
+  ],
   "image_brief": null
 }

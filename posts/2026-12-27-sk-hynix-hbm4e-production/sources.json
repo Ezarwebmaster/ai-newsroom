@@ -23,6 +23,47 @@
         "text": "By applying differentiated design capabilities to a 12nm process with proven mass production stability and reliability, SK hynix achieved both performance above expectations and robust manufacturability.",
         "for": "Why SK hynix chose a 12-nanometer base die process.",
         "by": "reviser"
+      },
+      {
+        "text": "Seoul, December 27, 2026",
+        "type": "date",
+        "for": "Publication date of the SK hynix release.",
+        "by": "checker"
+      },
+      {
+        "text": "announced today that it has completed the development of ‘HBM4E,’ its next-generation, ultra-high-performance DRAM for AI, and has started mass production.",
+        "for": "SK hynix's announcement that it began HBM4E mass production.",
+        "by": "checker"
+      },
+      {
+        "text": "8-High 32 gigabyte (GB) HBM4E, which vertically stacks eight 32 gigabit (Gb) DRAM dies.",
+        "for": "Eight-layer stack capacity and die configuration.",
+        "by": "checker"
+      },
+      {
+        "text": "While SK hynix began sampling 12-High 48GB HBM4E in June",
+        "for": "June 2026 sampling of 12-layer 48 GB HBM4E.",
+        "by": "checker"
+      },
+      {
+        "text": "HBM4E integrates 32Gb DRAM dies built on SK hynix’s sixth-generation 10nm-class (1c) process, a 12nm base die*, and its Advanced MR-MUF** packaging technology.",
+        "for": "DRAM process node, base die node, and packaging technology.",
+        "by": "checker"
+      },
+      {
+        "text": "a liquid protective material is injected into gaps between them and cured to protect the circuitry.",
+        "for": "Definition of MR-MUF packaging process.",
+        "by": "checker"
+      },
+      {
+        "text": "the information contained herein has not undergone any separate, independent verification process.",
+        "for": "SK hynix disclaimer noting lack of independent verification.",
+        "by": "checker"
+      },
+      {
+        "text": "Alongside expanding supply of Standard HBM4E across 8-High and 12-High configurations, SK hynix will work closely with key customers to develop Custom HBM tailored to their AI systems and workloads",
+        "for": "Plans for standard stack heights and custom HBM without a 12-layer production date.",
+        "by": "checker"
       }
     ]
   },
@@ -45,6 +86,17 @@
         "text": "optimizing the balance between memory capacity, bandwidth, power efficiency and cost",
         "for": "The design priorities behind demand for shorter stacks.",
         "by": "writer"
+      },
+      {
+        "text": "Published Dec 27, 2026",
+        "type": "date",
+        "for": "Publication date of The Korea Times report.",
+        "by": "checker"
+      },
+      {
+        "text": "the use of 32-gigabit (Gb) DRAM dies allows chipmakers to secure sufficient memory capacity with fewer layers while avoiding some of the technical challenges associated with higher stack heights.",
+        "for": "How denser dies reduce stack height.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +114,12 @@
         "text": "In June, the company supplied samples of 12-layer HBM4E (48 GB) and also prepared the 8-layer product in advance",
         "for": "Parallel development of the two capacities.",
         "by": "writer"
+      },
+      {
+        "text": "Published 27 Dec.2026",
+        "type": "date",
+        "for": "Publication date of The Asia Business Daily report.",
+        "by": "checker"
       }
     ]
   },
@@ -109,6 +167,12 @@
         "text": "In October, the company said it had signed long-term supply agreements with 14 major customers, including global cloud service providers, covering more than half of its overall production capacity for 2027 and 2028.",
         "for": "SK hynix's October 2026 long-term supply agreements.",
         "by": "reviser"
+      },
+      {
+        "text": "Published : Dec. 27, 2026",
+        "type": "date",
+        "for": "Publication date of The Korea Herald report.",
+        "by": "checker"
       }
     ]
   },
@@ -136,6 +200,12 @@
         "text": "“Actual mass production will depend on the timing of the later version of Rubin Ultra, which is likely to begin as early as the second half of next year,” he said, referring to Nvidia’s next-generation Vera Rubin Ultra platform.",
         "for": "Omdia analyst on full-scale HBM4E production and Nvidia's Vera Rubin Ultra timeline.",
         "by": "reviser"
+      },
+      {
+        "text": "Published Sun, Dec 27, 2026",
+        "type": "date",
+        "for": "Publication date of The Business Times report.",
+        "by": "checker"
       }
     ]
   },
@@ -163,6 +233,12 @@
         "text": "Samsung said during an earnings conference call in October that it plans to begin mass producing HBM4E in the first half of next year and ramp up production in the second half.",
         "for": "Samsung's HBM4E mass-production schedule for 2027.",
         "by": "reviser"
+      },
+      {
+        "text": "09:56 December 27, 2026",
+        "type": "date",
+        "for": "Publication date of the Yonhap News Agency report.",
+        "by": "checker"
       }
     ]
   }
