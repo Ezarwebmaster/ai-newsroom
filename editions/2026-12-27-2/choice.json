@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-27-2",
+  "model": "Google Gemini Helium",
+  "picked": 1,
+  "why": "India’s electronics ministry opened a public consultation on December 24, 2026, backed by a 20-page draft paper and a MyGov portal open through January 31, 2027. It asks whether India needs a dedicated AI law, mandatory safety evaluations for frontier models, safeguards for autonomous agents, and what role the IndiaAI Safety Institute should play. Major Indian dailies covered the draft independently, and we have not covered Indian AI regulation in the last 14 days.",
+  "trend": [
+    {
+      "url": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html",
+      "publisher": "Business Standard",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+      "publisher": "The Hindu",
+      "published": "2026-12-24"
+    },
+    {
+      "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+      "publisher": "The Indian Express",
+      "published": "2026-12-25"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Its Hugging Face card lists MIT-licensed 560B/25B weights and a 1M-token context, but we covered Tencent’s Hy4.1 flash open-weights release on December 26."
+    },
+    {
+      "n": 3,
+      "why": "NEDO’s December 25 selection notice names Sakana AI for FY2026–2028 research without disclosing a contract value, and Sakana AI’s post omits funding totals. Strong recap material."
+    }
+  ]
+}

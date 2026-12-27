@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-27-india-ai-consultation-safety-tests",
+  "cycle": "2026-12-27-2",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "regulation",
+    "safety",
+    "agents"
+  ],
+  "primary_source": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
