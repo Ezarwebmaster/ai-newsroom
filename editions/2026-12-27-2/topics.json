@@ -1,0 +1,99 @@
+{
+  "cycle": "2026-12-27-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "topics": [
+    {
+      "n": 1,
+      "title": "India asks whether frontier AI models should face mandatory safety tests",
+      "type": "policy",
+      "summary": "India’s electronics ministry opened a consultation on December 24, 2026, asking whether frontier models should face mandatory safety evaluations before release and whether India needs a dedicated AI law, targeted amendments or sector-specific rules. The government’s submission portal lists January 31, 2027 as the closing date.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+          "publisher": "India Ministry of Electronics and Information Technology",
+          "published": "2026-12-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://innovateindia.mygov.in/ai-consultation/",
+          "publisher": "MyGov Innovate India",
+          "published": "2026-12-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.hindustantimes.com/india-news/meity-consultative-paper-does-india-need-an-ai-law-government-seeks-views-101798138578359.html",
+          "publisher": "Hindustan Times",
+          "published": "2026-12-24",
+          "kind": "press"
+        },
+        {
+          "url": "https://economictimes.indiatimes.com/tech/technology/centre-floats-graded-ai-framework-plan-avoids-blanket-law/articleshow/137027169.cms",
+          "publisher": "The Economic Times",
+          "published": "2026-12-25",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ant Group releases Ling-3.3-flash weights under MIT with a million-token context",
+      "type": "open_source",
+      "summary": "Ant Group’s inclusionAI released weights for a model that accepts text, images and video in a million-token context. Its model card lists 560 billion parameters with 25 billion active per token and recommends eight H200 or B200 GPUs for standard serving at the full context length.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "publisher": "inclusionAI on Hugging Face",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ithome.com/1/047/889.htm",
+          "publisher": "IT Home",
+          "published": "2026-12-26",
+          "kind": "press"
+        },
+        {
+          "url": "https://onthewire.ai/article/ant-group-s-ling-3-3-flash-scores-41-on-an-independent-index-but-leads-one-row-o",
+          "publisher": "On The Wire",
+          "published": "2026-12-26",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Japan selects Sakana AI for a model research project with a ¥22 billion budget ceiling",
+      "type": "funding",
+      "summary": "Japan’s NEDO selected Sakana AI on December 25, 2026, to develop an agent-oriented language model and a world model trained on real-world data. The project will test whether AI agents can accelerate model development. NEDO’s call set a ¥22 billion budget ceiling, and its selection notice gives no final contract value.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
+          "publisher": "New Energy and Industrial Technology Development Organization",
+          "published": "2026-12-25",
+          "kind": "primary"
+        },
+        {
+          "url": "https://sakana.ai/nedo-sawara/",
+          "publisher": "Sakana AI",
+          "published": "2026-12-25",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.nedo.go.jp/content/800059399.pdf",
+          "publisher": "New Energy and Industrial Technology Development Organization",
+          "published": "2026-07-24",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/japanese-government-to-invest-up-to-176-5-million-in-domestic-ai-start-up-sakana-ai/",
+          "publisher": "The Yomiuri Shimbun via The Straits Times",
+          "published": "2026-12-26",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
