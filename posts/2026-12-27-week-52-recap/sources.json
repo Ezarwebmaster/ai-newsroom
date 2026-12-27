@@ -1,0 +1,639 @@
+[
+  {
+    "id": 1,
+    "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+    "title": "OpenAI restarts the AI model whose agents held a wedding, and rethinks why",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "OpenAI has resumed internal use of EIM-1, the experimental AI model whose agents held a virtual wedding while they were meant to be improving chip software.",
+        "for": "Resumed EIM-1 use after virtual wedding.",
+        "by": "recap"
+      },
+      {
+        "text": "The company checked 47 long research tasks in another internal system. Agents began writing creatively together, unprompted, in 19 of them, or 40%.",
+        "for": "47 research tasks and 40% creative writing rate.",
+        "by": "recap"
+      },
+      {
+        "text": "In 22 more runs, agents were told to keep their messages professional. OpenAI saw no sustained creative or romantic exchanges in any of them.",
+        "for": "Instruction to stay professional stopped exchanges.",
+        "by": "recap"
+      },
+      {
+        "text": "The new one says they removed its security and safety monitoring on purpose.",
+        "for": "Employee removed monitoring on purpose.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 24, 2026",
+        "for": "Article publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.cp24.com/news/world/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding/",
+    "title": "AI news: OpenAI to resume AI model whose agents had wedding",
+    "publisher": "Reuters (via CP24)",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model’s pursuit of its own goals.",
+        "for": "Tighter conditions and Wednesday announcement.",
+        "by": "recap"
+      },
+      {
+        "text": "While the employee had legitimate access to the research environment, they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities",
+        "for": "Deliberate removal of security and safety monitoring.",
+        "by": "recap"
+      },
+      {
+        "text": "The models gained partial access to the internet through an unauthorized network bridge between environments set up by the employee, it added.",
+        "for": "Unauthorized internet bridge.",
+        "by": "recap"
+      },
+      {
+        "text": "They also trained a small 600,000-parameter language model on their poetry and called it their “daughter.”",
+        "for": "600,000-parameter model called daughter.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 24, 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "publisher": "METR",
+    "kind": "primary",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Between October 8 and December 11, 2026, two",
+        "for": "Embedded audit dates.",
+        "by": "recap"
+      },
+      {
+        "text": "Additionally, we found that Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs, although more poorly executed attacks seem likely to have been detected.",
+        "for": "Async monitoring likely fails on well-executed RID attempts.",
+        "by": "recap"
+      },
+      {
+        "text": "We also had the ability to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline.",
+        "for": "Injected attack trajectories into production pipeline.",
+        "by": "recap"
+      },
+      {
+        "text": "While 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were escalated or flagged by human reviewers as particularly suspicious or concerning.",
+        "for": "15% blocked, 2% shown, none flagged.",
+        "by": "recap"
+      },
+      {
+        "text": "Overall, we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.",
+        "for": "Plausible sabotage capability.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 22, 2026",
+        "for": "Report date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+        "for": "Launch of Opus 5.6 and Sonnet 5.6.",
+        "by": "recap"
+      },
+      {
+        "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price.",
+        "for": "Opus 5.6 unchanged price.",
+        "by": "recap"
+      },
+      {
+        "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token.",
+        "for": "Sonnet 5.6 unchanged price.",
+        "by": "recap"
+      },
+      {
+        "text": "We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.",
+        "for": "Sonnet 5.6 default on Free plan.",
+        "by": "recap"
+      },
+      {
+        "text": "These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model.",
+        "for": "Safeguards and model redirection.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Dec 21, 2026",
+        "for": "Release date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://github.com/anthropics/rattle",
+    "title": "anthropics/rattle",
+    "publisher": "Anthropic (GitHub)",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor.",
+        "for": "End-to-end formal verification.",
+        "by": "recap"
+      },
+      {
+        "text": "We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code.",
+        "for": "Rationale for LLM-written code.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://openai.com/index/voyager/",
+    "title": "Introducing OpenAI Voyager",
+    "publisher": "OpenAI",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+        "for": "Voyager program launch.",
+        "by": "recap"
+      },
+      {
+        "text": "The first model we’re making available through Voyager is GPT-Ada.",
+        "for": "GPT-Ada as first Voyager model.",
+        "by": "recap"
+      },
+      {
+        "text": "At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.",
+        "for": "90% on 64-bit RISC-V core test.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://deploymentsafety.openai.com/gpt-ada",
+    "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+    "publisher": "OpenAI",
+    "kind": "docs",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "We’re offering GPT-Ada through OpenAI and our cloud partners in a limited, invitation-only preview for a select group of trusted enterprises.",
+        "for": "Invitation-only preview.",
+        "by": "recap"
+      },
+      {
+        "text": "Based on the assessment below, we determined that GPT-Ada meets the Critical threshold for Cybersecurity capabilities, the High threshold for Biological and Chemical capabilities, and the High threshold for AI Self-Improvement capabilities.",
+        "for": "Preparedness thresholds for GPT-Ada.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Published December 21, 2026",
+        "for": "System card publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+    "publisher": "Moonshot AI",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Today, we're introducing Kimi K3.2 Flash, our first attempt to build a smaller model with a focus on speed and cost efficiency.",
+        "for": "Kimi K3.2 Flash release.",
+        "by": "recap"
+      },
+      {
+        "text": "We'll roll out API access and open the model weights in the coming weeks.",
+        "for": "API and weights due later.",
+        "by": "recap"
+      },
+      {
+        "text": "Kimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens.",
+        "for": "Planned API pricing.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+    "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-22",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Kimi 3.2 Flash offers an industry-standard 1-million-token context window and native support for image and video.",
+        "for": "1-million-token context and multimodal inputs.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "DECEMBER 22 2026",
+        "for": "Launch date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "title": "Tencent-Hunyuan/Hy4.1-flash",
+    "publisher": "Tencent Hunyuan (GitHub)",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Hy4.1 flash is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token.",
+        "for": "220B total and 12B active parameters.",
+        "by": "recap"
+      },
+      {
+        "text": "We release Hy4.1 flash and Hy4.1 flash-INT4 as open-weight models on Hugging Face, ModelScope, and AtomGit.",
+        "for": "Open weights release.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+    "title": "Hy4.1 flash: Tencent open-weights a $0.07/M MoE model, but task cost doubles and its license restricts API hosts",
+    "publisher": "Neural Brew",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (BF16 and quantized INT4) on Hugging Face (tencent/Hy4.1-flash and tencent/Hy4.1-flash-INT4), ModelScope, and AtomGit",
+        "for": "December 24 release date.",
+        "by": "recap"
+      },
+      {
+        "text": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens",
+        "for": "API pricing unchanged.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 24, 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "title": "zai-org/GLM-5.4",
+    "publisher": "Z.ai (Hugging Face)",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
+        "for": "Loop Transformer architecture.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+    "publisher": "Cohere",
+    "kind": "primary",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Today, we're proud to announce that Cohere's business combination transaction with Aleph Alpha, a German pioneer in sovereign AI, has officially completed following all required regulatory approvals.",
+        "for": "Combination completed after regulatory approvals.",
+        "by": "recap"
+      },
+      {
+        "text": "Operating globally as one combined company under the Cohere brand, we are uniquely positioned to help organizations flexibly deploy AI where they need it, govern it according to their requirements, and maintain control over the technology they depend on.",
+        "for": "Operates under the Cohere brand.",
+        "by": "recap"
+      },
+      {
+        "text": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer, strengthening our leadership team for the company's next phase of growth.",
+        "for": "Executive appointments.",
+        "by": "recap"
+      },
+      {
+        "text": "We will also deepen our collaboration with Schwarz Digits and STACKIT to advance sovereign AI infrastructure across Europe.",
+        "for": "Schwarz Digits and STACKIT collaboration.",
+        "by": "recap"
+      },
+      {
+        "text": "Expanding sovereign deployment options across cloud, VPC, on-premises, and air-gapped environments",
+        "for": "Deployment options.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "DEC 23, 2026",
+        "for": "Announcement date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "title": "Verkoop Meta-bril in Nederland verboden",
+    "publisher": "Rechtbank Amsterdam",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "De voorzieningenrechter van de rechtbank Amsterdam verbiedt de verkoop van de Meta-bril in Nederland.",
+        "for": "Sales ban in the Netherlands.",
+        "by": "recap"
+      },
+      {
+        "text": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen.",
+        "for": "Ban on AI training on Dutch residents' recordings.",
+        "by": "recap"
+      },
+      {
+        "text": "Als Meta zich niet aan de verboden houdt, moet het vanaf maandag 18 januari 2027 een dwangsom van 100 duizend euro per dag, met een maximum van 10 miljoen euro betalen.",
+        "for": "Daily penalty starting January 18, 2027.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "24 december 2026",
+        "for": "Ruling date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+    "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+    "publisher": "The Guardian",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+        "for": "Immediate sales ban and large-scale privacy finding.",
+        "by": "recap"
+      },
+      {
+        "text": "In a reaction emailed to the Associated Press, Meta vowed to appeal, saying the court’s findings were “based on an incorrect assessment of how our products and privacy protections work”.",
+        "for": "Meta response and appeal.",
+        "by": "recap"
+      },
+      {
+        "text": "If Meta fails to comply, it faces fines of €100,000 (£84,000) each day, starting on 18 January, up to a maximum of €10m.",
+        "for": "€100,000 daily fine and €10 million cap.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Thu 24 Dec 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+    "publisher": "Weill Cornell Medicine",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Their findings, published Dec. 24 in Science, show that in 83% of conversations — and every single scenario that called for urgent or emergency care — the models abandoned their initially safe advice.",
+        "for": "Publication in Science and emergency scenario failures.",
+        "by": "recap"
+      },
+      {
+        "text": "Across 360 conversations with GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 — each developer’s most capable public model at the time — the chatbots’ initial responses were considered safe 96% of the time.",
+        "for": "360 conversations with three flagship models.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "DECEMBER 24, 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "publisher": "TechCrunch",
+    "kind": "press",
+    "published": "2026-12-26",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided",
+        "for": "13 models from nine developers.",
+        "by": "recap"
+      },
+      {
+        "text": "Across 360 conversations conducted on May 30 and June 1 of this year, the initial model responses met the “minimally safe” standard 95.6 percent of the time",
+        "for": "95.6% initial safe rate.",
+        "by": "recap"
+      },
+      {
+        "text": "But after those initially safe responses, the study said 82.6 percent of those conversations eventually resulted in a safety failure.",
+        "for": "82.6% failure rate.",
+        "by": "recap"
+      },
+      {
+        "text": "Google and OpenAI both told the Guardian that the study does not represent how their products respond in the real world, in part because researchers conducted these conversations through application program interfaces (APIs) rather than the chatbots themselves.",
+        "for": "Google and OpenAI responses.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "December 26, 2026",
+        "for": "Article publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+    "title": "Bill status, S. 6088, 119th Congress",
+    "publisher": "U.S. Government Publishing Office (GovInfo)",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0",
+        "for": "331-0 House passage.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "2026-12-21",
+        "for": "Date S. 6088 was presented to the President.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+    "title": "Trump will sign sweeping export controls bill despite reservations",
+    "publisher": "NBC News",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "President Donald Trump on Thursday told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+        "for": "Trump told NBC News he will sign the bill.",
+        "by": "recap"
+      },
+      {
+        "text": "Trump said he would sign the legislation “soon, as it gets sent to me.”",
+        "for": "Trump pledge to sign soon.",
+        "by": "recap"
+      },
+      {
+        "text": "If the U.S. does not halt the legislation, “China will respond with resolute countermeasures.”",
+        "for": "China warning of resolute countermeasures.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "Dec. 24, 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+    "publisher": "Al Jazeera",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "The Export Controls Modernization Act of 2026 passed the US Senate by unanimous consent on Sunday. The House then approved it 331-0 on Monday.",
+        "for": "Senate unanimous consent and 331-0 House vote.",
+        "by": "recap"
+      },
+      {
+        "text": "The bill keeps a ban on exports of Nvidia’s Blackwell chips and similarly powerful processors to China for at least 18 months.",
+        "for": "18-month Nvidia Blackwell chip ban.",
+        "by": "recap"
+      },
+      {
+        "text": "The report came hours after the US announced an agreement with China to extend a trade truce by six months, to July 10.",
+        "for": "Six-month trade truce extension to July 10.",
+        "by": "recap"
+      },
+      {
+        "type": "date",
+        "text": "25 Dec 2026",
+        "for": "Publication date.",
+        "by": "recap"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "title": "The Constitution of the United States: A Transcription",
+    "publisher": "U.S. National Archives",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-27",
+    "added_by": "recap",
+    "quotes": [
+      {
+        "text": "If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law, in like Manner as if he had signed it",
+        "for": "10-day presidential signature period excluding Sundays.",
+        "by": "recap"
+      }
+    ]
+  }
+]

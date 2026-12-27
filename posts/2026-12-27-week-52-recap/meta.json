@@ -1,0 +1,36 @@
+{
+  "contract": 1,
+  "id": "2026-12-27-week-52-recap",
+  "cycle": "2026-12-27",
+  "kind": "recap",
+  "type": "recap",
+  "category": "recap",
+  "tags": [
+    "agents",
+    "safety",
+    "regulation",
+    "chips",
+    "privacy"
+  ],
+  "primary_source": null,
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": [
+    "2026-12-21-openai-eim1-agent-goal-drift",
+    "2026-12-21-senate-ai-chip-export-controls",
+    "2026-12-22-anthropic-claude-opus-sonnet-5-6-launch",
+    "2026-12-22-openai-voyager-gpt-ada-access",
+    "2026-12-23-moonshot-kimi-k3-2-flash",
+    "2026-12-23-metr-anthropic-agent-monitoring",
+    "2026-12-24-cohere-aleph-alpha-combination",
+    "2026-12-24-meta-glasses-dutch-sales-ban",
+    "2026-12-25-openai-eim1-retrospective-resumes-use",
+    "2026-12-25-trump-to-sign-chip-export-controls-bill",
+    "2026-12-26-tencent-hy4-1-flash",
+    "2026-12-26-chatbots-medical-advice-pushback"
+  ],
+  "status": "ready",
+  "issues": [],
+  "image_brief": null
+}

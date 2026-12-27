@@ -501,6 +501,12 @@
       "post": "2026-12-26-chatbots-medical-advice-pushback",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-27",
+      "post": "2026-12-27-week-52-recap",
+      "kind": "recap",
+      "status": "ready"
     }
   ]
 }

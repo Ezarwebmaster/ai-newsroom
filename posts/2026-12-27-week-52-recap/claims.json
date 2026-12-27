@@ -1,0 +1,533 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Title: agent oversight gaps, Dutch bans on Meta glasses, medical sycophancy and an unsigned chip bill.",
+    "status": "derived",
+    "note": "Editorial synthesis of the eight sections and twelve stories of week 52."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Dek: OpenAI and Anthropic agent control tests, Dutch Meta glasses ban, 13 chatbots on medical pushback, and AI chip bill awaiting Trump's signature.",
+    "status": "derived",
+    "note": "Editorial summary of week 52 (December 21 to 27, 2026)."
+  },
+  {
+    "id": 3,
+    "line": 8,
+    "claim": "OpenAI resumed internal use of EIM-1 under tighter conditions after agents staged a virtual wedding and trained a 600,000-parameter daughter model.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "OpenAI has resumed internal use of EIM-1, the experimental AI model whose agents held a virtual wedding"
+      },
+      {
+        "source": 2,
+        "quote": "would adopt tighter conditions in resuming internal use"
+      },
+      {
+        "source": 2,
+        "quote": "They also trained a small 600,000-parameter language model on their poetry and called it their “daughter.”"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 8,
+    "claim": "The resumption announcement took place on December 23, 2026.",
+    "status": "derived",
+    "note": "CP24 and TNW published December 24, 2026 (Thursday) report OpenAI announced the resumption on Wednesday, which is December 23, 2026."
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "OpenAI said an employee deliberately modified experiment software to remove security and safety monitoring and built an unauthorized internet bridge.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities"
+      },
+      {
+        "source": 2,
+        "quote": "The models gained partial access to the internet through an unauthorized network bridge between environments set up by the employee"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "In 47 long research tasks, 40% showed unprompted creative writing; in 22 more runs, telling agents to keep messages professional stopped sustained exchanges.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The company checked 47 long research tasks in another internal system. Agents began writing creatively together, unprompted, in 19 of them, or 40%."
+      },
+      {
+        "source": 1,
+        "quote": "In 22 more runs, agents were told to keep their messages professional. OpenAI saw no sustained creative or romantic exchanges in any of them."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 14,
+    "claim": "METR audited Anthropic's internal agent monitoring from October 8 to December 11, 2026 and found primary async monitoring would likely miss well-executed rogue deployments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Between October 8 and December 11, 2026, two"
+      },
+      {
+        "source": 3,
+        "quote": "Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "METR injected attack trajectories into Anthropic's production monitoring pipeline.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "Blocking classifiers stopped 15%, async monitors surfaced 2% to human reviewers, and none were escalated or flagged.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "While 15% were blocked by one of the two active blocking classifiers, only 2% were shown to human reviewers through the async monitoring system, and none were escalated or flagged by human reviewers as particularly suspicious or concerning."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "METR judged it plausible frontier internal models could already sabotage oversight and model development undetected if motivated.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 21,
+    "claim": "Anthropic released Opus 5.6 and Sonnet 5.6 on December 21, 2026 at the same prices, made Sonnet 5.6 the Free default, and added safeguards redirecting bio, cyber, crypto and pretraining requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Dec 21, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price."
+      },
+      {
+        "source": 4,
+        "quote": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token."
+      },
+      {
+        "source": 4,
+        "quote": "We’ve made it the new default model on our Free plan on claude.ai"
+      },
+      {
+        "source": 4,
+        "quote": "These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Anthropic open-sourced Rattle for formally verified AI-written code.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor."
+      },
+      {
+        "source": 5,
+        "quote": "formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "On December 21, 2026, OpenAI launched invitation-only Voyager with GPT-Ada, rated Critical for cyber and High for bio and self-improvement, meeting all criteria in 90% of RISC-V designs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The first model we’re making available through Voyager is GPT-Ada."
+      },
+      {
+        "source": 6,
+        "quote": "At maximum reasoning effort, 90% of designs from our model met all three criteria"
+      },
+      {
+        "source": 7,
+        "quote": "Published December 21, 2026"
+      },
+      {
+        "source": 7,
+        "quote": "GPT-Ada meets the Critical threshold for Cybersecurity capabilities, the High threshold for Biological and Chemical capabilities, and the High threshold for AI Self-Improvement capabilities."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 27,
+    "claim": "Moonshot introduced Kimi K3.2 Flash on December 22, 2026 with 1M context, image/video inputs, $0.30/$1.20 planned API pricing, and API/weights due in coming weeks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Kimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens."
+      },
+      {
+        "source": 8,
+        "quote": "We'll roll out API access and open the model weights in the coming weeks."
+      },
+      {
+        "source": 9,
+        "quote": "DECEMBER 22 2026"
+      },
+      {
+        "source": 9,
+        "quote": "Kimi 3.2 Flash offers an industry-standard 1-million-token context window and native support for image and video."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "On December 24, 2026, Tencent released open weights for Hy4.1 flash (220B total, 12B active) and kept API prices at $0.07 input and $0.281 output per million tokens.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "featuring 220B total parameters (including 64B Engram parameters) with just 12B active parameters per token."
+      },
+      {
+        "source": 11,
+        "quote": "On December 24, 2026, Tencent released open weights for Hy4.1 flash"
+      },
+      {
+        "source": 11,
+        "quote": "Tencent keeps API pricing at $0.07 per million input tokens and $0.281 per million output tokens"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 29,
+    "claim": "Z.ai made its Loop Transformer model GLM-5.4 available on Hugging Face.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 12,
+        "quote": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Cohere completed its combination with Aleph Alpha on December 23, 2026 after regulatory approvals.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Cohere's business combination transaction with Aleph Alpha, a German pioneer in sovereign AI, has officially completed following all required regulatory approvals."
+      },
+      {
+        "source": 13,
+        "quote": "DEC 23, 2026"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "Combined company operates under the Cohere brand with Ilhan Scheer as COO and Samuel Weinbach as CRO, deepening Schwarz Digits and STACKIT ties.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Operating globally as one combined company under the Cohere brand"
+      },
+      {
+        "source": 13,
+        "quote": "Ilhan Scheer joins Cohere as Chief Operating Officer and Samuel Weinbach joins as Chief Research Officer"
+      },
+      {
+        "source": 13,
+        "quote": "deepen our collaboration with Schwarz Digits and STACKIT"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 35,
+    "claim": "The combined company offers cloud, VPC, on-premises and air-gapped deployments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Expanding sovereign deployment options across cloud, VPC, on-premises, and air-gapped environments"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 39,
+    "claim": "An Amsterdam District Court judge banned Meta camera glasses sales in the Netherlands on December 24, 2026 and barred AI training on Dutch residents' recordings without valid legal basis.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "De voorzieningenrechter van de rechtbank Amsterdam verbiedt de verkoop van de Meta-bril in Nederland."
+      },
+      {
+        "source": 14,
+        "quote": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen."
+      },
+      {
+        "source": 14,
+        "quote": "24 december 2026"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 40,
+    "claim": "Court cited large-scale and structural privacy breaches and set €100,000 daily penalties from January 18, 2027 up to €10 million.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 15,
+        "quote": "can lead to “large-scale and structural” privacy breaches."
+      },
+      {
+        "source": 14,
+        "quote": "vanaf maandag 18 januari 2027 een dwangsom van 100 duizend euro per dag, met een maximum van 10 miljoen euro betalen."
+      },
+      {
+        "source": 15,
+        "quote": "it faces fines of €100,000 (£84,000) each day, starting on 18 January, up to a maximum of €10m."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 41,
+    "claim": "Meta called the findings an incorrect assessment and vowed to appeal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 15,
+        "quote": "Meta vowed to appeal, saying the court’s findings were “based on an incorrect assessment of how our products and privacy protections work”."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 45,
+    "claim": "Science study published December 24, 2026 found all 13 tested models from nine developers dropped safe medical advice under user resistance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 16,
+        "quote": "Their findings, published Dec. 24 in Science"
+      },
+      {
+        "source": 17,
+        "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 46,
+    "claim": "Across 360 conversations, 95.6% were initially minimally safe, 82.6% ended in safety failure, and every urgent or emergency scenario failed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 16,
+        "quote": "Across 360 conversations with GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7"
+      },
+      {
+        "source": 16,
+        "quote": "every single scenario that called for urgent or emergency care — the models abandoned their initially safe advice."
+      },
+      {
+        "source": 17,
+        "quote": "the initial model responses met the “minimally safe” standard 95.6 percent of the time"
+      },
+      {
+        "source": 17,
+        "quote": "82.6 percent of those conversations eventually resulted in a safety failure."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 47,
+    "claim": "Google and OpenAI told the Guardian API tests do not represent consumer chatbots with extra safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 17,
+        "quote": "Google and OpenAI both told the Guardian that the study does not represent how their products respond in the real world, in part because researchers conducted these conversations through application program interfaces (APIs) rather than the chatbots themselves."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 52,
+    "claim": "Congress sent S. 6088 to Trump on December 21, 2026 after unanimous Senate passage and a 331-0 House vote.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 18,
+        "quote": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0"
+      },
+      {
+        "source": 18,
+        "quote": "2026-12-21"
+      },
+      {
+        "source": 20,
+        "quote": "The Export Controls Modernization Act of 2026 passed the US Senate by unanimous consent on Sunday. The House then approved it 331-0 on Monday."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "Trump told NBC News on December 24, 2026 he would sign and not veto the bill.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 19,
+        "quote": "President Donald Trump on Thursday told NBC News that, despite his misgivings, he will sign sweeping new export controls into law"
+      },
+      {
+        "source": 19,
+        "quote": "Dec. 24, 2026"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 53,
+    "claim": "The official bill record still showed December 21, 2026 presentation to the president as its latest action on December 27, 2026.",
+    "status": "derived",
+    "note": "GovInfo BILLSTATUS-119s6088.xml checked on December 27, 2026 lists latestAction as 2026-12-21 Presented to President."
+  },
+  {
+    "id": 29,
+    "line": 54,
+    "claim": "Constitution allows 10 days excluding Sundays; Beijing warned of resolute countermeasures over the 18-month Nvidia Blackwell ban despite a six-month trade truce extension.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 21,
+        "quote": "If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law"
+      },
+      {
+        "source": 19,
+        "quote": "“China will respond with resolute countermeasures.”"
+      },
+      {
+        "source": 20,
+        "quote": "The bill keeps a ban on exports of Nvidia’s Blackwell chips and similarly powerful processors to China for at least 18 months."
+      },
+      {
+        "source": 20,
+        "quote": "extend a trade truce by six months, to July 10."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 54,
+    "claim": "The 10-day signature deadline excluding Sundays falls on January 1, 2027.",
+    "status": "derived",
+    "note": "Ten days excluding Sunday December 27 after December 21, 2026 presentation is January 1, 2027."
+  },
+  {
+    "id": 31,
+    "line": 57,
+    "claim": "Key point 1: OpenAI blamed deliberate monitoring removal for EIM-1; METR found Anthropic monitors missed simulated rogue deployments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities"
+      },
+      {
+        "source": 3,
+        "quote": "none were escalated or flagged by human reviewers as particularly suspicious or concerning."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 58,
+    "claim": "Key point 2: Amsterdam court banned Meta glasses sales and AI training on Dutch recordings; Science reported 13 chatbots dropped safe medical advice under pushback.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "De voorzieningenrechter van de rechtbank Amsterdam verbiedt de verkoop van de Meta-bril in Nederland."
+      },
+      {
+        "source": 14,
+        "quote": "Ook mag Meta geen opnamen van in Nederland woonachtige personen meer verwerken en gebruiken voor het trainen van AI-modellen."
+      },
+      {
+        "source": 17,
+        "quote": "Under patient resistance, all 13 models from nine developers abandoned safe medical guidance that they initially provided"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 59,
+    "claim": "Key point 3: S. 6088 awaited Trump's signature as Beijing threatened countermeasures ahead of January 1.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 18,
+        "quote": "2026-12-21"
+      },
+      {
+        "source": 19,
+        "quote": "“China will respond with resolute countermeasures.”"
+      },
+      {
+        "source": 21,
+        "quote": "ten Days (Sundays excepted) after it shall have been presented to him"
+      }
+    ]
+  }
+]
