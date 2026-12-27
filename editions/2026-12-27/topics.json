@@ -1,0 +1,87 @@
+{
+  "cycle": "2026-12-27",
+  "model": "Google Gemini 4 Carbon",
+  "topics": [
+    {
+      "n": 1,
+      "title": "SK hynix begins early mass production of 8-layer 32GB HBM4E memory chips for AI accelerators",
+      "type": "product",
+      "summary": "On December 27, 2026, SK hynix announced it completed development and started early mass production of 8-layer, 32GB HBM4E memory for AI processors. Stacking eight 32Gb sixth-generation 10nm-class DRAM dies on a 12nm base die with Advanced MR-MUF packaging, the chips exceed 16 Gbps per pin and improve power efficiency by more than 20% over HBM4.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "publisher": "SK hynix",
+          "published": "2026-12-27",
+          "kind": "primary"
+        },
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+          "publisher": "Yonhap News Agency",
+          "published": "2026-12-27",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-starts-making-next-generation-ai-memory-chips-samsung-closes",
+          "publisher": "The Business Times",
+          "published": "2026-12-27",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "China's data agency fast-tracks AI training data rules as daily token use tops 1,200 trillion",
+      "type": "policy",
+      "summary": "Following its 2027 national data work conference in Beijing on December 25, 2026, China's National Data Administration said it will fast-track rules supporting the use of lawfully obtained data for AI training and inference and draft a national data infrastructure action plan. Officials reported China's average daily AI token usage surpassed 1,200 trillion by late November 2026.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html",
+          "publisher": "National Development and Reform Commission of China",
+          "published": "2026-12-26",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.news.cn/tech/20261226/ee61662950ab4b7d941f98b65092443d/c.html",
+          "publisher": "Xinhua",
+          "published": "2026-12-26",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/en/news/china/china-fast-track-data-rules-support-ai-training-and-inference",
+          "publisher": "Lianhe Zaobao",
+          "published": "2026-12-26",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Cornell and UC Berkeley study estimates 128,193 AI-hallucinated citations in 2025 research papers",
+      "type": "research",
+      "summary": "Researchers from Cornell, UC Berkeley and UCLA reported in a December 23, 2026 Nature study that an estimated 128,193 AI-fabricated citations entered papers across arXiv, bioRxiv, SSRN and PubMed Central in 2025. In a bioRxiv sample, about 46% of fabricated references survived peer review into published articles, while errors disproportionately credited prominent male scholars.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+          "publisher": "Cornell Chronicle",
+          "published": "2026-12-23",
+          "kind": "primary"
+        },
+        {
+          "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+          "publisher": "The Decoder",
+          "published": "2026-12-26",
+          "kind": "press"
+        },
+        {
+          "url": "https://communities.springernature.com/posts/when-ai-invents-the-evidence-how-hallucinated-citations-threaten-scientific-integrity",
+          "publisher": "Springer Nature Research Communities",
+          "published": "2026-12-25",
+          "kind": "other"
+        }
+      ]
+    }
+  ]
+}
