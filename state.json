@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-27-2",
-  "next": "checker",
-  "post": "2026-12-27-india-ai-consultation-safety-tests",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -511,6 +511,12 @@
     {
       "cycle": "2026-12-27",
       "post": "2026-12-27-sk-hynix-hbm4e-production",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-27-2",
+      "post": "2026-12-27-india-ai-consultation-safety-tests",
       "kind": "story",
       "status": "ready"
     }

@@ -94,5 +94,61 @@
         "quote": "AISI may initially function primarily as a technical and advisory body. The consultation may examine whether it should also receive specified statutory functions, such as binding evaluation requirements or conformity assessment."
       }
     ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 10,
+    "old": "The version linked from MyGov gives January 31, 2027 as the deadline on page 20.[^2]",
+    "new": "The PDF linked from MyGov gives January 31, 2027 as the deadline on page 20.[^2][^8]",
+    "why": "Cite the MyGov-hosted PDF directly, as the January 31, 2027 deadline on page 20 appears in that file rather than on the portal landing page.",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 31.01.2027, through ai.regulation@meity.gov.in and MyGov Portal."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 22,
+    "old": "Under the regulator’s October 30, 2026 draft, telecom operators would have to assess AI systems before deploying or modifying them, checking for accuracy, fairness and human oversight, among other things.[^1][^7]",
+    "new": "Under the regulator’s October 30, 2026 draft, authorised telecom entities would have to assess AI systems before deploying or modifying them, checking for accuracy, fairness and human oversight, among other things.[^1][^7][^9]",
+    "why": "Cite TRAI's draft guidelines PDF directly for the modification-triggered conformity assessment criteria and match its scope to authorised telecom entities.",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Ensure validation, conformity assessment, and impact assessment before deployment of any new AI system or modification of an existing AI system. The conformity assessment shall cover accuracy, robustness, explainability, fairness, drift resilience and human oversight"
+      },
+      {
+        "source": 1,
+        "quote": "The draft proposes a sector-specific governance approach for authorised telecom entities using AI, including board-approved internal AI policies, risk classification, approval and inventory of AI systems, pre-deployment validation and impact assessment"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 44,
+    "old": "MeitY officials revised the nearly finished draft in December 2026 to cover advanced models that could accelerate vulnerability discovery and cryptanalysis, Hindustan Times reported.[^3]",
+    "new": "MeitY officials revised the nearly finished draft in December 2026 to cover concerns over advanced AI models and encryption, Hindustan Times reported, and the paper flags accelerated vulnerability discovery and cryptanalysis.[^1][^3]",
+    "why": "Separate Hindustan Times's report on the December revision from the paper's own wording on vulnerability discovery and cryptanalysis.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "HT reported in December that officials were revising it, when it was nearly finished, to cover concerns over advanced AI models and encryption."
+      },
+      {
+        "source": 1,
+        "quote": "Recent developments also indicate that frontier AI models may accelerate vulnerability discovery and cryptanalysis, including research concerning cryptographic schemes intended to protect against future quantum computers."
+      }
+    ]
   }
 ]

@@ -15,7 +15,11 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "MeitY's website copy prints a January 15, 2027 deadline, whereas MyGov and its linked PDF state January 31, 2027; the ministry has not publicly reconciled the mismatch.",
+    "The December 2026 draft revision, Vaishnaw's October 8 announcement, and Cuéllar's December 1 remarks are sourced only to Hindustan Times.",
+    "The paper sets no numeric thresholds for frontier models, no budget for AISI or the AI Safety Fund, and no timetable for introducing legislation."
+  ],
   "image_brief": null
 }

@@ -143,6 +143,61 @@
         "text": "Any power to approve deployments, investigate or enforce obligations must rest on express legal authority, clearly defined scope and thresholds, due process, independence, transparency, accountability and review.",
         "for": "Legal conditions for enforcement powers.",
         "by": "reviser"
+      },
+      {
+        "text": "The above elements may be pursued through enforcement of existing laws, targeted amendments, sector-specific measures, framework legislation",
+        "for": "Range of legal options from enforcing existing laws to framework legislation.",
+        "by": "checker"
+      },
+      {
+        "text": "Enhanced measures may be appropriate for systems presenting demonstrable high or systemic risks, while ordinary low-risk uses should not face unnecessary burdens.",
+        "for": "Low-risk uses avoiding unnecessary compliance burdens.",
+        "by": "checker"
+      },
+      {
+        "text": "Role-shift provisions may be considered to ensure that an actor undertaking such changes assumes provider-level obligations, where warranted.",
+        "for": "Substantial modifiers assuming provider-level obligations.",
+        "by": "checker"
+      },
+      {
+        "text": "AI agents acting with increasing autonomy on behalf of users or organisations, including by initiating payments, sharing data or giving consent through DPI, may further complicate accountability",
+        "for": "Autonomous AI agents acting through Digital Public Infrastructure.",
+        "by": "checker"
+      },
+      {
+        "text": "Any power to require information, access systems or impose obligations should vest in clearly designated competent authorities under express legal authority, with defined purposes and thresholds",
+        "for": "Statutory safeguards governing designated authorities' access to AI systems and logs.",
+        "by": "checker"
+      },
+      {
+        "text": "Recent developments also indicate that frontier AI models may accelerate vulnerability discovery and cryptanalysis, including research concerning cryptographic schemes intended to protect against future quantum computers.",
+        "for": "Frontier models accelerating vulnerability discovery and cryptanalysis.",
+        "by": "checker"
+      },
+      {
+        "text": "including through cryptographic inventories, periodic risk assessments, risk-based migration towards recognised PQC standards, and crypto-agility?",
+        "for": "Cryptographic inventories and risk-based migration in Question 14.",
+        "by": "checker"
+      },
+      {
+        "text": "A specialised technical institution may support Government and sectoral regulators through four connected functions: (i) strategic evaluations, including cyber, national-security and CBRN/dual-use risks; (ii) societal and sectoral evaluations, including multilingual and context-specific testing",
+        "for": "Strategic, societal, and multilingual evaluation functions proposed for AISI.",
+        "by": "checker"
+      },
+      {
+        "text": "Submissions will ordinarily be treated as confidential. Respondents should clearly identify information claimed to be confidential or commercially sensitive and provide reasons.",
+        "for": "Default confidential treatment of stakeholder submissions.",
+        "by": "checker"
+      },
+      {
+        "text": "Subject to applicable law and larger public interest, MeitY may consider publishing submissions or extracts without attributing views to individual participants, while giving due consideration to specifically identified confidential information.",
+        "for": "Optional non-attributed publication of submissions or extracts.",
+        "by": "checker"
+      },
+      {
+        "text": "The draft proposes a sector-specific governance approach for authorised telecom entities using AI, including board-approved internal AI policies, risk classification, approval and inventory of AI systems, pre-deployment validation and impact assessment",
+        "for": "MeitY summary of TRAI's draft governance approach for authorised telecom entities.",
+        "by": "checker"
       }
     ]
   },
@@ -214,6 +269,27 @@
         "text": "In an essay published on November 30, Anthropic chief executive Dario Amodei proposed that governments or licensed third parties test frontier models",
         "for": "Dario Amodei's November 30 essay backing third-party frontier model testing.",
         "by": "writer"
+      },
+      {
+        "text": "It sets out options ranging from the use of existing laws to targeted amendments and “a comprehensive AI-specific law”, but does not recommend any of them.",
+        "for": "Paper does not recommend any legislative option.",
+        "by": "checker"
+      },
+      {
+        "text": "Until then, the government had maintained that existing laws and voluntary norms were enough.",
+        "for": "Government's prior position that existing laws and voluntary norms were sufficient.",
+        "by": "checker"
+      },
+      {
+        "text": "“As India develops its own AI safety institutions and talent, we hope to draw on that in part as partners to assess our models, in part as potential hires, in part as sources of good science,” he said.",
+        "for": "Cuéllar's statement on partnering with an Indian safety institute to assess models.",
+        "by": "checker"
+      },
+      {
+        "text": "Updated on: Dec 25, 2026",
+        "type": "date",
+        "for": "Publication date of the Hindustan Times article anchoring relative dates.",
+        "by": "checker"
       }
     ]
   },
@@ -241,6 +317,16 @@
         "text": "The government has sought views on whether the IndiaAI Safety Institute (AISI) should function primarily as a technical and advisory body or be vested with statutory functions",
         "for": "Advisory versus statutory mandate options for the IndiaAI Safety Institute.",
         "by": "writer"
+      },
+      {
+        "text": "It does not specify how such access could be mandated or which AI models would be covered.",
+        "for": "Paper does not specify which cyber-capable AI models would be covered or how access would be mandated.",
+        "by": "checker"
+      },
+      {
+        "text": "It also contemplates real-time or near-real-time access to AI systems, technical documentation, model-related information, operational logs and incident data for designated government authorities, subject to statutory safeguards.",
+        "for": "Real-time or near-real-time access for designated authorities under statutory safeguards.",
+        "by": "checker"
       }
     ]
   },
@@ -263,6 +349,11 @@
         "text": "One of the consultation points highlighted is whether access of cyber-capable AI models should be mandated for critical information infrastructure (CII) and digital public infrastructure (DPI) operators.",
         "for": "Consultation point on mandatory access to cyber-capable models for CII and DPI.",
         "by": "writer"
+      },
+      {
+        "text": "With AI agents increasingly capable of undertaking financial transactions, sharing data and providing consent on behalf of individuals, the government is also examining a set of safeguards specifically for agentic AI.",
+        "for": "Independent reporting on agentic AI safeguards for transactions, data sharing, and consent.",
+        "by": "checker"
       }
     ]
   },
@@ -303,6 +394,52 @@
         "type": "date",
         "by": "reviser",
         "for": "Release date of the telecom proposal."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+    "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India (MyGov copy)",
+    "publisher": "Ministry of Electronics and Information Technology (via MyGov)",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 31.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+        "for": "The January 31, 2027 deadline on page 20 of the PDF linked from MyGov.",
+        "by": "checker"
+      },
+      {
+        "text": "24th December 2026",
+        "type": "date",
+        "for": "Release date on page 1 of the MyGov-hosted PDF.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.trai.gov.in/sites/default/files/2026-10/Draft_CP_30102026.pdf",
+    "title": "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services (PDF)",
+    "publisher": "Telecom Regulatory Authority of India",
+    "kind": "primary",
+    "published": "2026-10-30",
+    "retrieved": "2026-12-27",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Ensure validation, conformity assessment, and impact assessment before deployment of any new AI system or modification of an existing AI system. The conformity assessment shall cover accuracy, robustness, explainability, fairness, drift resilience and human oversight",
+        "for": "TRAI requirement for validation, conformity assessment, and impact assessment before deployment or modification.",
+        "by": "checker"
+      },
+      {
+        "text": "30.10.2026",
+        "type": "date",
+        "for": "Release date on the cover of TRAI's draft guidelines PDF.",
+        "by": "checker"
       }
     ]
   }
