@@ -1,0 +1,215 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+    "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India",
+    "publisher": "Ministry of Electronics and Information Technology (MeitY)",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "This document is a consultation draft and does not represent a final decision of the Government of India.",
+        "for": "The consultation paper's non-binding status on page 1.",
+        "by": "writer"
+      },
+      {
+        "text": "The consultation invites views on the most appropriate combination of enabling measures, voluntary standards, targeted amendments, sector-specific safeguards and AI-specific legislation",
+        "for": "Consultation scope covering voluntary standards, targeted amendments, sector-specific safeguards, and AI-specific legislation.",
+        "by": "writer"
+      },
+      {
+        "text": "Consistent with the principle of “Innovation over Restraint” [as per Sutra-3 of the India AI Governance Guidelines (2025)],",
+        "for": "Reference to the 2025 India AI Governance Guidelines and Innovation over Restraint principle.",
+        "by": "writer"
+      },
+      {
+        "text": "Should general-purpose or frontier models be subject to capability, scale, compute or reach-based thresholds and mandatory safety/security evaluations",
+        "for": "Question 13 on mandatory safety and security evaluations and threshold criteria.",
+        "by": "writer"
+      },
+      {
+        "text": "How should duties be divided between original developers and entities that modify, fine-tune, adapt or redistribute such models",
+        "for": "Allocation of duties across model developers and downstream modifiers.",
+        "by": "writer"
+      },
+      {
+        "text": "avoiding standardised or blanket liability for every harmful output.",
+        "for": "Rejection of blanket liability in section 2.3.",
+        "by": "writer"
+      },
+      {
+        "text": "Agentic AI safeguards: including verifiable identity and authentication, scoped and revocable permissions, action logs, human confirmation for specified consequential actions, and suspension or disablement.",
+        "for": "Proposed safeguards for autonomous AI agents in Part 4.",
+        "by": "writer"
+      },
+      {
+        "text": "What additional requirements, including an Indian representative where appropriate, should apply to overseas providers offering systems in India?",
+        "for": "Question 7 on requirements for overseas AI providers.",
+        "by": "writer"
+      },
+      {
+        "text": "including timely, real-time or near-real-time access, where necessary and proportionate, to AI systems, technical documentation, model-related information, operational logs, audit trails, incident data.",
+        "for": "Potential authority access to AI systems, documentation, and operational logs.",
+        "by": "writer"
+      },
+      {
+        "text": "These developments do not establish that currently deployed encryption or standardised post-quantum cryptographic (PQC) algorithms have been practically broken",
+        "for": "Assessment of deployed encryption and post-quantum algorithms.",
+        "by": "writer"
+      },
+      {
+        "text": "Should access to cyber-capable AI models be mandated for CII and DPI operators?",
+        "for": "Question 15 on mandatory access to cyber-capable AI models for critical infrastructure.",
+        "by": "writer"
+      },
+      {
+        "text": "AISI may initially function primarily as a technical and advisory body, with its findings informing decisions by competent authorities without displacing their statutory mandates",
+        "for": "Initial advisory role proposed for the IndiaAI Safety Institute.",
+        "by": "writer"
+      },
+      {
+        "text": "Should an AI Safety Fund support research, safety tools, testing infrastructure, independent evaluations, India-specific and multilingual benchmarks and capacity building?",
+        "for": "Question 25 on establishing an AI Safety Fund.",
+        "by": "writer"
+      },
+      {
+        "text": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+        "for": "The January 15, 2027 submission date stated inside the PDF.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://innovateindia.mygov.in/ai-consultation/",
+    "title": "Consultation Paper on AI – Innovate India",
+    "publisher": "MyGov Innovate India",
+    "kind": "primary",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "24th December 2026",
+        "type": "date",
+        "for": "Consultation start date on the MyGov Innovate India portal.",
+        "by": "writer"
+      },
+      {
+        "text": "Comments, identifying the relevant question or section of the Paper, may be submitted in PDF or JPEG format through MyGov InnovateIndia portal or by email to ai.regulation@meity.gov.in by [24/12/2026 to 31/01/2027].",
+        "for": "The MyGov portal submission window from December 24, 2026 to January 31, 2027.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.hindustantimes.com/india-news/meity-consultative-paper-does-india-need-an-ai-law-government-seeks-views-101798138578359.html",
+    "title": "MeitY consultative paper: Does India need an AI law? Government seeks views",
+    "publisher": "Hindustan Times",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "It seeks views on obligations for those who release open-weight models, which anyone can download and modify, and says openness, research and competition must be balanced against the risk of misuse.",
+        "for": "Explanation of open-weight models and balancing openness against misuse.",
+        "by": "writer"
+      },
+      {
+        "text": "HT reported in December that officials were revising it, when it was nearly finished, to cover concerns over advanced AI models and encryption.",
+        "for": "December 2026 revision of the draft paper to cover encryption concerns.",
+        "by": "writer"
+      },
+      {
+        "text": "IT minister Ashwini Vaishnaw had announced the paper on October 8, saying the “time has come for AI regulation” and that it would form the base “for the AI regulation that has to come”.",
+        "for": "Vaishnaw's October 8 announcement and policy shift.",
+        "by": "writer"
+      },
+      {
+        "text": "Anthropic’s chief global affairs officer, Mariano-Florentino ‘Tino’ Cuéllar, told HT in Bengaluru on December 1 that the company already worked closely with several AI safety institutes in other countries",
+        "for": "Cuéllar's December 1 remarks on partnering with an Indian safety institute.",
+        "by": "writer"
+      },
+      {
+        "text": "OpenAI chief executive Sam Altman on Wednesday proposed a US federal agency that would set limits on the capabilities of the most advanced systems",
+        "for": "Sam Altman's December 23, 2026 proposal for a US oversight agency.",
+        "by": "writer"
+      },
+      {
+        "text": "In an essay published on November 30, Anthropic chief executive Dario Amodei proposed that governments or licensed third parties test frontier models",
+        "for": "Dario Amodei's November 30 essay backing third-party frontier model testing.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254/",
+    "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+    "publisher": "The Indian Express",
+    "kind": "press",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The government has posed 26 questions to stakeholders, whose responses will inform its assessment of whether India needs a dedicated AI law or a combination of amendments to existing laws and sector-specific regulations.",
+        "for": "Total count of 26 stakeholder consultation questions.",
+        "by": "writer"
+      },
+      {
+        "text": "The consultation paper seeks views on additional legal obligations for foreign AI companies operating in India, including whether they should be required to appoint a representative in the country",
+        "for": "Requirement for foreign AI firms to appoint a representative in India.",
+        "by": "writer"
+      },
+      {
+        "text": "The government has sought views on whether the IndiaAI Safety Institute (AISI) should function primarily as a technical and advisory body or be vested with statutory functions",
+        "for": "Advisory versus statutory mandate options for the IndiaAI Safety Institute.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html",
+    "title": "MeitY proposes AI framework to extend accountability across lifecycle",
+    "publisher": "Business Standard",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "A draft consultation paper released by the Ministry of Electronics and Information Technology (Meity) on Thursday also sought to avoid “blanket liability for every harmful output”.",
+        "for": "Independent reporting on avoiding blanket liability.",
+        "by": "writer"
+      },
+      {
+        "text": "One of the consultation points highlighted is whether access of cyber-capable AI models should be mandated for critical information infrastructure (CII) and digital public infrastructure (DPI) operators.",
+        "for": "Consultation point on mandatory access to cyber-capable models for CII and DPI.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+    "title": "IT Ministry puts out AI regulation consultation paper",
+    "publisher": "The Hindu",
+    "kind": "press",
+    "published": "2026-12-24",
+    "retrieved": "2026-12-27",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "While the Union government has not indicated an intention to regulate AI through legislation similar to the European Union’s, it has sought to advocate safeguards for extreme risks.",
+        "for": "Government has not indicated plans for EU-style AI legislation.",
+        "by": "writer"
+      }
+    ]
+  }
+]
