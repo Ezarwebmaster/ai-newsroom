@@ -78,6 +78,71 @@
         "text": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
         "for": "The January 15, 2027 submission date stated inside the PDF.",
         "by": "writer"
+      },
+      {
+        "text": "13. Should general-purpose or frontier models be subject to capability, scale, compute or reach-based thresholds and mandatory safety/security evaluations",
+        "for": "Number of the question on frontier model evaluations.",
+        "by": "reviser"
+      },
+      {
+        "text": "What proportionate obligations should apply to CII, DPI and other high-impact system operators to strengthen cryptographic resilience",
+        "for": "Scope of question 14.",
+        "by": "reviser"
+      },
+      {
+        "text": "high-impact public systems, critical information infrastructure (CII), DPI, financial and telecommunications networks",
+        "for": "The ministry’s definition of CII.",
+        "by": "reviser"
+      },
+      {
+        "text": "AISI may initially function primarily as a technical and advisory body. The consultation may examine whether it should also receive specified statutory functions, such as binding evaluation requirements or conformity assessment.",
+        "for": "The advisory role and possible statutory powers are both under consideration.",
+        "by": "reviser"
+      },
+      {
+        "text": "before release or deployment in India, with periodic or event-triggered reassessment?",
+        "for": "Question 13 also covers repeat evaluations.",
+        "by": "reviser"
+      },
+      {
+        "text": "What thresholds should trigger reassessment after updates, continual learning, tool integration or other material changes?",
+        "for": "Examples of changes that might warrant new tests.",
+        "by": "reviser"
+      },
+      {
+        "text": "The Telecom Regulatory Authority of India (TRAI) has also released, on 30 October 2026, the draft “Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services” for stakeholder comments.",
+        "for": "MeitY cites the telecom proposal and dates its release.",
+        "by": "reviser"
+      },
+      {
+        "text": "Legal responsibility must remain traceable to the person or entity granting or exercising authority.",
+        "for": "Who remains accountable for an agent’s actions.",
+        "by": "reviser"
+      },
+      {
+        "text": "What safeguards should apply when AI materially influences employment, education, healthcare, finance or public services",
+        "for": "Decisions covered by question 17.",
+        "by": "reviser"
+      },
+      {
+        "text": "meaningful human review, fairness assessments before and during deployment, testing in relevant Indian languages and contexts, opportunities to challenge outcomes and effective and accessible remedies.",
+        "for": "Proposed protections for people affected by AI-assisted decisions.",
+        "by": "reviser"
+      },
+      {
+        "text": "Responsibility for providing reasons should remain with the person or organisation accountable for the decision, not the AI system.",
+        "for": "Who would explain a decision.",
+        "by": "reviser"
+      },
+      {
+        "text": "Where adequate reasons or meaningful review cannot be provided, appropriate restrictions on using AI for that decision may be necessary.",
+        "for": "When the ministry suggests limits on AI use.",
+        "by": "reviser"
+      },
+      {
+        "text": "Any power to approve deployments, investigate or enforce obligations must rest on express legal authority, clearly defined scope and thresholds, due process, independence, transparency, accountability and review.",
+        "for": "Legal conditions for enforcement powers.",
+        "by": "reviser"
       }
     ]
   },
@@ -101,6 +166,12 @@
         "text": "Comments, identifying the relevant question or section of the Paper, may be submitted in PDF or JPEG format through MyGov InnovateIndia portal or by email to ai.regulation@meity.gov.in by [24/12/2026 to 31/01/2027].",
         "for": "The MyGov portal submission window from December 24, 2026 to January 31, 2027.",
         "by": "writer"
+      },
+      {
+        "text": "31st January 2027",
+        "type": "date",
+        "by": "reviser",
+        "for": "The end date on MyGov, which also appears on page 20 of the PDF linked under Read the Consultation Paper here."
       }
     ]
   },
@@ -209,6 +280,29 @@
         "text": "While the Union government has not indicated an intention to regulate AI through legislation similar to the European Union’s, it has sought to advocate safeguards for extreme risks.",
         "for": "Government has not indicated plans for EU-style AI legislation.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.trai.gov.in/draft-guidelines-responsible-use-artificial-intelligence-ai-telecommunication-networks-and",
+    "title": "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services",
+    "publisher": "Telecom Regulatory Authority of India",
+    "kind": "primary",
+    "published": "2026-10-30",
+    "retrieved": "2026-12-27",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Services",
+        "by": "reviser",
+        "for": "The regulator’s consultation page links to the draft. Section 3 on page 5 specifies assessments before deployment or modification."
+      },
+      {
+        "text": "30/10/2026",
+        "type": "date",
+        "by": "reviser",
+        "for": "Release date of the telecom proposal."
       }
     ]
   }

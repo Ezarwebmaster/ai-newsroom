@@ -5,23 +5,49 @@ dek: "The electronics ministry published a 20-page draft paper on December 24, 2
 
 India’s Ministry of Electronics and Information Technology (MeitY) released a 20-page consultation paper on December 24, 2026, asking whether the country needs "AI-specific legislation" or targeted changes to existing statutes.[^1][^2]
 The draft sets out options ranging from enforcing existing laws to passing new legislation, while stating that it "does not represent a final decision of the Government of India."[^1]
-MeitY’s MyGov portal sets the submission window from December 24, 2026 to January 31, 2027, whereas the PDF paper itself asks for comments by January 15, 2027.[^1][^2]
+MyGov lists the consultation period as December 24, 2026 to January 31, 2027, while the copy of the paper hosted on MeitY’s website asks for comments by January 15, 2027.[^1][^2]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+The version linked from MyGov gives January 31, 2027 as the deadline on page 20.[^2]
+MyGov asks respondents to identify the relevant question or section and send comments in PDF or JPEG format through the portal or by email.[^2]
+
+<!-- /add -->
 Building on India’s 2025 AI Governance Guidelines and their principle of "Innovation over Restraint," the ministry has not indicated plans for legislation modeled on the European Union’s approach and says low-risk uses should avoid unnecessary compliance burdens.[^1][^6]
 
 ## Mandatory evaluations, open weights, and agent rules
 
-Across 26 consultation questions, MeitY asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India, based on capability, scale, compute, or reach.[^1][^4]
+In question 13 of 26, MeitY asks whether general-purpose or frontier models should face mandatory safety and security evaluations before release or deployment in India, based on capability, scale, compute, or reach.[^1][^4]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+
+MeitY cites a proposal from the Telecom Regulatory Authority of India that would extend testing beyond a system’s first deployment.[^1][^7]
+Under the regulator’s October 30, 2026 draft, telecom operators would have to assess AI systems before deploying or modifying them, checking for accuracy, fairness and human oversight, among other things.[^1][^7]
+
+MeitY asks whether to repeat frontier model tests at regular intervals and what changes, such as a model update or access to a new tool, should trigger a fresh assessment.[^1]
+<!-- /add -->
 It asks how duties should be divided between original developers and entities that modify, fine-tune, adapt, or redistribute models, including open-weight systems whose parameters anyone can download and modify.[^1][^3]
 Actors that substantially modify, rebrand, or repurpose a system could assume provider-level obligations, though the draft aims at "avoiding standardised or blanket liability for every harmful output."[^1][^5]
 For autonomous AI agents that initiate transactions, share data, or give consent through Digital Public Infrastructure, the paper outlines verifiable identities, revocable permissions, action logs, human confirmation for specified consequential actions, and suspension controls.[^1][^5]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+The draft says it must be possible to trace legal responsibility back to whoever granted or exercised the agent’s authority.[^1]
+
+<!-- /add -->
 Overseas AI providers operating in India could be required to appoint a local representative, and designated authorities could seek real-time or near-real-time access to AI systems, technical documents, and logs under statutory safeguards.[^1][^3][^4]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+
+## Who explains a hiring decision?
+
+When AI helps decide who gets a job, the draft says the person or organisation responsible for the decision should explain it.[^1]
+The ministry suggests giving people a way to challenge the outcome and seek human review, and says restrictions on AI use may be necessary if no one can give adequate reasons or provide meaningful review.[^1]
+<!-- /add -->
 
 ## Cryptographic resilience and the IndiaAI Safety Institute
 
 MeitY officials revised the nearly finished draft in December 2026 to cover advanced models that could accelerate vulnerability discovery and cryptanalysis, Hindustan Times reported.[^3]
-The paper says recent developments do not show deployed encryption or standardised post-quantum algorithms have been practically broken, but asks whether critical infrastructure and Digital Public Infrastructure operators should maintain cryptographic inventories and plan risk-based migrations.[^1][^4]
-It also asks whether those operators should receive mandatory access to cyber-capable AI models.[^1][^4][^5]
-To anchor technical oversight, the draft outlines a proposed IndiaAI Safety Institute (AISI) that would initially function as an advisory body conducting strategic, societal, and multilingual evaluations before any statutory mandate for binding assessments is considered.[^1][^3][^4]
+The paper says recent developments do not show deployed encryption or standardised post-quantum algorithms have been practically broken, but asks whether operators of critical information infrastructure, digital public infrastructure and other high-impact systems should maintain cryptographic inventories and plan risk-based migrations.[^1][^4]
+It also asks whether operators of critical information infrastructure and digital public infrastructure should be guaranteed access to cyber-capable AI models.[^1][^4][^5]
+The proposed IndiaAI Safety Institute (AISI) could initially advise regulators and conduct strategic, societal and multilingual evaluations, but MeitY is also asking whether it should have statutory powers to require assessments.[^1][^3][^4]
+<!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
+The draft says the institute would need explicit legal authority to approve deployments, investigate incidents or enforce rules.[^1]
+<!-- /add -->
 It further asks whether an AI Safety Fund should support research, testing infrastructure, and benchmarks across Indian languages.[^1][^4]
 
 ## Vaishnaw’s October shift and foreign lab views
