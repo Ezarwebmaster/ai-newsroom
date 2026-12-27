@@ -18,6 +18,11 @@
         "text": "speeds exceeding 16Gbps per pin and improves power efficiency by more than 20%",
         "for": "The manufacturer's speed and efficiency claims.",
         "by": "writer"
+      },
+      {
+        "text": "By applying differentiated design capabilities to a 12nm process with proven mass production stability and reliability, SK hynix achieved both performance above expectations and robust manufacturability.",
+        "for": "Why SK hynix chose a 12-nanometer base die process.",
+        "by": "reviser"
       }
     ]
   },
@@ -57,6 +62,107 @@
         "text": "In June, the company supplied samples of 12-layer HBM4E (48 GB) and also prepared the 8-layer product in advance",
         "for": "Parallel development of the two capacities.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.koreaherald.com/article/10980908",
+    "title": "SK hynix starts HBM4E mass production early in race with Samsung",
+    "publisher": "The Korea Herald",
+    "kind": "press",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "It did not identify the customers or specify when commercial shipments would begin.",
+        "for": "Undisclosed customers and commercial shipment start date.",
+        "by": "reviser"
+      },
+      {
+        "text": "Samsung Electronics was the first to supply 12-layer HBM4E samples in May, a month ahead of SK hynix, and is now projected to overtake its rival in both HBM shipments and revenue next year.",
+        "for": "Samsung's May 2026 12-layer HBM4E sample lead.",
+        "by": "reviser"
+      },
+      {
+        "text": "Samsung uses its foundry division's 4-nanometer manufacturing process, while SK hynix has opted for a 12-nanometer process that it says has already demonstrated reliability in mass production.",
+        "for": "Base-die process difference between Samsung and SK hynix.",
+        "by": "reviser"
+      },
+      {
+        "text": "Counterpoint Research expects Samsung's share of global HBM shipments to rise from 31 percent this year to 40 percent next year, overtaking SK hynix, whose share is forecast to fall from 46 percent to 37 percent.",
+        "for": "Counterpoint Research's 2027 HBM shipment share forecast.",
+        "by": "reviser"
+      },
+      {
+        "text": "Market researcher TrendForce projects a wider gap in revenue share, with Samsung's share rising from 34 percent to 40 percent and SK hynix's declining from 45 percent to 32 percent.",
+        "for": "TrendForce's 2027 HBM revenue share forecast.",
+        "by": "reviser"
+      },
+      {
+        "text": "“SK hynix’s long-standing strategic partnership and supply arrangements with Nvidia have resulted in slightly lower HBM4 pricing compared with other suppliers,” TrendForce said in its report Thursday.",
+        "for": "TrendForce on SK hynix's HBM4 pricing with Nvidia.",
+        "by": "reviser"
+      },
+      {
+        "text": "In October, the company said it had signed long-term supply agreements with 14 major customers, including global cloud service providers, covering more than half of its overall production capacity for 2027 and 2028.",
+        "for": "SK hynix's October 2026 long-term supply agreements.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-starts-making-next-generation-ai-memory-chips-samsung-closes",
+    "title": "SK Hynix starts making next-generation AI memory chips as Samsung closes in",
+    "publisher": "The Business Times",
+    "kind": "press",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "without specifying when the company would begin supplying the chips to customers.",
+        "for": "No commercial supply start date disclosed.",
+        "by": "reviser"
+      },
+      {
+        "text": "“The production appears to be aimed at supplying commercial samples to multiple customers rather than large-volume shipments,” said MS Song, a senior principal analyst at Omdia.",
+        "for": "Omdia analyst MS Song on the early production run.",
+        "by": "reviser"
+      },
+      {
+        "text": "“Actual mass production will depend on the timing of the later version of Rubin Ultra, which is likely to begin as early as the second half of next year,” he said, referring to Nvidia’s next-generation Vera Rubin Ultra platform.",
+        "for": "Omdia analyst on full-scale HBM4E production and Nvidia's Vera Rubin Ultra timeline.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+    "title": "SK hynix begins mass production of HBM4E",
+    "publisher": "Yonhap News Agency",
+    "kind": "press",
+    "published": "2026-12-27",
+    "retrieved": "2026-12-27",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The eight-layer HBM4E chip, the first of its kind to enter mass production in the semiconductor industry, offers a capacity of 32 gigabytes (GB)",
+        "for": "Industry first for eight-layer HBM4E mass production.",
+        "by": "reviser"
+      },
+      {
+        "text": "Samsung Electronics became the first in the industry to mass-produce and supply HBM4 chips in February, followed by shipments of the industry's first 12-layer HBM4E samples to major global customers in May.",
+        "for": "Samsung's February 2026 HBM4 mass production and May 2026 HBM4E samples.",
+        "by": "reviser"
+      },
+      {
+        "text": "Samsung said during an earnings conference call in October that it plans to begin mass producing HBM4E in the first half of next year and ramp up production in the second half.",
+        "for": "Samsung's HBM4E mass-production schedule for 2027.",
+        "by": "reviser"
       }
     ]
   }
