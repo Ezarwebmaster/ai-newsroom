@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-27",
+  "model": "OpenAI GPT-6.3 Astra",
+  "picked": 1,
+  "why": "SK hynix says customers want shorter memory stacks. After sampling a 12-layer, 48GB version in June, it started producing the eight-layer, 32GB HBM4E ahead of schedule. That gives accelerator designers production units to test, though SK hynix gave no date for volume shipments. Three Korean newsrooms covered the December 27 announcement. Our recent chip stories focused on export controls, leaving this shift in hardware design uncovered.",
+  "trend": [
+    {
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "publisher": "The Korea Times",
+      "published": "2026-12-27"
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910952",
+      "publisher": "SBS News",
+      "published": "2026-12-27"
+    },
+    {
+      "url": "https://view.asiae.co.kr/en/article/2026122709175511215",
+      "publisher": "The Asia Business Daily",
+      "published": "2026-12-27"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "China’s data agency outlined its 2027 priorities. Its conference report leaves open which training uses the rules will permit and when they will take effect."
+    },
+    {
+      "n": 3,
+      "why": "Cornell’s December 23 study merits a closer look at how researchers distinguished invented citations from human errors. The production announcement is fresher."
+    }
+  ]
+}

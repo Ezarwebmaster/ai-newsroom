@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-27",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2026-12-27-sk-hynix-hbm4e-production",
   "history": [
     {
       "cycle": "2026-11-12",
