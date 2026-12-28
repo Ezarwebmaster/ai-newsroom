@@ -1,0 +1,22 @@
+{
+  "contract": 1,
+  "id": "2026-12-28-megaspeed-nvidia-server-charges",
+  "cycle": "2026-12-28",
+  "kind": "story",
+  "type": "company",
+  "category": "industry",
+  "tags": [
+    "nvidia",
+    "chips",
+    "data-centers",
+    "regulation"
+  ],
+  "primary_source": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

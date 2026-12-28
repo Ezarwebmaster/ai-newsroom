@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-28",
+  "model": "OpenAI GPT-6 Sol",
+  "picked": 1,
+  "why": "Singapore has now filed criminal charges against Megaspeed over an alleged transfer of 576 Nvidia-chip servers, a concrete development in a cross-border chip-diversion investigation. The police release supplies the charges and transaction details, while AP, The Straits Times and Mothership independently report the court action. The story is new despite earlier coverage of chip export controls and the separate U.S. indictment; careful attribution can distinguish Singapore’s criminal-proceeds case from alleged U.S. export violations.",
+  "trend": [
+    {
+      "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2",
+      "publisher": "Associated Press",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million",
+      "publisher": "The Straits Times",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://mothership.sg/2026/12/megaspeed-allegedly-conspired-aperia-transfer-servers-nvidia-chips/",
+      "publisher": "Mothership",
+      "published": "2026-12-28"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Google’s own post confirms a safeguards rollout, but it follows this month’s cryptography risk coverage; implementation and impact remain to be tested independently."
+    },
+    {
+      "n": 3,
+      "why": "OpenMOSS provides weights and evaluation materials, but its headline performance rests on its own tests and the visible independent reporting is thinner."
+    }
+  ]
+}
