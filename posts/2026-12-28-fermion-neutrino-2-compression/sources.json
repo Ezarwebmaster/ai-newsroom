@@ -28,6 +28,66 @@
         "text": "BFCL comparisons plot strictly identical-harness single-turn FC evaluations.",
         "for": "The function-calling benchmark covers a single turn.",
         "by": "reviser"
+      },
+      {
+        "text": "Today we are releasing Neutrino-2: a 26.4-billion-parameter reasoning model in 4.8 GB.",
+        "for": "Neutrino-2’s parameter count and compressed 4.8 GB size.",
+        "by": "checker"
+      },
+      {
+        "text": "Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.",
+        "for": "Neutrino-2 is based on Thinking Machines Lab’s Inkling 2 Mini.",
+        "by": "checker"
+      },
+      {
+        "text": "At under a tenth of its full-precision size, Neutrino-2 keeps 98.8% of the official release’s accuracy across nine benchmarks.",
+        "for": "Fermion’s reported 98.8% accuracy retention across nine benchmarks.",
+        "by": "checker"
+      },
+      {
+        "text": "At a quarter of the size, Neutrino-2 ties the official release on MATH-500 and beats it on HumanEval+, BFCL function calling and 11-language MGSM.",
+        "for": "Neutrino-2’s quarter-size comparison and tie on MATH-500.",
+        "by": "checker"
+      },
+      {
+        "text": "On a fanless 16 GB Apple M5 MacBook Air, Neutrino-2 runs at up to 102.1 tok/s sustained with our 131 MB speculative decoding head, 44.4 tok/s without it, and 17.3 tok/s on CPU cores alone.",
+        "for": "Fermion’s MacBook Air decode speeds with the 131 MB helper, without it, and on CPU alone.",
+        "by": "checker"
+      },
+      {
+        "text": "Neutrino-2 checks every drafted token before it is emitted, so accuracy is unchanged.",
+        "for": "The main model verifies each drafted token.",
+        "by": "checker"
+      },
+      {
+        "text": "On a fanless 16 GB MacBook Air it holds the full 131,072-token context in 6.3 GB of total RAM (6.5 GB in balanced mode), leaving roughly 9.7 GB free.",
+        "for": "Fermion’s reported 131,072-token context in 6.3 GB of total RAM.",
+        "by": "checker"
+      },
+      {
+        "text": "live 131K filled memory is reported in decimal GB (6.3 GB in compact mode, the default at 131K; 6.5 GB in balanced mode, the default at 32K and 65K).",
+        "for": "The 6.3 GB figure is for compact mode.",
+        "by": "checker"
+      },
+      {
+        "text": "Neutrino-2 keeps the full reasoning loop and lands at 4.8 GB, the highest intelligence density of any open model available today.",
+        "for": "Fermion preserved Inkling 2 Mini’s looped passes.",
+        "by": "checker"
+      },
+      {
+        "text": "The official release averages 88.01%, giving 98.8% retention for Neutrino-2 (86.97%), 98.3% for Majorana-1 (86.49%), and 93.6% for LookAtMyQuant v4 (82.37%), all on the same suite.",
+        "for": "The 86.97% vs 88.01% nine-benchmark average.",
+        "by": "checker"
+      },
+      {
+        "text": "MMLU-Pro 82.20% 84.05% 97.80% GPQA-Diamond 78.79% 85.61% 92.03%",
+        "for": "The 78.79% vs 85.61% GPQA-Diamond scores in Table 2.",
+        "by": "checker"
+      },
+      {
+        "text": "M1 and M2 Macs run Neutrino-2 too, but they take the biggest hit and don’t saturate their memory bandwidth yet. We are optimizing for M1 and M2 very shortly.",
+        "for": "Fermion’s note on M1 and M2 Mac performance.",
+        "by": "checker"
       }
     ]
   },
@@ -45,6 +105,17 @@
         "text": "running the middle layers of the model three times for every token.",
         "for": "How the original model repeats part of the network during generation.",
         "by": "writer"
+      },
+      {
+        "text": "Nov 20, 2026",
+        "for": "Publication date of Thinking Machines Lab’s Inkling 2 Mini launch post.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "Inkling 2 Mini leads every open-weights model with less than 100B total parameters on benchmarks such as DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%).",
+        "for": "Thinking Machines Lab’s agentic coding benchmarks for Inkling 2 Mini.",
+        "by": "checker"
       }
     ]
   },
@@ -62,6 +133,16 @@
         "text": "A Hugging Face user logged the model running the same command 164 times in a row over about 30 minutes.",
         "for": "An early user’s report of repeated commands.",
         "by": "writer"
+      },
+      {
+        "text": "One RTX 4070 owner on Reddit says it “loops all the time,” and another said Fermion’s agent software, on the default setting, got “fully stuck in tool call loops.”",
+        "for": "Multiple early users reported loop behavior.",
+        "by": "checker"
+      },
+      {
+        "text": "The 102 tokens per second figure is “sustained,” as opposed to a 150 tokens per second peak, and it only drops to between 98 and 99 with a 32K context, but the length of the run isn’t given. In our review, the M5 MacBook Air throttled over repeated benchmark runs.",
+        "for": "Tom’s Hardware flagged missing run length and M5 MacBook Air throttling.",
+        "by": "checker"
       }
     ]
   },
@@ -84,6 +165,16 @@
         "text": "Neutrino-2 is derived from Inkling-2-Mini by Thinking Machines Lab, released under Apache-2.0.",
         "for": "The original model’s license.",
         "by": "reviser"
+      },
+      {
+        "text": "The speculative decoding head is checked token by token by Neutrino-2 and steps aside above 32,768 tokens of context; --no-spec turns it off.",
+        "for": "The draft helper steps aside above 32,768 tokens of context.",
+        "by": "checker"
+      },
+      {
+        "text": "Fermion-KV ships as a compiled binary today. We will open source the full Fermion-KV source later.",
+        "for": "Fermion-KV currently ships as a compiled binary with open-source code promised later.",
+        "by": "checker"
       }
     ]
   },
@@ -122,6 +213,39 @@
         "text": "runs Neutrino-2 on AMD, Intel and NVIDIA GPUs through Vulkan on Linux x86_64 and Windows x64",
         "for": "The optional Vulkan backend added on December 27.",
         "by": "reviser"
+      },
+      {
+        "text": "Linux and Windows NVIDIA GPUs (Turing or newer, 8 GB+ GPU memory) run Neutrino-2 directly via fermion-research, and one H100 reaches 2,073 tok/s at batch 288.",
+        "for": "Launch support for Turing or newer Nvidia GPUs with 8 GB+ memory on Windows and Linux.",
+        "by": "checker"
+      },
+      {
+        "text": "December 26, 2026",
+        "for": "Date of the 6 GB Nvidia GPU update.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "December 27, 2026",
+        "for": "Date of the Vulkan backend update.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "December 28, 2026",
+        "for": "Date of the server loop-detector update.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "At that point the model gets a note to stop repeating, with its tools kept; if the loop goes 2 calls further, tools are disabled for that turn and the model gives its answer, so the agent's loop ends.",
+        "for": "How the December 28 server update interrupts repeated tool calls.",
+        "by": "checker"
+      },
+      {
+        "text": "On the 20 Terminal-Bench 2.1 tasks of our leaderboard pilot (Pi agent, same seeds), the longest run of identical tool calls went from 142 to 4 and no trial needed an outside stop to end a loop (2 did before), in two runs.",
+        "for": "Fermion’s changelog summary of the 20 Terminal-Bench 2.1 tasks test.",
+        "by": "checker"
       }
     ]
   },
@@ -149,6 +273,31 @@
         "text": "If your organisation passes either threshold while using the Materials, you have 60 days to obtain a commercial license.",
         "for": "The grace period for organizations that grow past a limit.",
         "by": "reviser"
+      },
+      {
+        "text": "an individual using them for personal, non-commercial purposes;",
+        "for": "Free personal, non-commercial use under the license.",
+        "by": "checker"
+      },
+      {
+        "text": "an organisation that, together with its affiliates, meets both of these conditions, including for commercial purposes: less than US$1,000,000 in total gross revenue in its most recent fiscal year, and",
+        "for": "The US$1 million gross revenue limit with affiliates for free commercial use.",
+        "by": "checker"
+      },
+      {
+        "text": "less than US$1,000,000 in total funding raised to date, counting equity, convertible notes, SAFEs and similar instruments.",
+        "for": "The US$1 million total funding limit for free commercial use.",
+        "by": "checker"
+      },
+      {
+        "text": "An organisation using the Materials or a Derivative for commercial purposes under item 3 must register that use before it begins",
+        "for": "Advance registration requirement for free commercial use.",
+        "by": "checker"
+      },
+      {
+        "text": "An organisation that does not fall under section 1 needs a commercial license from Fermion before using the Materials or a Derivative in a product or service or for internal business operations.",
+        "for": "Commercial license requirement for larger organizations.",
+        "by": "checker"
       }
     ]
   },
@@ -198,6 +347,11 @@
         "text": "In internal testing the model sometimes became stuck in long reasoning loops, or repeatedly re-checked its own work without making progress, particularly when debugging code.",
         "for": "Thinking Machines observed repetition in the original model.",
         "by": "reviser"
+      },
+      {
+        "text": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
+        "for": "Inkling 2 Mini is multimodal and accepts image inputs.",
+        "by": "checker"
       }
     ]
   }

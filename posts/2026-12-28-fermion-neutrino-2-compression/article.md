@@ -20,6 +20,9 @@ Thinking Machines lists Apple silicon Macs with at least 32 GB of memory as supp
 In its launch tests on an M5 MacBook Air with 16 GB of memory, Fermion reported sustained generation of up to 102.1 tokens per second for structured output such as JSON, using an optional 131 MB helper that predicts tokens for the main model to verify.[^1][^5]
 Fermion measured 80.5 tokens per second on math with the helper, 44.4 tokens per second on the GPU without it, and 17.3 tokens per second with the CPU alone.[^1]
 Fermion also reported that its compressed cache held a full 131,072-token context on the same Mac while the model and context together used 6.3 GB of memory in compact mode.[^1]
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+The draft helper steps aside above 32,768 tokens of context, and Fermion says M1 and M2 Macs do not yet saturate their memory bandwidth.[^1][^4]
+<!-- /add -->
 
 ## Science scores and repeated commands
 
@@ -53,3 +56,18 @@ Free commercial use requires advance registration and applies to organizations t
 <!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
 Organizations that cross either threshold during use have 60 days to obtain a commercial license.[^6]
 <!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+
+## No agent pass rates, open cache code, or license pricing yet
+
+- Agent task pass rates: Fermion reported shorter streaks of repeated tool calls on 20 Terminal-Bench 2.1 tasks, not how many tasks Neutrino-2 solved, and its nine-benchmark launch suite excludes Inkling 2 Mini’s multi-turn coding and vision benchmarks.[^1][^2][^5][^7][^8]
+- Sustained laptop throttling: Fermion did not publish how long its 102.1-token-per-second MacBook Air runs lasted, which Tom’s Hardware flagged because the fanless M5 model throttled in its own repeated tests.[^1][^3]
+- Open cache source: Fermion-KV still ships as a compiled binary with no firm release date for its open-source code, and no standalone Fermion-KV release appears in the changelog through December 28, 2026.[^1][^4][^5]
+- Commercial license pricing: Fermion’s license requires organizations above the US$1 million revenue or funding limits to buy a commercial license, without publishing prices.[^1][^6]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Neon" -->
+- Fermion Research compressed Thinking Machines Lab’s 26.4-billion-parameter Inkling 2 Mini to about 4.8 GB in Neutrino-2 on December 23, 2026, for local Macs and PCs.[^1][^4][^5]
+- Fermion reported 98.8% average retention across nine benchmarks and up to 102.1 tokens per second on a 16 GB M5 MacBook Air, with GPQA-Diamond dropping to 78.79%.[^1]
+- After users reported loops, including 164 identical commands in one Swift session, Fermion added a December 28, 2026, loop detector; larger organizations need a commercial license.[^3][^5][^6][^7]
+<!-- /keypoints -->

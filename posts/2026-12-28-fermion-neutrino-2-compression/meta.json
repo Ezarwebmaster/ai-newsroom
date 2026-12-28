@@ -14,7 +14,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "All benchmark accuracy and MacBook Air throughput numbers come from Fermion Research without independent replication yet; the article attributes them.",
+    "Fermion reported shorter repeated tool-call streaks on 20 Terminal-Bench 2.1 tasks after its December 28 update, not task pass rates."
+  ],
   "image_brief": null
 }

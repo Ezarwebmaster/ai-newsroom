@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-28-2",
-  "next": "checker",
-  "post": "2026-12-28-fermion-neutrino-2-compression",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -523,6 +523,12 @@
     {
       "cycle": "2026-12-28",
       "post": "2026-12-28-megaspeed-nvidia-server-charges",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-28-2",
+      "post": "2026-12-28-fermion-neutrino-2-compression",
       "kind": "story",
       "status": "ready"
     }
