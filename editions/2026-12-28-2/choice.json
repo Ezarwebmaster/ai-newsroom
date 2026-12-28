@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-28-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "picked": 3,
+  "why": "Neutrino-2 makes a substantial reasoning model accessible on smaller local devices, with a detailed primary report and multiple recent independent analyses. Its performance claims and reported repetition offer a useful, checkable trade-off for readers.",
+  "trend": [
+    {
+      "url": "https://gigazine.net/gsc_news/en/20261225-neutrino-2f/",
+      "publisher": "GIGAZINE",
+      "published": "2026-12-25"
+    },
+    {
+      "url": "https://www.igorslab.de/en/neutrino-2-26-4-billion-parameter-model-fits-4-8-gb/",
+      "publisher": "igor’sLAB",
+      "published": "2026-12-27"
+    },
+    {
+      "url": "https://xenospectrum.com/en/neutrino-2-macbook-air-benchmark-conditions/",
+      "publisher": "XenoSpectrum",
+      "published": "2026-12-27"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "The briefing concerns a service already launched; the recent India safety consultation also gave policy prominent coverage."
+    },
+    {
+      "n": 2,
+      "why": "Xpeng announced an industry partnership, but the practical effect depends on future heavy-vehicle deployment."
+    }
+  ]
+}

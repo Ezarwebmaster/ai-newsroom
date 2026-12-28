@@ -1,0 +1,20 @@
+{
+  "contract": 1,
+  "id": "2026-12-28-fermion-neutrino-2-compression",
+  "cycle": "2026-12-28-2",
+  "kind": "story",
+  "type": "product",
+  "category": "products",
+  "tags": [
+    "reasoning",
+    "open-weights"
+  ],
+  "primary_source": "https://www.fermionresearch.com/research/neutrino-2/",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
