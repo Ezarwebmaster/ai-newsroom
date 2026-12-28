@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-28",
-  "next": "checker",
-  "post": "2026-12-28-megaspeed-nvidia-server-charges",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -517,6 +517,12 @@
     {
       "cycle": "2026-12-27-2",
       "post": "2026-12-27-india-ai-consultation-safety-tests",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2026-12-28",
+      "post": "2026-12-28-megaspeed-nvidia-server-charges",
       "kind": "story",
       "status": "ready"
     }

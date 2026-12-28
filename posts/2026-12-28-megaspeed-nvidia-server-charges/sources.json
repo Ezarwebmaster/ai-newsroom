@@ -102,6 +102,26 @@
         "text": "Separately, the Ministry of Finance (MOF) announced on Dec 21 that veteran liquidator Nicky Tan Ng Kuang had been appointed as an inspector under the Companies Act to investigate the affairs of Megaspeed and three other companies – Monster Investment, Aurica and Luxuriate Your Life.",
         "for": "MOF inspector appointment and related companies.",
         "by": "writer"
+      },
+      {
+        "text": "The servers directly represented benefits from criminal conduct by Aperia Cloud Services (II), the charge states.",
+        "for": "CNA attribution for Aperia Cloud Services (II) proceeds on the second charge.",
+        "by": "checker"
+      },
+      {
+        "text": "Megaspeed was represented by Senior Counsel Sreenivasan Narayanan, who previously represented Bloomberg in a defamation case brought by Senior Minister K Shanmugam.",
+        "for": "CNA confirmation of Megaspeed's defense counsel.",
+        "by": "checker"
+      },
+      {
+        "text": "He asked for an eight-week adjournment to find out what the charges are and to take instructions.",
+        "for": "Defense counsel's eight-week adjournment request and lack of plea.",
+        "by": "checker"
+      },
+      {
+        "text": "SINGAPORE: Singapore-based cloud computing firm Megaspeed International, a former customer of American chipmaker Nvidia, was charged on Monday (Dec 28) over an alleged conspiracy to transfer US$161.8 million (S$210.3 million) worth of servers containing Nvidia chips.",
+        "for": "Cloud computing firm description, December 28 date, and CNA server valuation.",
+        "by": "checker"
       }
     ]
   },
@@ -140,6 +160,21 @@
         "text": "Megaspeed International denied any links to the Chinese businessman, saying Shao was not and never had been employed by the company.",
         "for": "Megaspeed's denial regarding Shuwei Shao in the separate U.S. indictment.",
         "by": "writer"
+      },
+      {
+        "text": "In an indictment unsealed this month, the Justice Department charged Chinese national Shuwei “Sam” Shao and two codefendants with conspiring to violate export controls by diverting restricted servers on behalf of Megaspeed International and customers in China.",
+        "for": "December 2026 unsealing of the U.S. indictment against Shuwei Shao.",
+        "by": "checker"
+      },
+      {
+        "text": "is also under investigation by multiple agencies in the United States, including the US Department of Justice.",
+        "for": "Al Jazeera confirmation of separate U.S. Justice Department investigation.",
+        "by": "checker"
+      },
+      {
+        "text": "The Singapore-based company faces two charges under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992.",
+        "for": "Al Jazeera confirmation of the two CDSA 1992 charges.",
+        "by": "checker"
       }
     ]
   },
@@ -187,6 +222,16 @@
         "text": "MOF added that the financial statements Megaspeed filed on Dec 1, 2026, showed a substantial increase in its revenue and assets in the 2025 financial year.",
         "for": "December 1, 2026 financial statement filing date and FY2025 jump.",
         "by": "writer"
+      },
+      {
+        "text": "The company is represented by Senior Counsel Sreenivasan Narayanan, who told District Judge Ng Cheng Thiam that summonses were served by e-mail by Dec 24, and charges were read out to him as its representative.",
+        "for": "Exact live wording restoring District Judge Ng Cheng Thiam and December 24 summons service.",
+        "by": "checker"
+      },
+      {
+        "text": "According to court documents, Aperia is said to have sold 512 Dell H800 servers with a total value of US$142.8 million (S$186 million) to a company called Superphi, which directly represented Aperia’s alleged benefits from criminal conduct.",
+        "for": "The Straits Times confirmation of the 512 Dell H800 servers and US$142.8 million value.",
+        "by": "checker"
       }
     ]
   },
@@ -215,6 +260,11 @@
         "text": "Singapore, which began investigating Megaspeed in February 2025, is the first country to criminally charge Megaspeed for allegedly playing a role in diverting purchases of US semiconductors.",
         "for": "Independent confirmation that Singapore is the first country to charge Megaspeed.",
         "by": "writer"
+      },
+      {
+        "text": "The US Department of Justice is also investigating Megaspeed for potentially diverting US semiconductors to unauthorized Chinese buyers.",
+        "for": "CNN confirmation of the separate U.S. Justice Department investigation.",
+        "by": "checker"
       }
     ]
   },
@@ -261,6 +311,37 @@
         "text": "by examining the companies’ broader affairs, which could include its business activities, financial dealings and management",
         "for": "Scope of the separate Companies Act investigation.",
         "by": "reviser"
+      },
+      {
+        "text": "21 December 2026",
+        "for": "Publication date of the Ministry of Finance press release.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "On 20 December 2026, the Second Minister for Finance Indranee Rajah appointed an inspector to investigate the affairs of the following companies under Part 9 of the Companies Act 1967:",
+        "for": "December 20, 2026 appointment by Second Minister for Finance Indranee Rajah under the Companies Act.",
+        "by": "checker"
+      },
+      {
+        "text": "The Singapore Police Force and Singapore Customs have been investigating Megaspeed and several other companies since February 2025.",
+        "for": "February 2025 start of police and customs investigations.",
+        "by": "checker"
+      },
+      {
+        "text": "The focus of the investigations has been on whether these companies have breached any domestic laws pertaining to false declarations in relation to the purchase of servers and other related offences.",
+        "for": "Domestic-law focus of the Singapore investigations.",
+        "by": "checker"
+      },
+      {
+        "text": "Financial statements filed by Megaspeed with the Accounting and Corporate Regulatory Authority (ACRA) on 1 December 2026 showed a substantial increase in its revenue and assets in FY2025, which raises questions about the scope and scale of its activities and those of related entities.",
+        "for": "Primary MOF confirmation of the December 1, 2026 ACRA filing and FY2025 revenue and asset increase.",
+        "by": "checker"
+      },
+      {
+        "text": "The appointed inspector, Nicky Tan Ng Kuang, Chief Executive Officer, nTan Corporate Advisory Pte Ltd, will submit his findings to the Second Minister for Finance. The Singapore Government will consider the inspector’s findings and take appropriate follow-up action where necessary.",
+        "for": "Inspector reporting process and government follow-up decision.",
+        "by": "checker"
       }
     ]
   }

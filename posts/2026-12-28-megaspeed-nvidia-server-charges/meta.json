@@ -16,7 +16,9 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "CNA and Mothership cite May 24, 2024, while The Straits Times reports May 4, 2024, for the first charge; the police release does not publish charge-sheet dates."
+  ],
   "image_brief": null
 }

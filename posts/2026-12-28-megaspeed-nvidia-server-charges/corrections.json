@@ -34,5 +34,69 @@
         "quote": "announced on Dec 21"
       }
     ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 16,
+    "old": "CNA and Mothership dated that count from January 11 to May 24, 2024; The Straits Times reported January 11 to May 4, 2024.[^2][^4][^6]",
+    "new": "CNA dated that count from January 11 to May 24, 2024, matching Mothership’s span for the alleged offences; The Straits Times reported January 11 to May 4, 2024.[^2][^4][^6]",
+    "why": "Mothership gave January 11 to May 24, 2024, as the overall span for the alleged offences rather than separating the first count.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The first charge alleges that Megaspeed conspired with Aperia International between Jan 11 and May 24, 2024, in Singapore"
+      },
+      {
+        "source": 6,
+        "quote": "Chargesheets stated that the alleged offences took place between around Jan. 11, 2024 and May 24, 2024, in Singapore."
+      },
+      {
+        "source": 4,
+        "quote": "From about Jan 11 to May 4, 2024, Megaspeed is accused of engaging in a conspiracy with Aperia International"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 29,
+    "old": "Police said Aperia and Aperia Cloud Services (II) were charged in 2026 with fraud by false representation over alleged purchase declarations; Al Jazeera dated those charges to July 2026.[^1][^3]",
+    "new": "Police said Aperia and Aperia Cloud Services (II) were charged earlier in 2026 with fraud by false representation over alleged false purchase declarations; Al Jazeera dated Aperia International’s charges to July 2026.[^1][^3]",
+    "why": "Specify that police alleged false purchase declarations, and match Al Jazeera’s narrower wording naming Aperia International and three other companies in July.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Aperia and its related company, Aperia Cloud Services (II) Pte Ltd, had been charged with fraud by false representation earlier in 2026 in respect of false declarations made in the course of purchasing these servers."
+      },
+      {
+        "source": 3,
+        "quote": "Singaporean authorities announced charges of false representation against Aperia International and three other companies in July"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "fact",
+    "line": 40,
+    "old": "Al Jazeera and CNN noted separate U.S. Justice Department scrutiny over export controls; Al Jazeera reported Megaspeed denied employing Shuwei \"Sam\" Shao, indicted in the U.S. in December 2026.[^3][^5]",
+    "new": "Al Jazeera and CNN noted separate U.S. Justice Department scrutiny over export controls; Al Jazeera reported Megaspeed denied employing Shuwei \"Sam\" Shao, whose U.S. indictment was unsealed in December 2026.[^3][^5]",
+    "why": "Al Jazeera reported that the U.S. indictment against Shuwei Shao was unsealed in December 2026, not that he was newly indicted then.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "In an indictment unsealed this month, the Justice Department charged Chinese national Shuwei “Sam” Shao and two codefendants"
+      },
+      {
+        "source": 3,
+        "quote": "28 Dec 2026"
+      }
+    ]
   }
 ]
