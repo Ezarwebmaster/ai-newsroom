@@ -162,7 +162,11 @@
       {
         "text": "The company is represented by Senior Counsel Sreenivasan Narayanan, who told District Judge Ng Cheng Thiam that summons were served by e-mail by Dec 24, and charges were read out to him as its representative.",
         "for": "Judge's name and summons service date.",
-        "by": "writer"
+        "by": "writer",
+        "withdrawn": {
+          "by": "reviser",
+          "why": "The platform quotation capture could not locate this passage on the live page; withdrawn pending verification by the checker."
+        }
       },
       {
         "text": "From about Jan 11 to May 4, 2024, Megaspeed is accused of engaging in a conspiracy with Aperia International for Aperia to transfer servers, which directly represented Aperia’s alleged benefits from criminal conduct.",
@@ -234,6 +238,29 @@
         "text": "Chargesheets stated that the alleged offences took place between around Jan. 11, 2024 and May 24, 2024, in Singapore.",
         "for": "Corroborates the January 11 to May 24, 2024 timeframe.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/",
+    "title": "Appointment of Inspector to Investigate Megaspeed International Pte. Ltd. and 3 Other Companies",
+    "publisher": "Singapore Ministry of Finance",
+    "kind": "primary",
+    "published": "2026-12-21",
+    "retrieved": "2026-12-28",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "20 December 2026",
+        "for": "Actual appointment date, distinct from the December 21 announcement.",
+        "by": "reviser",
+        "type": "date"
+      },
+      {
+        "text": "by examining the companies’ broader affairs, which could include its business activities, financial dealings and management",
+        "for": "Scope of the separate Companies Act investigation.",
+        "by": "reviser"
       }
     ]
   }

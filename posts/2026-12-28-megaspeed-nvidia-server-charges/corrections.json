@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6 Astra",
+    "kind": "fact",
+    "line": 2,
+    "old": "title: \"Singapore charges Megaspeed over alleged $161.84 million conspiracy involving Nvidia-chip servers\"",
+    "new": "title: \"Singapore charges Megaspeed over alleged US$161.84 million conspiracy involving Nvidia-chip servers\"",
+    "why": "Specify the currency in the headline to distinguish the US-dollar valuation from Singapore-dollar penalties.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "valued at approximately USD 161.84 million"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6 Astra",
+    "kind": "fact",
+    "line": 31,
+    "old": "Separately, on December 21, 2026, the Ministry of Finance named Nicky Tan Ng Kuang as inspector for Megaspeed, Monster Investment, Aurica, and Luxuriate Your Life after December 1, 2026, filings showed a substantial increase in Megaspeed’s FY2025 revenue and assets, CNA and The Straits Times reported.[^2][^4]",
+    "new": "Separately, on December 21, 2026, the Ministry of Finance announced Nicky Tan Ng Kuang’s appointment as inspector for Megaspeed, Monster Investment, Aurica, and Luxuriate Your Life after December 1, 2026, filings showed a substantial increase in Megaspeed’s FY2025 revenue and assets, CNA and The Straits Times reported.[^2][^4][^7]",
+    "why": "December 21 was the announcement date; the ministry states that the appointment occurred on December 20.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "20 December 2026"
+      },
+      {
+        "source": 2,
+        "quote": "announced on Dec 21"
+      }
+    ]
+  }
+]

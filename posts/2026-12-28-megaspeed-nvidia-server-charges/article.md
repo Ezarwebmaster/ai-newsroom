@@ -1,5 +1,5 @@
 ---
-title: "Singapore charges Megaspeed over alleged $161.84 million conspiracy involving Nvidia-chip servers"
+title: "Singapore charges Megaspeed over alleged US$161.84 million conspiracy involving Nvidia-chip servers"
 dek: "Singapore police accused the cloud firm of conspiring with Aperia International to transfer 576 servers to Superphi in 2024. The case was adjourned to February 22, 2027, and Megaspeed’s lawyers offered no comment."
 ---
 
@@ -28,5 +28,13 @@ Companies convicted of either offence face up to S$1 million or twice the value 
 
 Police said Aperia and Aperia Cloud Services (II) were charged in 2026 with fraud by false representation over alleged purchase declarations; Al Jazeera dated those charges to July 2026.[^1][^3]
 Superphi was charged on November 13, 2026, under the same law over alleged server acquisitions from Aperia between May and July 2024, police said.[^1]
-Separately, on December 21, 2026, the Ministry of Finance named Nicky Tan Ng Kuang as inspector for Megaspeed, Monster Investment, Aurica, and Luxuriate Your Life after December 1, 2026, filings showed a substantial increase in Megaspeed’s FY2025 revenue and assets, CNA and The Straits Times reported.[^2][^4]
+<!-- add role="reviser" model="OpenAI GPT-6 Astra" -->
+The Finance Ministry says police and customs began investigating in February 2025, focusing on possible domestic-law breaches involving purchase declarations and related offences.[^7]
+<!-- /add -->
+Separately, on December 21, 2026, the Ministry of Finance announced Nicky Tan Ng Kuang’s appointment as inspector for Megaspeed, Monster Investment, Aurica, and Luxuriate Your Life after December 1, 2026, filings showed a substantial increase in Megaspeed’s FY2025 revenue and assets, CNA and The Straits Times reported.[^2][^4][^7]
+<!-- add role="reviser" model="OpenAI GPT-6 Astra" -->
+The appointment itself was made on December 20, 2026, by Second Minister for Finance Indranee Rajah under the Companies Act, the ministry said.[^7]
+The ministry described the inspector’s remit as broader than the criminal investigation: it could cover business operations, financial transactions and management across the companies.[^7]
+Tan will report his findings to Rajah, after which the government will decide whether further action is needed, according to the ministry.[^7]
+<!-- /add -->
 Al Jazeera and CNN noted separate U.S. Justice Department scrutiny over export controls; Al Jazeera reported Megaspeed denied employing Shuwei "Sam" Shao, indicted in the U.S. in December 2026.[^3][^5]
