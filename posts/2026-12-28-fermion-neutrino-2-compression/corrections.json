@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 12,
+    "old": "In its launch tests on an M5 MacBook Air with 16 GB of memory, Fermion reported sustained generation of 102.1 tokens per second for structured output such as JSON, using an optional 131 MB helper that predicts tokens for the main model to verify.[^1][^5]",
+    "new": "In its launch tests on an M5 MacBook Air with 16 GB of memory, Fermion reported sustained generation of up to 102.1 tokens per second for structured output such as JSON, using an optional 131 MB helper that predicts tokens for the main model to verify.[^1][^5]",
+    "why": "Fermion describes 102.1 tokens per second as the upper end of sustained performance on structured output.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On structured output like lists, tables and JSON, Neutrino-2 runs at up to 102.1 tok/s on the same MacBook Air, and at 80.5 tok/s on math with thinking."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 24,
+    "old": "On December 26, 2026, Tom’s Hardware reported that a user logged the model issuing the same command 164 times over about 30 minutes.[^3]",
+    "new": "In a report covered by Tom’s Hardware on December 26, 2026, a user described Neutrino-2 issuing the same command 164 times in about 30 minutes while trying to fix a Swift build.[^3][^7]",
+    "why": "The original report identifies the task and confines the count to one coding session.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "In one coding session, neutrino-2 misread an error in a Swift package manifest as a broken toolchain. It then issued the same command, with byte-identical reasoning, 164 turns in a row (about 30 minutes)."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 29,
+    "old": "Fermion’s license allows free personal, research and educational use and gives organizations up to 30 days to evaluate the model.[^4][^6]",
+    "new": "Fermion’s license allows free personal use and free research or educational use by researchers, students, teachers, academic institutions and nonprofits, with up to 30 days for any organization to evaluate the model.[^4][^6]",
+    "why": "The license specifies who qualifies for the research and education provision.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "a researcher, student, teacher or academic or non-profit institution using them for research or education"
+      }
+    ]
+  }
+]

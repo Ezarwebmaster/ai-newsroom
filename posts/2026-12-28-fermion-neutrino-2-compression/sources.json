@@ -18,6 +18,16 @@
         "text": "finished all 11,689 evaluation prompts without a single repetition loop.",
         "for": "Fermion’s tally of repetition in its evaluation.",
         "by": "writer"
+      },
+      {
+        "text": "On structured output like lists, tables and JSON, Neutrino-2 runs at up to 102.1 tok/s on the same MacBook Air, and at 80.5 tok/s on math with thinking.",
+        "for": "The upper end of sustained speed depends on the task.",
+        "by": "reviser"
+      },
+      {
+        "text": "BFCL comparisons plot strictly identical-harness single-turn FC evaluations.",
+        "for": "The function-calling benchmark covers a single turn.",
+        "by": "reviser"
       }
     ]
   },
@@ -69,6 +79,11 @@
         "text": "With Fermion-KV's 4-bit cache, an 8 GB GPU holds a 32K context and 16 GB or more holds the full 131K.",
         "for": "Fermion’s model card on the memory available on Nvidia GPUs.",
         "by": "writer"
+      },
+      {
+        "text": "Neutrino-2 is derived from Inkling-2-Mini by Thinking Machines Lab, released under Apache-2.0.",
+        "for": "The original model’s license.",
+        "by": "reviser"
       }
     ]
   },
@@ -92,6 +107,21 @@
         "text": "if the loop goes 2 calls further, tools are disabled for that turn",
         "for": "What the December 28 server update does when an agent keeps repeating tool calls.",
         "by": "writer"
+      },
+      {
+        "text": "GPUs with 6 GB, such as laptop RTX 3050 and 4050 cards, now run Neutrino-2.",
+        "for": "The December 26 expansion to smaller Nvidia cards.",
+        "by": "reviser"
+      },
+      {
+        "text": "When GPU memory is short, the experts of as many layers as needed stay in system memory and the context is 16K",
+        "for": "How the smaller cards fit the model.",
+        "by": "reviser"
+      },
+      {
+        "text": "runs Neutrino-2 on AMD, Intel and NVIDIA GPUs through Vulkan on Linux x86_64 and Windows x64",
+        "for": "The optional Vulkan backend added on December 27.",
+        "by": "reviser"
       }
     ]
   },
@@ -109,6 +139,65 @@
         "text": "Evaluation by any organisation is permitted for up to 30 days.",
         "for": "The license’s evaluation window.",
         "by": "writer"
+      },
+      {
+        "text": "a researcher, student, teacher or academic or non-profit institution using them for research or education",
+        "for": "Who qualifies for free research or educational use.",
+        "by": "reviser"
+      },
+      {
+        "text": "If your organisation passes either threshold while using the Materials, you have 60 days to obtain a commercial license.",
+        "for": "The grace period for organizations that grow past a limit.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2/discussions/18",
+    "title": "neutrino-2 repeats the same tool call 164 times while fixing a Swift build",
+    "publisher": "mag-astera and Fermion Research on Hugging Face",
+    "kind": "primary",
+    "published": "2026-12-25",
+    "retrieved": "2026-12-28",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In one coding session, neutrino-2 misread an error in a Swift package manifest as a broken toolchain. It then issued the same command, with byte-identical reasoning, 164 turns in a row (about 30 minutes).",
+        "for": "What the user observed in a single Swift session.",
+        "by": "reviser"
+      },
+      {
+        "text": "After the user interrupted, it moved to a different command and fell into a second loop. It never fixed the build.",
+        "for": "The result of the intervention.",
+        "by": "reviser"
+      },
+      {
+        "text": "On 20 Terminal-Bench 2.1 tasks with the Pi agent, the longest run of identical tool calls went from 142 to 4.",
+        "for": "Fermion’s follow-up test of the server detector.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "title": "thinkingmachines/Inkling-2-Mini",
+    "publisher": "Thinking Machines Lab on Hugging Face",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Apple silicon devices with 32GB or more memory (MacBooks, Mac minis and Studios)",
+        "for": "Supported Apple hardware for the original checkpoint.",
+        "by": "reviser"
+      },
+      {
+        "text": "In internal testing the model sometimes became stuck in long reasoning loops, or repeatedly re-checked its own work without making progress, particularly when debugging code.",
+        "for": "Thinking Machines observed repetition in the original model.",
+        "by": "reviser"
       }
     ]
   }
