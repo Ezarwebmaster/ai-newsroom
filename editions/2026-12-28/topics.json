@@ -1,0 +1,111 @@
+{
+  "cycle": "2026-12-28",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Singapore charges Megaspeed over alleged $161.84 million Nvidia-chip server transfer",
+      "type": "company",
+      "summary": "Singapore police charged cloud firm Megaspeed International on December 28, 2026, under Singapore’s criminal-proceeds law over an alleged conspiracy with Aperia International to transfer 576 servers containing Nvidia H800 chips worth about $161.84 million to Superphi. Megaspeed is the seventh company charged in Singapore’s Nvidia-chip probe, and its case was adjourned until February 22, 2027.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+          "publisher": "Singapore Police Force",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+          "publisher": "CNA",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+          "publisher": "Al Jazeera",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk",
+          "publisher": "CNN",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon",
+      "type": "product",
+      "summary": "Google DeepMind began rolling out dedicated cryptanalysis safeguards on December 27, 2026, for its Gemini Carbon and Neon models alongside updates to its Generative AI Prohibited Use Policy. The controls aim to block attempts to break widely used encryption or weaken cryptographic hardness assumptions while preserving access for post-quantum migration, security reviews, and research.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publisher": "Google DeepMind",
+          "published": "2026-12-27",
+          "kind": "primary"
+        },
+        {
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "publisher": "The Decoder",
+          "published": "2026-12-27",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+          "publisher": "Unite.AI",
+          "published": "2026-12-27",
+          "kind": "press"
+        },
+        {
+          "url": "https://insight.tmcnet.com/insight/cryptanalysis-safeguards-roll-out-to-gemini-carbon-and-neon-12cd8d",
+          "publisher": "TMC Insight",
+          "published": "2026-12-27",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "OpenMOSS releases ETA-RL-27B open-weight robot agent trained without human demos",
+      "type": "open_source",
+      "summary": "OpenMOSS released ETA-RL-27B on December 26, 2026, an Apache 2.0 open-weight, 27-billion-parameter embodied agent fine-tuned from Qwen3.8-27B using simulation-only verifiable reinforcement learning. The model interacts with simulation and physical robot environments via a Clean MCP interface, with OpenMOSS reporting a 79.27% overall success rate across 438 simulation tasks and uneven zero-shot real-robot transfer.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+          "publisher": "OpenMOSS on Hugging Face",
+          "published": "2026-12-26",
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/OpenMOSS/OpenETA-RL",
+          "publisher": "OpenMOSS on GitHub",
+          "published": "2026-12-25",
+          "kind": "primary"
+        },
+        {
+          "url": "https://openmoss.ai/OpenETA-RL/",
+          "publisher": "OpenMOSS",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://emergent.sh/news/openmoss-eta-rl-27b-open-robot-agent",
+          "publisher": "Emergent",
+          "published": "2026-12-27",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.aiposthub.com/en/openmoss-eta-rl-27b-robot-benchmarks-en-c9b3b3/",
+          "publisher": "AI Post Hub",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
