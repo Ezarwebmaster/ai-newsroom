@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.fermionresearch.com/research/neutrino-2/",
+    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+    "publisher": "Fermion Research",
+    "kind": "primary",
+    "published": "2026-12-23",
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The official release occupies 19.53 GB and 16-bit weights occupy 52.14 GB.",
+        "for": "The size of the official Inkling 2 Mini weights and the full-precision comparison.",
+        "by": "writer"
+      },
+      {
+        "text": "finished all 11,689 evaluation prompts without a single repetition loop.",
+        "for": "Fermion’s tally of repetition in its evaluation.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "title": "Introducing Inkling 2 Mini",
+    "publisher": "Thinking Machines Lab",
+    "kind": "primary",
+    "published": "2026-11-20",
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "running the middle layers of the model three times for every token.",
+        "for": "How the original model repeats part of the network during generation.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
+    "publisher": "Tom’s Hardware",
+    "kind": "press",
+    "published": "2026-12-26",
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "A Hugging Face user logged the model running the same command 164 times in a row over about 30 minutes.",
+        "for": "An early user’s report of repeated commands.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+    "title": "FermionResearch/Neutrino-2",
+    "publisher": "Fermion Research on Hugging Face",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "With Fermion-KV's 4-bit cache, an 8 GB GPU holds a 32K context and 16 GB or more holds the full 131K.",
+        "for": "Fermion’s model card on the memory available on Nvidia GPUs.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.fermionresearch.com/changelog/",
+    "title": "Changelog",
+    "publisher": "Fermion Research",
+    "kind": "changelog",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 23, 2026",
+        "for": "The date Fermion lists for the Neutrino-2 launch.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "if the loop goes 2 calls further, tools are disabled for that turn",
+        "for": "What the December 28 server update does when an agent keeps repeating tool calls.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+    "title": "Fermion Community License, version 1.1",
+    "publisher": "Fermion Research on Hugging Face",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Evaluation by any organisation is permitted for up to 30 days.",
+        "for": "The license’s evaluation window.",
+        "by": "writer"
+      }
+    ]
+  }
+]
