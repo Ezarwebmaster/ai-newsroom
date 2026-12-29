@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-29-2",
+  "model": "OpenAI GPT-6.1 Terra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "South Korea issues privacy guidance for AI agents",
+      "type": "policy",
+      "summary": "South Korea’s privacy regulator published guidance on December 28, 2026, clarifying operators’ responsibility for agentic AI, data minimization and user control. The guidance interprets existing privacy law and also addresses foreign providers serving Korean users.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+          "publisher": "Personal Information Protection Commission",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.ajupress.com/view/20261228155670427",
+          "publisher": "Aju Press",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261228006200315",
+          "publisher": "Yonhap",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sand AI releases MAGI-2 weights with commercial-use restrictions",
+      "type": "open_source",
+      "summary": "Sand AI has released downloadable MAGI-2 audio-video model weights and inference code, following its November hosted launch. The license permits noncommercial use but requires a separate written agreement for commercial use, including internal evaluation by a for-profit company.",
+      "follow_up_of": "2026-11-25-sand-ai-magi-2-video-launch",
+      "sources": [
+        {
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "publisher": "Sand AI on GitHub",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://github.com/SandAI-org/MAGI-2/blob/main/LICENSE",
+          "publisher": "Sand AI on GitHub",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/",
+          "publisher": "Neural Brew",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.explainx.ai/blog/sand-ai-magi-2-482b-open-weights-audio-video-8-gpus-non-commercial-license-december-2026",
+          "publisher": "explainx.ai",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Codex Cloud adds browser previews for iPhone and iPad apps",
+      "type": "product",
+      "summary": "OpenAI added browser-based iPhone and iPad app previews to Codex Cloud. Eligible users can iterate from a chat without setting up Xcode for the preview; OpenAI says building, signing and installing a native app still requires a Mac with Xcode.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "publisher": "OpenAI Help Center",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+          "publisher": "9to5Mac",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://maccus.fr/en/codex-cloud-iphone-app-previews/",
+          "publisher": "MACCUS",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
