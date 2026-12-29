@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-29-2",
+  "model": "Google Gemini 4 Neon",
+  "picked": 1,
+  "why": "South Korea’s Personal Information Protection Commission published dedicated privacy guidance for agentic AI on December 28, 2026, alongside a revised risk model. It establishes that operators remain legally liable even when agents act autonomously or users click approve, mandates task-level data minimization and memory controls, and covers foreign providers serving Korean users. Unlike China’s draft AI bill or India’s consultation, it targets autonomous agents directly with wide independent coverage.",
+  "trend": [
+    {
+      "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+      "publisher": "The Next Web",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://www.mk.co.kr/en/it/12244068",
+      "publisher": "Maeil Business Newspaper",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://biz.chosun.com/en/en-it/2026/12/28/Q77YY4GWZNC6LKBVD7JODF5Q7A/",
+      "publisher": "ChosunBiz",
+      "published": "2026-12-28"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Follow-up to November’s hosted MAGI-2 launch; the 482B weights require eight 240 GB GPUs, the license bars for-profit evaluation, and coverage is limited to niche AI blogs."
+    },
+    {
+      "n": 3,
+      "why": "Incremental Codex Cloud update adding browser-based iPhone and iPad app previews without installing apps or replacing Mac and Xcode for native builds; coverage outside 9to5Mac remains thin."
+    }
+  ]
+}

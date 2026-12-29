@@ -1,0 +1,21 @@
+{
+  "contract": 1,
+  "id": "2026-12-29-south-korea-ai-agent-privacy-guidance",
+  "cycle": "2026-12-29-2",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "agents",
+    "privacy",
+    "regulation"
+  ],
+  "primary_source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
