@@ -31,6 +31,16 @@
         "text": "High-risk applications should face closer oversight, while lower-risk uses can rely more on standards and industry self-discipline.",
         "for": "Chen Jing’s interpretation of risk tiers.",
         "by": "writer"
+      },
+      {
+        "text": "The draft legal piece also proposes establishing a fair and equitable global AI rules framework with broad participation from countries worldwide, strengthening international exchanges and cooperation, and specifying necessary measures.",
+        "for": "Global Times wording on specifying necessary measures.",
+        "by": "reviser"
+      },
+      {
+        "text": "The organization held its first plenary meeting in Shanghai on December 19 and adopted rules of procedure for its council and secretariat. Its establishment agreement was signed by 29 countries in July.",
+        "for": "WAICO plenary date, procedural rules, and 29 signatory countries.",
+        "by": "reviser"
       }
     ]
   },
@@ -48,6 +58,26 @@
         "text": "The announcement did not specify which models or services would qualify as “critical AI”.",
         "for": "Which systems qualify remains unspecified.",
         "by": "writer"
+      },
+      {
+        "text": "In 2023 and 2024, China listed the draft AI law among the items “being prepared for submission to the Standing Committee of the National People’s Congress for deliberation”.",
+        "for": "2023 and 2024 preparatory legislative listings.",
+        "by": "reviser"
+      },
+      {
+        "text": "In 2025, the authorities changed the wording to “advancing legislative work to promote the healthy development of AI”.",
+        "for": "2025 legislative wording change.",
+        "by": "reviser"
+      },
+      {
+        "text": "The EU’s AI Act, which came into force in August 2024, classifies and regulates AI according to risk level. South Korea’s AI Basic Act, which took effect in January this year, combines measures to promote and regulate AI in a single law.",
+        "for": "EU AI Act and South Korea AI Basic Act comparison.",
+        "by": "reviser"
+      },
+      {
+        "text": "Several US states have enacted their own AI laws, but there is currently no overarching federal law regulating AI.",
+        "for": "U.S. state-level laws rather than a federal AI statute.",
+        "by": "reviser"
       }
     ]
   },
@@ -83,6 +113,150 @@
         "text": "Consisting of six chapters and 81 articles, the draft sets out provisions on AI development, governance and international cooperation",
         "for": "Size and scope of the bill.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://en.moj.gov.cn/2023-12/15/c_948358.htm",
+    "title": "Legislation Law of the People's Republic of China",
+    "publisher": "Ministry of Justice of the PRC",
+    "kind": "primary",
+    "published": "2023-12-15",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "amended for the second time in accordance with the Decision on Amending the Legislation Law of the People’s Republic of China adopted at the First Session of the Fourteenth National People’s Congress on March 13, 2023",
+        "for": "Date of the 2023 amendment to China’s Legislation Law.",
+        "by": "reviser"
+      },
+      {
+        "text": "Article 32 A legislative bill placed on the agenda of a meeting of the Standing Committee shall generally be put to a vote after deliberations at three meetings of the Standing Committee.",
+        "for": "Three-reading rule for Standing Committee bills (Article 32).",
+        "by": "reviser"
+      },
+      {
+        "text": "the draft law itself and the explanation on its drafting and revision shall be made public for soliciting opinions after the Standing Committee meeting, unless otherwise decided by the Council of Chairpersons. The period for soliciting public opinions shall be not less than 30 days.",
+        "for": "Public comment publication and 30-day minimum period (Article 40).",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.mee.gov.cn/zcwj/gwywj/202605/t20260514_1152263.shtml",
+    "title": "国务院办公厅关于印发《国务院2026年度立法工作计划》的通知",
+    "publisher": "General Office of the State Council (via MEE)",
+    "kind": "primary",
+    "published": "2026-05-14",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "2026年5月8日",
+        "for": "Issue date of the State Council’s 2026 legislative work plan.",
+        "by": "reviser",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+    "title": "关于印发《人工智能生成合成内容标识办法》的通知",
+    "publisher": "Cyberspace Administration of China",
+    "kind": "primary",
+    "published": "2025-03-14",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "本办法自2025年9月1日起施行。",
+        "for": "Effective date of the AI content labeling measures.",
+        "by": "reviser",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.chinadailyasia.com/article/644924",
+    "title": "Draft law sets out AI growth provisions",
+    "publisher": "China Daily",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Currently, several existing laws, including the Civil Code, the Personal Information Protection Law, the Data Security Law and the Cybersecurity Law, have provisions related to AI.",
+        "for": "Existing Chinese laws with AI-related provisions.",
+        "by": "reviser"
+      },
+      {
+        "text": "Zheng Ning, head of the law department at the School of Cultural Industries Management at Communication University of China, highlighted the necessity of formulating such a law dedicated to AI.",
+        "for": "Zheng Ning’s title and affiliation.",
+        "by": "reviser"
+      },
+      {
+        "text": "\"The move marks a shift from fragmented policies to a systematic approach in AI governance and signals that China's AI governance has entered a new phase,\" she said.",
+        "for": "Zheng Ning’s assessment of the draft AI law.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://english.cctv.com/2026/12/20/ARTIehgdtZIUcJOay62SmS71261220.shtml",
+    "title": "World AI Cooperation Organization enters new phase of substantive operation",
+    "publisher": "CCTV (Xinhua)",
+    "kind": "press",
+    "published": "2026-12-20",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The World Artificial Intelligence Cooperation Organization (WAICO) has entered a new phase of substantive operation following the adoption of key internal regulations and the appointment of its first secretary-general at a plenary meeting of the WAICO Council in Shanghai on Saturday.",
+        "for": "WAICO Shanghai plenary and appointment of its first secretary-general.",
+        "by": "reviser"
+      },
+      {
+        "text": "The meeting reviewed and adopted the WAICO Council's rules of procedure and regulations on the work of the secretariat, among other documents.",
+        "for": "Adoption of council and secretariat rules of procedure.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.chinadaily.com.cn/a/202503/15/WS67d4ba35a310c240449daeee.html",
+    "title": "AI labeling to fight spread of fake info",
+    "publisher": "China Daily",
+    "kind": "press",
+    "published": "2025-03-15",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The regulations, jointly issued by the Cyberspace Administration of China, the Ministry of Industry and Information Technology, the Ministry of Public Security, and the National Radio and Television Administration, will take effect on Sept 1.",
+        "for": "Four regulators issuing the AI labeling rules and effective date.",
+        "by": "reviser"
+      },
+      {
+        "text": "The guidelines stipulate that content generated or synthesized using AI technologies, including texts, images, audios, videos and virtual scenes, must be labeled both visibly and invisibly.",
+        "for": "Visible and invisible labeling across five content types.",
+        "by": "reviser"
+      },
+      {
+        "text": "Additionally, the guideline requires that implicit labels be added to the metadata of generated content files.",
+        "for": "Implicit metadata labeling requirement.",
+        "by": "reviser"
+      },
+      {
+        "text": "Service providers that disseminate content online must verify that the metadata of the content files contain implicit AIGC labels, and that users have declared the content as AI-generated or synthesized. Prominent labels should also be added around the content to inform users.",
+        "for": "Distribution platform duty to check metadata and add prominent labels.",
+        "by": "reviser"
       }
     ]
   }
