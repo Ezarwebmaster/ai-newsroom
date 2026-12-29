@@ -1,0 +1,123 @@
+{
+  "cycle": "2026-12-29",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "China submits 81-article draft Artificial Intelligence Law for first reading",
+      "type": "policy",
+      "summary": "On December 28, 2026, China’s draft Artificial Intelligence Law was submitted to the National People’s Congress Standing Committee for its first reading. Spanning six chapters and 81 articles, the proposal pairs innovation support with lifecycle risk controls, tiered regulation, special rules for \"key AI,\" international cooperation provisions, and legal liability for safety breaches.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm",
+          "publisher": "Digital China (National Data Administration)",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "publisher": "Xinhua",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017",
+          "publisher": "Tom’s Hardware",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+          "publisher": "The Next Web",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://en.people.cn/n3/2026/1229/c90000-20534063.html",
+          "publisher": "People’s Daily Online",
+          "published": "2026-12-29",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.chinadailyasia.com/article/644924",
+          "publisher": "China Daily",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "AWS and OpenAI preview Amazon Bedrock Managed Agents for OpenAI",
+      "type": "product",
+      "summary": "On December 28, 2026, Amazon Web Services introduced Amazon Bedrock Managed Agents for OpenAI in preview in select AWS Regions. Running OpenAI’s Codex harness on Bedrock, the service keeps model inference, session state, and context compaction on AWS while executing tools on customer-controlled compute under IAM and SigV4 authentication, with no separate preview fee.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "publisher": "AWS Machine Learning Blog",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://aws.amazon.com/bedrock/managed-agents-openai/",
+          "publisher": "Amazon Web Services",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/bedrock-managed-agents",
+          "publisher": "OpenAI API Documentation",
+          "published": null,
+          "kind": "docs"
+        },
+        {
+          "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+          "publisher": "The Next Web",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/",
+          "publisher": "PYMNTS",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ant Digital’s InclusionAI releases open-source 0.8B document parser DT-OCR-1.0",
+      "type": "open_source",
+      "summary": "On December 28, 2026, Ant Digital Technologies released DT-OCR-1.0 under the Apache 2.0 license on Hugging Face and GitHub. Fine-tuned from Qwen3.5 and paired with PP-DocLayoutV4 for layout detection, the 0.8-billion-parameter OCR model converts multi-page PDFs and images into Markdown with LaTeX formulas and HTML tables, reporting a 97.83 score on OmniDocBench v1.6.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/ant-research/DT-OCR",
+          "publisher": "Ant Research on GitHub",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+          "publisher": "InclusionAI on Hugging Face",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://aiweekly.co/alerts/ant-groups-inclusionai-open-sources-dt-ocr-10-08b-document-parser-leads",
+          "publisher": "AI Weekly",
+          "published": "2026-12-29",
+          "kind": "press"
+        },
+        {
+          "url": "https://m.sohu.com/a/1121044680_122066679",
+          "publisher": "Sohu",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
