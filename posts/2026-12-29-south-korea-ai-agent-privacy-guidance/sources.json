@@ -38,6 +38,21 @@
         "text": "현행 법체계만으로 대응하기 어려운 사항에 대해서는 법령 개정 등 제도적 개선도 병행해 나갈 계획이다.",
         "for": "The commission's plan for legal amendments.",
         "by": "writer"
+      },
+      {
+        "text": "AI 에이전트를 실제 개발하거나 도입하고 있는 국내외 16개 기업·기관의 인터뷰, 관련 연구용역 및 글로벌 자료 검토 등을 바탕으로 이뤄졌다.",
+        "for": "The guide drew on interviews with 16 companies and institutions.",
+        "by": "reviser"
+      },
+      {
+        "text": "또한, 에이전틱 AI 서비스에 다양한 모델·플랫폼·외부 도구 제공자 등이 참여하는 점을 고려하여, 개인정보처리자를 중심으로 관여 사업자의 법적 지위와 의무를 확립하고, 정보주체의 권리행사 및 침해사고 등에 함께 대응할 수 있는 협력체계를 갖추도록 안내하였다.",
+        "for": "Roles of model, platform and tool providers, and a joint response to rights requests and incidents.",
+        "by": "reviser"
+      },
+      {
+        "text": "최근 피클(‘피클’), 메타(‘뮤즈’) 등은 한국 이용자를 대상으로 에이전틱 AI 서비스를 적극 전개 중이다.",
+        "for": "Pickle and Meta's Muse are rolling out agent services to Korean users.",
+        "by": "reviser"
       }
     ]
   },
@@ -90,6 +105,31 @@
         "text": "메모리 Off는 향후 저장·활용을 제한하는 처리정지 수단이 될 수 있지만, 이미 저장된 정보를",
         "for": "Turning memory off does not erase stored data.",
         "by": "writer"
+      },
+      {
+        "text": "미치는 영향이 크거나 사후 회복이 어려운 행위는 실행 전 인간이 통제할 수 있도록 하는 것이 바람직함",
+        "for": "Prior human control of high-impact or hard-to-reverse actions is called desirable.",
+        "by": "reviser"
+      },
+      {
+        "text": "확인 요청이 지나치게 잦을 경우 승인이 습관적으로 이루어져 형식화되기 쉬우므로",
+        "for": "Too-frequent confirmation requests make approval habitual and formal.",
+        "by": "reviser"
+      },
+      {
+        "text": "대상·금액·횟수 등 실행 조건을 미리 승인받아 그 범위 안에서 자동",
+        "for": "Approving target, amount and number of executions in advance.",
+        "by": "reviser"
+      },
+      {
+        "text": "메모리를 잠시 중지하는 Pause memory와 저장된 기억을 삭제하는 Reset memory를",
+        "for": "Claude's separate pause and reset memory controls, cited as an example.",
+        "by": "reviser"
+      },
+      {
+        "text": "메모리 요약의 확인·수정·삭제 및 메모리 사용 관련 설정을 안내",
+        "for": "ChatGPT's memory summary controls, cited as an example.",
+        "by": "reviser"
       }
     ]
   },
@@ -127,6 +167,11 @@
         "text": "After an incident, the blame can land on the last person who clicked, rather than on how the company built or ran the system.",
         "for": "The scapegoat problem described by the guide.",
         "by": "writer"
+      },
+      {
+        "text": "It does not settle who pays if an agent buys the wrong thing.",
+        "for": "The guide leaves open who pays for a wrong purchase.",
+        "by": "reviser"
       }
     ]
   },
@@ -144,6 +189,11 @@
         "text": "The PIPC said the guidelines apply equally to foreign firms, including Meta and OpenAI, if they provide services to users in South Korea.",
         "for": "Foreign providers are covered.",
         "by": "writer"
+      },
+      {
+        "text": "Under the guidelines, businesses are required to ensure AI agents access only the minimum amount of necessary personal data and obtain human approval before carrying out high-risk or irreversible actions, such as making payments.",
+        "for": "Yonhap describes human approval for high-risk actions as a requirement.",
+        "by": "reviser"
       }
     ]
   },
@@ -171,6 +221,48 @@
         "text": "What is inferred in that way also becomes sensitive information, but it is extremely difficult to specify it in advance.",
         "for": "Lee Sang-min on the limits of the current law.",
         "by": "writer"
+      },
+      {
+        "text": "The guide was drawn up after discussions, starting in February this year, by a public-private policy council involving 36 experts from academia, the legal profession, industry and civic groups, as well as interviews with 16 companies and institutions in South Korea and abroad.",
+        "for": "The council of 36 experts, its February start and the 16 interviews.",
+        "by": "reviser"
+      },
+      {
+        "text": "When multiple businesses are involved, including AI developers, platform operators and outside service providers, each business's legal status and responsibilities must be assessed based on the actual purposes of the personal information processing and who controls it.",
+        "for": "Responsibilities of each business in a multi-party agent service.",
+        "by": "reviser"
+      },
+      {
+        "text": "By contrast, tasks that are difficult to reverse, such as deleting personal information in bulk or sending emails on a large scale, require human review and approval in advance.",
+        "for": "Maeil describes advance human approval of hard-to-reverse tasks as required.",
+        "by": "reviser"
+      },
+      {
+        "text": "The guide spells out the legal standards for AI agents' use of personal information, but does not establish a common authentication system for outside companies to verify that a user has legitimately delegated a task to an AI.",
+        "for": "No common authentication system to verify a user's delegation to an agent.",
+        "by": "reviser"
+      },
+      {
+        "text": "Who is liable when faulty AI judgments cause financial losses also remains unresolved.",
+        "for": "Liability for financial losses from faulty AI judgments is unresolved.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=4&fileExtsn=pdf",
+    "title": "안전한 인공지능(AI)·데이터 활용을 위한 AI 프라이버시 리스크 관리 모델(2026.12. 개정)",
+    "publisher": "Personal Information Protection Commission",
+    "kind": "primary",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "비공개 민감 데이터 접근 권한, 신뢰할 수 없는 외부 콘텐츠 수용, 외부 통신기능이 결합될 경우 개인정보",
+        "for": "Private-data access, untrusted content and external communication together raise the risk sharply.",
+        "by": "reviser"
       }
     ]
   }
