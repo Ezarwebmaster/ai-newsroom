@@ -1,0 +1,251 @@
+[
+  {
+    "id": 1,
+    "line": 6,
+    "claim": "China’s National People’s Congress Standing Committee began its first reading of a national artificial intelligence bill on December 28, 2026, according to a Xinhua report published by Digital China.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 2,
+    "line": 7,
+    "claim": "The bill’s six chapters and 81 articles would give the state a role in coordinating AI development and establish a system for preventing and addressing risks throughout the life of an AI system.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Consisting of six chapters and 81 articles, the draft sets out provisions on AI development, governance and international cooperation"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 8,
+    "claim": "A company deciding where to deploy a model cannot yet tell whether it faces special rules for what Lianhe Zaobao translates as “critical AI” because the announcement does not identify the models or services that qualify.",
+    "status": "absence",
+    "note": "Read the cited announcements and reports; these details are not specified there."
+  },
+  {
+    "id": 4,
+    "line": 10,
+    "claim": "Under China’s Legislation Law, amended on March 13, 2023, Standing Committee bills generally undergo three readings before a vote.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Article 32 A legislative bill placed on the agenda of a meeting of the Standing Committee shall generally be put to a vote after deliberations at three meetings of the Standing Committee."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 11,
+    "claim": "Drafts and explanatory notes are normally published after a session for at least 30 days of public comment unless the Council of Chairpersons withholds them.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "the draft law itself and the explanation on its drafting and revision shall be made public for soliciting opinions after the Standing Committee meeting, unless otherwise decided by the Council of Chairpersons. The period for soliciting public opinions shall be not less than 30 days."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 16,
+    "claim": "The draft would group AI by category and tier, with general principles for ethics and safety alongside provisions specific to critical systems.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 7,
+    "line": 17,
+    "claim": "It addresses failures to meet safety duties as well as conduct that creates a risk or causes serious harm.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 8,
+    "line": 18,
+    "claim": "Xinhua says the liability provisions also cover acts that threaten the security of the AI system itself.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 9,
+    "line": 20,
+    "claim": "Chen Jing, vice president of the Technology and Strategy Research Institute, told the Global Times how he thinks the tiers should work in practice.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 10,
+    "line": 21,
+    "claim": "He argued for closer supervision of high-risk applications and greater reliance on industry standards for lower-risk uses.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 11,
+    "line": 22,
+    "claim": "In his view, lawmakers could set the principles in statute while leaving details such as assessment methods and labeling rules to regulators, who could update them as technology changes.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 12,
+    "line": 25,
+    "claim": "China Daily notes that existing laws—including the Civil Code, Personal Information Protection Law, Data Security Law and Cybersecurity Law—already contain AI-related provisions.",
+    "status": "unsupported",
+    "note": "The cited China Daily page could not be opened to verify this statement or quotation."
+  },
+  {
+    "id": 13,
+    "line": 26,
+    "claim": "Zheng Ning, head of the law department at Communication University of China’s School of Cultural Industries Management, told the newspaper that the bill marks “a shift from fragmented policies to a systematic approach in AI governance”.",
+    "status": "unsupported",
+    "note": "The cited China Daily page could not be opened to verify this statement or quotation."
+  },
+  {
+    "id": 14,
+    "line": 31,
+    "claim": "China already draws a concrete boundary in its interim measures for generative AI services, which took effect on August 15, 2023.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "自2023年8月15日起施行。"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 32,
+    "claim": "They cover services that generate text, images, audio or video for the public in China.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 16,
+    "line": 33,
+    "claim": "A university or company that develops or uses the technology without offering such a service to the domestic public falls outside those measures.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 17,
+    "line": 35,
+    "claim": "A separate rule issued by four regulators led by the Cyberspace Administration of China took effect on September 1, 2025, requiring both visible disclosures and hidden file-metadata labels on AI-generated text, images, audio, video and virtual scenes.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 18,
+    "line": 36,
+    "claim": "It also directs distribution platforms to check file metadata and flag synthetic content.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 19,
+    "line": 39,
+    "claim": "The bill before lawmakers reaches beyond generative services to research, industrial adoption and the social effects of AI.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 20,
+    "line": 40,
+    "claim": "It calls for assessing those effects as the state supports wider use across industries.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 21,
+    "line": 41,
+    "claim": "It also proposes that China work with other countries on international AI rules and seeks broad participation in writing them.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "Both the Chinese readout and the Global Times add that the international section specifies “necessary measures”.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "The reading comes nine days after the December 19, 2026 Shanghai plenary of the World Artificial Intelligence Cooperation Organization, backed by 29 countries since July 2026, adopted procedural rules and named its first secretary-general.",
+    "status": "unsupported",
+    "note": "The cited CCTV page could not be opened to verify the secretary-general appointment; Global Times confirms the meeting and 29 signatories."
+  },
+  {
+    "id": 24,
+    "line": 48,
+    "claim": "China listed a draft AI law as a preparatory legislative item in 2023 and 2024 before shifting in 2025 to broader language on advancing legislation for healthy AI development.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 25,
+    "line": 49,
+    "claim": "The State Council’s 2026 legislative work plan, issued on May 8, 2026, called for accelerating comprehensive AI legislation alongside rules covering data, computing power, algorithms, property rights, cybersecurity and supply-chain security.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 26,
+    "line": 50,
+    "claim": "Lianhe Zaobao notes that the reading follows the European Union’s risk-tiered AI Act, in force since August 2024, and South Korea’s AI Basic Act, effective in January 2026, while the United States has state statutes rather than a federal law.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  },
+  {
+    "id": 27,
+    "line": 56,
+    "claim": "The first-reading announcement does not identify which models or services qualify as critical AI, leaving their obligations difficult to assess.",
+    "status": "absence",
+    "note": "Read the cited announcements and reports; these details are not specified there."
+  },
+  {
+    "id": 28,
+    "line": 57,
+    "claim": "The reports do not give a date for a final vote or specify when a public consultation on this draft will open.",
+    "status": "absence",
+    "note": "Read the cited announcements and reports; these details are not specified there."
+  },
+  {
+    "id": 29,
+    "line": 58,
+    "claim": "The reported framework does not explain the specific assessment methods or labeling rules that regulators might eventually apply.",
+    "status": "absence",
+    "note": "Read the cited announcements and reports; these details are not specified there."
+  },
+  {
+    "id": 30,
+    "line": 62,
+    "claim": "China’s legislature began considering an AI bill on December 28, 2026; Xinhua says it contains six chapters and 81 articles.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Consisting of six chapters and 81 articles, the draft sets out provisions on AI development, governance and international cooperation"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 63,
+    "claim": "The draft proposes risk-based governance and special provisions for critical AI, whose scope the announcement does not identify.",
+    "status": "absence",
+    "note": "Read the cited announcements and reports; these details are not specified there."
+  },
+  {
+    "id": 32,
+    "line": 64,
+    "claim": "Existing Chinese rules already regulate public generative AI services; the proposed law addresses a broader range of AI activity.",
+    "status": "unsupported",
+    "note": "The existing captured quotations do not establish every part of this line; verify the full source and claim before publication."
+  }
+]

@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-29",
-  "next": "checker",
-  "post": "2026-12-29-china-draft-ai-law-first-reading",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -531,6 +531,12 @@
       "post": "2026-12-28-fermion-neutrino-2-compression",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-29",
+      "post": "2026-12-29-china-draft-ai-law-first-reading",
+      "kind": "story",
+      "status": "not_ready"
     }
   ]
 }

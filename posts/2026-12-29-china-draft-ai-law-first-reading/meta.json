@@ -14,7 +14,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "not_ready",
+  "issues": [
+    "Verify claims and quotations on the inaccessible China Daily and CCTV pages.",
+    "Verify the remaining claims against complete source passages before publication."
+  ],
   "image_brief": null
 }

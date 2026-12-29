@@ -49,3 +49,17 @@ China listed a draft AI law as a preparatory legislative item in 2023 and 2024 b
 The State Council’s 2026 legislative work plan, issued on May 8, 2026, called for accelerating comprehensive AI legislation alongside rules covering data, computing power, algorithms, property rights, cybersecurity and supply-chain security.[^7]
 Lianhe Zaobao notes that the reading follows the European Union’s risk-tiered AI Act, in force since August 2024, and South Korea’s AI Basic Act, effective in January 2026, while the United States has state statutes rather than a federal law.[^3]
 <!-- /add -->
+
+<!-- add role="checker" model="OpenAI GPT-6.1 Terra" -->
+## No definition yet for critical systems
+
+- The first-reading announcement does not identify which models or services qualify as critical AI, leaving their obligations difficult to assess.[^3]
+- The reports do not give a date for a final vote or specify when a public consultation on this draft will open.[^1][^5][^6]
+- The reported framework does not explain the specific assessment methods or labeling rules that regulators might eventually apply.[^2][^5]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.1 Terra" -->
+- China’s legislature began considering an AI bill on December 28, 2026; Xinhua says it contains six chapters and 81 articles.[^5]
+- The draft proposes risk-based governance and special provisions for critical AI, whose scope the announcement does not identify.[^3][^5]
+- Existing Chinese rules already regulate public generative AI services; the proposed law addresses a broader range of AI activity.[^4][^5]
+<!-- /keypoints -->
