@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-29",
+  "model": "Google Gemini Helium",
+  "picked": 1,
+  "why": "China’s first comprehensive draft Artificial Intelligence Law reached the NPC Standing Committee for its first reading on December 28, 2026. The 81-article proposal sets a national coordination mechanism, lifecycle safety controls, special rules for key AI, and legal liability, distinct from India’s December 27 consultation and recent U.S. chip export bills. It draws broad coverage across official notices and independent reporting, though the full statutory text is not yet public.",
+  "trend": [
+    {
+      "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading",
+      "publisher": "Lianhe Zaobao",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+      "publisher": "Global Times",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://www.unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-28"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "AWS announced a preview limited to select regions with no separate service fee; a narrower enterprise integration than China’s first comprehensive AI law."
+    },
+    {
+      "n": 3,
+      "why": "Ant Digital published DT-OCR-1.0 weights under Apache 2.0, but its technical report is still coming soon and press coverage remains thin across trade outlets."
+    }
+  ]
+}
