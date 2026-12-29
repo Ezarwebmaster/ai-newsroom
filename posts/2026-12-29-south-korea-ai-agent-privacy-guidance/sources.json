@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+    "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게 개인정보위, ｢에이전틱 AI 개인정보 처리 안내서｣ 발간",
+    "publisher": "Personal Information Protection Commission",
+    "kind": "primary",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "AI 에이전트가 자율적으로 개인정보를 처리하더라도 개인정보 보호에 관한 책임은 여전히 ‘개인정보를 처리하는 사업자’에 있음을 명확히 하였다.",
+        "for": "Operators stay responsible even when the agent processes data autonomously.",
+        "by": "writer"
+      },
+      {
+        "text": "이용자가 요청한 과업을 수행하기 위해 필요한 개인정보는 계약 이행(§15①4)을 근거로 수집·이용할 수 있으며",
+        "for": "Contract performance as the legal basis for data a requested task needs.",
+        "by": "writer"
+      },
+      {
+        "text": "당초 수집 목적과의 관련성, 이용자의 예측 가능성 등을 고려하여 법적 요건을 충족(§17④)하면 별도의 동의 없이 제공할 수 있음을",
+        "for": "Transfers to outside services without separate consent, and the conditions.",
+        "by": "writer"
+      },
+      {
+        "text": "가격 비교에 필요한 정보만 활용하고, 상세 주소 등 불필요한 개인정보에는 접근하지 않도록 설계되어야 한다.",
+        "for": "The lowest-price example of task-limited access.",
+        "by": "writer"
+      },
+      {
+        "text": "AI 에이전트가 이메일이나 웹페이지에 숨겨진 악성 지시를 읽어 개인정보가 외부로 무단 전송되는 간접 프롬프트 인젝션(indirect prompt injection) 공격 위험",
+        "for": "Indirect prompt injection in the revised risk model.",
+        "by": "writer"
+      },
+      {
+        "text": "현행 법체계만으로 대응하기 어려운 사항에 대해서는 법령 개정 등 제도적 개선도 병행해 나갈 계획이다.",
+        "for": "The commission's plan for legal amendments.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+    "title": "에이전틱 AI 개인정보 처리 안내서",
+    "publisher": "Personal Information Protection Commission",
+    "kind": "primary",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "이용자가 실행을 승인했다는 사실만으로 사업자의 보호조치 의무가 면제되는 것은 아님",
+        "for": "A user's approval does not remove the operator's duty to protect data.",
+        "by": "writer"
+      },
+      {
+        "text": "에이전트가 예상하기 어렵게 동작했다는 사실만으로 책임이 면제되는 것은 아니며",
+        "for": "Unexpected behavior by the agent is not in itself an exemption.",
+        "by": "writer"
+      },
+      {
+        "text": "모든 결과를 일률적으로 서비스 사업자에게 귀속시키는 것은 아님",
+        "for": "Unlawful orders given deliberately by a user.",
+        "by": "writer"
+      },
+      {
+        "text": "AI 에이전트는 개인정보 처리를 수행하기 위한 기술적 수단으로서, 그 자체가",
+        "for": "The agent is a technical means, not a legal subject.",
+        "by": "writer"
+      },
+      {
+        "text": "기준을 제시하는 것으로, 새로운 의무를 부과하는 것은 아님",
+        "for": "The guide imposes no new obligations.",
+        "by": "writer"
+      },
+      {
+        "text": "인사담당자의 검토를 위해 지원자별 평가 초안을 작성하고, 채용 여부를 변경할 권한",
+        "for": "The recruiting example and human review.",
+        "by": "writer"
+      },
+      {
+        "text": "형식상 사람이 관여하였더라도 완전히 자동화된 결정으로 볼 수 있음",
+        "for": "Rubber-stamp approval can count as a fully automated decision.",
+        "by": "writer"
+      },
+      {
+        "text": "메모리 Off는 향후 저장·활용을 제한하는 처리정지 수단이 될 수 있지만, 이미 저장된 정보를",
+        "for": "Turning memory off does not erase stored data.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+    "title": "A click on ‘approve’ won’t shield AI agent firms, South Korea says",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Of the 35 points on its checklist, 10 are legal duties and 25 are recommendations.",
+        "for": "The split between duties and recommendations.",
+        "by": "writer"
+      },
+      {
+        "text": "The mere fact that a user approved an action does not exempt a business from its duty to take protective measures,",
+        "for": "The guide's sentence on user approval, in The Next Web's translation.",
+        "by": "writer"
+      },
+      {
+        "text": "The guide does not create new duties. It explains how the current privacy law applies to agents.",
+        "for": "The guide interprets existing law.",
+        "by": "writer"
+      },
+      {
+        "text": "Suppose a hiring agent picks which applicants to reject, and a manager approves the whole list without checking the reasons. Under South Korean law, that can count as a fully automated decision.",
+        "for": "The recruiting example.",
+        "by": "writer"
+      },
+      {
+        "text": "After an incident, the blame can land on the last person who clicked, rather than on how the company built or ran the system.",
+        "for": "The scapegoat problem described by the guide.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://en.yna.co.kr/view/AEN20261228006200315",
+    "title": "S. Korea issues guidelines specifying firms' responsibility for protecting user data in AI services",
+    "publisher": "Yonhap News Agency",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The PIPC said the guidelines apply equally to foreign firms, including Meta and OpenAI, if they provide services to users in South Korea.",
+        "for": "Foreign providers are covered.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.mk.co.kr/en/it/12244068",
+    "title": "South Korea Sets Rules for AI Agents Handling Personal Data on Users’ Behalf",
+    "publisher": "Maeil Business Newspaper",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-29",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "As these services spread, it plans to inspect companies' personal information practices and recommend improvements if it finds shortcomings in data protection.",
+        "for": "Planned inspections and recommendations.",
+        "by": "writer"
+      },
+      {
+        "text": "If a user asks AI a question about supplements they are taking, AI can infer their health condition from that.",
+        "for": "Lee Sang-min's example of inferred health data.",
+        "by": "writer"
+      },
+      {
+        "text": "What is inferred in that way also becomes sensitive information, but it is extremely difficult to specify it in advance.",
+        "for": "Lee Sang-min on the limits of the current law.",
+        "by": "writer"
+      }
+    ]
+  }
+]
