@@ -1,1 +1,96 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 25,
+    "old": "The commission said the guide drew on talks that began in February with a council of 36 experts and on interviews with 16 companies and institutions in South Korea and abroad.[^1][^5]",
+    "new": "The commission said the guide drew on talks that began in February 2026 with a council of 36 experts and on interviews with 16 companies and institutions in South Korea and abroad.[^1][^5]",
+    "why": "Specify the year of the council discussions so the date stays clear. Maeil’s December 28, 2026 report dates the start to February of that year.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The guide was drawn up after discussions, starting in February this year, by a public-private policy council involving 36 experts from academia, the legal profession, industry and civic groups, as well as interviews with 16 companies and institutions in South Korea and abroad."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 31,
+    "old": "Yonhap and Maeil Business Newspaper describe human approval before payments and other hard-to-reverse actions as a requirement, but the guide’s own wording is that prior human control of such actions is desirable.[^4][^5][^2]",
+    "new": "Yonhap describes approval before payments as mandatory, and Maeil Business Newspaper says the same of bulk deletion and mass emails, while the guide calls prior human control of high-impact or hard-to-reverse actions desirable.[^4][^5][^2]",
+    "why": "Only Yonhap names payments in this context. Maeil gives different examples, and the guide classifies prior confirmation as a recommendation.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Under the guidelines, businesses are required to ensure AI agents access only the minimum amount of necessary personal data and obtain human approval before carrying out high-risk or irreversible actions, such as making payments."
+      },
+      {
+        "source": 5,
+        "quote": "By contrast, tasks that are difficult to reverse, such as deleting personal information in bulk or sending emails on a large scale, require human review and approval in advance."
+      },
+      {
+        "source": 2,
+        "quote": "미치는 영향이 크거나 사후 회복이 어려운 행위는 실행 전 인간이 통제할 수 있도록 하는 것이 바람직함"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 45,
+    "old": "It adds that confirmation requests that come too often turn approval into a habit, and suggests that repeated tasks be approved in advance by target, amount and number of executions.[^2]",
+    "new": "It warns that frequent requests can make approval a habit and says users can authorize repeated tasks in advance by specifying the target, amount and number of executions.[^2]",
+    "why": "The guide describes a risk and an option. Habitual approval is not inevitable.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "확인 요청이 지나치게 잦을 경우 승인이 습관적으로 이루어져 형식화되기 쉬우므로"
+      },
+      {
+        "source": 2,
+        "quote": "대상·금액·횟수 등 실행 조건을 미리 승인받아 그 범위 안에서 자동"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 58,
+    "old": "It plans to inspect companies’ practices and recommend improvements where protection falls short, Maeil Business Newspaper reported.[^5]",
+    "new": "The commission plans to inspect companies’ practices and recommend improvements where protection falls short, Maeil Business Newspaper reported.[^5]",
+    "why": "Name the commission so the preceding reference to the risk model does not obscure who plans the inspections."
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 64,
+    "old": "Who is liable for financial losses from an agent’s faulty judgment also remains unresolved, because liability under the privacy act is separate from liability under the Civil Act for transactions carried out for a user.[^5][^3]",
+    "new": "The guide does not settle who pays for an agent’s mistakes, and Maeil distinguishes liability for transactions under the Civil Act from responsibility for personal data under privacy law.[^5][^3]",
+    "why": "Distinguish the guide’s scope from a general conclusion about liability and attribute the legal distinction to Maeil.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Who is liable when faulty AI judgments cause financial losses also remains unresolved."
+      },
+      {
+        "source": 5,
+        "quote": "Liability for personal information processing under the Personal Information Protection Act is separate from liability under the Civil Act for contracts or transactions AI carries out on a user's behalf."
+      },
+      {
+        "source": 3,
+        "quote": "It does not settle who pays if an agent buys the wrong thing."
+      }
+    ]
+  }
+]

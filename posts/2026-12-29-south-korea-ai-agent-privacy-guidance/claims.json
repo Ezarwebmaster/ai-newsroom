@@ -1,0 +1,671 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "User approval alone does not lift the operator’s privacy duties in South Korea.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "이용자가 실행을 승인했다는 사실만으로 사업자의 보호조치 의무가 면제되는 것은 아님"
+      },
+      {
+        "source": 3,
+        "quote": "The mere fact that a user approved an action does not exempt a business from its duty to take protective measures,"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The commission published the guide on December 28, 2026, to explain existing law.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다."
+      },
+      {
+        "source": 3,
+        "quote": "The guide does not create new duties. It explains how the current privacy law applies to agents."
+      },
+      {
+        "source": 3,
+        "quote": "December 28, 2026 - 12:31 pm GMT"
+      }
+    ],
+    "note": "The commission page shows a December 24 drafting date. Its text specifies December 28 as the publication date, consistent with its 261228 press attachment and the dated reports."
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "Operators retain responsibility, and qualifying bookings can proceed without repeated consent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI 에이전트가 자율적으로 개인정보를 처리하더라도 개인정보 보호에 관한 책임은 여전히 ‘개인정보를 처리하는 사업자’에 있음을 명확히 하였다."
+      },
+      {
+        "source": 1,
+        "quote": "당초 수집 목적과의 관련성, 이용자의 예측 가능성 등을 고려하여 법적 요건을 충족(§17④)하면 별도의 동의 없이 제공할 수 있음을"
+      },
+      {
+        "source": 2,
+        "quote": "이용자가 숙소 예약을 요청해 숙박업체에 이름·연락처를 전달하는 경우에도 별도 동의를 받아야 하나요?"
+      },
+      {
+        "source": 2,
+        "quote": "최소한의 정보만 전달한다면, 당초 수집 목적과의 관련성·예측 가능성 등을 고려하여 추가적 제공"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 6,
+    "claim": "The December 28 PIPC guidance says a user’s approval does not excuse failures to protect data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다."
+      },
+      {
+        "source": 2,
+        "quote": "이용자가 실행을 승인했다는 사실만으로 사업자의 보호조치 의무가 면제되는 것은 아님"
+      },
+      {
+        "source": 3,
+        "quote": "The mere fact that a user approved an action does not exempt a business from its duty to take protective measures,"
+      },
+      {
+        "source": 3,
+        "quote": "December 28, 2026 - 12:31 pm GMT"
+      }
+    ],
+    "note": "Guide p. 16 explicitly addresses user approval. The English wording is also in The Next Web’s translation."
+  },
+  {
+    "id": 5,
+    "line": 7,
+    "claim": "An agent is a technical tool. The controller decides the purpose and means of processing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "AI 에이전트는 개인정보 처리를 수행하기 위한 기술적 수단으로서, 그 자체가"
+      },
+      {
+        "source": 2,
+        "quote": "명칭에 관계없이 개인정보처리의 목적, 내용, 방법, 절차 등에 관한 사항을 종국적으로 결정할 권한이"
+      }
+    ],
+    "note": "Guide p. 12 and question 1 distinguish the tool from the legally responsible party."
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "The guide calls for participating providers to clarify roles and cooperate on incidents and rights requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "또한, 에이전틱 AI 서비스에 다양한 모델·플랫폼·외부 도구 제공자 등이 참여하는 점을 고려하여, 개인정보처리자를 중심으로 관여 사업자의 법적 지위와 의무를 확립하고, 정보주체의 권리행사 및 침해사고 등에 함께 대응할 수 있는 협력체계를 갖추도록 안내하였다."
+      },
+      {
+        "source": 5,
+        "quote": "When multiple businesses are involved, including AI developers, platform operators and outside service providers, each business's legal status and responsibilities must be assessed based on the actual purposes of the personal information processing and who controls it."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Unexpected behavior alone is no defense. Safeguards include limited access and pre-execution checks commensurate with risk.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "에이전트가 예상하기 어렵게 동작했다는 사실만으로 책임이 면제되는 것은 아니며"
+      },
+      {
+        "source": 2,
+        "quote": "접근권한 제한, 실행 전 확인, 이상행동 시 중단 등 위험 수준에 상응하는 필요한 보호조치를 이행했는지가 핵심임"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 12,
+    "claim": "Deliberate unlawful instructions by the user can affect the attribution of responsibility.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "이용자가 에이전트에 위법한 처리를 의도적으로 지시하는 등의 경우에는 관련 법령을 함께 고려하여야"
+      },
+      {
+        "source": 2,
+        "quote": "모든 결과를 일률적으로 서비스 사업자에게 귀속시키는 것은 아님"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 16,
+    "claim": "A contract can justify collecting data necessary to perform a requested task.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "이용자가 요청한 과업을 수행하기 위해 필요한 개인정보는 계약 이행(§15①4)을 근거로 수집·이용할 수 있으며"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 17,
+    "claim": "A separate consent may be unnecessary for a related and foreseeable transfer if legal requirements are met.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "당초 수집 목적과의 관련성, 이용자의 예측 가능성 등을 고려하여 법적 요건을 충족(§17④)하면 별도의 동의 없이 제공할 수 있음을"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "Potential harm to the person and security measures are additional considerations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "예측 가능성, ➌ 정보주체 이익 침해 여부, ➍ 안전성 확보 조치를 종합적으로 고려해야 함"
+      }
+    ],
+    "note": "Guide p. 33 lists all four considerations for further disclosures."
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "The guide illustrates a booking with the minimum name and contact details required by the hotel.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "이용자가 숙소 예약을 요청해 숙박업체에 이름·연락처를 전달하는 경우에도 별도 동의를 받아야 하나요?"
+      },
+      {
+        "source": 2,
+        "quote": "최소한의 정보만 전달한다면, 당초 수집 목적과의 관련성·예측 가능성 등을 고려하여 추가적 제공"
+      }
+    ],
+    "note": "See the sample privacy policy on p. 34 and question 4 on p. 62."
+  },
+  {
+    "id": 13,
+    "line": 22,
+    "claim": "A request to find the lowest price does not call for a detailed address.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "가격 비교에 필요한 정보만 활용하고, 상세 주소 등 불필요한 개인정보에는 접근하지 않도록 설계되어야 한다."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 26,
+    "claim": "The guide interprets the existing Personal Information Protection Act without adding obligations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "기준을 제시하는 것으로, 새로운 의무를 부과하는 것은 아님"
+      },
+      {
+        "source": 3,
+        "quote": "The guide does not create new duties. It explains how the current privacy law applies to agents."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 28,
+    "claim": "The council of 36 experts began discussions in February 2026. Interviews covered 16 domestic and overseas organizations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The guide was drawn up after discussions, starting in February this year, by a public-private policy council involving 36 experts from academia, the legal profession, industry and civic groups, as well as interviews with 16 companies and institutions in South Korea and abroad."
+      },
+      {
+        "source": 1,
+        "quote": "AI 에이전트를 실제 개발하거나 도입하고 있는 국내외 16개 기업·기관의 인터뷰, 관련 연구용역 및 글로벌 자료 검토 등을 바탕으로 이뤄졌다."
+      }
+    ],
+    "note": "The dated release and Maeil report both place the start in February of the reporting year, 2026."
+  },
+  {
+    "id": 16,
+    "line": 30,
+    "claim": "On December 28, 2026, The Next Web reported 35 items, comprising 10 duties and 25 recommendations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Of the 35 points on its checklist, 10 are legal duties and 25 are recommendations."
+      },
+      {
+        "source": 3,
+        "quote": "December 28, 2026 - 12:31 pm GMT"
+      }
+    ],
+    "note": "Counted the classification column on guide pp. 58–60. Duties are 1-3, 2-1, 2-5, 3-3, 3-4, 3-6, 4-2, 4-6, 4-7 and 5-1. The other 25 rows are recommendations."
+  },
+  {
+    "id": 17,
+    "line": 31,
+    "claim": "The checklist requires a legal basis, destruction of unnecessary data and responses to access, correction and deletion requests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "개인정보 처리는 법 제15조 등에 따른 적법근거가 있어야 하고, 수집 목적의 범위에서 이용하여야 함"
+      },
+      {
+        "source": 2,
+        "quote": "보유기간이 지나거나 처리 목적이 달성되는 등 불필요하게 된 경우에는 지체 없이 파기해야 함"
+      },
+      {
+        "source": 2,
+        "quote": "개인정보 보호법은 제35조부터 제37조 등에 따른 열람·정정·삭제 및 처리정지 등 정보주체의 권리를 보장하고 있음"
+      }
+    ],
+    "note": "Checklist items 2-1, 4-2 and 4-7."
+  },
+  {
+    "id": 18,
+    "line": 32,
+    "claim": "The guide recommends execution records and confirmation for high-impact or hard-to-reverse actions such as payments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "또한, 이를 준수하고 있는지 실행기록 등을 통해 점검·검증할 것을 권고했다."
+      },
+      {
+        "source": 2,
+        "quote": "결제·삭제, 민감한 정보의 외부 전송 등 영향이 크거나 되돌리기 어려운 행위는 실행 전 확인을 거치거나 사전에 승인받은 범위에서 실행하는 것이 바람직합니다."
+      }
+    ],
+    "note": "Items 2-6 and 5-3 are recommendations. Question 10 also allows actions within previously approved limits."
+  },
+  {
+    "id": 19,
+    "line": 34,
+    "claim": "Yonhap and Maeil use mandatory language for different examples of prior approval. The guide uses advisory language.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Under the guidelines, businesses are required to ensure AI agents access only the minimum amount of necessary personal data and obtain human approval before carrying out high-risk or irreversible actions, such as making payments."
+      },
+      {
+        "source": 5,
+        "quote": "By contrast, tasks that are difficult to reverse, such as deleting personal information in bulk or sending emails on a large scale, require human review and approval in advance."
+      },
+      {
+        "source": 2,
+        "quote": "미치는 영향이 크거나 사후 회복이 어려운 행위는 실행 전 인간이 통제할 수 있도록 하는 것이 바람직함"
+      }
+    ],
+    "note": "The wording key on p. 3 identifies 바람직함 as advice. See p. 52 and item 5-3."
+  },
+  {
+    "id": 20,
+    "line": 36,
+    "claim": "Disabling memory does not erase data from summaries, chats, search indexes or caches.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "메모리 Off는 향후 저장·활용을 제한하는 처리정지 수단이 될 수 있지만, 이미 저장된 정보를"
+      },
+      {
+        "source": 2,
+        "quote": "정보가 메모리 요약, 원본 대화, 검색용 색인(임베딩 등), 캐시 등 여러 저장공간에 남아 있는 경우"
+      }
+    ],
+    "note": "Question 8 on p. 63 distinguishes preventing future use from deleting stored information."
+  },
+  {
+    "id": 21,
+    "line": 38,
+    "claim": "The guide illustrates separate pause and reset controls in Claude and summary controls in ChatGPT.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "메모리를 잠시 중지하는 Pause memory와 저장된 기억을 삭제하는 Reset memory를"
+      },
+      {
+        "source": 2,
+        "quote": "메모리 요약의 확인·수정·삭제 및 메모리 사용 관련 설정을 안내"
+      }
+    ],
+    "note": "Examples on p. 47 describe the products as presented in the guide."
+  },
+  {
+    "id": 22,
+    "line": 43,
+    "claim": "Meaningful review requires information, time and authority.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "승인하는 사람이 판단에 필요한 정보·시간·권한 없이 에이전트의 결과를 그대로 받아들이는 형식적 승인에 그친다면 실질적인 통제로 보기 어려움"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 44,
+    "claim": "A hiring agent’s rejections are approved as a batch without checking the reasons in the guide’s example.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "형식상 사람이 관여하였더라도 완전히 자동화된 결정으로 볼 수 있음"
+      },
+      {
+        "source": 3,
+        "quote": "Suppose a hiring agent picks which applicants to reject, and a manager approves the whole list without checking the reasons. Under South Korean law, that can count as a fully automated decision."
+      }
+    ],
+    "note": "The left branch of the first decision chart on p. 51 gives the batch rejection example. The prose on p. 50 contrasts substantive review."
+  },
+  {
+    "id": 24,
+    "line": 45,
+    "claim": "Nominal review can still count as full automation, triggering disclosure and rights obligations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "형식상 사람이 관여하였더라도 완전히 자동화된 결정으로 볼 수 있음"
+      },
+      {
+        "source": 2,
+        "quote": "설명 등 요구에 대한 조치와 기준·절차 등의 공개 의무는 그대로 적용됨"
+      },
+      {
+        "source": 3,
+        "quote": "Suppose a hiring agent picks which applicants to reject, and a manager approves the whole list without checking the reasons. Under South Korean law, that can count as a fully automated decision."
+      }
+    ],
+    "note": "Guide p. 50 and item 5-1. The right to refuse is subject to exceptions."
+  },
+  {
+    "id": 25,
+    "line": 46,
+    "claim": "The guide warns that the last approver can become a scapegoat for failures of design or operation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "After an incident, the blame can land on the last person who clicked, rather than on how the company built or ran the system."
+      }
+    ],
+    "note": "The guide uses the English word scapegoat in parentheses on p. 54."
+  },
+  {
+    "id": 26,
+    "line": 48,
+    "claim": "Frequent prompts can lead to rote approval. Users can preapprove limits on repeated actions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "확인 요청이 지나치게 잦을 경우 승인이 습관적으로 이루어져 형식화되기 쉬우므로"
+      },
+      {
+        "source": 2,
+        "quote": "대상·금액·횟수 등 실행 조건을 미리 승인받아 그 범위 안에서 자동"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 54,
+    "claim": "The commission describes Pickle and Meta’s Muse as rolling out agent services to Korean users.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "최근 피클(‘피클’), 메타(‘뮤즈’) 등은 한국 이용자를 대상으로 에이전틱 AI 서비스를 적극 전개 중이다."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 56,
+    "claim": "Yonhap reported on December 28, 2026, that the same guidance covers foreign firms such as Meta and OpenAI serving users in South Korea.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "The PIPC said the guidelines apply equally to foreign firms, including Meta and OpenAI, if they provide services to users in South Korea."
+      },
+      {
+        "source": 4,
+        "quote": "16:06 December 28, 2026"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 57,
+    "claim": "The revised risk model covers hidden email or web instructions that induce unauthorized transfers.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다."
+      },
+      {
+        "source": 1,
+        "quote": "AI 에이전트가 이메일이나 웹페이지에 숨겨진 악성 지시를 읽어 개인정보가 외부로 무단 전송되는 간접 프롬프트 인젝션(indirect prompt injection) 공격 위험"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 59,
+    "claim": "Sensitive data access combined with untrusted content and external communication sharply increases the privacy risk.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "비공개 민감 데이터 접근 권한, 신뢰할 수 없는 외부 콘텐츠 수용, 외부 통신기능이 결합될 경우 개인정보"
+      },
+      {
+        "source": 6,
+        "quote": "신뢰할 수 없는 외부 콘텐츠 수용, 외부 통신기능이 결합될 경우 개인정보 침해 위험이 크게 확대됨"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 61,
+    "claim": "Maeil reports that the commission plans inspections and recommendations for deficiencies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "As these services spread, it plans to inspect companies' personal information practices and recommend improvements if it finds shortcomings in data protection."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 62,
+    "claim": "PIPC policy bureau head Lee Sang-min told a briefing that supplement questions can reveal health information.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Lee Sang-min, director general of the PIPC's Personal Information Policy Bureau, said at a briefing on the same day,"
+      },
+      {
+        "source": 5,
+        "quote": "If a user asks AI a question about supplements they are taking, AI can infer their health condition from that."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 63,
+    "claim": "Lee described the inferred information as sensitive and difficult to specify in advance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "What is inferred in that way also becomes sensitive information, but it is extremely difficult to specify it in advance."
+      }
+    ],
+    "note": "The article quotes the exact English wording in Maeil’s translated report."
+  },
+  {
+    "id": 34,
+    "line": 64,
+    "claim": "The commission plans legal changes where existing law falls short.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "현행 법체계만으로 대응하기 어려운 사항에 대해서는 법령 개정 등 제도적 개선도 병행해 나갈 계획이다."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 66,
+    "claim": "Maeil says the guide establishes no shared system for authenticating delegated authority.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The guide spells out the legal standards for AI agents' use of personal information, but does not establish a common authentication system for outside companies to verify that a user has legitimately delegated a task to an AI."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 67,
+    "claim": "Maeil distinguishes civil liability for transactions from privacy obligations. The guide does not allocate financial losses from mistakes.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Who is liable when faulty AI judgments cause financial losses also remains unresolved."
+      },
+      {
+        "source": 5,
+        "quote": "Liability for personal information processing under the Personal Information Protection Act is separate from liability under the Civil Act for contracts or transactions AI carries out on a user's behalf."
+      },
+      {
+        "source": 3,
+        "quote": "It does not settle who pays if an agent buys the wrong thing."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 73,
+    "claim": "The guide recommends limits on access to logs and a retention period.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "기록하고, 실행기록 자체에도 접근통제와 보관기간을 정하는 것이 바람직합니다."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 73,
+    "claim": "The guide specifies no universal deadline for deleting agent execution logs.",
+    "status": "absence",
+    "note": "Reviewed the guide’s log and retention passages, including question 7. The memory retention examples concern a different type of record."
+  },
+  {
+    "id": 39,
+    "line": 74,
+    "claim": "Maeil gives neither an inspection schedule nor a list of inspection targets.",
+    "status": "absence",
+    "note": "Read the full report, including the inspection plan immediately before the chair’s closing comments."
+  },
+  {
+    "id": 40,
+    "line": 75,
+    "claim": "The PIPC announcement gives no amendment timetable or proposed statutory text.",
+    "status": "absence",
+    "note": "Read the full release. The closing policy paragraph mentions legislative changes without dates or draft provisions."
+  },
+  {
+    "id": 41,
+    "line": 79,
+    "claim": "Approving an action does not end an operator’s data protection duties.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "AI 에이전트가 자율적으로 개인정보를 처리하더라도 개인정보 보호에 관한 책임은 여전히 ‘개인정보를 처리하는 사업자’에 있음을 명확히 하였다."
+      },
+      {
+        "source": 2,
+        "quote": "이용자가 실행을 승인했다는 사실만으로 사업자의 보호조치 의무가 면제되는 것은 아님"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "line": 80,
+    "claim": "Qualifying hotel bookings can involve minimal disclosure without fresh consent.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "당초 수집 목적과의 관련성, 이용자의 예측 가능성 등을 고려하여 법적 요건을 충족(§17④)하면 별도의 동의 없이 제공할 수 있음을"
+      },
+      {
+        "source": 2,
+        "quote": "이용자가 숙소 예약을 요청해 숙박업체에 이름·연락처를 전달하는 경우에도 별도 동의를 받아야 하나요?"
+      },
+      {
+        "source": 2,
+        "quote": "최소한의 정보만 전달한다면, 당초 수집 목적과의 관련성·예측 가능성 등을 고려하여 추가적 제공"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 81,
+    "claim": "The guide recommends prior control for risky actions and permits bounded approval for repeated tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "결제·삭제, 민감한 정보의 외부 전송 등 영향이 크거나 되돌리기 어려운 행위는 실행 전 확인을 거치거나 사전에 승인받은 범위에서 실행하는 것이 바람직합니다."
+      },
+      {
+        "source": 2,
+        "quote": "대상·금액·횟수 등 실행 조건을 미리 승인받아 그 범위 안에서 자동"
+      }
+    ]
+  }
+]

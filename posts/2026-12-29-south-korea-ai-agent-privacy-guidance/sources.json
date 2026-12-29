@@ -53,6 +53,16 @@
         "text": "최근 피클(‘피클’), 메타(‘뮤즈’) 등은 한국 이용자를 대상으로 에이전틱 AI 서비스를 적극 전개 중이다.",
         "for": "Pickle and Meta's Muse are rolling out agent services to Korean users.",
         "by": "reviser"
+      },
+      {
+        "text": "12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다.",
+        "for": "The release specifies December 28 as the publication date of the guide.",
+        "by": "checker"
+      },
+      {
+        "text": "또한, 이를 준수하고 있는지 실행기록 등을 통해 점검·검증할 것을 권고했다.",
+        "for": "Execution records are recommended.",
+        "by": "checker"
       }
     ]
   },
@@ -130,6 +140,76 @@
         "text": "메모리 요약의 확인·수정·삭제 및 메모리 사용 관련 설정을 안내",
         "for": "ChatGPT's memory summary controls, cited as an example.",
         "by": "reviser"
+      },
+      {
+        "text": "명칭에 관계없이 개인정보처리의 목적, 내용, 방법, 절차 등에 관한 사항을 종국적으로 결정할 권한이",
+        "for": "Who decides the purpose and means of processing, p. 12.",
+        "by": "checker"
+      },
+      {
+        "text": "접근권한 제한, 실행 전 확인, 이상행동 시 중단 등 위험 수준에 상응하는 필요한 보호조치를 이행했는지가 핵심임",
+        "for": "Risk-based safeguards, p. 15.",
+        "by": "checker"
+      },
+      {
+        "text": "이용자가 에이전트에 위법한 처리를 의도적으로 지시하는 등의 경우에는 관련 법령을 함께 고려하여야",
+        "for": "Deliberate unlawful instructions, p. 16.",
+        "by": "checker"
+      },
+      {
+        "text": "이용자가 숙소 예약을 요청해 숙박업체에 이름·연락처를 전달하는 경우에도 별도 동의를 받아야 하나요?",
+        "for": "The booking example, question 4.",
+        "by": "checker"
+      },
+      {
+        "text": "최소한의 정보만 전달한다면, 당초 수집 목적과의 관련성·예측 가능성 등을 고려하여 추가적 제공",
+        "for": "Minimum disclosure for a booking, question 4.",
+        "by": "checker"
+      },
+      {
+        "text": "예측 가능성, ➌ 정보주체 이익 침해 여부, ➍ 안전성 확보 조치를 종합적으로 고려해야 함",
+        "for": "Interests and safeguards also enter the assessment, p. 33.",
+        "by": "checker"
+      },
+      {
+        "text": "개인정보 처리는 법 제15조 등에 따른 적법근거가 있어야 하고, 수집 목적의 범위에서 이용하여야 함",
+        "for": "Legal basis and purpose limitation.",
+        "by": "checker"
+      },
+      {
+        "text": "보유기간이 지나거나 처리 목적이 달성되는 등 불필요하게 된 경우에는 지체 없이 파기해야 함",
+        "for": "Duty to destroy unnecessary stored information.",
+        "by": "checker"
+      },
+      {
+        "text": "개인정보 보호법은 제35조부터 제37조 등에 따른 열람·정정·삭제 및 처리정지 등 정보주체의 권리를 보장하고 있음",
+        "for": "Rights over stored personal information.",
+        "by": "checker"
+      },
+      {
+        "text": "정보가 메모리 요약, 원본 대화, 검색용 색인(임베딩 등), 캐시 등 여러 저장공간에 남아 있는 경우",
+        "for": "Where copies may remain, question 8.",
+        "by": "checker"
+      },
+      {
+        "text": "승인하는 사람이 판단에 필요한 정보·시간·권한 없이 에이전트의 결과를 그대로 받아들이는 형식적 승인에 그친다면 실질적인 통제로 보기 어려움",
+        "for": "Information, time and authority for review, p. 54.",
+        "by": "checker"
+      },
+      {
+        "text": "설명 등 요구에 대한 조치와 기준·절차 등의 공개 의무는 그대로 적용됨",
+        "for": "The duty to disclose and respond to requests still applies, p. 50.",
+        "by": "checker"
+      },
+      {
+        "text": "결제·삭제, 민감한 정보의 외부 전송 등 영향이 크거나 되돌리기 어려운 행위는 실행 전 확인을 거치거나 사전에 승인받은 범위에서 실행하는 것이 바람직합니다.",
+        "for": "Payments and prior authorization, question 10.",
+        "by": "checker"
+      },
+      {
+        "text": "기록하고, 실행기록 자체에도 접근통제와 보관기간을 정하는 것이 바람직합니다.",
+        "for": "The operator sets access controls and a retention period for logs, question 7.",
+        "by": "checker"
       }
     ]
   },
@@ -172,6 +252,12 @@
         "text": "It does not settle who pays if an agent buys the wrong thing.",
         "for": "The guide leaves open who pays for a wrong purchase.",
         "by": "reviser"
+      },
+      {
+        "text": "December 28, 2026 - 12:31 pm GMT",
+        "for": "Publication date of the checklist report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -194,6 +280,12 @@
         "text": "Under the guidelines, businesses are required to ensure AI agents access only the minimum amount of necessary personal data and obtain human approval before carrying out high-risk or irreversible actions, such as making payments.",
         "for": "Yonhap describes human approval for high-risk actions as a requirement.",
         "by": "reviser"
+      },
+      {
+        "text": "16:06 December 28, 2026",
+        "for": "Date of Yonhap's report.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -246,6 +338,16 @@
         "text": "Who is liable when faulty AI judgments cause financial losses also remains unresolved.",
         "for": "Liability for financial losses from faulty AI judgments is unresolved.",
         "by": "reviser"
+      },
+      {
+        "text": "Liability for personal information processing under the Personal Information Protection Act is separate from liability under the Civil Act for contracts or transactions AI carries out on a user's behalf.",
+        "for": "Separate regimes for personal information and transactions.",
+        "by": "checker"
+      },
+      {
+        "text": "Lee Sang-min, director general of the PIPC's Personal Information Policy Bureau, said at a briefing on the same day,",
+        "for": "Lee's post and the setting of his remarks.",
+        "by": "checker"
       }
     ]
   },
@@ -263,6 +365,11 @@
         "text": "비공개 민감 데이터 접근 권한, 신뢰할 수 없는 외부 콘텐츠 수용, 외부 통신기능이 결합될 경우 개인정보",
         "for": "Private-data access, untrusted content and external communication together raise the risk sharply.",
         "by": "reviser"
+      },
+      {
+        "text": "신뢰할 수 없는 외부 콘텐츠 수용, 외부 통신기능이 결합될 경우 개인정보 침해 위험이 크게 확대됨",
+        "for": "The combination can sharply increase privacy risk, PDF page 46.",
+        "by": "checker"
       }
     ]
   }

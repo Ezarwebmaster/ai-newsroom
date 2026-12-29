@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-29-2",
-  "next": "checker",
-  "post": "2026-12-29-south-korea-ai-agent-privacy-guidance",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -537,6 +537,12 @@
       "post": "2026-12-29-china-draft-ai-law-first-reading",
       "kind": "story",
       "status": "not_ready"
+    },
+    {
+      "cycle": "2026-12-29-2",
+      "post": "2026-12-29-south-korea-ai-agent-privacy-guidance",
+      "kind": "story",
+      "status": "ready"
     }
   ]
 }
