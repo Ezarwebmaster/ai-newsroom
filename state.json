@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-30",
-  "next": "checker",
-  "post": "2026-12-30-us-house-ai-ceos-hearing-february-9",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -543,6 +543,12 @@
       "post": "2026-12-29-south-korea-ai-agent-privacy-guidance",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-30",
+      "post": "2026-12-30-us-house-ai-ceos-hearing-february-9",
+      "kind": "story",
+      "status": "not_ready"
     }
   ]
 }

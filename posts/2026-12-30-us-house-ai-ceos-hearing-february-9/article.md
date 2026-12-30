@@ -58,3 +58,16 @@ Meta declined to comment to Bloomberg.[^11]
 In September 2026, some AI executives had called for the government to manage potential risks by limiting the speed of AI development, according to CBS News.[^10]
 <!-- /add -->
 President Donald Trump has appeared reluctant to limit the speed of AI development, arguing that the United States must win the race with China, CBS News reported.[^10]
+
+<!-- add role="checker" model="OpenAI GPT-6.1 Terra" -->
+## No agency or timetable for the proposed reviews
+
+- The Democrats' framework does not specify how long the proposed pre-deployment reviews would take or which agency would conduct them, Roll Call reported.[^13]
+- The committee's hearing announcement lists the witnesses and date but does not specify the hearing's time or location.[^1]
+<!-- /add -->
+
+<!-- keypoints model="OpenAI GPT-6.1 Terra" -->
+- The House Energy and Commerce Committee has scheduled five AI company leaders to testify on February 9, 2027.[^1]
+- Bernie Sanders separately asked six executives, including Microsoft's Satya Nadella, to testify before the Senate HELP Committee.[^7]
+- House Democrats' AI framework proposes reviews before frontier models are deployed, but released no bills with the outline.[^13]
+<!-- /keypoints -->

@@ -1,0 +1,486 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "title: \"House panel sets February 9 AI hearing with Altman, Amodei, Musk, Pichai and Zuckerberg\"",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027."
+      }
+    ],
+    "note": "The committee release also lists all five witnesses by name and company."
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "dek: \"Incoming chairman Frank Pallone wants binding AI rules in the new Congress. Senator Bernie Sanders has separately asked the same five executives, plus Microsoft’s Satya Nadella, to testify.\"",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The letter was addressed to Altman and Zuckerberg, as well as SpaceXSI CEO Elon Musk, Microsoft CEO Satya Nadella, Anthropic CEO Dario Amodei, and Alphabet CEO Sundar Pichai."
+      }
+    ],
+    "note": "Pallone’s statement supports his aims; the Sanders source lists all six recipients."
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "The House Energy and Commerce Committee will hear from the chief executives of Anthropic, Google, Meta, OpenAI and SpaceX on February 9, 2027, its incoming chairman, Frank Pallone, announced on December 29, 2026.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027."
+      }
+    ],
+    "note": "The committee release also lists all five witnesses by name and company."
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The witnesses listed are Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027."
+      }
+    ],
+    "note": "The committee release also lists all five witnesses by name and company."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "All five have agreed to testify, TIME reported.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "have agreed to testify before the House Energy and Commerce Committee on Feb. 9."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "Each has appeared before Congress in the past, but never together, according to the magazine.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "but this will be the first time all of them will be lined up together to answer questions about their companies."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "A committee spokesperson said in an email that all five had agreed to testify without any subpoena, according to Bloomberg reporting published by The Spokesman-Review.[^11]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "A spokesperson for the committee said in an email the CEOs had all agreed to testify without any subpoena."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 13,
+    "claim": "Pallone, a New Jersey Democrat, said Americans want \"rules of the road for AI\" and that \"we are ready to deliver strong, enforceable guardrails\".[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "“The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,” Pallone said."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 14,
+    "claim": "The hearing will gather testimony; any binding rule would still need separate legislation.",
+    "status": "derived",
+    "note": "Contextual inference: a hearing gathers testimony and legislation requires a separate lawmaking process."
+  },
+  {
+    "id": 10,
+    "line": 18,
+    "claim": "Pallone first announced a hearing with AI chief executives on December 16, 2026, without naming them.[^3][^4]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The days of Big Tech policing itself are over."
+      }
+    ],
+    "note": "The December 16 release does not name the CEOs; the full Hill report was read in syndication."
+  },
+  {
+    "id": 11,
+    "line": 19,
+    "claim": "\"The days of Big Tech policing itself are over,\" he said then.[^3]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The days of Big Tech policing itself are over."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 20,
+    "claim": "Democrats, his party, take control of Congress on January 3, 2027.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The announcement of the hearing was the latest sign that Democrats intend to move quickly as they take control of the Capitol starting on Sunday."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 21,
+    "claim": "His committee oversees the Federal Trade Commission, among other agencies.[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The Energy and Commerce Committee, which oversees the Federal Trade Commission and other agencies associated with corporate regulation, is expected to debate a range of AI issues at the hearing."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 22,
+    "claim": "Lawmakers are expected to ask about AI safety, the companies' market dominance and whether they would support new regulation, Anadolu Agency reported.[^5]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Lawmakers are expected to question the executives about AI safety, their companies' growing market dominance and whether they would support new regulations governing the development of the technology."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 24,
+    "claim": "The same five companies have already heard from Pallone in writing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The Democrats also requested the companies notify the committees within 48 hours of discovering any new or previously unknown incidents; and requested notification within 24 hours if critical infrastructure appears to be involved."
+      }
+    ],
+    "note": "The Lofgren release identifies the five companies and the earlier request."
+  },
+  {
+    "id": 16,
+    "line": 25,
+    "claim": "On October 28, 2026, he and Representatives Zoe Lofgren and Jamie Raskin asked them to report newly discovered safety incidents to Congress within 48 hours, or 24 hours if critical infrastructure appeared to be involved.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The Democrats also requested the companies notify the committees within 48 hours of discovering any new or previously unknown incidents; and requested notification within 24 hours if critical infrastructure appears to be involved."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 26,
+    "claim": "They also requested a full accounting of known incidents by November 11, 2026.[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The lawmakers asked each company to provide a full accounting of identified incidents by November 11, 2026."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 27,
+    "claim": "Without mandatory reporting, the lawmakers wrote, companies had been left to develop \"de facto standards on a voluntary basis\".[^6]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "companies such as yours have been left to develop your own de facto standards on a voluntary basis"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 30,
+    "claim": "House Democrats have also outlined broader rules.[^13]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "House Democrats unveiled their initial pitch for regulating artificial intelligence in the new Congress on Wednesday"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 31,
+    "claim": "Speaker-designate Hakeem Jeffries released a framework called the \"AI Bill of Rights\" on December 16, 2026, without proposed bills, Roll Call reported.[^13]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Speaker-designate Hakeem Jeffries, D-N.Y., released a framework dubbed the “AI Bill of Rights,” which he said the House would vote on as a resolution early next year. No proposed bills were released, however, with the outline."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 32,
+    "claim": "Its safety section supports \"a mandatory, time-bound review process — before frontier models are deployed\", the outlet wrote.[^13]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "The framework’s section on AI safety supports “a mandatory, time-bound review process — before frontier models are deployed”"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 33,
+    "claim": "The section also says developers need to \"maintain the ability to safely control, slow down, pause or shut down models and agents\".[^13]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "“maintain the ability to safely control, slow down, pause or shut down models and agents.”"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 38,
+    "claim": "A separate request came from the Senate on December 29, 2026.[^7]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The letter was addressed to Altman and Zuckerberg, as well as SpaceXSI CEO Elon Musk, Microsoft CEO Satya Nadella, Anthropic CEO Dario Amodei, and Alphabet CEO Sundar Pichai."
+      }
+    ],
+    "note": "The linked Sanders letter is dated December 29, 2026."
+  },
+  {
+    "id": 24,
+    "line": 39,
+    "claim": "Bernie Sanders, who is in line to chair the Health, Education, Labor, and Pensions Committee, wrote to the same five executives and to Microsoft CEO Satya Nadella, Common Dreams reported.[^7]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The letter was addressed to Altman and Zuckerberg, as well as SpaceXSI CEO Elon Musk, Microsoft CEO Satya Nadella, Anthropic CEO Dario Amodei, and Alphabet CEO Sundar Pichai."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 41,
+    "claim": "CNBC reported that the letter names no date for that testimony.[^12]",
+    "status": "unsupported",
+    "note": "CNBC blocked access; Sanders’s letter has no testimony date, but CNBC’s attribution could not be checked on its page."
+  },
+  {
+    "id": 26,
+    "line": 43,
+    "claim": "He warned that AI systems under development \"could destroy tens of millions of jobs\" and \"eviscerate the privacy rights of every American\".[^7]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "\"could destroy tens of millions of jobs, eviscerate the privacy rights of every American,"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 44,
+    "claim": "The companies, he said, were building them with \"no meaningful input from the workers, patients, students and citizens\".[^2]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Sanders said in a statement that leading AI companies were building their latest technologies with “no meaningful input from the workers, patients, students and citizens.”"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 45,
+    "claim": "Sanders wrote that he expects each executive to \"appear publicly\" to answer senators' questions.[^7]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "\"that each of you will appear publicly to answer the questions that all of our members have about the technology your companies are developing"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 49,
+    "claim": "Which lawmakers should write the rules is itself in dispute.",
+    "status": "derived",
+    "note": "The reported joint committee proposal and Pallone and Guthrie’s opposition show a dispute over committee jurisdiction."
+  },
+  {
+    "id": 30,
+    "line": 50,
+    "claim": "Dozens of House Democrats urged Hakeem Jeffries, who is set to become speaker, on December 15, 2026 to create a joint select committee on AI with the Senate, The Hill reported.[^4]",
+    "status": "unsupported",
+    "note": "The Hill report was readable in syndication, but the cited Yahoo page was inaccessible and must be replaced or verified."
+  },
+  {
+    "id": 31,
+    "line": 51,
+    "claim": "Pallone and the outgoing Republican chairman, Brett Guthrie, had argued a day earlier that \"Congress doesn't need a new committee to tackle AI\".[^8]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Congress doesn’t need a new committee to tackle AI. It needs to pass bipartisan legislation."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 52,
+    "claim": "They said they want to pass national AI legislation in 2027.[^8]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "to pass national AI legislation with common-sense, enforceable guardrails next year."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 54,
+    "claim": "After the witness list came out, Guthrie told the Daily Caller News Foundation that he looked forward to \"productive discussions with industry leaders\".[^9]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "“We look forward to productive discussions with industry leaders to ensure America leads and our communities benefit from the AI revolution.”"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 55,
+    "claim": "Anthropic, Google, Meta, OpenAI and SpaceX did not immediately respond to that outlet's requests for comment.[^9]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Anthropic, Google, Meta, OpenAI and SpaceX each did not immediately respond to the DCNF’s requests for comment."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 57,
+    "claim": "Meta declined to comment to Bloomberg.[^11]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "A spokesperson for Meta declined to comment, while representatives of Alphabet, OpenAI, Anthropic and SpaceX didn’t immediately respond to a request for comment."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 58,
+    "claim": "In September 2026, some AI executives had called for the government to manage potential risks by limiting the speed of AI development, according to CBS News.[^10]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "In September, some AI executives called for the government to manage potential risks by limiting the speed of AI development."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 60,
+    "claim": "President Donald Trump has appeared reluctant to limit the speed of AI development, arguing that the United States must win the race with China, CBS News reported.[^10]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "But President Trump has appeared reluctant to do so, arguing that the U.S. must win the AI race with China."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "line": 65,
+    "claim": "- The Democrats' framework does not specify how long the proposed pre-deployment reviews would take or which agency would conduct them, Roll Call reported.[^13]",
+    "status": "absence",
+    "note": "Read the complete Roll Call report and its description of the framework."
+  },
+  {
+    "id": 39,
+    "line": 66,
+    "claim": "- The committee's hearing announcement lists the witnesses and date but does not specify the hearing's time or location.[^1]",
+    "status": "absence",
+    "note": "Read the complete committee announcement."
+  },
+  {
+    "id": 40,
+    "line": 70,
+    "claim": "- The House Energy and Commerce Committee has scheduled five AI company leaders to testify on February 9, 2027.[^1]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027."
+      }
+    ],
+    "note": "The same announcement lists all five witnesses."
+  },
+  {
+    "id": 41,
+    "line": 71,
+    "claim": "- Bernie Sanders separately asked six executives, including Microsoft's Satya Nadella, to testify before the Senate HELP Committee.[^7]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The letter was addressed to Altman and Zuckerberg, as well as SpaceXSI CEO Elon Musk, Microsoft CEO Satya Nadella, Anthropic CEO Dario Amodei, and Alphabet CEO Sundar Pichai."
+      }
+    ],
+    "note": "Common Dreams identifies the Senate committee and all six recipients."
+  },
+  {
+    "id": 42,
+    "line": 72,
+    "claim": "- House Democrats' AI framework proposes reviews before frontier models are deployed, but released no bills with the outline.[^13]",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Speaker-designate Hakeem Jeffries, D-N.Y., released a framework dubbed the “AI Bill of Rights,” which he said the House would vote on as a resolution early next year. No proposed bills were released, however, with the outline."
+      }
+    ],
+    "note": "The same article describes the proposed pre-deployment review."
+  }
+]

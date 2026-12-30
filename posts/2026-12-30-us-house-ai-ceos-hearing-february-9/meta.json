@@ -17,7 +17,10 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "not_ready",
+  "issues": [
+    "The cited Yahoo/The Hill page was inaccessible; replace or verify its quotations and attribution.",
+    "CNBC blocked access; verify its attribution or cite the Sanders letter for the missing date."
+  ],
   "image_brief": null
 }
