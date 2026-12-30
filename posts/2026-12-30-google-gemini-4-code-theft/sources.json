@@ -18,6 +18,11 @@
         "text": "Our products and operations continue to operate normally.",
         "for": "Google’s account of operating impact.",
         "by": "writer"
+      },
+      {
+        "text": "we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.",
+        "for": "Google lists distillation among the broader attempts it has seen.",
+        "by": "reviser"
       }
     ]
   },
@@ -69,6 +74,16 @@
         "text": "the learned numerical parameters that help determine how they turn inputs into outputs",
         "for": "What model weights do.",
         "by": "writer"
+      },
+      {
+        "text": "two of its proprietary AI models, Gemini 4 Hydrogen and Carbon",
+        "for": "The models are proprietary despite their wide availability.",
+        "by": "reviser"
+      },
+      {
+        "text": "build or improve its own models, or strip out some of the original models' safeguards",
+        "for": "What a third party could do with the weights.",
+        "by": "reviser"
       }
     ]
   },
@@ -86,6 +101,28 @@
         "text": "Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%.",
         "for": "Share price changes on December 29, 2026.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
+    "title": "GTIG AI Threat Tracker: Distillation, Experimentation, and (Continued) Integration of AI for Adversarial Use",
+    "publisher": "Google Threat Intelligence Group",
+    "kind": "primary",
+    "published": "2026-02-12",
+    "retrieved": "2026-12-30",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Model extraction attacks (MEA) occur when an adversary uses legitimate access to systematically probe a mature machine learning model to extract information used to train a new model.",
+        "for": "How someone can train a model using another model’s responses.",
+        "by": "reviser"
+      },
+      {
+        "text": "Scale: Over 100,000 prompts identified. Intent: The breadth of questions suggests an attempt to replicate Gemini's reasoning ability in non-English target languages across a wide variety of tasks.",
+        "for": "The scale and apparent aim of an earlier campaign.",
+        "by": "reviser"
       }
     ]
   }

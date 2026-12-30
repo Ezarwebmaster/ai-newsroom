@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 6,
+    "old": "Google said on December 29, 2026 that an intruder copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon during a December 24 and 25 breach of a standalone cloud environment where the company tests its models.[^1][^2]",
+    "new": "Google said on December 29, 2026, that an intruder copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon during a breach on December 24 and 25, 2026, in a standalone cloud environment where it tests its models.[^1][^2]",
+    "why": "Give the breach dates explicitly and separate them from the disclosure date."
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 10,
+    "old": "Alphabet said it had found no signs of tampering, insider involvement or unauthorized access to customer, user or training data.[^2]",
+    "new": "Alphabet said it had found no signs of model tampering, insider involvement or unauthorized access to customer, user or training data.[^2]",
+    "why": "Alphabet limited its finding about tampering to the models.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 25,
+    "old": "CNBC reported that Alphabet shares fell 1.6% that day, while CrowdStrike and Palo Alto Networks shares rose about 1.5%.[^5]",
+    "new": "CNBC reported that Alphabet shares fell 1.6% on December 29, 2026, while CrowdStrike and Palo Alto Networks shares rose about 1.5%.[^5]",
+    "why": "Make the trading date explicit."
+  }
+]
