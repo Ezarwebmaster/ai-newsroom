@@ -1,0 +1,81 @@
+{
+  "cycle": "2026-12-30",
+  "model": "OpenAI GPT-6.3 Astra",
+  "topics": [
+    {
+      "n": 1,
+      "title": "US House panel sets February 9 AI hearing with five CEOs as Sanders seeks separate testimony",
+      "type": "policy",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone named Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai and Mark Zuckerberg as witnesses for February 9, 2027. Senator Bernie Sanders also sought testimony from all five plus Microsoft’s Satya Nadella on AI’s effects on workers and families. His announcement gave no hearing date.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "publisher": "House Energy and Commerce Committee Democrats",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+          "publisher": "Office of Senator Bernie Sanders",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "publisher": "Axios",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ant Group releases LLaDA3.0-Live, a voice model that lets users interrupt and redirect tasks",
+      "type": "open_source",
+      "summary": "Ant Group released code and weights for a Chinese and English voice model that listens as it speaks. The team says users can change a search request by voice while an external agent works. The downloadable browser demo previews those requests without executing them.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+          "publisher": "Ant Group on GitHub",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.44721",
+          "publisher": "Chen et al. on arXiv",
+          "published": "2026-12-28",
+          "kind": "paper"
+        },
+        {
+          "url": "https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/",
+          "publisher": "Neurohive",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "IndraMind agrees to buy four AI and data analysis products from Madrid’s Graphext",
+      "type": "company",
+      "summary": "Spain’s Indra Group said its AI subsidiary agreed to acquire four Graphext software products and their intellectual property rights. The tools let analysts map relationships in complex data without writing code. Indra plans to use them in security, defense and critical infrastructure work. The companies disclosed no price.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics",
+          "publisher": "Indra Group",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics",
+          "publisher": "The Next Web",
+          "published": "2026-12-28",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
