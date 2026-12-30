@@ -39,3 +39,18 @@ In a distillation attack, someone uses ordinary access to a model to collect ans
 On February 12, 2026, Google’s Threat Intelligence Group reported finding more than 100,000 prompts in one such campaign.[^6]
 The researchers said the questions suggested an effort to reproduce Gemini’s reasoning in languages other than English.[^6]
 <!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+
+## No suspect, credential flaw details, or financial impact yet
+
+- Exact files and versions: Google and Alphabet cited "copies of code from versions of" Gemini 4 Hydrogen and Carbon without identifying the specific files, versions, or amount of code taken.[^1][^2]
+- Credential flaw and timeline: Neither disclosure explains the vulnerability involving an employee credential, how the attacker entered the test environment, or when Google blocked access.[^1][^2]
+- Suspect and lead agency: Google and Alphabet have not named an attacker or law enforcement agency, while The Register cited the Financial Times in reporting an FBI investigation.[^1][^2][^4]
+- Financial impact: Alphabet filed under Form 8-K Item 1.05 for material cybersecurity incidents on December 29, 2026, without estimating costs or stating whether its finances face material harm.[^2]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Neon" -->
+- Google said on December 29, 2026, that an intruder exploited an employee-credential vulnerability on December 24 and 25 to copy code from Gemini 4 Hydrogen and Carbon.[^1][^2]
+- Google says it blocked test-environment access and found no signs of model tampering, insider involvement, unauthorized customer or training data access, or access to other models.[^1][^2]
+- Alphabet filed a Form 8-K without addressing model weights or financial impact; CNBC reported shares fell 1.6% on December 29, 2026, while Google works with law enforcement.[^1][^2][^4][^5]
+<!-- /keypoints -->

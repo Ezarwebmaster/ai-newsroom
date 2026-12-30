@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-30-2",
-  "next": "checker",
-  "post": "2026-12-30-google-gemini-4-code-theft",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -549,6 +549,12 @@
       "post": "2026-12-30-us-house-ai-ceos-hearing-february-9",
       "kind": "story",
       "status": "not_ready"
+    },
+    {
+      "cycle": "2026-12-30-2",
+      "post": "2026-12-30-google-gemini-4-code-theft",
+      "kind": "story",
+      "status": "ready"
     }
   ]
 }

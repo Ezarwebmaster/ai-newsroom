@@ -1,0 +1,472 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Google says an intruder copied code from Gemini 4 Hydrogen and Carbon.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "Google traced the intrusion to a weakness involving an employee credential, blocked test-environment access, and found no signs that the attacker reached customer data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code"
+      },
+      {
+        "source": 1,
+        "quote": "Our security teams blocked the attacker’s access to the testing environment."
+      },
+      {
+        "source": 2,
+        "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Google said on December 29, 2026, that an intruder copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon during a December 24–25, 2026 breach of a standalone cloud testing environment.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 29, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+      },
+      {
+        "source": 1,
+        "quote": "to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon."
+      },
+      {
+        "source": 2,
+        "quote": "Date: December 29, 2026"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Google traced the intrusion to an employee-credential vulnerability and said its security teams cut off the attacker's access.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code"
+      },
+      {
+        "source": 1,
+        "quote": "Our security teams blocked the attacker’s access to the testing environment."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 9,
+    "claim": "Heather Adkins (VP, Security Engineering) and Chris Betz (CISO, Google Cloud) wrote that Google's products and operations continue to operate normally.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Heather Adkins VP, Security Engineering Chris Betz CISO, Google Cloud"
+      },
+      {
+        "source": 1,
+        "quote": "Our products and operations continue to operate normally."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 10,
+    "claim": "Alphabet reported no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 11,
+    "claim": "Google reported no indication that the attacker reached other models, including unreleased ones.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings."
+      },
+      {
+        "source": 2,
+        "quote": "Google has seen no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 15,
+    "claim": "Google said both affected models were already widely available when the intrusion occurred.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 17,
+    "claim": "The Register noted that both Gemini 4 Hydrogen and Carbon are proprietary models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "two of its proprietary AI models, Gemini 4 Hydrogen and Carbon"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 19,
+    "claim": "DeepMind's model card says Gemini 4 Hydrogen is adapted from Gemini 4 Carbon and designed for fast, everyday coding and agent tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Gemini 4 Hydrogen is adapted from Gemini 4 Carbon."
+      },
+      {
+        "source": 3,
+        "quote": "Gemini 4 Hydrogen brings cutting-edge intelligence to everyone — with speed and efficiency for everyday coding and agentic workflows."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 20,
+    "claim": "DeepMind's model card describes Gemini 4 Carbon as built for deep, long-horizon reasoning on hard problems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "While our frontier models, Gemini 4 Carbon and Gemini 4 Argon, are built for deep, long-horizon reasoning on your hardest problems"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 22,
+    "claim": "Neither Google's blog post nor Alphabet's Form 8-K states whether the copied code included model weights.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 4,
+        "quote": "It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs."
+      }
+    ],
+    "note": "Read both Google's blog post and Alphabet's Form 8-K in full; neither mentions model weights or parameters."
+  },
+  {
+    "id": 13,
+    "line": 23,
+    "claim": "The Register described model weights as learned numerical parameters that help determine how models turn inputs into outputs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the learned numerical parameters that help determine how they turn inputs into outputs"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "The Register said a third party with those weights could build or improve its own models or remove some safeguards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "build or improve its own models, or strip out some of the original models' safeguards"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 30,
+    "claim": "Alphabet disclosed the intrusion to the SEC on December 29, 2026, under Form 8-K Item 1.05 for material cybersecurity incidents, without quantifying financial impact.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+      },
+      {
+        "source": 2,
+        "quote": "Date: December 29, 2026"
+      }
+    ],
+    "note": "Read the full Form 8-K (verified identical to the SEC EDGAR copy); it gives no financial impact figure or materiality estimate."
+  },
+  {
+    "id": 16,
+    "line": 31,
+    "claim": "CNBC reported that Alphabet shares fell 1.6% on December 29, 2026, while CrowdStrike and Palo Alto Networks shares rose around 1.5%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%."
+      },
+      {
+        "source": 5,
+        "quote": "Published Tue, Dec 29 2026"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 33,
+    "claim": "Google says it is working with law enforcement to identify the attacker.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We are working with law enforcement to investigate the incident and identify the attacker."
+      },
+      {
+        "source": 2,
+        "quote": "Google is working with law enforcement to investigate the incident and to identify the attacker."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 34,
+    "claim": "Adkins and Betz said Google has seen wider attempts to obtain model code from Google and other AI companies and uses automated detection and rapid account enforcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies."
+      },
+      {
+        "source": 1,
+        "quote": "To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 37,
+    "claim": "Google flagged distillation alongside code exfiltration as another way adversaries try to copy model capabilities.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies."
+      },
+      {
+        "source": 6,
+        "quote": "Model extraction attacks (MEA) occur when an adversary uses legitimate access to systematically probe a mature machine learning model to extract information used to train a new model."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 38,
+    "claim": "In a distillation attack, someone uses legitimate access to collect answers from one model and train another model to imitate it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "distillation – essentially training one AI model to mimic another, often larger one"
+      },
+      {
+        "source": 6,
+        "quote": "Model extraction attacks (MEA) occur when an adversary uses legitimate access to systematically probe a mature machine learning model to extract information used to train a new model."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 39,
+    "claim": "On February 12, 2026, Google's Threat Intelligence Group reported finding more than 100,000 prompts in one distillation campaign.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "February 12, 2026"
+      },
+      {
+        "source": 6,
+        "quote": "Scale: Over 100,000 prompts identified."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 40,
+    "claim": "GTIG researchers said the prompts suggested an effort to reproduce Gemini's reasoning in non-English languages.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "Intent: The breadth of questions suggests an attempt to replicate Gemini's reasoning ability in non-English target languages across a wide variety of tasks."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 46,
+    "claim": "Google and Alphabet referred to copies of code from versions of Gemini 4 Hydrogen and Carbon without identifying specific files, versions, or how much code was taken.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon."
+      },
+      {
+        "source": 2,
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon."
+      }
+    ],
+    "note": "Read Google's full blog post and Alphabet's full Form 8-K; neither identifies specific files, version identifiers, or volume of code copied."
+  },
+  {
+    "id": 24,
+    "line": 47,
+    "claim": "Neither Google's blog post nor Alphabet's Form 8-K explains the credential vulnerability, how entry occurred, or when Google blocked access.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code"
+      },
+      {
+        "source": 1,
+        "quote": "Our security teams blocked the attacker’s access to the testing environment."
+      }
+    ],
+    "note": "Read both primary disclosures in full; neither details the vulnerability mechanism or the containment timestamp."
+  },
+  {
+    "id": 25,
+    "line": 48,
+    "claim": "Google and Alphabet have not named a suspect or law enforcement agency, while The Register cited the Financial Times in reporting an FBI investigation.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We are working with law enforcement to investigate the incident and identify the attacker."
+      },
+      {
+        "source": 2,
+        "quote": "Google is working with law enforcement to investigate the incident and to identify the attacker."
+      },
+      {
+        "source": 4,
+        "quote": "The FBI has been called in to investigate the heist, according to the FT."
+      }
+    ],
+    "note": "Neither primary disclosure names a suspect or specific law enforcement agency; The Register attributes the FBI involvement to the Financial Times."
+  },
+  {
+    "id": 26,
+    "line": 49,
+    "claim": "Alphabet filed under Form 8-K Item 1.05 on December 29, 2026, without estimating costs or stating whether its finances face material harm.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+      },
+      {
+        "source": 2,
+        "quote": "Date: December 29, 2026"
+      }
+    ],
+    "note": "Read Alphabet's entire Form 8-K; it contains no cost estimate or statement on whether financial results are reasonably likely to be materially impacted."
+  },
+  {
+    "id": 27,
+    "line": 53,
+    "claim": "Key point 1: Google said on December 29, 2026, that an intruder exploited an employee-credential vulnerability on December 24 and 25 to copy code from Gemini 4 Hydrogen and Carbon.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 29, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+      },
+      {
+        "source": 2,
+        "quote": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 54,
+    "claim": "Key point 2: Google says it blocked test-environment access and found no signs of model tampering, insider involvement, unauthorized customer or training data access, or access to other models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our security teams blocked the attacker’s access to the testing environment."
+      },
+      {
+        "source": 2,
+        "quote": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+      },
+      {
+        "source": 1,
+        "quote": "We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 55,
+    "claim": "Key point 3: Alphabet filed a Form 8-K without addressing model weights or financial impact; CNBC reported shares fell 1.6% on December 29, 2026, while Google works with law enforcement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models."
+      },
+      {
+        "source": 4,
+        "quote": "It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs."
+      },
+      {
+        "source": 5,
+        "quote": "Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%."
+      },
+      {
+        "source": 5,
+        "quote": "Published Tue, Dec 29 2026"
+      },
+      {
+        "source": 1,
+        "quote": "We are working with law enforcement to investigate the incident and identify the attacker."
+      }
+    ]
+  }
+]

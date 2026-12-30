@@ -14,7 +14,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "All technical breach details rely on Google and Alphabet's own disclosures without independent verification of scope, affected code, or whether model weights were copied.",
+    "Source 2 uses Alphabet's CloudFront Form 8-K mirror rather than sec.gov for automated screenshot capture; its text matches the official SEC EDGAR filing verbatim."
+  ],
   "image_brief": null
 }

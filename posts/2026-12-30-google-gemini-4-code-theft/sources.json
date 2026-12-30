@@ -23,6 +23,47 @@
         "text": "we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.",
         "for": "Google lists distillation among the broader attempts it has seen.",
         "by": "reviser"
+      },
+      {
+        "text": "Dec 29, 2026",
+        "type": "date",
+        "for": "Publication date of Google's security blog post.",
+        "by": "checker"
+      },
+      {
+        "text": "Heather Adkins VP, Security Engineering Chris Betz CISO, Google Cloud",
+        "for": "Authors and titles of Google's disclosure post.",
+        "by": "checker"
+      },
+      {
+        "text": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+        "for": "Breach dates and standalone cloud testing environment.",
+        "by": "checker"
+      },
+      {
+        "text": "to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "for": "Affected models and Google's description that both were widely available.",
+        "by": "checker"
+      },
+      {
+        "text": "Our security teams blocked the attacker’s access to the testing environment.",
+        "for": "Google says security teams cut off the attacker's access.",
+        "by": "checker"
+      },
+      {
+        "text": "We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.",
+        "for": "No indication other or unreleased models were reached.",
+        "by": "checker"
+      },
+      {
+        "text": "We are working with law enforcement to investigate the incident and identify the attacker.",
+        "for": "Law enforcement involvement.",
+        "by": "checker"
+      },
+      {
+        "text": "To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).",
+        "for": "Google's automated detection and account enforcement response.",
+        "by": "checker"
       }
     ]
   },
@@ -40,6 +81,32 @@
         "text": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
         "for": "The scope of Alphabet’s findings.",
         "by": "writer"
+      },
+      {
+        "text": "Date: December 29, 2026",
+        "type": "date",
+        "for": "Filing signature date on Alphabet's Form 8-K.",
+        "by": "checker"
+      },
+      {
+        "text": "Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+        "for": "Form 8-K Item 1.05 disclosure and breach dates.",
+        "by": "checker"
+      },
+      {
+        "text": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon.",
+        "for": "Credential vulnerability and affected Gemini 4 models in the 8-K.",
+        "by": "checker"
+      },
+      {
+        "text": "Google has seen no indication that the perpetrator accessed its other models – including its unreleased, next-generation offerings, and its products and operations continue to operate normally.",
+        "for": "No indication other or unreleased models were reached in the 8-K.",
+        "by": "checker"
+      },
+      {
+        "text": "Google is working with law enforcement to investigate the incident and to identify the attacker.",
+        "for": "Law enforcement cooperation in the 8-K.",
+        "by": "checker"
       }
     ]
   },
@@ -57,6 +124,16 @@
         "text": "Gemini 4 Hydrogen is adapted from Gemini 4 Carbon.",
         "for": "The relationship between the affected models.",
         "by": "writer"
+      },
+      {
+        "text": "Gemini 4 Hydrogen brings cutting-edge intelligence to everyone — with speed and efficiency for everyday coding and agentic workflows.",
+        "for": "Intended use of Gemini 4 Hydrogen.",
+        "by": "checker"
+      },
+      {
+        "text": "While our frontier models, Gemini 4 Carbon and Gemini 4 Argon, are built for deep, long-horizon reasoning on your hardest problems, Hydrogen is built for rapid execution across diverse agentic workflows.",
+        "for": "Role of Gemini 4 Carbon for deep, long-horizon reasoning.",
+        "by": "checker"
       }
     ]
   },
@@ -84,6 +161,21 @@
         "text": "build or improve its own models, or strip out some of the original models' safeguards",
         "for": "What a third party could do with the weights.",
         "by": "reviser"
+      },
+      {
+        "text": "It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs.",
+        "for": "Google did not say whether weights were accessed.",
+        "by": "checker"
+      },
+      {
+        "text": "We'll note, however, that distillation – essentially training one AI model to mimic another, often larger one – is different from breaking in and stealing code and is not inherently illegal.",
+        "for": "The Register's explanation of distillation.",
+        "by": "checker"
+      },
+      {
+        "text": "The FBI has been called in to investigate the heist, according to the FT.",
+        "for": "The Register citing the Financial Times on an FBI investigation.",
+        "by": "checker"
       }
     ]
   },
@@ -101,6 +193,12 @@
         "text": "Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%.",
         "for": "Share price changes on December 29, 2026.",
         "by": "writer"
+      },
+      {
+        "text": "Published Tue, Dec 29 2026",
+        "type": "date",
+        "for": "Publication date anchoring Tuesday trading to December 29, 2026.",
+        "by": "checker"
       }
     ]
   },
@@ -123,6 +221,12 @@
         "text": "Scale: Over 100,000 prompts identified. Intent: The breadth of questions suggests an attempt to replicate Gemini's reasoning ability in non-English target languages across a wide variety of tasks.",
         "for": "The scale and apparent aim of an earlier campaign.",
         "by": "reviser"
+      },
+      {
+        "text": "February 12, 2026",
+        "type": "date",
+        "for": "Publication date of GTIG's distillation report.",
+        "by": "checker"
       }
     ]
   }
