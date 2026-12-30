@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-30",
+  "model": "Google Gemini Helium",
+  "picked": 1,
+  "why": "This story has the widest independent coverage today (TIME, CBS News, Anadolu Agency, and Axios) and an official House Energy and Commerce release setting a February 9, 2027 hearing with five frontier AI CEOs, alongside Senator Bernie Sanders’ separate request for testimony. It is new relative to the past 14 days’ chip export-control bills, four-state lawsuit, and foreign AI rules, and directly shapes U.S. regulatory scrutiny of major labs.",
+  "trend": [
+    {
+      "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+      "publisher": "TIME",
+      "published": "2026-12-29"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+      "publisher": "CBS News",
+      "published": "2026-12-29"
+    },
+    {
+      "url": "https://www.aa.com.tr/en/americas/us-congress-summons-altman-musk-zuckerberg-pichai-and-amodei-to-testify/4174975",
+      "publisher": "Anadolu Agency",
+      "published": "2026-12-29"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Ant Group released code, weights, and a December 28 arXiv paper for its bilingual voice model, but press coverage is narrower and benchmarks remain self-reported."
+    },
+    {
+      "n": 3,
+      "why": "Indra announced an asset-only purchase of four Graphext software products with no disclosed price; regional analytics impact and coverage are smaller than a five-CEO congressional hearing."
+    }
+  ]
+}

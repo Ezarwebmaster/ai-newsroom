@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2026-12-30-us-house-ai-ceos-hearing-february-9",
+  "cycle": "2026-12-30",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "regulation",
+    "safety",
+    "openai",
+    "anthropic",
+    "google"
+  ],
+  "primary_source": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
