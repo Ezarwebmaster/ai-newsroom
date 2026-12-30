@@ -226,6 +226,82 @@
         "text": "But President Trump has appeared reluctant to do so, arguing that the U.S. must win the AI race with China.",
         "for": "Trump’s position on limiting the speed of AI development.",
         "by": "writer"
+      },
+      {
+        "text": "In September, some AI executives called for the government to manage potential risks by limiting the speed of AI development.",
+        "for": "Some executives’ September call to limit the speed of development.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/",
+    "title": "Musk, Altman, Zuckerberg, Amodei to testify at House AI hearing",
+    "publisher": "Bloomberg (in The Spokesman-Review)",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "A spokesperson for the committee said in an email the CEOs had all agreed to testify without any subpoena.",
+        "for": "No subpoena was needed for the five.",
+        "by": "reviser"
+      },
+      {
+        "text": "A spokesperson for Meta declined to comment, while representatives of Alphabet, OpenAI, Anthropic and SpaceX didn’t immediately respond to a request for comment.",
+        "for": "Meta declined to comment.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "publisher": "CNBC",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "sent a letter to tech leaders calling them to testify publicly at an unspecific date on the threats AI could pose to the economy",
+        "for": "Sanders set no date.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+    "title": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework",
+    "publisher": "Roll Call",
+    "kind": "press",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-30",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "House Democrats unveiled their initial pitch for regulating artificial intelligence in the new Congress on Wednesday",
+        "for": "The framework is the Democrats’ pitch for AI rules.",
+        "by": "reviser"
+      },
+      {
+        "text": "Speaker-designate Hakeem Jeffries, D-N.Y., released a framework dubbed the “AI Bill of Rights,” which he said the House would vote on as a resolution early next year. No proposed bills were released, however, with the outline.",
+        "for": "The framework came without proposed bills.",
+        "by": "reviser"
+      },
+      {
+        "text": "The framework’s section on AI safety supports “a mandatory, time-bound review process — before frontier models are deployed”",
+        "for": "Review before deployment.",
+        "by": "reviser"
+      },
+      {
+        "text": "“maintain the ability to safely control, slow down, pause or shut down models and agents.”",
+        "for": "Ability to shut models down.",
+        "by": "reviser"
       }
     ]
   }
