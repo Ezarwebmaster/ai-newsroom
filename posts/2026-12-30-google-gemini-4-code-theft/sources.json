@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "publisher": "Google",
+    "kind": "primary",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code",
+        "for": "The credential vulnerability and code theft.",
+        "by": "writer"
+      },
+      {
+        "text": "Our products and operations continue to operate normally.",
+        "for": "Google’s account of operating impact.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+    "title": "Alphabet Inc. Form 8-K",
+    "publisher": "Alphabet (Form 8-K)",
+    "kind": "primary",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+        "for": "The scope of Alphabet’s findings.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "title": "Gemini 4 Hydrogen",
+    "publisher": "Google DeepMind",
+    "kind": "docs",
+    "published": "2026-11-12",
+    "retrieved": "2026-12-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Gemini 4 Hydrogen is adapted from Gemini 4 Carbon.",
+        "for": "The relationship between the affected models.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+    "title": "Google cries thief as attacker steals code from two AI models",
+    "publisher": "The Register",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "the learned numerical parameters that help determine how they turn inputs into outputs",
+        "for": "What model weights do.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "publisher": "CNBC",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-30",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Alphabet's stock declined 1.6% Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose around 1.5%.",
+        "for": "Share price changes on December 29, 2026.",
+        "by": "writer"
+      }
+    ]
+  }
+]

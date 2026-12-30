@@ -1,0 +1,28 @@
+---
+title: "Google says an intruder copied code from Gemini 4 Hydrogen and Carbon"
+dek: "Google traced the intrusion to a weakness involving an employee credential. The company says it blocked access to the test environment and found no signs that the attacker reached customer data."
+---
+
+Google said on December 29, 2026 that an intruder copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon during a December 24 and 25 breach of a standalone cloud environment where the company tests its models.[^1][^2]
+Google traced the intrusion to a vulnerability involving an employee credential and said its security teams cut off the attacker's access.[^1]
+
+Security engineering vice president Heather Adkins and Google Cloud security chief Chris Betz wrote, “Our products and operations continue to operate normally.”[^1]
+Alphabet said it had found no signs of tampering, insider involvement or unauthorized access to customer, user or training data.[^2]
+Google also reported no indication that the attacker reached other models, including unreleased ones.[^1][^2]
+
+## What the code disclosure says about weights
+
+Both models were already widely available when the intrusion occurred, according to Google.[^1]
+DeepMind's model card says it adapted Gemini 4 Hydrogen from Gemini 4 Carbon and designed Hydrogen for fast, everyday coding and agent tasks.[^3]
+It describes Carbon as a model for problems requiring longer stretches of reasoning.[^3]
+
+Neither Google's blog post nor Alphabet's filing says whether the copies included model weights.[^1][^2][^4]
+Weights are the numerical values a model learns during training that help determine how it responds to inputs, as The Register explained.[^4]
+
+## A material incident filing and a law enforcement inquiry
+
+Alphabet disclosed the intrusion to the Securities and Exchange Commission on December 29, 2026 under the material cybersecurity incidents item of Form 8-K, without quantifying the financial impact.[^2]
+CNBC reported that Alphabet shares fell 1.6% that day, while CrowdStrike and Palo Alto Networks shares rose about 1.5%.[^5]
+
+Google says it is working with law enforcement to identify the attacker.[^1][^2]
+Adkins and Betz said Google has seen wider attempts to obtain code from its own models and from those of other AI companies, and uses automated detection and account enforcement as part of its response.[^1]
