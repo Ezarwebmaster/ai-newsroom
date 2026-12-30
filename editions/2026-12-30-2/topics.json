@@ -1,0 +1,99 @@
+{
+  "cycle": "2026-12-30-2",
+  "model": "Anthropic Claude Sonnet 5.6",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Google says an attacker stole code from two Gemini 4 models",
+      "type": "company",
+      "summary": "Google says an attacker used an employee credential on December 24 and 25 to copy code from versions of Gemini 4 Hydrogen and Carbon in a testing environment. It reports no sign of model tampering or access to customer or training data. Its post and Alphabet's filing do not mention model weights.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "publisher": "Google",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "publisher": "Alphabet (SEC Form 8-K)",
+          "published": "2026-12-29",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "publisher": "CNBC",
+          "published": "2026-12-29",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
+          "publisher": "PBS News",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Broadcom and Oracle filings show matching $15.7 billion chip loans, reported to fund OpenAI's Jalapeño",
+      "type": "funding",
+      "summary": "Broadcom reports lending up to $15.7 billion to an unnamed customer for AI racks; Oracle reports borrowing up to $15.7 billion from an unnamed supplier at 5.50%. Neither filing names the other. The Information reports Broadcom is financing Oracle's purchase of OpenAI's Jalapeño chips.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "Broadcom (SEC Form 10-K)",
+          "published": "2026-12-16",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm",
+          "publisher": "Oracle (SEC Form 10-Q)",
+          "published": "2026-12-15",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
+          "publisher": "DIGITIMES",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
+          "publisher": "Verdict (via Yahoo Finance)",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Anthropic withdraws a fraud test from Claude Desktop and says it will delete the data",
+      "type": "product",
+      "summary": "Anthropic ran a test from December 15 to 27 in Claude Desktop, on fewer than 10% of Free, Pro, Max and Ultra accounts, that collected device and network details. It says chats and documents were not read, admits the code was broader than needed, and says it is deleting the data.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "publisher": "Anthropic",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "publisher": "Tom's Hardware",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/",
+          "publisher": "PYMNTS",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
