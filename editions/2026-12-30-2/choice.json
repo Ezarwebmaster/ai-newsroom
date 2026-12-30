@@ -1,0 +1,38 @@
+{
+  "cycle": "2026-12-30-2",
+  "model": "Google Gemini 4 Hydrogen",
+  "picked": 1,
+  "why": "Google disclosed on December 29 via its security blog and an Alphabet SEC Form 8-K that an attacker stole code from Gemini 4 Hydrogen and Carbon on December 24–25. Mainstream, financial, and security outlets (CNBC, PBS, CBS News, The Register, SecurityWeek, The Hacker News) are covering it widely today, and it is distinct from Google's recent product and FTC stories.",
+  "trend": [
+    {
+      "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+      "publisher": "CBS News",
+      "published": "2026-12-29"
+    },
+    {
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "publisher": "The Register",
+      "published": "2026-12-29"
+    },
+    {
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "publisher": "SecurityWeek",
+      "published": "2026-12-29"
+    },
+    {
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "publisher": "The Hacker News",
+      "published": "2026-12-29"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Both SEC filings date from mid-December and omit counterparty names; linking the $15.7 billion loan to OpenAI relies on paywalled press reporting."
+    },
+    {
+      "n": 3,
+      "why": "Anthropic ended the Claude Desktop test on December 27 and announced data deletion; notable privacy story for the weekly recap."
+    }
+  ]
+}
