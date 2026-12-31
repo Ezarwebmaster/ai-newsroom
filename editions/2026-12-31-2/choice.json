@@ -1,0 +1,33 @@
+{
+  "cycle": "2026-12-31-2",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 1,
+  "why": "NIST's own page, updated December 30, sets dates: P-256 and Ed25519 are deprecated now and disallowed after December 31, 2027, replacing its October timeline. Five agencies also named four algorithm families exposed to AI-lab findings. Developers can act on it, and outlets covered it independently. It continues the December 4 story with new names and dates.",
+  "trend": [
+    {
+      "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+      "publisher": "CyberScoop",
+      "published": "2026-12-30"
+    },
+    {
+      "url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/",
+      "publisher": "Quantum Computing Report",
+      "published": "2026-12-30"
+    },
+    {
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "publisher": "SecurityWeek",
+      "published": "2026-12-31"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Reported by The Information; CNBC says the filings name neither company nor the chips, and CNBC had no comment from Oracle, Broadcom or OpenAI. Could follow once confirmed."
+    },
+    {
+      "n": 3,
+      "why": "Alibaba's release page covers the models but not the Zhenwu chip claim, which rests on TechNode relaying IT Home. Narrower reader impact today."
+    }
+  ]
+}
