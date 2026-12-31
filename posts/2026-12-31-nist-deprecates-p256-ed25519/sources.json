@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "title": "Cryptographic Algorithm Transitions",
+    "publisher": "NIST",
+    "kind": "primary",
+    "published": "2026-12-30",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now.",
+        "for": "The curves deprecated now.",
+        "by": "writer"
+      },
+      {
+        "text": "The only exception is legacy use: verifying signatures and recomputing keys for information that is already protected.",
+        "for": "The legacy exception after 2027.",
+        "by": "writer"
+      },
+      {
+        "text": "other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated.",
+        "for": "RSA and larger curves after 2028.",
+        "by": "writer"
+      },
+      {
+        "text": "quantum-vulnerable public-key algorithms are planned to be generally disallowed.",
+        "for": "The planned disallowance after 2032.",
+        "by": "writer"
+      },
+      {
+        "text": "cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms",
+        "for": "One reason for the acceleration.",
+        "by": "writer"
+      },
+      {
+        "text": "NIST has assessed the recent research and remains confident in the security of its PQC standards.",
+        "for": "Confidence in the post-quantum standards.",
+        "by": "writer"
+      },
+      {
+        "text": "The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547.",
+        "for": "The page replaces the earlier dates.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "publisher": "NIST",
+    "kind": "primary",
+    "published": "2026-12-30",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)",
+        "for": "The fourth family listed.",
+        "by": "writer"
+      },
+      {
+        "text": "Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately",
+        "for": "The three most vulnerable.",
+        "by": "writer"
+      },
+      {
+        "text": "Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA.",
+        "for": "The instruction for elliptic curves.",
+        "by": "writer"
+      },
+      {
+        "text": "Where needed as an interim step, industry should migrate to algorithms that remain approved in NIST’s revised cryptographic algorithm guidelines.",
+        "for": "The interim step.",
+        "by": "writer"
+      },
+      {
+        "text": "High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same.",
+        "for": "Priority for high-value assets.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
+    "title": "NIST IR 8547: Transition to Post-Quantum Cryptography Standards",
+    "publisher": "NIST",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
+        "for": "The October 2026 schedule.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+    "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+    "publisher": "SiliconANGLE",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "P-256 protects a large share of the internet’s HTTPS traffic, handling key exchange as well as the signatures on many web certificates.",
+        "for": "Where P-256 is used.",
+        "by": "writer"
+      },
+      {
+        "text": "Ed25519 has been the default key type for new SSH keys in OpenSSH since 2023",
+        "for": "Where Ed25519 is used.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "publisher": "The Record",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "officials said they are concerned about continued legacy use, particularly of DSA, by critical sectors",
+        "for": "Concern about legacy DSA.",
+        "by": "writer"
+      },
+      {
+        "text": "officials recommended compensating controls, including removing systems from internet accessibility, to help smooth the transition.",
+        "for": "Compensating controls.",
+        "by": "writer"
+      },
+      {
+        "text": "The latest government alert does not reflect a newly worsening situation",
+        "for": "No worsening since the first warning.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+    "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+    "publisher": "CyberScoop",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "We haven’t seen anything that has made it more dire",
+        "for": "An official on the level of risk.",
+        "by": "writer"
+      },
+      {
+        "text": "It’s really just to make sure we focus defenders, given their finite resources, on prioritizing things that they should be fixing.",
+        "for": "The aim of the follow-up.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines",
+    "title": "Cryptographic Algorithm Transition Timelines",
+    "publisher": "NIST",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "May still be used in the specified manner but may present some level of security risk.",
+        "for": "What deprecated means.",
+        "by": "writer"
+      }
+    ]
+  }
+]
