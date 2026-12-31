@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.1 Terra",
+    "kind": "fact",
+    "line": 8,
+    "old": "Once they are disallowed, the only exception is legacy use: checking signatures and recomputing keys for information that is already protected.[^1]",
+    "new": "For standalone uses, NIST identifies a legacy-use exception: checking signatures and recomputing keys for information that is already protected.[^1][^7]",
+    "why": "The detailed NIST table also permits a disallowed signing algorithm as a component of a dual signature under a condition, so the overview’s legacy exception is not the whole picture.",
+    "support": [
+      {
+        "source": 7,
+        "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
+      }
+    ]
+  }
+]

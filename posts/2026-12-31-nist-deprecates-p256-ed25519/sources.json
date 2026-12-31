@@ -80,6 +80,11 @@
         "text": "High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same.",
         "for": "Priority for high-value assets.",
         "by": "writer"
+      },
+      {
+        "text": "Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack (e.g., internet-facing versus internal system), and time to transition.",
+        "for": "Additional migration priorities.",
+        "by": "reviser"
       }
     ]
   },
@@ -97,6 +102,11 @@
         "text": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035.",
         "for": "The October 2026 schedule.",
         "by": "writer"
+      },
+      {
+        "text": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
+        "for": "Earlier federal high-value and high-impact system deadlines.",
+        "by": "reviser"
       }
     ]
   },
@@ -146,6 +156,11 @@
         "text": "The latest government alert does not reflect a newly worsening situation",
         "for": "No worsening since the first warning.",
         "by": "writer"
+      },
+      {
+        "text": "The officials did not say whether adversaries have replicated the recently uncovered discoveries or successfully cracked the named standards.",
+        "for": "Limits of the officials’ disclosure.",
+        "by": "reviser"
       }
     ]
   },
@@ -185,6 +200,45 @@
         "text": "May still be used in the specified manner but may present some level of security risk.",
         "for": "What deprecated means.",
         "by": "writer"
+      },
+      {
+        "text": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation.",
+        "for": "The dual-signature condition in the detailed table.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats",
+    "title": "A rare NSA warning suggests some encryption attacks may be within reach",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-31",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Cryptographers don't know of any public attacks that could break DSA at standard key sizes, said Johns Hopkins's Green.",
+        "for": "A researcher’s account of the public record.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+    "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+    "publisher": "NIST",
+    "kind": "primary",
+    "published": "2026-10-27",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Executive Order 14412 accelerated this timeline, requiring federal high-value assets and high-impact systems to migrate by 2030 for key establishment and 2031 for digital signatures.",
+        "for": "Earlier federal high-value and high-impact system deadlines.",
+        "by": "reviser"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2026-12-31-2",
-  "next": "reviser",
+  "next": "checker",
   "post": "2026-12-31-nist-deprecates-p256-ed25519",
   "history": [
     {
