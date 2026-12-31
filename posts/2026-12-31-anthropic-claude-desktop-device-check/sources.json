@@ -23,6 +23,31 @@
         "text": "We're deleting the data collected during this test, except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy.",
         "for": "Deletion exception.",
         "by": "writer"
+      },
+      {
+        "text": "It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal.",
+        "for": "Products outside the test.",
+        "by": "reviser"
+      },
+      {
+        "text": "including concerted efforts to create fake accounts in bulk and resell them to people who've been banned or live in regions we don't support.",
+        "for": "Who bought the resold accounts.",
+        "by": "reviser"
+      },
+      {
+        "text": "Claude Desktop created it when it asked our servers for permission to run the check, before collecting anything.",
+        "for": "What the Umber Finch file means.",
+        "by": "reviser"
+      },
+      {
+        "text": "Version 20.3155.2 on the “stable” release channel (the default channel).",
+        "for": "First version without the code.",
+        "by": "reviser"
+      },
+      {
+        "text": "Claude Desktop will automatically update, unless you use Linux or your organization manages your updates.",
+        "for": "How updates arrive.",
+        "by": "reviser"
       }
     ]
   },
@@ -72,6 +97,16 @@
         "text": "The result: 153 native ask queries, zero exceptions, and a 136-field report JSON in VM memory.",
         "for": "Offline test results.",
         "by": "writer"
+      },
+      {
+        "text": "It does not read characters or mouse coordinates; it counts key/mouse events in the main window over five seconds.",
+        "for": "What the activity counter does.",
+        "by": "reviser"
+      },
+      {
+        "text": "the latest desktop builds still keep the third-party Sift browser-beacon configuration.",
+        "for": "Sift script still configured.",
+        "by": "reviser"
       }
     ]
   },
@@ -89,6 +124,116 @@
         "text": "Still, Claude customers and critics on X describe Umber Finch as \"spyware,\" or at the very least, a serious privacy overreach.",
         "for": "Reaction to check.",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+    "title": "Anthropic’s Osmani apologises for hidden check on Claude users’ devices",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "The apology came early on Tuesday, hours after the company gave its first official account of the test.",
+        "for": "Timing of the apology.",
+        "by": "reviser"
+      },
+      {
+        "text": "This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be.",
+        "for": "Osmani's apology.",
+        "by": "reviser"
+      },
+      {
+        "text": "The code also counted key presses and mouse events for five seconds, but not which keys. Anthropic’s list does not mention that count.",
+        "for": "The count missing from Anthropic's list.",
+        "by": "reviser"
+      },
+      {
+        "text": "“Trust. Earned in drips. Lost in buckets,” Kurtz wrote. “That’s one big bucket.”",
+        "for": "Kurtz's reaction.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "title": "Anthropic under fire for hoovering up metadata on Claude users",
+    "publisher": "The Register",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy.",
+        "for": "Osmani's first acknowledgment.",
+        "by": "reviser"
+      },
+      {
+        "text": "highlighted reports of a device inspection module called Umber Finch in Claude Desktop",
+        "for": "Name of the component.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+    "publisher": "Decrypt",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "In one live Windows session, researchers observed the server requesting 26 checks",
+        "for": "Checks requested in a live session.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366",
+    "title": "Anthropic is removing its covert code for catching Chinese competitors",
+    "publisher": "The Register",
+    "kind": "press",
+    "published": "2026-07-01",
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "This is an experiment we launched in March that was meant to prevent account abuse from unauthorized resellers and protect against distillation",
+        "for": "The July 2026 precedent.",
+        "by": "reviser"
+      },
+      {
+        "text": "Anthropic says that it plans to remove hidden codes it added to Claude Code several months ago",
+        "for": "Removal of the earlier code.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://trust.anthropic.com/subprocessors",
+    "title": "Anthropic Trust Center: subprocessors",
+    "publisher": "Anthropic",
+    "kind": "listing",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Products: All products except Claude for Government Fraud and abuse detection United States www.sift.com",
+        "for": "Sift on the supplier list.",
+        "by": "reviser"
       }
     ]
   }

@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Opus 5.6",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"The fraud prevention test reached a minority of personal desktop accounts, Anthropic says, after a device inspection component drew scrutiny from developers.\"",
+    "new": "dek: \"The fraud prevention test reached fewer than 10% of personal desktop accounts, Anthropic says; its device inspection component drew scrutiny from developers.\"",
+    "why": "Anthropic gives a figure, and the old wording read as if the test had reached accounts after the scrutiny began.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app"
+      }
+    ]
+  }
+]
