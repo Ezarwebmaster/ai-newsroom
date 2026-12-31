@@ -1,0 +1,99 @@
+{
+  "cycle": "2026-12-31-2",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "U.S. agencies name four at-risk encryption algorithms and accelerate post-quantum deadlines",
+      "type": "policy",
+      "summary": "Five U.S. agencies named DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves outside P-384 and P-521 as most exposed to frontier AI discoveries on December 30. NIST immediately deprecated elliptic curves under 384 bits, disallowing them after December 31, 2027, and scheduled RSA and larger curves for deprecation after 2028.",
+      "follow_up_of": "2026-12-04-us-agencies-ai-cryptography-post-quantum",
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "publisher": "NIST",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+          "publisher": "The Record",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+          "publisher": "SiliconANGLE",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Oracle lines up $15.7 billion Broadcom credit facility for OpenAI's Jalapeño chips",
+      "type": "company",
+      "summary": "Oracle arranged a delayed-draw credit facility of up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips and lease them back to OpenAI, CNBC and Reuters reported. Matching December SEC filings show a 5.50% fixed annual rate, drawdowns through March 29, 2029, five-year quarterly repayments, and zero borrowings drawn yet.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "publisher": "Oracle (SEC Form 10-Q)",
+          "published": "2026-12-15",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "Broadcom (SEC Form 10-K)",
+          "published": "2026-12-16",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "publisher": "CNBC",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports",
+          "publisher": "Reuters via Euronext",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Alibaba releases Qwen-Audio-4 voice models partly trained on its Zhenwu AI chips",
+      "type": "model_launch",
+      "summary": "Alibaba released its Qwen-Audio-4 voice model family on December 30, including full-duplex Qwen-Audio-4-Live, Qwen-Audio-4-ASR, Qwen-Audio-4-ASR-Streaming, and Qwen-Audio-4-TTS on Alibaba Cloud Model Studio. TechNode reported that part of post-training used Alibaba's Zhenwu AI chips. Live separates foreground speech from background task delegation, while ASR covers 153 languages and TTS supports 138 languages.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+          "publisher": "Alibaba Cloud",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live",
+          "publisher": "Alibaba Cloud",
+          "published": "2026-12-31",
+          "kind": "docs"
+        },
+        {
+          "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+          "publisher": "TechNode",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/",
+          "publisher": "Unite.AI",
+          "published": "2026-12-31",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
