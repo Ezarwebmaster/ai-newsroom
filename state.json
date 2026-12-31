@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-31-2",
-  "next": "checker",
-  "post": "2026-12-31-nist-deprecates-p256-ed25519",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -561,6 +561,12 @@
       "post": "2026-12-31-anthropic-claude-desktop-device-check",
       "kind": "story",
       "status": "not_ready"
+    },
+    {
+      "cycle": "2026-12-31-2",
+      "post": "2026-12-31-nist-deprecates-p256-ed25519",
+      "kind": "story",
+      "status": "ready"
     }
   ]
 }

@@ -14,5 +14,123 @@
         "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
       }
     ]
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 2,
+    "old": "title: \"NIST deprecates P-256 and Ed25519 now and will disallow them after 2027\"",
+    "new": "title: \"NIST deprecates P-256 and Ed25519, sets end-of-2027 cutoff for new protection\"",
+    "why": "The cutoff concerns new protection. Legacy processing and qualifying combinations remain possible.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 7,
+        "quote": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys."
+      },
+      {
+        "source": 7,
+        "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
+      },
+      {
+        "source": 7,
+        "quote": "After initiation is disallowed, the scheme can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 6,
+    "old": "The National Institute of Standards and Technology (NIST) declared P-256, Ed25519 and other elliptic curves smaller than 384 bits deprecated on December 30, 2026, and set them to be disallowed after December 31, 2027.[^1]",
+    "new": "On December 30, 2026, the National Institute of Standards and Technology (NIST) deprecated P-256, Ed25519 and other elliptic curves smaller than 384 bits and said they could no longer be used alone for new protection after December 31, 2027.[^1][^7]",
+    "why": "The timeline distinguishes new protection from processing data already protected and permits some uses in combinations.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Updated December 30, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 7,
+        "quote": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys."
+      },
+      {
+        "source": 7,
+        "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
+      },
+      {
+        "source": 7,
+        "quote": "After initiation is disallowed, the scheme can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 21,
+    "old": "RSA and elliptic curves of 384 bits or more become deprecated after December 31, 2028.[^1]",
+    "new": "After December 31, 2028, NIST will deprecate RSA keys of at least 2,048 bits and larger elliptic curves such as P-384.[^1][^7]",
+    "why": "The summary groups RSA and larger curves together. The table specifies the RSA threshold and gives different schedules for some larger curves.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "After December 31, 2028: other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated."
+      },
+      {
+        "source": 7,
+        "quote": "RSA with a modulus of 2048 bits or more, finite-field DH and MQV with safe-prime groups of 2048 bits or more, and elliptic-curve algorithms on curves of 384 bits or more."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 25,
+    "old": "NIST gave two reasons: progress toward a quantum computer able to break cryptography, and attacks on traditional public-key algorithms recently disclosed by U.S. frontier AI labs, which the government calls “super intelligence” (SI) labs.[^1]",
+    "new": "NIST cited progress toward a quantum computer capable of breaking cryptography and new findings about traditional public-key algorithms from U.S. frontier AI labs, which the administration calls “super intelligence” labs.[^1][^6]",
+    "why": "NIST describes research advances. Calling them attacks could suggest an incident, and CyberScoop supplies the administration’s term for AI.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent."
+      },
+      {
+        "source": 6,
+        "quote": "the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "style",
+    "line": 48,
+    "old": "Where rapid migration is difficult, they recommended compensating controls such as taking systems off the internet.[^5]",
+    "new": "Where rapid migration is difficult, officials recommended compensating controls such as taking systems off the internet.[^5]",
+    "why": "Name the officials so the recommendation cannot be mistaken for Green’s."
   }
 ]

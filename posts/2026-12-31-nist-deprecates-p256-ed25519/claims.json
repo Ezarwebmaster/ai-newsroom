@@ -1,0 +1,637 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "NIST deprecated P-256 and Ed25519 and set the end of 2027 as the cutoff for new standalone protection.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 7,
+        "quote": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The December 30, 2026 update brings the cutoff forward eight years.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Updated December 30, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 1,
+        "quote": "The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547."
+      },
+      {
+        "source": 3,
+        "quote": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035."
+      },
+      {
+        "source": 3,
+        "quote": "NIST IR 8547 October 2026"
+      }
+    ],
+    "note": "The original schedule allowed use through 2035. The new cutoff is the end of 2027, eight years earlier."
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "The two curves are in common use.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "P-256 protects a large share of the internet’s HTTPS traffic, handling key exchange as well as the signatures on many web certificates."
+      },
+      {
+        "source": 4,
+        "quote": "Ed25519 has been the default key type for new SSH keys in OpenSSH since 2023"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 3,
+    "claim": "Five federal agencies identified priorities for migration.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 30, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "We are advising that the following cryptographic algorithms should be migrated to PQC on an accelerated timeline to ensure the security of sensitive information:"
+      },
+      {
+        "source": 5,
+        "quote": "Wednesday's warning was issued by NSA, the offices of the Director of National Intelligence and the National Cyber Director, the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST)."
+      },
+      {
+        "source": 2,
+        "quote": "Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately"
+      },
+      {
+        "source": 2,
+        "quote": "Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 6,
+    "claim": "The December 30 update deprecates curves below 384 bits including P-256 and Ed25519 and disallows new standalone protection after December 31, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Updated December 30, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 7,
+        "quote": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys."
+      },
+      {
+        "source": 7,
+        "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
+      },
+      {
+        "source": 7,
+        "quote": "After initiation is disallowed, the scheme can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 7,
+    "claim": "Deprecation signals risk while allowing specified uses. NIST advises moving off the curves now.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "May still be used in the specified manner but may present some level of security risk."
+      },
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 8,
+    "claim": "Legacy operations include checking existing signatures and recomputing keys.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The only exception is legacy use: verifying signatures and recomputing keys for information that is already protected."
+      },
+      {
+        "source": 7,
+        "quote": "Still allowed for processing information that is already protected, such as decrypting data, verifying signatures or recomputing keys, if that protection was applied while the algorithm was acceptable or deprecated."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 10,
+    "claim": "Legacy processing depends on the status when protection was applied.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Still allowed for processing information that is already protected, such as decrypting data, verifying signatures or recomputing keys, if that protection was applied while the algorithm was acceptable or deprecated."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 13,
+    "claim": "A dual signature may include the disallowed algorithm if another component is approved for signing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 16,
+    "claim": "An approved hybrid for key establishment may retain the scheme under the stated condition.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "After initiation is disallowed, the scheme can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "SiliconANGLE reports widespread HTTPS use of P-256.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "P-256 protects a large share of the internet’s HTTPS traffic, handling key exchange as well as the signatures on many web certificates."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 18,
+    "claim": "SiliconANGLE reports that OpenSSH has defaulted to Ed25519 for new keys since 2023.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Ed25519 has been the default key type for new SSH keys in OpenSSH since 2023"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 22,
+    "claim": "NIST IR 8547, dated October 2026, set general transition dates after 2030 and after 2035.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "NIST IR 8547 October 2026"
+      },
+      {
+        "source": 3,
+        "quote": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 23,
+    "claim": "NIST’s updated transition page supersedes the earlier guidance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 25,
+    "claim": "The October report already specified end-of-2030 and end-of-2031 deadlines for key establishment and signatures respectively on high-value and high-impact federal systems.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031."
+      },
+      {
+        "source": 9,
+        "quote": "Executive Order 14412 accelerated this timeline, requiring federal high-value assets and high-impact systems to migrate by 2030 for key establishment and 2031 for digital signatures."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 27,
+    "claim": "NIST will deprecate RSA with a modulus of at least 2,048 bits and larger curves such as P-384 after December 31, 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "After December 31, 2028: other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated."
+      },
+      {
+        "source": 7,
+        "quote": "RSA with a modulus of 2048 bits or more, finite-field DH and MQV with safe-prime groups of 2048 bits or more, and elliptic-curve algorithms on curves of 384 bits or more."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 28,
+    "claim": "NIST plans general disallowance after December 31, 2032.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 29,
+    "claim": "NIST already disallows finite-field Diffie-Hellman and MQV with FIPS 186-type parameters.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 31,
+    "claim": "NIST cites quantum computing progress and research disclosed by frontier labs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 31,
+    "claim": "CyberScoop explains the administration’s terminology for AI labs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 32,
+    "claim": "NIST reiterated confidence in its post-quantum standards and named ML-KEM, ML-DSA and SLH-DSA as migration targets.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "NIST has assessed the recent research and remains confident in the security of its PQC standards."
+      },
+      {
+        "source": 1,
+        "quote": "NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205)"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 36,
+    "claim": "NIST, NSA, CISA, ODNI and ONCD issued the joint follow-up on December 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "December 30, 2026"
+      },
+      {
+        "source": 2,
+        "quote": "We are advising that the following cryptographic algorithms should be migrated to PQC on an accelerated timeline to ensure the security of sensitive information:"
+      },
+      {
+        "source": 5,
+        "quote": "Wednesday's warning was issued by NSA, the offices of the Director of National Intelligence and the National Cyber Director, the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST)."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 37,
+    "claim": "The statement lists DSA, deprecated Diffie-Hellman groups, elliptic curve pairings and prime-field curves other than P-384 and P-521.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography"
+      },
+      {
+        "source": 2,
+        "quote": "Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 38,
+    "claim": "The agencies call for immediate mitigation of the first three groups.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 39,
+    "claim": "The agencies urge a rapid transition for elliptic curves following NSA, NIST and CISA guidance.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 40,
+    "claim": "Industry may move to still-approved algorithms as an interim step.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Where needed as an interim step, industry should migrate to algorithms that remain approved in NIST’s revised cryptographic algorithm guidelines."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 41,
+    "claim": "The statement prioritizes high-value assets given the same algorithms and exposure.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 43,
+    "claim": "The agencies also consider data lifetime, trust and authentication keys, exposure and transition time.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack (e.g., internet-facing versus internal system), and time to transition."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 46,
+    "claim": "Three agencies issued the initial statement on December 2, 2026 after disclosures by AI labs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "As a follow up to that December 2, 2026 Joint Statement, the US Government is providing the private sector with additional detailed guidance"
+      },
+      {
+        "source": 6,
+        "quote": "the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 46,
+    "claim": "Officials described an unchanged assessment at the follow-up briefing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Our assessment has not changed, and this call for accelerated Post Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency and prioritization."
+      },
+      {
+        "source": 5,
+        "quote": "The latest government alert does not reflect a newly worsening situation"
+      },
+      {
+        "source": 6,
+        "quote": "We haven’t seen anything that has made it more dire"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 47,
+    "claim": "CyberScoop quotes an administration official saying the situation had not grown more dire.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "We haven’t seen anything that has made it more dire"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 48,
+    "claim": "The official said the goal was to help defenders allocate limited resources.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "It’s really just to make sure we focus defenders, given their finite resources, on prioritizing things that they should be fixing."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 49,
+    "claim": "The Record reports officials’ concern about legacy DSA use in critical sectors.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "officials said they are concerned about continued legacy use, particularly of DSA, by critical sectors"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 51,
+    "claim": "The Record says officials did not disclose whether adversaries had reproduced the findings or broken the standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The officials did not say whether adversaries have replicated the recently uncovered discoveries or successfully cracked the named standards."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 52,
+    "claim": "Axios identifies Matthew Green as a Johns Hopkins computer science professor and reports his statement about public knowledge of DSA attacks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "Matthew Green, a computer science professor at Johns Hopkins University, told Axios."
+      },
+      {
+        "source": 8,
+        "quote": "Cryptographers don't know of any public attacks that could break DSA at standard key sizes, said Johns Hopkins's Green."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 54,
+    "claim": "Officials recommended compensating controls including taking systems off the internet when rapid migration is difficult.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Where rapid migration is difficult, officials recommended compensating controls, including removing systems from internet accessibility, to help smooth the transition."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 59,
+    "claim": "Neither account quantifies critical-sector systems still using DSA.",
+    "status": "absence",
+    "note": "Read the full joint statement and The Record’s briefing report. They discuss priorities and legacy use without a count."
+  },
+  {
+    "id": 38,
+    "line": 60,
+    "claim": "The joint statement gives no private-sector completion date.",
+    "status": "absence",
+    "note": "The agencies call for immediate mitigation and rapid transition. The separate NIST approval calendar does not appear as an industry-wide deadline in the statement."
+  },
+  {
+    "id": 39,
+    "line": 64,
+    "claim": "The general end-of-2035 cutoff now falls at the end of 2027 for standalone use of P-256 and Ed25519 for new protection.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow its use under NIST standards and guidelines after 2035."
+      },
+      {
+        "source": 1,
+        "quote": "The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547."
+      },
+      {
+        "source": 1,
+        "quote": "elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now."
+      },
+      {
+        "source": 1,
+        "quote": "After December 31, 2027: those elliptic curves are disallowed."
+      },
+      {
+        "source": 7,
+        "quote": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 65,
+    "claim": "Following AI lab disclosures, five agencies call for immediate mitigation of DSA, deprecated Diffie-Hellman groups and pairing-based cryptography.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "We are advising that the following cryptographic algorithms should be migrated to PQC on an accelerated timeline to ensure the security of sensitive information:"
+      },
+      {
+        "source": 5,
+        "quote": "Wednesday's warning was issued by NSA, the offices of the Director of National Intelligence and the National Cyber Director, the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST)."
+      },
+      {
+        "source": 2,
+        "quote": "Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately"
+      },
+      {
+        "source": 6,
+        "quote": "the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI."
+      },
+      {
+        "source": 2,
+        "quote": "As a follow up to that December 2, 2026 Joint Statement, the US Government is providing the private sector with additional detailed guidance"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 66,
+    "claim": "The end-of-2028 deprecation applies to RSA keys of at least 2,048 bits and curves including P-384.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "After December 31, 2028: other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated."
+      },
+      {
+        "source": 7,
+        "quote": "RSA with a modulus of 2048 bits or more, finite-field DH and MQV with safe-prime groups of 2048 bits or more, and elliptic-curve algorithms on curves of 384 bits or more."
+      }
+    ]
+  }
+]

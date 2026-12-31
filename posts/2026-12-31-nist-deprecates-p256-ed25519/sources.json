@@ -43,6 +43,47 @@
         "text": "The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547.",
         "for": "The page replaces the earlier dates.",
         "by": "writer"
+      },
+      {
+        "text": "Updated December 30, 2026",
+        "by": "checker",
+        "for": "Date of the revised schedule.",
+        "type": "date"
+      },
+      {
+        "text": "After December 31, 2027: those elliptic curves are disallowed.",
+        "by": "checker",
+        "for": "The cutoff for the smaller curves."
+      },
+      {
+        "text": "After December 31, 2028: other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated.",
+        "by": "checker",
+        "for": "Date for RSA and larger curves."
+      },
+      {
+        "text": "After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed.",
+        "by": "checker",
+        "for": "The general cutoff remains a plan."
+      },
+      {
+        "text": "Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed.",
+        "by": "checker",
+        "for": "The specific parameters already excluded."
+      },
+      {
+        "text": "Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent.",
+        "by": "checker",
+        "for": "Both reasons NIST gives for urgency."
+      },
+      {
+        "text": "NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205)",
+        "by": "checker",
+        "for": "Standards NIST recommends."
+      },
+      {
+        "text": "NIST approves cryptographic algorithms, key sizes and other parameters for specific uses, and sets the dates when an approval ends.",
+        "by": "checker",
+        "for": "Approval is tied to a particular use."
       }
     ]
   },
@@ -85,6 +126,32 @@
         "text": "Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack (e.g., internet-facing versus internal system), and time to transition.",
         "for": "Additional migration priorities.",
         "by": "reviser"
+      },
+      {
+        "text": "December 30, 2026",
+        "by": "checker",
+        "for": "Date of the follow-up statement.",
+        "type": "date"
+      },
+      {
+        "text": "We are advising that the following cryptographic algorithms should be migrated to PQC on an accelerated timeline to ensure the security of sensitive information:",
+        "by": "checker",
+        "for": "The joint statement’s call for accelerated migration."
+      },
+      {
+        "text": "As a follow up to that December 2, 2026 Joint Statement, the US Government is providing the private sector with additional detailed guidance",
+        "by": "checker",
+        "for": "Date and intended audience of the earlier statement and follow-up."
+      },
+      {
+        "text": "DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography",
+        "by": "checker",
+        "for": "The first three entries in order."
+      },
+      {
+        "text": "Our assessment has not changed, and this call for accelerated Post Quantum Cryptographic (PQC) migration should be treated with an increased sense of urgency and prioritization.",
+        "by": "checker",
+        "for": "The agencies distinguish urgency from a change in assessment."
       }
     ]
   },
@@ -107,6 +174,12 @@
         "text": "These systems must adopt post-quantum cryptography for key establishment by December 31, 2030, and for digital signatures by December 31, 2031.",
         "for": "Earlier federal high-value and high-impact system deadlines.",
         "by": "reviser"
+      },
+      {
+        "text": "NIST IR 8547 October 2026",
+        "by": "checker",
+        "for": "Report identifier and date on the running header.",
+        "type": "date"
       }
     ]
   },
@@ -161,6 +234,16 @@
         "text": "The officials did not say whether adversaries have replicated the recently uncovered discoveries or successfully cracked the named standards.",
         "for": "Limits of the officials’ disclosure.",
         "by": "reviser"
+      },
+      {
+        "text": "Where rapid migration is difficult, officials recommended compensating controls, including removing systems from internet accessibility, to help smooth the transition.",
+        "by": "checker",
+        "for": "Who recommended these controls and when they apply."
+      },
+      {
+        "text": "Wednesday's warning was issued by NSA, the offices of the Director of National Intelligence and the National Cyber Director, the Cybersecurity and Infrastructure Security Agency (CISA) and the National Institute of Standards and Technology (NIST).",
+        "by": "checker",
+        "for": "The five signatories in a single sentence."
       }
     ]
   },
@@ -183,6 +266,11 @@
         "text": "It’s really just to make sure we focus defenders, given their finite resources, on prioritizing things that they should be fixing.",
         "for": "The aim of the follow-up.",
         "by": "writer"
+      },
+      {
+        "text": "the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI.",
+        "by": "checker",
+        "for": "The three agencies behind the earlier statement and the administration’s terminology."
       }
     ]
   },
@@ -205,6 +293,26 @@
         "text": "After signature generation is disallowed, the algorithm can still be one component of a dual signature, as long as at least one other component algorithm is approved for signature generation.",
         "for": "The dual-signature condition in the detailed table.",
         "by": "reviser"
+      },
+      {
+        "text": "Still allowed for processing information that is already protected, such as decrypting data, verifying signatures or recomputing keys, if that protection was applied while the algorithm was acceptable or deprecated.",
+        "by": "checker",
+        "for": "When the original protection had to be applied for legacy use."
+      },
+      {
+        "text": "After initiation is disallowed, the scheme can still be one input to an approved composite (hybrid) key-establishment technique, such as one that combines it with ML-KEM, as long as another input comes from an approved key-establishment scheme.",
+        "by": "checker",
+        "for": "Condition for hybrid key establishment."
+      },
+      {
+        "text": "RSA with a modulus of 2048 bits or more, finite-field DH and MQV with safe-prime groups of 2048 bits or more, and elliptic-curve algorithms on curves of 384 bits or more.",
+        "by": "checker",
+        "for": "Parameter limits on the later transition."
+      },
+      {
+        "text": "Disallowed for applying new protection, such as encrypting data, generating signatures or establishing new keys.",
+        "by": "checker",
+        "for": "What legacy use excludes."
       }
     ]
   },
@@ -222,6 +330,11 @@
         "text": "Cryptographers don't know of any public attacks that could break DSA at standard key sizes, said Johns Hopkins's Green.",
         "for": "A researcher’s account of the public record.",
         "by": "reviser"
+      },
+      {
+        "text": "Matthew Green, a computer science professor at Johns Hopkins University, told Axios.",
+        "by": "checker",
+        "for": "Green’s affiliation and the outlet that interviewed him."
       }
     ]
   },
