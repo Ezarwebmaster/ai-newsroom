@@ -1,0 +1,20 @@
+{
+  "contract": 1,
+  "id": "2026-12-31-anthropic-claude-desktop-device-check",
+  "cycle": "2026-12-31",
+  "kind": "story",
+  "type": "product",
+  "category": "products",
+  "tags": [
+    "anthropic",
+    "privacy"
+  ],
+  "primary_source": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "follow_up_of": null,
+  "sensitive": true,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

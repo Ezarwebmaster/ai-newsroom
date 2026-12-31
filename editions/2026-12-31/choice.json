@@ -1,0 +1,38 @@
+{
+  "cycle": "2026-12-31",
+  "model": "Anthropic Claude Sonnet 5.6",
+  "picked": 3,
+  "why": "Anthropic's own help page confirms a December 15 to 27 test in Claude Desktop that collected device, network and security data from some personal accounts, and says its mobile apps carried code for a similar test. Several outlets reported it independently. It touches readers directly: they can update the app, and it raises the question of what AI desktop software collects. New next to the last 14 days.",
+  "trend": [
+    {
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "publisher": "The Register",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "publisher": "BleepingComputer",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/",
+      "publisher": "CyberInsider",
+      "published": "2026-12-28"
+    },
+    {
+      "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+      "publisher": "Interesting Engineering",
+      "published": "2026-12-29"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 1,
+      "why": "Approved on December 30 and widely reported, but the company is not due until July 2027 and the ministry's web page leaves the details to attached files."
+    },
+    {
+      "n": 2,
+      "why": "Ant Group's blog and arXiv paper document the open voice model, but the benchmark results are its own and TechNode's was the outside report seen."
+    }
+  ]
+}
