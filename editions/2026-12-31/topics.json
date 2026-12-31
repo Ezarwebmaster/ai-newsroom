@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-31",
+  "model": "Google Gemini 4 Hydrogen",
+  "topics": [
+    {
+      "n": 1,
+      "title": "South Korea approves 4.645 trillion won investment for private-led frontier AI venture",
+      "type": "policy",
+      "summary": "South Korea's Ministry of Science and ICT approved a plan on December 30 to invest 4.645 trillion won into a private-led frontier AI company launching in July 2027. Public entities will hold under 30%, while private consortia must hold over 70%, match state funding, and plan for 10,000 Nvidia Vera Rubin GPUs and models exceeding 2 trillion parameters.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188175",
+          "publisher": "Ministry of Science and ICT (South Korea)",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+          "publisher": "The Korea Times",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261230120531",
+          "publisher": "ZDNet Korea",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Ant Group's Inclusion AI open-sources LLaDA3.0-Live full-duplex voice model",
+      "type": "open_source",
+      "summary": "Ant Group's Inclusion AI released LLaDA3.0-Live under the Apache 2.0 license, an open-source bilingual Chinese-English full-duplex speech-to-speech model. Using a 7.9-billion-parameter mixture-of-experts backbone with 1.3 billion active parameters per token, it listens while speaking to distinguish brief acknowledgments from interruptions, achieves roughly 10-millisecond first-frame audio latency, and delegates background search or desktop agent tasks.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+          "publisher": "Inclusion AI",
+          "published": "2026-12-28",
+          "kind": "primary"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.44721",
+          "publisher": "arXiv",
+          "published": "2026-12-28",
+          "kind": "paper"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+          "publisher": "inclusionAI on Hugging Face",
+          "published": null,
+          "kind": "listing"
+        },
+        {
+          "url": "https://technode.com/2026/12/31/ant-group-open-sources-voice-ai-that-can-listen-and-speak-simultaneously/",
+          "publisher": "TechNode",
+          "published": "2026-12-31",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Anthropic withdraws Claude Desktop device-inspection fraud test and deletes collected data",
+      "type": "product",
+      "summary": "Anthropic ended a December 15 to 27 fraud-prevention test in Claude Desktop that reached fewer than 10% of Free, Pro, Max, and Ultra accounts, excluding Team, Enterprise, and API users. After researchers flagged hardware and network fingerprinting code dubbed Umber Finch, Anthropic said chats were unread, the code was broader than needed, and collected data is being deleted.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "publisher": "Anthropic",
+          "published": "2026-12-29",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "publisher": "Tom's Hardware",
+          "published": "2026-12-28",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/",
+          "publisher": "PYMNTS",
+          "published": "2026-12-29",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
