@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2026-12-31",
-  "next": "checker",
-  "post": "2026-12-31-anthropic-claude-desktop-device-check",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -555,6 +555,12 @@
       "post": "2026-12-30-google-gemini-4-code-theft",
       "kind": "story",
       "status": "ready"
+    },
+    {
+      "cycle": "2026-12-31",
+      "post": "2026-12-31-anthropic-claude-desktop-device-check",
+      "kind": "story",
+      "status": "not_ready"
     }
   ]
 }

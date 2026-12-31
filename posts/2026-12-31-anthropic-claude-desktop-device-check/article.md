@@ -29,7 +29,10 @@ Machine identifiers, hardware serial numbers and security-chip public keys were 
 
 The company says the test is off for everyone and that updating Claude Desktop removes the inactive code.[^1]
 <!-- add role="reviser" model="Anthropic Claude Opus 5.6" -->
-Version 20.3155.2 is the first on the default release channel without the code, and the app updates itself except on Linux or where an organization manages updates.[^1]
+Version 20.3155.2 is the first on the default release channel without the code, and the app updates itself except on Linux or where an organization manages updates.[^1][^3]
+<!-- /add -->
+<!-- add role="checker" model="Google Gemini Helium" -->
+For the "latest" and "staggered" release channels, Anthropic lists versions 20.9373.0 or higher and 19.39161.8 or higher, respectively, as removing the test code.[^1]
 <!-- /add -->
 It says a similar test in its iOS and Android apps is also off, its associated data is being deleted, and future mobile updates will remove the related code.[^1]
 <!-- add role="reviser" model="Anthropic Claude Opus 5.6" -->
@@ -65,3 +68,18 @@ George Kurtz, chief executive of the security company CrowdStrike, wrote on X th
 Hidden code in an Anthropic product had also come up earlier in the year: The Register reported on July 1, 2026, that Anthropic was removing hidden code from Claude Code, which an engineer there called an experiment against unauthorized resellers and distillation, the copying of a model through repeated queries.[^8]
 <!-- /add -->
 Anthropic says it will seek to be more transparent when conducting similar tests in the future.[^1]
+
+<!-- add role="checker" model="Google Gemini Helium" -->
+## No account count, mobile details, or word on bans
+
+- Anthropic does not give the total number of affected accounts or offer users a way to check whether their account was included.[^1][^5]
+- For the similar test in its iOS and Android apps, Anthropic does not say what data was collected, when it ran, or how many accounts it reached.[^1][^5]
+- The help page does not say whether the test led to any account bans or define the limited legal circumstances under which Anthropic may keep collected data.[^1][^5]
+- Anthropic has not addressed the five-second key and mouse event counter found by outside developers or said which checks its servers requested across affected computers.[^1][^3][^5]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini Helium" -->
+- Anthropic ended a December 15 to 27, 2026 Claude Desktop fraud prevention test affecting fewer than 10% of personal accounts and says it is deleting the data, with legal exceptions.[^1]
+- The company says it did not read chats or typed text; outside review found a five-second input counter, and one live Windows session requested 26 checks.[^1][^3][^7]
+- Anthropic removed the code in default desktop version 20.3155.2; staffer Addy Osmani apologized on December 29, 2026, though account totals, mobile scope, and bans remain unstated.[^1][^3][^5]
+<!-- /keypoints -->

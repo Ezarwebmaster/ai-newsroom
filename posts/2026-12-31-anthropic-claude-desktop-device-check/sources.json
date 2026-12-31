@@ -48,6 +48,61 @@
         "text": "Claude Desktop will automatically update, unless you use Linux or your organization manages your updates.",
         "for": "How updates arrive.",
         "by": "reviser"
+      },
+      {
+        "text": "We've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app.",
+        "for": "Test ended, deletion and code removal.",
+        "by": "checker"
+      },
+      {
+        "text": "In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure.",
+        "for": "Year and purpose of the test.",
+        "by": "checker"
+      },
+      {
+        "text": "As part of this test, we did not read your chats, your documents, or anything you typed.",
+        "for": "Chats, documents and typed text not read.",
+        "by": "checker"
+      },
+      {
+        "text": "Could this be used to control my computer? No. The check only collected the information described above. It couldn't control your device.",
+        "for": "Could not control device.",
+        "by": "checker"
+      },
+      {
+        "text": "For the “latest” release channel, use version 20.9373.0 or higher. For the “staggered” release channel, use 19.39161.8 or higher.",
+        "for": "Other release channel versions without the code.",
+        "by": "checker"
+      },
+      {
+        "text": "Our iOS and Android apps also included code related to a similar test. Those are also turned off and no longer collecting data.",
+        "for": "Mobile apps test status.",
+        "by": "checker"
+      },
+      {
+        "text": "We’re also deleting the associated data collected. Upcoming iOS and Android app updates will remove the related code from our mobile apps.",
+        "for": "Mobile data deletion and updates.",
+        "by": "checker"
+      },
+      {
+        "text": "Having this file on your computer does not mean that the device check ran or that any data was collected.",
+        "for": "Meaning of Umber Finch file.",
+        "by": "checker"
+      },
+      {
+        "text": "Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent.",
+        "for": "Hashing before transmission.",
+        "by": "checker"
+      },
+      {
+        "text": "The one exception is a public key that our app created, which we hashed before storing it.",
+        "for": "App-created key hashing exception.",
+        "by": "checker"
+      },
+      {
+        "text": "We will find ways to be more transparent with users when conducting similar tests in the future.",
+        "for": "Future transparency commitment.",
+        "by": "checker"
       }
     ]
   },
@@ -107,6 +162,21 @@
         "text": "the latest desktop builds still keep the third-party Sift browser-beacon configuration.",
         "for": "Sift script still configured.",
         "by": "reviser"
+      },
+      {
+        "text": "Update (2026-12-28): the latest stable release, 20.3155.2, has removed umber-finch.",
+        "for": "Removal from stable 20.3155.2.",
+        "by": "checker"
+      },
+      {
+        "text": "The previous stable, 20.3155.1, had all of them.",
+        "for": "Previous stable version still contained Umber Finch.",
+        "by": "checker"
+      },
+      {
+        "text": "Update (2026-12-30): the latest desktop builds still keep the third-party Sift browser-beacon configuration.",
+        "for": "Date of Sift follow-up check.",
+        "by": "checker"
       }
     ]
   },
@@ -156,6 +226,38 @@
         "text": "“Trust. Earned in drips. Lost in buckets,” Kurtz wrote. “That’s one big bucket.”",
         "for": "Kurtz's reaction.",
         "by": "reviser"
+      },
+      {
+        "text": "The company does not say how many accounts that is.",
+        "for": "Missing total affected account count.",
+        "by": "checker"
+      },
+      {
+        "text": "The page also gives users no way to find out if their account was in the test.",
+        "for": "No way for users to check inclusion.",
+        "by": "checker"
+      },
+      {
+        "text": "The page does not say what the phone test collected, or how many people it reached.",
+        "for": "Missing mobile test details.",
+        "by": "checker"
+      },
+      {
+        "text": "The page does not say if the test led to any bans.",
+        "for": "No disclosure of bans.",
+        "by": "checker"
+      },
+      {
+        "text": "Update, 29 December",
+        "for": "Date of update containing Tuesday apology.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "December 28, 2026 - 9:24 am GMT",
+        "for": "Original publication date.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -178,6 +280,12 @@
         "text": "highlighted reports of a device inspection module called Umber Finch in Claude Desktop",
         "for": "Name of the component.",
         "by": "reviser"
+      },
+      {
+        "text": "Published mon 28 Dec 2026 // 22:03 UTC",
+        "for": "Publication date.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -195,6 +303,12 @@
         "text": "In one live Windows session, researchers observed the server requesting 26 checks",
         "for": "Checks requested in a live session.",
         "by": "reviser"
+      },
+      {
+        "text": "Dec 28, 2026",
+        "for": "Publication date.",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -217,6 +331,17 @@
         "text": "Anthropic says that it plans to remove hidden codes it added to Claude Code several months ago",
         "for": "Removal of the earlier code.",
         "by": "reviser"
+      },
+      {
+        "text": "1 Jul 2026",
+        "for": "Publication date of July 2026 article.",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "using the industry term for copying AI models through repeated queries.",
+        "for": "Definition of distillation.",
+        "by": "checker"
       }
     ]
   },

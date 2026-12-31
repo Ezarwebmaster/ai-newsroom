@@ -1,0 +1,537 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Anthropic ended its Claude Desktop device check and began deleting the collected test data.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The fraud prevention test reached fewer than 10% of personal desktop accounts, Anthropic says.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Anthropic ended the Claude Desktop fraud prevention test on December 27, 2026, and says it is deleting collected data subject to limited legal retention requirements.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app."
+      },
+      {
+        "source": 1,
+        "quote": "In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure."
+      },
+      {
+        "source": 1,
+        "quote": "We're deleting the data collected during this test, except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Anthropic says the check ran from December 15 to 27, 2026, on fewer than 10% of Free, Pro, Max and Ultra accounts using the desktop app.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app."
+      },
+      {
+        "source": 1,
+        "quote": "In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 10,
+    "claim": "Anthropic says Claude Code in the terminal was outside the test.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 15,
+    "claim": "Anthropic says fake accounts were resold to people who had been banned or live in unsupported regions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "including concerted efforts to create fake accounts in bulk and resell them to people who've been banned or live in regions we don't support."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 17,
+    "claim": "Anthropic says it did not read chats, documents or anything users typed, and that the check could not control a device.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "As part of this test, we did not read your chats, your documents, or anything you typed."
+      },
+      {
+        "source": 1,
+        "quote": "Could this be used to control my computer? No. The check only collected the information described above. It couldn't control your device."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 18,
+    "claim": "Anthropic acknowledged that the code was broader than the test required and could have allowed access to data it did not collect.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 20,
+    "claim": "Addy Osmani acknowledged the test on X before Anthropic's official account, saying it aimed to catch account farms and people who resell access to Claude.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy."
+      },
+      {
+        "source": 6,
+        "quote": "Published mon 28 Dec 2026 // 22:03 UTC"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 21,
+    "claim": "On December 29, 2026, Addy Osmani apologized on X, calling the check something Anthropic should have been way more transparent about.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Update, 29 December"
+      },
+      {
+        "source": 5,
+        "quote": "The apology came early on Tuesday, hours after the company gave its first official account of the test."
+      },
+      {
+        "source": 5,
+        "quote": "This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be."
+      }
+    ],
+    "note": "December 29, 2026 is derived from The Next Web's 'Update, 29 December' and 'early on Tuesday'; Tuesday of that week is December 29, 2026."
+  },
+  {
+    "id": 11,
+    "line": 28,
+    "claim": "Anthropic says machine identifiers, hardware serial numbers and security-chip public keys were hashed before transmission, except an app-created public key hashed before storage.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent."
+      },
+      {
+        "source": 1,
+        "quote": "The one exception is a public key that our app created, which we hashed before storing it."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 32,
+    "claim": "Version 20.3155.2 is the first on the default release channel without the code, and Claude Desktop updates automatically except on Linux or where an organization manages updates.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Version 20.3155.2 on the “stable” release channel (the default channel)."
+      },
+      {
+        "source": 1,
+        "quote": "Claude Desktop will automatically update, unless you use Linux or your organization manages your updates."
+      },
+      {
+        "source": 3,
+        "quote": "The previous stable, 20.3155.1, had all of them."
+      },
+      {
+        "source": 3,
+        "quote": "the latest stable release, 20.3155.2, has removed umber-finch."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 35,
+    "claim": "For the 'latest' and 'staggered' release channels, Anthropic lists versions 20.9373.0 or higher and 19.39161.8 or higher, respectively, as removing the test code.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For the “latest” release channel, use version 20.9373.0 or higher. For the “staggered” release channel, use 19.39161.8 or higher."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 37,
+    "claim": "Anthropic says a similar test in its iOS and Android apps is turned off, associated data is being deleted, and upcoming mobile updates will remove the code.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Our iOS and Android apps also included code related to a similar test. Those are also turned off and no longer collecting data."
+      },
+      {
+        "source": 1,
+        "quote": "We’re also deleting the associated data collected. Upcoming iOS and Android app updates will remove the related code from our mobile apps."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 41,
+    "claim": "Anthropic says seeing a file named Umber Finch alone does not mean a device check ran or data was collected.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Having this file on your computer does not mean that the device check ran or that any data was collected."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 43,
+    "claim": "Anthropic says Claude Desktop created the Umber Finch file when asking its servers for permission to run the check, before collecting anything.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Claude Desktop created it when it asked our servers for permission to run the check, before collecting anything."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 48,
+    "claim": "LiteLoaderCC says an offline Windows test produced a 136-field report from 153 system queries, cautioning that it did not represent a real Claude run.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The result: 153 native ask queries, zero exceptions, and a 136-field report JSON in VM memory."
+      },
+      {
+        "source": 3,
+        "quote": "That report does not represent any real Claude run."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 51,
+    "claim": "In one live Windows session, LiteLoaderCC observed Anthropic's server requesting 26 checks, Decrypt reported.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "In one live Windows session, researchers observed the server requesting 26 checks"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 53,
+    "claim": "Axios separately reviewed the Mac and Windows code and reported that the component could check security settings, screen lock status and counts of keyboard and mouse activity.",
+    "status": "unsupported",
+    "note": "Axios returned HTTP 403 to both default and browser-UA curl requests; the live page could not be read, and existing quotes for source 2 do not cover screen lock status or Mac/Windows code review."
+  },
+  {
+    "id": 20,
+    "line": 55,
+    "claim": "LiteLoaderCC says the activity counter tallied key and mouse events in the app's main window over five seconds without reading which characters were typed.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "It does not read characters or mouse coordinates; it counts key/mouse events in the main window over five seconds."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 56,
+    "claim": "Anthropic's published list of collected data does not mention the five-second key and mouse event count, The Next Web noted.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The code also counted key presses and mouse events for five seconds, but not which keys. Anthropic’s list does not mention that count."
+      }
+    ],
+    "note": "Checked Anthropic's full help page text; it contains zero mentions of keystrokes, mouse events, or five-second activity counts."
+  },
+  {
+    "id": 22,
+    "line": 58,
+    "claim": "Axios said it could not determine which computers were checked or what information Anthropic received.",
+    "status": "unsupported",
+    "note": "Axios returned HTTP 403 to curl, so this specific attribution could not be verified on the live page; existing quotes for source 2 do not include this sentence (though a secondary search mirror quotes a similar line)."
+  },
+  {
+    "id": 23,
+    "line": 58,
+    "claim": "Axios confirmed the tool had been removed from the latest versions of both apps.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Axios confirmed that the tool has been removed from the latest versions of both apps."
+      }
+    ],
+    "note": "Relies on the quote recorded by the writer; Axios returned HTTP 403 to curl during checking, though search snippets corroborate the statement."
+  },
+  {
+    "id": 24,
+    "line": 61,
+    "claim": "LiteLoaderCC says a separate anti-fraud script from Sift was still configured in the latest desktop builds on December 30, 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Update (2026-12-30): the latest desktop builds still keep the third-party Sift browser-beacon configuration."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 62,
+    "claim": "Anthropic's help page does not mention Sift, while its subprocessors list names Sift for 'Fraud and abuse detection' in all products except Claude for Government.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 9,
+        "quote": "Products: All products except Claude for Government Fraud and abuse detection United States www.sift.com"
+      }
+    ],
+    "note": "Checked Anthropic's full help page text: zero occurrences of 'Sift'. trust.anthropic.com/subprocessors is a client-rendered Vanta SPA (curl gets a 6.4 KB shell); web search confirms Sift is listed for 'Fraud and abuse detection' on all products except Claude for Government."
+  },
+  {
+    "id": 26,
+    "line": 67,
+    "claim": "CrowdStrike CEO George Kurtz wrote on X that trust is earned 'in drips' and lost 'in buckets'.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "“Trust. Earned in drips. Lost in buckets,” Kurtz wrote. “That’s one big bucket.”"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 68,
+    "claim": "The Register reported on July 1, 2026, that Anthropic was removing hidden code from Claude Code, which an engineer described as an experiment against unauthorized resellers and distillation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "1 Jul 2026"
+      },
+      {
+        "source": 8,
+        "quote": "Anthropic says that it plans to remove hidden codes it added to Claude Code several months ago"
+      },
+      {
+        "source": 8,
+        "quote": "This is an experiment we launched in March that was meant to prevent account abuse from unauthorized resellers and protect against distillation"
+      },
+      {
+        "source": 8,
+        "quote": "using the industry term for copying AI models through repeated queries."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 70,
+    "claim": "Anthropic says it will seek to be more transparent when conducting similar tests in the future.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "We will find ways to be more transparent with users when conducting similar tests in the future."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 75,
+    "claim": "Anthropic does not give the total number of affected accounts or offer users a way to check whether their account was included.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The company does not say how many accounts that is."
+      },
+      {
+        "source": 5,
+        "quote": "The page also gives users no way to find out if their account was in the test."
+      }
+    ],
+    "note": "Confirmed on Anthropic's full help page: it only states 'fewer than 10%' and offers no account lookup or notification method."
+  },
+  {
+    "id": 30,
+    "line": 76,
+    "claim": "For the similar mobile test, Anthropic does not say what data was collected, when it ran, or how many accounts it reached.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The page does not say what the phone test collected, or how many people it reached."
+      }
+    ],
+    "note": "Confirmed on Anthropic's full help page: the mobile FAQ paragraph gives no collection list, dates, or reach."
+  },
+  {
+    "id": 31,
+    "line": 77,
+    "claim": "Anthropic's help page does not say whether the test led to any account bans or define the limited legal circumstances for retaining collected data.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The page does not say if the test led to any bans."
+      },
+      {
+        "source": 1,
+        "quote": "We're deleting the data collected during this test, except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy."
+      }
+    ],
+    "note": "Read the full help page; it mentions banned buyers of resold accounts, not bans resulting from the test, and does not specify legal retention circumstances."
+  },
+  {
+    "id": 32,
+    "line": 78,
+    "claim": "Anthropic has not addressed the five-second key and mouse event counter or said which checks its servers requested across affected computers.",
+    "status": "absence",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The code also counted key presses and mouse events for five seconds, but not which keys. Anthropic’s list does not mention that count."
+      },
+      {
+        "source": 3,
+        "quote": "It does not read characters or mouse coordinates; it counts key/mouse events in the main window over five seconds."
+      }
+    ],
+    "note": "Read Anthropic's full help page; it mentions neither the five-second activity counter nor which specific checks servers requested per device."
+  },
+  {
+    "id": 33,
+    "line": 82,
+    "claim": "Key point 1: Anthropic ended a December 15 to 27, 2026 Claude Desktop fraud prevention test affecting fewer than 10% of personal accounts and says it is deleting the data, with legal exceptions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app."
+      },
+      {
+        "source": 1,
+        "quote": "In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure."
+      },
+      {
+        "source": 1,
+        "quote": "We're deleting the data collected during this test, except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 83,
+    "claim": "Key point 2: Anthropic says it did not read chats or typed text; outside review found a five-second input counter, and one live Windows session requested 26 checks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "As part of this test, we did not read your chats, your documents, or anything you typed."
+      },
+      {
+        "source": 3,
+        "quote": "It does not read characters or mouse coordinates; it counts key/mouse events in the main window over five seconds."
+      },
+      {
+        "source": 7,
+        "quote": "In one live Windows session, researchers observed the server requesting 26 checks"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 84,
+    "claim": "Key point 3: Anthropic removed the code in default desktop version 20.3155.2; staffer Addy Osmani apologized on December 29, 2026, though account totals, mobile scope, and bans remain unstated.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Version 20.3155.2 on the “stable” release channel (the default channel)."
+      },
+      {
+        "source": 3,
+        "quote": "the latest stable release, 20.3155.2, has removed umber-finch."
+      },
+      {
+        "source": 5,
+        "quote": "Update, 29 December"
+      },
+      {
+        "source": 5,
+        "quote": "The apology came early on Tuesday, hours after the company gave its first official account of the test."
+      },
+      {
+        "source": 5,
+        "quote": "The company does not say how many accounts that is."
+      },
+      {
+        "source": 5,
+        "quote": "The page does not say what the phone test collected, or how many people it reached."
+      },
+      {
+        "source": 5,
+        "quote": "The page does not say if the test led to any bans."
+      }
+    ],
+    "note": "December 29, 2026 is derived from The Next Web's 'Update, 29 December' and 'early on Tuesday'."
+  }
+]

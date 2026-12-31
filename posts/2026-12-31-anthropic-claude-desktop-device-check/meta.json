@@ -14,7 +14,11 @@
   "sensitive": true,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "not_ready",
+  "issues": [
+    "Axios (source 2) returned HTTP 403 and showed a robot check, so lines 53 and 58 could not be verified directly.",
+    "Anthropic's subprocessors page (source 9) only serves a JavaScript shell to plain HTTP clients; verify the Sift row visually in a browser.",
+    "Scope, deletion, and non-content claims rely solely on Anthropic's help page without independent verification of server-side data collection or retention."
+  ],
   "image_brief": null
 }
