@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "title": "Removing a fraud prevention test from Claude",
+    "publisher": "Anthropic",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app.",
+        "for": "Test duration and scope.",
+        "by": "writer"
+      },
+      {
+        "text": "While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.",
+        "for": "Anthropic response.",
+        "by": "writer"
+      },
+      {
+        "text": "We're deleting the data collected during this test, except in limited circumstances where we're legally required to keep it, in accordance with our Privacy Policy.",
+        "for": "Deletion exception.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+    "title": "Claude users erupt over secret Anthropic tracking tool",
+    "publisher": "Axios",
+    "kind": "press",
+    "published": "2026-12-29",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Anthropic could run these checks without requiring a software update to the app, and Axios couldn't find a way for users to opt out.",
+        "for": "Axios code review.",
+        "by": "writer"
+      },
+      {
+        "text": "Axios confirmed that the tool has been removed from the latest versions of both apps.",
+        "for": "Removal confirmation.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md",
+    "title": "What Does Claude Actually See?",
+    "publisher": "LiteLoaderCC",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "That report does not represent any real Claude run.",
+        "for": "Limits of offline test.",
+        "by": "writer"
+      },
+      {
+        "text": "It tells me what the component can ask, not what Claude actually reported.",
+        "for": "Capability versus collection.",
+        "by": "writer"
+      },
+      {
+        "text": "The result: 153 native ask queries, zero exceptions, and a 136-field report JSON in VM memory.",
+        "for": "Offline test results.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "publisher": "Tom's Hardware",
+    "kind": "press",
+    "published": "2026-12-28",
+    "retrieved": "2026-12-31",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Still, Claude customers and critics on X describe Umber Finch as \"spyware,\" or at the very least, a serious privacy overreach.",
+        "for": "Reaction to check.",
+        "by": "writer"
+      }
+    ]
+  }
+]
