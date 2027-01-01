@@ -1,0 +1,111 @@
+{
+  "cycle": "2027-01-01",
+  "model": "Google Gemini Helium",
+  "topics": [
+    {
+      "n": 1,
+      "title": "New York's RAISE Act takes effect, requiring frontier AI safety plans and 72-hour incident reports",
+      "type": "policy",
+      "summary": "New York's Responsible AI Safety and Education Act took effect on January 1, 2027, requiring frontier AI developers with over $500 million in annual revenue to register, publish safety plans, and report critical safety incidents within 72 hours. The attorney general can seek up to $1 million for a first violation and $3 million for each subsequent violation.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Text=Y",
+          "publisher": "New York State Assembly",
+          "published": "2026-03-27",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "publisher": "ZDNET",
+          "published": "2026-12-31",
+          "kind": "press"
+        },
+        {
+          "url": "https://thenextweb.com/news/new-york-ai-safety-law-raise-act-starts",
+          "publisher": "The Next Web",
+          "published": "2026-12-31",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+          "publisher": "Newsweek",
+          "published": "2026-12-31",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Oracle lines up $15.7 billion Broadcom credit facility for OpenAI's Jalapeño chips",
+      "type": "company",
+      "summary": "Oracle arranged a delayed-draw credit facility of up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips and lease them back, The Information reported via CNBC, Reuters, and The Next Web. Matching December SEC filings list a 5.50% fixed rate, drawdowns through March 29, 2029, five-year quarterly repayments, and zero borrowings drawn as of those dates.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+          "publisher": "Oracle (SEC Form 10-Q)",
+          "published": "2026-12-15",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "Broadcom (SEC Form 10-K)",
+          "published": "2026-12-16",
+          "kind": "filing"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "publisher": "CNBC",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+          "publisher": "The Next Web",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports",
+          "publisher": "Reuters via Euronext",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Ant Group's inclusionAI releases LLaDA3.0-Air-Preview, an open-weight 124B vision-language model",
+      "type": "open_source",
+      "summary": "Ant Group's inclusionAI released open weights for LLaDA3.0-Air-Preview under the MIT license on Hugging Face on December 30, 2026. Built on Ling-3.2-Air (124 billion total and 5.5 billion active parameters), the vision-language model uses block-diffusion self-speculative decoding to draft tokens in parallel. inclusionAI reports 2.44x to 3.27x speedups against ordinary decoding; no independent reproduction has been reported yet.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "publisher": "Hugging Face",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.inclusion-ai.org/LLaDA3.0/",
+          "publisher": "inclusionAI",
+          "published": null,
+          "kind": "docs"
+        },
+        {
+          "url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+          "publisher": "Pandaily",
+          "published": "2026-12-31",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.orcarouter.ai/blog/llada-3-0-air-preview-release",
+          "publisher": "OrcaRouter",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
