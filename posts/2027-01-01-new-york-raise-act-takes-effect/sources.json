@@ -242,6 +242,21 @@
         "text": "The amended RAISE Act adds a requirement for large frontier developers to transmit summaries of catastrophic risk assessments from internal use of their frontier models to the regulator every three months or on another reasonable schedule agreed upon with the regulator.",
         "for": "The regulator can agree to a different reporting schedule.",
         "by": "writer"
+      },
+      {
+        "text": "On March 27, 2026, Gov. Kathy Hochul signed an amended version of the Responsible AI Safety and Education (RAISE) Act, substantially overhauling the original law she signed in December 2025.",
+        "for": "Hochul signed chapter amendments on March 27, 2026.",
+        "by": "checker"
+      },
+      {
+        "text": "Most changes align the RAISE Act with the TFAIA, which took effect January 1, 2026, as the first state law requiring standardized safety and transparency disclosures from frontier model developers.",
+        "for": "Most changes align the RAISE Act with California's TFAIA.",
+        "by": "checker"
+      },
+      {
+        "text": "The amended RAISE Act shifts regulatory oversight from the New York Division of Homeland Security and Emergency Services to a new office within the New York Department of Financial Services (DFS Office).",
+        "for": "The amended law shifts oversight to DFS.",
+        "by": "checker"
       }
     ]
   },
@@ -350,6 +365,78 @@
         "text": "The final text approved by Hochul dials back developer requirements compared to the text passed by the New York State Legislature this summer",
         "for": "The final text dialed back developer requirements.",
         "by": "reviser"
+      },
+      {
+        "text": "22 Dec. 2025",
+        "for": "IAPP article publication date.",
+        "by": "checker",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+    "title": "General Business Law § 1422 — Reporting",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "A report of a critical safety incident submitted to the office pursuant to this section and a report of assessments of catastrophic risk from internal use pursuant to section fourteen hundred twenty-one of this article, are exempt from disclosure under article six of the public officers law.",
+        "for": "Incident reports and internal risk summaries are exempt from disclosure under New York's Public Officers Law.",
+        "by": "checker"
+      },
+      {
+        "text": "The office may adopt regulations designating one or more federal laws, regulations, or guidance documents that meet all of the following conditions for the purposes of subdivision nine of this section:",
+        "for": "DIGIT may adopt regulations designating equivalent federal standards.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+    "title": "General Business Law § 1428 — Large frontier developer disclosure",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "Large frontier developers shall be assessed in pro rata shares by the department to defray the operating expenses, including all direct and indirect costs, of administering the obligations imposed by this article.",
+        "for": "Large frontier developers pay pro rata assessments to defray operating expenses.",
+        "by": "checker"
+      },
+      {
+        "text": "The office shall maintain and publish a list of large frontier developers who have filed disclosure statements, however such publication shall not include the contact information set forth in paragraph (d) of subdivision three of this section.",
+        "for": "DIGIT publishes only the list of large frontier developers who filed disclosure statements.",
+        "by": "checker"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1429",
+    "title": "General Business Law § 1429 — Rulemaking authority",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "checker",
+    "quotes": [
+      {
+        "text": "The office is hereby authorized to adopt rules and regulations to implement the provisions of this article as needed.",
+        "for": "DIGIT is authorized to adopt implementing rules and regulations.",
+        "by": "checker"
+      },
+      {
+        "text": "the office may consider additional reporting or publication requirements for information to facilitate safety and transparency, including but not limited to, post-critical safety incident information, sharing plans and protocols, and the transmission of frontier AI frameworks to the office.",
+        "for": "DIGIT may consider additional reporting or publication requirements.",
+        "by": "checker"
       }
     ]
   }

@@ -1,0 +1,654 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "New York lists six large AI developers as the RAISE Act takes effect.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "January 1, 2027."
+      },
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "All covered frontier developers have 72 hours to report critical safety incidents.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "All frontier developers will be required to report critical safety incidents and publish model transparency reports."
+      },
+      {
+        "source": 4,
+        "quote": "Report qualifying critical safety incidents to DIGIT through the RAISE Portal within 72 hours"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 3,
+    "claim": "Large developers must register with the state, publish safety plans and follow them.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Large frontier developers operating in New York must register by January 1, 2027."
+      },
+      {
+        "source": 8,
+        "quote": "A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 6,
+    "claim": "DFS listed six large AI developers as the Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "January 1, 2027."
+      },
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC"
+      },
+      {
+        "source": 3,
+        "quote": "DIGIT oversees implementation of the Responsible AI Safety and Education (RAISE) Act"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 7,
+    "claim": "The state received disclosure statements from Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 9,
+    "claim": "Gov. Kathy Hochul signed the RAISE Act on December 19, 2025.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 11,
+        "quote": "signed the Responsible AI Safety and Education Act into law 19 Dec."
+      },
+      {
+        "source": 11,
+        "quote": "22 Dec. 2025"
+      },
+      {
+        "source": 7,
+        "quote": "substantially overhauling the original law she signed in December 2025."
+      }
+    ],
+    "note": "The December 22, 2025 IAPP report gives '19 Dec.', which refers to December 19, 2025, as corroborated by Cooley's reference to the law signed in December 2025."
+  },
+  {
+    "id": 7,
+    "line": 9,
+    "claim": "Hochul said the law builds on California's recently adopted framework to create a unified benchmark among leading tech states.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 11,
+        "quote": "This law builds on California's recently adopted framework, creating a unified benchmark among the country's leading tech states"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 10,
+    "claim": "IAPP reported that the final text dials back developer requirements compared with the version passed in the summer of 2025.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 11,
+        "quote": "The final text approved by Hochul dials back developer requirements compared to the text passed by the New York State Legislature this summer"
+      },
+      {
+        "source": 11,
+        "quote": "22 Dec. 2025"
+      }
+    ],
+    "note": "The December 22, 2025 IAPP article refers to 'this summer,' which is the summer of 2025."
+  },
+  {
+    "id": 9,
+    "line": 13,
+    "claim": "Hochul signed chapter amendments on March 27, 2026, aligning much of the statute with California's law and shifting oversight to DFS.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "On March 27, 2026, Gov. Kathy Hochul signed an amended version of the Responsible AI Safety and Education (RAISE) Act, substantially overhauling the original law she signed in December 2025."
+      },
+      {
+        "source": 7,
+        "quote": "Most changes align the RAISE Act with the TFAIA, which took effect January 1, 2026"
+      },
+      {
+        "source": 7,
+        "quote": "The amended RAISE Act shifts regulatory oversight from the New York Division of Homeland Security and Emergency Services to a new office within the New York Department of Financial Services (DFS Office)."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 16,
+    "claim": "New York's director of state operations, Jackie Bray, told NY1 on December 30, 2026 that four of the big six were registered and two were in the process.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "“Four of the big six are registered, and the other two are in the process,\" New York's director of state operations, Jackie Bray, said in an interview with NY1."
+      },
+      {
+        "source": 5,
+        "quote": "Dec. 30, 2026"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "The governor's office declined to share the full list before January 1, 2027, while confirming Anthropic had agreed to comply.",
+    "status": "derived",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Though the governor’s office is declining to share the full list until Jan. 1, a spokeswoman confirmed Anthropic already agreed to comply."
+      },
+      {
+        "source": 5,
+        "quote": "Dec. 30, 2026"
+      }
+    ],
+    "note": "In NY1's December 30, 2026 report, 'until Jan. 1' refers to January 1, 2027."
+  },
+  {
+    "id": 12,
+    "line": 23,
+    "claim": "Frontier developers of any size must report critical safety incidents through the RAISE Portal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "All frontier developers will be required to report critical safety incidents and publish model transparency reports."
+      },
+      {
+        "source": 4,
+        "quote": "Report qualifying critical safety incidents to DIGIT through the RAISE Portal within 72 hours"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 24,
+    "claim": "The 72-hour clock starts upon determining an incident occurred or learning facts sufficient to reasonably believe it did.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "seventy-two hours of the frontier developer learning facts sufficient to"
+      },
+      {
+        "source": 4,
+        "quote": "within 72 hours of a determination that a critical safety incident has occurred or learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 25,
+    "claim": "Developers may submit amended incident reports as additional information becomes available.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Frontier developers may submit amended reports if additional relevant information becomes available following the initial report."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 26,
+    "claim": "California's baseline critical safety incident reporting window is 15 days, according to Cooley.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The RAISE Act’s 72-hour baseline is significantly shorter than the TFAIA’s, which provides a longer baseline window of 15 days for critical safety incident reports."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 28,
+    "claim": "Developers must notify an appropriate authority within 24 hours if an incident poses an imminent risk of death or serious physical injury.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "poses an imminent risk of death or serious physical injury"
+      },
+      {
+        "source": 4,
+        "quote": "If a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer must disclose that incident within 24 hours to an appropriate authority, such as a law enforcement or public safety agency with jurisdiction."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 30,
+    "claim": "Loss of control of a frontier model qualifies if it causes death or bodily injury.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "loss of control of a frontier model causing death or bodily injury; or"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 31,
+    "claim": "A model using deceptive techniques against its developer to subvert controls or monitoring qualifies as a critical safety incident without requiring physical injury.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 32,
+    "claim": "Deceptive behavior must occur outside an evaluation designed to elicit it and demonstrate materially increased catastrophic risk.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 34,
+    "claim": "Members of the public can report suspected critical safety incidents through the RAISE Portal.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Members of the public can submit reports of suspected critical safety incidents through the RAISE Portal."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 36,
+    "claim": "Frontier developers and the public can report critical safety incidents starting January 1, 2027.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Frontier developers and the public can report critical safety incidents starting January 1, 2027."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 37,
+    "claim": "DIGIT oversees the law and will publish its first annual report on January 2, 2028.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "DIGIT oversees implementation of the Responsible AI Safety and Education (RAISE) Act"
+      },
+      {
+        "source": 3,
+        "quote": "DIGIT will publish its first annual report on January 2, 2028."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 39,
+    "claim": "NYU professor Julia Stoyanovich told Gothamist she supports the law but wants companies to report near misses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "Julia Stoyanovich, a professor of computer science and engineering at the NYU Tandon School of Engineering, said she supports the law"
+      },
+      {
+        "source": 10,
+        "quote": "For us to actually understand what the risks are before they happen, we also need to know what some of the near misses are"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 41,
+    "claim": "Stoyanovich said the law does not provide independent oversight of the companies.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 10,
+        "quote": "the law does not provide independent oversight of the companies"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 46,
+    "claim": "The RAISE Act applies to frontier models developed, deployed, or operating in whole or in part in New York.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "The RAISE Act is explicitly limited to frontier models “developed, deployed, or operating in whole or in part in New York state.”"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 47,
+    "claim": "A foundation model is a frontier model when training exceeds 10^26 integer or floating-point operations.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "\"Frontier model\" means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 48,
+    "claim": "Subsequent fine-tuning or reinforcement learning counts toward the compute threshold and can push a model over it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "The quantity of computing power described in paragraph (a) of this subdivision shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications"
+      },
+      {
+        "source": 7,
+        "quote": "post-training modifications could push a model across the threshold even if the original pre-training run did not."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 50,
+    "claim": "Before or concurrently with deploying a new or substantially modified frontier model, developers must publish a transparency report covering intended uses, supported languages and restrictions.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Before or concurrently with deploying a new frontier model or a substantially modified version of an existing one, frontier developers must publish a report disclosing the model’s release date, supported languages, output modalities, intended uses, and any restrictions on use."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "line": 51,
+    "claim": "Large developers must also include summaries of catastrophic risk assessments and the extent of third-party evaluator involvement.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "Large frontier developers must additionally include summaries of catastrophic risk assessments and the extent of third-party evaluator involvement."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "line": 52,
+    "claim": "Developers can satisfy the transparency report requirement through a model card containing the required information.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "A frontier developer that publishes the information described in paragraph (a) or (b) of this subdivision as part of a larger document, including a system card or model card, shall be deemed in compliance with the applicable paragraph."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "line": 56,
+    "claim": "A large frontier developer is one that with its affiliates had annual gross revenues exceeding $500 million in the preceding calendar year.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "\"Large frontier developer\" means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "line": 57,
+    "claim": "Large developers must maintain current registration, pay assessments and publish a safety framework covering unreleased model weight security and deployment risk review.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Pursuant to the RAISE Act, large frontier developers must maintain a current disclosure statement with DIGIT and pay applicable assessments to develop, deploy, or operate frontier models in New York."
+      },
+      {
+        "source": 8,
+        "quote": "cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties"
+      },
+      {
+        "source": 1,
+        "quote": "decision to deploy a frontier model or use it extensively internally;"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 59,
+    "claim": "Large developers must submit summaries of internal-use catastrophic risk assessments within 30 days of each quarter's end unless regulators agree to another schedule.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "These summaries must be submitted through the RAISE Portal within 30 days of the end of the calendar quarter."
+      },
+      {
+        "source": 7,
+        "quote": "transmit summaries of catastrophic risk assessments from internal use of their frontier models to the regulator every three months or on another reasonable schedule agreed upon with the regulator."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "line": 61,
+    "claim": "The attorney general can bring a civil action against a large developer for failing to report an incident or failing to comply with its own framework.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "The attorney general may bring a civil action to recover a civil penalty"
+      },
+      {
+        "source": 9,
+        "quote": "fails to report an incident as required by section fourteen hundred twenty-two of this article, or fails to comply with its own frontier AI framework."
+      },
+      {
+        "source": 9,
+        "quote": "where a large frontier developer fails to publish or transmit a compliant document required to be published or transmitted under this article"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "line": 62,
+    "claim": "Civil penalties can reach $1 million for a first violation and $3 million for each subsequent violation.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 9,
+        "quote": "in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "line": 67,
+    "claim": "The law assesses large frontier developers pro rata to cover DIGIT's operating expenses.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 13,
+        "quote": "Large frontier developers shall be assessed in pro rata shares by the department to defray the operating expenses, including all direct and indirect costs, of administering the obligations imposed by this article."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 67,
+    "claim": "DFS's guidance gives no dollar figure or fee schedule for the assessments.",
+    "status": "absence",
+    "note": "Read DFS's Information for Frontier Developers page (source 4) and General Business Law § 1428 (source 13); neither provides a dollar amount or assessment schedule."
+  },
+  {
+    "id": 38,
+    "line": 68,
+    "claim": "The statute authorizes DIGIT to adopt implementing rules, consider additional reporting requirements and designate equivalent federal standards.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 14,
+        "quote": "The office is hereby authorized to adopt rules and regulations to implement the provisions of this article as needed."
+      },
+      {
+        "source": 14,
+        "quote": "the office may consider additional reporting or publication requirements for information to facilitate safety and transparency"
+      },
+      {
+        "source": 12,
+        "quote": "The office may adopt regulations designating one or more federal laws, regulations, or guidance documents"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 68,
+    "claim": "DFS's DIGIT pages list no adopted regulations or designated federal standards.",
+    "status": "absence",
+    "note": "Read DFS's DIGIT overview and Frontier Developers pages (sources 3 and 4); neither lists adopted RAISE Act rules or designated federal standards."
+  },
+  {
+    "id": 40,
+    "line": 69,
+    "claim": "DFS publishes the six filers' names and incident reports are exempt from disclosure under New York's Public Officers Law.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC"
+      },
+      {
+        "source": 12,
+        "quote": "are exempt from disclosure under article six of the public officers law."
+      },
+      {
+        "source": 13,
+        "quote": "The office shall maintain and publish a list of large frontier developers who have filed disclosure statements"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "line": 69,
+    "claim": "DFS's public list does not publish the underlying disclosure filings or say whether other developers remain pending.",
+    "status": "absence",
+    "note": "Read DFS's AI Safety and Public Reporting page (source 2); it shows only the six developer names without disclosure filings or pending registration counts."
+  },
+  {
+    "id": 42,
+    "line": 73,
+    "claim": "New York's RAISE Act took effect on January 1, 2027, with Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence listed as having filed large-developer disclosures.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "January 1, 2027."
+      },
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC"
+      },
+      {
+        "source": 3,
+        "quote": "Large frontier developers operating in New York must register by January 1, 2027."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "line": 74,
+    "claim": "Covered frontier developers must publish transparency reports and report critical safety incidents within 72 hours, or within 24 hours for imminent risk of death or serious injury.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "All frontier developers will be required to report critical safety incidents and publish model transparency reports."
+      },
+      {
+        "source": 4,
+        "quote": "Report qualifying critical safety incidents to DIGIT through the RAISE Portal within 72 hours"
+      },
+      {
+        "source": 4,
+        "quote": "If a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer must disclose that incident within 24 hours to an appropriate authority"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "line": 75,
+    "claim": "Large developers above $500 million in revenue must register, publish safety frameworks and file quarterly risk summaries, risking $1 million first-violation fines and $3 million repeat fines.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "\"Large frontier developer\" means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year."
+      },
+      {
+        "source": 4,
+        "quote": "Pursuant to the RAISE Act, large frontier developers must maintain a current disclosure statement with DIGIT"
+      },
+      {
+        "source": 4,
+        "quote": "Large frontier developers must summarize for DIGIT their assessment of catastrophic risk resulting from internal use of their frontier models. These summaries must be submitted through the RAISE Portal within 30 days of the end of the calendar quarter."
+      },
+      {
+        "source": 9,
+        "quote": "in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation"
+      }
+    ]
+  }
+]

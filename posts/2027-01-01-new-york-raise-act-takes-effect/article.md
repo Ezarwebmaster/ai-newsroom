@@ -9,10 +9,13 @@ The state received disclosure statements from Anthropic, Google, Meta, Microsoft
 Gov. Kathy Hochul signed the law on December 19, 2025, saying it “builds on California’s recently adopted framework, creating a unified benchmark among the country’s leading tech states.”[^11]
 IAPP reported that the final text dials back developer requirements compared with the version the legislature passed in the summer of 2025.[^11]
 <!-- /add -->
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+Hochul signed chapter amendments on March 27, 2026, overhauling the original statute to align much of it with California’s law while shifting oversight to DFS, Cooley reported.[^7]
+<!-- /add -->
 
 “Four of the big six are registered, and the other two are in the process,” Jackie Bray, New York’s director of state operations, told NY1 in an interview published on December 30, 2026.[^5]
 <!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
-The governor’s office declined to publish the full list before January 1, but a spokeswoman confirmed that Anthropic had already agreed to comply.[^5]
+The governor’s office declined to publish the full list before January 1, 2027, but a spokeswoman confirmed that Anthropic had already agreed to comply.[^5]
 <!-- /add -->
 
 ## When the 72 hours start
@@ -57,3 +60,17 @@ The state instructs them to submit summaries of catastrophic risk assessments fo
 
 The attorney general can sue a large developer for failing to report an incident or breaking its own published safety rules.[^1][^9]
 Civil penalties can reach $1 million for a first violation and $3 million for each subsequent violation.[^9]
+<!-- add role="checker" model="Google Gemini 4 Neon" -->
+
+## Unset assessment fees, unwritten rules, and private filings
+
+- How much each large developer will pay: the law splits DIGIT’s operating expenses pro rata among large developers, but DFS’s guidance gives no dollar figure or fee schedule.[^4][^13]
+- Whether DIGIT will add reporting rules or recognize federal standards: the statute authorizes both through rulemaking, yet DFS’s DIGIT pages list no adopted regulations.[^3][^4][^12][^14]
+- What companies disclosed and whether others remain pending: DFS publishes only the six filers’ names without their underlying filings, and incident reports are exempt from disclosure under New York’s Public Officers Law.[^2][^12][^13]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini 4 Neon" -->
+- New York’s RAISE Act took effect on January 1, 2027, with Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence listed as having filed large-developer disclosures.[^1][^2][^3]
+- Covered frontier developers must publish transparency reports and report critical safety incidents within 72 hours, or within 24 hours for imminent risk of death or serious injury.[^1][^3][^4]
+- Large developers above $500 million in revenue must register, publish safety frameworks and file quarterly risk summaries, risking $1 million first-violation fines and $3 million repeat fines.[^1][^4][^6][^9]
+<!-- /keypoints -->

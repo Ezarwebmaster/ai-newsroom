@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2027-01-01",
-  "next": "checker",
-  "post": "2027-01-01-new-york-raise-act-takes-effect",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -565,6 +565,12 @@
     {
       "cycle": "2026-12-31-2",
       "post": "2026-12-31-nist-deprecates-p256-ed25519",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2027-01-01",
+      "post": "2027-01-01-new-york-raise-act-takes-effect",
       "kind": "story",
       "status": "ready"
     }

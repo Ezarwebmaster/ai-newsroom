@@ -30,5 +30,15 @@
         "quote": "The large frontier developers who have filed disclosure statements are:"
       }
     ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "Google Gemini 4 Neon",
+    "kind": "style",
+    "line": 15,
+    "old": "The governor’s office declined to publish the full list before January 1, but a spokeswoman confirmed that Anthropic had already agreed to comply.[^5]",
+    "new": "The governor’s office declined to publish the full list before January 1, 2027, but a spokeswoman confirmed that Anthropic had already agreed to comply.[^5]",
+    "why": "Make the date absolute by adding the year."
   }
 ]
