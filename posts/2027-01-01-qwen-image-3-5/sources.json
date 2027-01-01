@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+    "publisher": "Qwen (Alibaba)",
+    "kind": "primary",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "2026/12/30",
+        "for": "Publication date on the launch blog post.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.",
+        "for": "Announcement of Qwen-Image-3.5 on December 30, 2026.",
+        "by": "writer"
+      },
+      {
+        "text": "Qwen-Image-3.5 can confine changes to the requested area, preserving pixel-level consistency elsewhere for more than a hundred rounds.",
+        "for": "Alibaba's 100-round pixel-level consistency claim.",
+        "by": "writer"
+      },
+      {
+        "text": "Qwen-Image-3.5 accepts up to 10 reference images in one request, preserving the distinctive features of each subject while bringing scale, perspective, and lighting into alignment.",
+        "for": "Support for up to 10 reference images per request.",
+        "by": "writer"
+      },
+      {
+        "text": "Render text in dozens of languages and adapt designs for different markets. Agent mode can also search the web for information relevant to a scene.",
+        "for": "Multilingual text rendering and web-searching agent mode.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+    "title": "qwen-image-3.5 - Alibaba Cloud Documentation Center",
+    "publisher": "Alibaba Cloud Model Studio",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows.",
+        "for": "Unified text-to-image and image-to-image capabilities.",
+        "by": "writer"
+      },
+      {
+        "text": "It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations.",
+        "for": "Region selection, masking, and brush annotations.",
+        "by": "writer"
+      },
+      {
+        "text": "Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal.",
+        "for": "Four-channel RGBA output with an alpha channel.",
+        "by": "writer"
+      },
+      {
+        "text": "Input and output images are billed separately. For billing rules and free quota details, see Model pricing.",
+        "for": "Separate billing for input and output images.",
+        "by": "writer"
+      },
+      {
+        "text": "Deployment scope: International Output image resolution Input price Output price 1K $0.008/image $0.012/image 2K $0.024/image",
+        "for": "International deployment 1K and 2K pricing.",
+        "by": "writer"
+      },
+      {
+        "text": "Deployment scope: International Parameter Value Requests per minute (RPM) 60 Concurrent asynchronous tasks 10",
+        "for": "International rate limit of 60 RPM and 10 concurrent asynchronous tasks.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+    "title": "Alibaba says its new AI can edit an image 100 times without spoiling it",
+    "publisher": "The Next Web",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Published December 30, 2026 - 5:10 pm UTC",
+        "for": "Publication timestamp.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Alibaba has published no measurements to back the 100-edit claim, and the model cannot be downloaded.",
+        "for": "Lack of published drift measurements and closed weights.",
+        "by": "writer"
+      },
+      {
+        "text": "Unlike many Qwen models, this one cannot be downloaded and runs only on Alibaba’s cloud. The company made the same choice in November with Qwen4-Max, its flagship model, which launched without open weights.",
+        "for": "Cloud-only deployment compared with November's Qwen4-Max.",
+        "by": "writer"
+      },
+      {
+        "text": "Google charges about $0.034 for a 1K image from Nano Banana 3, which came out this month.",
+        "for": "Comparison with Google Nano Banana 3 pricing.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://ai-game.dev/blog/qwen-image-3-5-consistent-edits-game-art",
+    "title": "Qwen-Image-3.5 for Game Art: 16 Edits in a Row, Tested",
+    "publisher": "AI Game Dev",
+    "kind": "other",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "December 30, 2026",
+        "for": "Article publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "We called it directly through fal.ai for this test.",
+        "for": "API endpoint used for the 16-edit test.",
+        "by": "writer"
+      },
+      {
+        "text": "Qwen-Image-3.5 with consistent_edit: no pixel of the shelf and the lion changed in 16 edits. On the ranger, 98.95% of the pixels in the face area stayed identical.",
+        "for": "Measured pixel retention with consistent_edit enabled.",
+        "by": "writer"
+      },
+      {
+        "text": "Qwen-Image-3.5 by default: the average colour drift reached 37.2 on the room and 35.0 on the ranger, on a scale of 0 to 255. Blocky noise and false colours are easy to see by the eighth edit.",
+        "for": "Measured degradation and drift with default settings.",
+        "by": "writer"
+      },
+      {
+        "text": "Dust. In the Qwen files, 38 to 44% of all pixels are almost invisible, with an alpha of 1 to 8 out of 255, and they reach the edges of the frame.",
+        "for": "Alpha dust issue in transparent sprite test.",
+        "by": "writer"
+      },
+      {
+        "text": "For an independent view, the image editing leaderboard at Artificial Analysis had it in fifth place on release day, with an Elo of 1197.",
+        "for": "Artificial Analysis fifth-place ranking and Elo score.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/",
+    "title": "Qwen-Image-3.5: Alibaba's Top-3 Arena Image Editing Model",
+    "publisher": "Neurohive",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "30 December 2026",
+        "for": "Article publication date.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "Single-image editing. Third place among 68 models (1481 points). It is tied with GPT-Image-2.6 Sunburst, and only GPT-Image-2.5 Sunburst and GPT-Image-2.5 Flare rank higher.",
+        "for": "Arena single-image editing rank and score.",
+        "by": "writer"
+      },
+      {
+        "text": "Multi-image editing. Fourth place among 53 models (1476 points).",
+        "for": "Arena multi-image editing rank and score.",
+        "by": "writer"
+      },
+      {
+        "text": "Text-to-image generation. Eighth place among 91 models (1338 points).",
+        "for": "Arena text-to-image rank and score.",
+        "by": "writer"
+      },
+      {
+        "text": "Precise editing mode and transparent backgrounds do not work together in one request. The documentation advises turning off force_rgba for step-by-step editing and consistent_edit for cutting out an object.",
+        "for": "Incompatibility between consistent_edit and force_rgba.",
+        "by": "writer"
+      },
+      {
+        "text": "A chain of 100 edits at 1K costs $2 (100 × $0.02) instead of $4.30 with the previous model (100 × $0.043).",
+        "for": "100-edit cost comparison against Qwen-Image-3.0-Pro.",
+        "by": "writer"
+      },
+      {
+        "text": "Qwen-Image-2.1 remains the option for self-hosting: Arena names it the best open model for image editing. However, its license covers only research and evaluation, and commercial use requires a separate license from Alibaba.",
+        "for": "Self-hosting status and research-only license of Qwen-Image-2.1.",
+        "by": "writer"
+      }
+    ]
+  }
+]

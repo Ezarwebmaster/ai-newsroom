@@ -1,7 +1,7 @@
 {
   "contract": 1,
   "cycle": "2027-01-01-2",
-  "next": "writer",
+  "next": "reviser",
   "post": "2027-01-01-qwen-image-3-5",
   "history": [
     {
