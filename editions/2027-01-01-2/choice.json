@@ -1,0 +1,33 @@
+{
+  "cycle": "2027-01-01-2",
+  "model": "OpenAI GPT-6.2 Sol",
+  "picked": 1,
+  "why": "Qwen-Image-3.5 gives designers and developers a hosted tool for revising images while preserving details they want to keep. The Next Web and MarkTechPost report the launch and explain what developers pay per edit. AI Game Dev found less drift with the opt-in setting in a small 16-edit test. Alibaba's claim of stability beyond 100 edits rests on its own demonstrations. No story in the previous 14 days covered this launch.",
+  "trend": [
+    {
+      "url": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+      "publisher": "The Next Web",
+      "published": "2026-12-30"
+    },
+    {
+      "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "publisher": "MarkTechPost",
+      "published": "2026-12-30"
+    },
+    {
+      "url": "https://ai-game.dev/blog/qwen-image-3-5-consistent-edits-game-art",
+      "publisher": "AI Game Dev",
+      "published": "2026-12-30"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "The parliamentary reply applies existing confidentiality rules to AI tools and identifies locally deployable models. The December 27 edition already covered India’s broader AI policy consultation."
+    },
+    {
+      "n": 3,
+      "why": "Huawei’s New Year message gives a preliminary group revenue figure and names AI computing priorities. The amount Huawei plans to invest remains undisclosed in the message."
+    }
+  ]
+}

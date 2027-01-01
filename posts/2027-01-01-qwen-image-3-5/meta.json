@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2027-01-01-qwen-image-3-5",
+  "cycle": "2027-01-01-2",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "qwen",
+    "alibaba",
+    "multimodal",
+    "api",
+    "pricing"
+  ],
+  "primary_source": "https://qwen.ai/blog?id=qwen-image-3.5",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
