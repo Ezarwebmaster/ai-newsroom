@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 3,
+    "old": "dek: \"The proprietary API-only model starts at $0.012 per 1K output image, while an independent 16-edit test finds stability depends on an opt-in parameter.\"",
+    "new": "dek: \"In an independent test, parts of two pictures survived 16 edits almost unchanged with an optional setting on. With it off, both showed visible noise by the eighth edit.\"",
+    "why": "The output price alone omits the input charge for an edit. The test provides a more specific comparison than a general claim about stability.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "98.95% of the pixels in the face area stayed identical"
+      },
+      {
+        "source": 4,
+        "quote": "Blocky noise and false colours are easy to see by the eighth edit."
+      },
+      {
+        "source": 2,
+        "quote": "Input and output images are billed separately."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 22,
+    "old": "In a three-sprite alpha check, AI Game Dev found Qwen-Image-3.5 painted an empty glass bottle opaque blue and left 38 to 44 percent of pixels with alpha values between 1 and 8 out of 255.[^4]",
+    "new": "In a three-sprite transparency test, AI Game Dev found that Qwen-Image-3.5 painted the empty half of a glass bottle opaque blue and left 38 to 44 percent of pixels in the files with alpha values between 1 and 8 out of 255.[^4]",
+    "why": "Only the empty half of the bottle was supposed to be see-through. The percentages describe the files as a whole.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "painted the empty half in solid light blue, fully opaque"
+      },
+      {
+        "source": 4,
+        "quote": "38 to 44% of all pixels are almost invisible"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 28,
+    "old": "On Artificial Analysis’s single-edit leaderboard on release day, it ranked fifth with a 1,197 Elo score.[^4]",
+    "new": "AI Game Dev reported that Qwen-Image-3.5 ranked fifth on Artificial Analysis’s image editing leaderboard on December 30, 2026, with an Elo score of 1,197.[^4]",
+    "why": "Identify the source of the launch-day snapshot and give the date so readers can distinguish it from a live ranking.",
+    "support": [
+      {
+        "source": 4,
+        "quote": "the image editing leaderboard at Artificial Analysis had it in fifth place on release day, with an Elo of 1197"
+      },
+      {
+        "source": 1,
+        "quote": "2026/12/30"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 30,
+    "old": "Because each edit passes the prior image back as an input, one 1K edit costs $0.02, or $2 for 100 edits, versus $4.30 on Qwen-Image-3.0-Pro and roughly $0.034 per 1K image on Google’s Nano Banana 3.[^3][^5]",
+    "new": "With one input and one 1K output per edit, the total comes to $0.02 per round, or $2 for 100 edits, compared with $4.30 for the same sequence on Qwen-Image-3.0-Pro.[^2][^3][^5]",
+    "why": "The original comparison mixed a full edit on Qwen with output alone on Google. Compare the same inputs and outputs, then give output prices separately.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The cost of editing is the sum of one input image and one output image."
+      },
+      {
+        "source": 5,
+        "quote": "A chain of 100 edits at 1K costs $2 (100 × $0.02) instead of $4.30 with the previous model"
+      },
+      {
+        "source": 3,
+        "quote": "Google charges about $0.034 for a 1K image from Nano Banana 3"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "reviser",
+    "model": "OpenAI GPT-6.3 Astra",
+    "kind": "fact",
+    "line": 31,
+    "old": "For self-hosting, Neurohive noted that developers only have Qwen-Image-2.1, whose open weights are restricted to research and evaluation.[^5]",
+    "new": "Neurohive points to Qwen-Image-2.1 as a self-hosted alternative whose license covers research and evaluation, with a separate license required for commercial use.[^5][^8]",
+    "why": "The source identifies one alternative without ruling out others. The license specifies a route for commercial use.",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Qwen-Image-2.1 remains the option for self-hosting"
+      },
+      {
+        "source": 8,
+        "quote": "without obtaining a separate commercial license from us"
+      }
+    ]
+  }
+]

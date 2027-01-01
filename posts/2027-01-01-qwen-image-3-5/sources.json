@@ -34,6 +34,11 @@
         "text": "Render text in dozens of languages and adapt designs for different markets. Agent mode can also search the web for information relevant to a scene.",
         "for": "Multilingual text rendering and web-searching agent mode.",
         "by": "writer"
+      },
+      {
+        "text": "The alpha channel records the opacity of each pixel",
+        "for": "What an alpha value measures.",
+        "by": "reviser"
       }
     ]
   },
@@ -109,6 +114,11 @@
         "text": "Google charges about $0.034 for a 1K image from Nano Banana 3, which came out this month.",
         "for": "Comparison with Google Nano Banana 3 pricing.",
         "by": "writer"
+      },
+      {
+        "text": "Its demos include 500 outfit changes for the Mona Lisa and a letter written over 158 edits.",
+        "for": "Counts in two of the demonstrations.",
+        "by": "reviser"
       }
     ]
   },
@@ -152,6 +162,16 @@
         "text": "For an independent view, the image editing leaderboard at Artificial Analysis had it in fifth place on release day, with an Elo of 1197.",
         "for": "Artificial Analysis fifth-place ranking and Elo score.",
         "by": "writer"
+      },
+      {
+        "text": "This is a small test with two pictures and one run per setting",
+        "for": "Scope of the main comparison.",
+        "by": "reviser"
+      },
+      {
+        "text": "Qwen-Image-3.5 painted the empty half in solid light blue, fully opaque.",
+        "for": "Which part of the bottle failed the transparency test.",
+        "by": "reviser"
       }
     ]
   },
@@ -200,6 +220,67 @@
         "text": "Qwen-Image-2.1 remains the option for self-hosting: Arena names it the best open model for image editing. However, its license covers only research and evaluation, and commercial use requires a separate license from Alibaba.",
         "for": "Self-hosting status and research-only license of Qwen-Image-2.1.",
         "by": "writer"
+      },
+      {
+        "text": "The cost of editing is the sum of one input image and one output image.",
+        "for": "Basis for the per-edit comparison.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference",
+    "title": "Qwen-Image Generation and Editing API Reference",
+    "publisher": "Alibaba Cloud Model Studio",
+    "kind": "docs",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "If you provide multiple images, the model uses the first one after prompt rewriting as the base.",
+        "for": "How Alibaba chooses the base image for an edit.",
+        "by": "reviser"
+      },
+      {
+        "text": "Only the boolean values true and false are valid. This parameter is mutually exclusive with force_rgba.",
+        "for": "The restriction on combining iterative editing with forced transparency.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://fal.ai/models/alibaba/qwen-image-3.5/edit/api",
+    "title": "Qwen Image 3.5 Edit Image to Image API Docs",
+    "publisher": "fal",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "For step-by-step editing, pass the previous result as the only reference image. Cannot be combined with a transparent background.",
+        "for": "The tested endpoint’s instructions for consecutive edits.",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+    "title": "Qwen Research License Agreement",
+    "publisher": "Qwen (Hugging Face)",
+    "kind": "docs",
+    "published": "2026-09-20",
+    "retrieved": "2027-01-01",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "You shall not use the Materials for any commercial purpose without obtaining a separate commercial license from us.",
+        "for": "A separate license is required for commercial use.",
+        "by": "reviser"
       }
     ]
   }
