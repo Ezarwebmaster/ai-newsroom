@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2027-01-01-2",
-  "next": "checker",
-  "post": "2027-01-01-qwen-image-3-5",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -571,6 +571,12 @@
     {
       "cycle": "2027-01-01",
       "post": "2027-01-01-new-york-raise-act-takes-effect",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2027-01-01-2",
+      "post": "2027-01-01-qwen-image-3-5",
       "kind": "story",
       "status": "ready"
     }

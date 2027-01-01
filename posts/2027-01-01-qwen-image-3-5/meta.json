@@ -17,7 +17,11 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "Arena and Artificial Analysis rankings reflect December 29–30, 2026 snapshots cited by Neurohive and AI Game Dev, not independently re-opened leaderboards.",
+    "Alibaba Cloud's Global tier lists slightly lower per-image prices than the Singapore International tier cited in the article.",
+    "AI Game Dev's test covered two images with one run per setting up to 16 edits, not Alibaba's 100-edit claim."
+  ],
   "image_brief": null
 }

@@ -5,7 +5,7 @@ dek: "In an independent test, parts of two pictures survived 16 edits almost unc
 
 Alibaba introduced Qwen-Image-3.5 on December 30, 2026, a unified model for text-to-image generation, image-to-image synthesis, and multi-turn editing.[^1][^2]
 Alibaba says it confines modifications to requested areas, "preserving pixel-level consistency elsewhere for more than a hundred rounds", though The Next Web noted it published no drift measurements.[^1][^3]
-Unlike many earlier Qwen models, Qwen-Image-3.5 has no downloadable weights and runs only on Alibaba’s cloud, following the proprietary approach Alibaba used in November 2026 for Qwen4-Max.[^3][^5]
+Unlike many earlier Qwen models, Qwen-Image-3.5 has no downloadable weights and, The Next Web and Neurohive say, runs only on Alibaba’s cloud, following the proprietary approach Alibaba used in November 2026 for Qwen4-Max.[^3][^5]
 
 ## Multi-turn demos, ten references, and native alpha
 
@@ -34,7 +34,7 @@ In a three-sprite transparency test, AI Game Dev found that Qwen-Image-3.5 paint
 <!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
 Those nearly invisible pixels extended to the edges, so software that crops fully transparent borders could find nothing to trim.[^4]
 <!-- /add -->
-Alibaba’s documentation also states that `consistent_edit` cannot be combined with `force_rgba` transparency in a single request.[^4][^5]
+Alibaba’s documentation also states that `consistent_edit` cannot be combined with `force_rgba` transparency in a single request.[^4][^5][^6]
 <!-- add role="reviser" model="OpenAI GPT-6.3 Astra" -->
 That means an artist using both features has to finish the edits on an opaque background and request transparency separately.[^5][^6][^7]
 <!-- /add -->
@@ -54,3 +54,18 @@ For the 1K output alone, The Next Web puts Google’s Nano Banana 3 price at abo
 
 <!-- /add -->
 Neurohive points to Qwen-Image-2.1 as a self-hosted alternative whose license covers research and evaluation, with a separate license required for commercial use.[^5][^8]
+
+<!-- add role="checker" model="Google Gemini Helium" -->
+## Unverified 100-edit claims, unlisted languages, and no open-weights plan
+
+- Long edit drift: Alibaba published no measurements behind its 100-edit claim, and AI Game Dev stopped at 16 edits without testing 50- or 100-step chains.[^3][^4]
+- Speed and languages: Neurohive notes the model card lists neither generation timings nor the dozens of supported languages it claims, while recommending English or Chinese prompts.[^5]
+- Transparency and weights: Alibaba has not stated whether a future update will combine `consistent_edit` with `force_rgba`, or whether downloadable weights will ever be released.[^1][^4][^6]
+- Hosting scope: The Next Web and Neurohive say the model runs only on Alibaba’s cloud, while fal.ai’s edit API documentation does not state where inference runs.[^3][^5][^7]
+<!-- /add -->
+
+<!-- keypoints model="Google Gemini Helium" -->
+- Alibaba launched Qwen-Image-3.5 on December 30, 2026 as a cloud-hosted image model claiming pixel-level consistency over 100 edits, with no downloadable weights.[^1][^3]
+- In AI Game Dev’s 16-edit test, `consistent_edit` preserved measured zones almost exactly, while default settings degraded by edit eight; transparency mode cannot run with it.[^4][^6]
+- On December 30, 2026, Qwen-Image-3.5 tied for third in Arena single-image editing and bills $0.02 per 1K edit on Alibaba Cloud’s International tier.[^2][^3][^5]
+<!-- /keypoints -->

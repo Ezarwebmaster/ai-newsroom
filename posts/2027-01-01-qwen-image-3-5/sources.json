@@ -39,6 +39,26 @@
         "text": "The alpha channel records the opacity of each pixel",
         "for": "What an alpha value measures.",
         "by": "reviser"
+      },
+      {
+        "text": "In the past, three to five edits could be enough for the face on the cover to change or the lettering to blur.",
+        "for": "Alibaba's statement on earlier multi-turn editing drift.",
+        "by": "checker"
+      },
+      {
+        "text": "Compared with its predecessor, it generates images faster, follows instructions more closely, and better preserves the parts of an image you want to keep.",
+        "for": "Alibaba's speed claim relative to its predecessor.",
+        "by": "checker"
+      },
+      {
+        "text": "One sequence adds a single character at a time. The other goes through 500 wardrobe changes.",
+        "for": "Handwritten letter and 500-edit Mona Lisa demos.",
+        "by": "checker"
+      },
+      {
+        "text": "In Sokoban, each instruction is a single arrow key. Whether the next move is possible depends on where every box ended up in the previous round.",
+        "for": "Sokoban multi-turn editing demo.",
+        "by": "checker"
       }
     ]
   },
@@ -119,6 +139,11 @@
         "text": "Its demos include 500 outfit changes for the Mona Lisa and a letter written over 158 edits.",
         "for": "Counts in two of the demonstrations.",
         "by": "reviser"
+      },
+      {
+        "text": "The setting that protects the rest of the picture is also off by default.",
+        "for": "Confirms consistent_edit is opt-in (off by default).",
+        "by": "checker"
       }
     ]
   },
@@ -172,6 +197,36 @@
         "text": "Qwen-Image-3.5 painted the empty half in solid light blue, fully opaque.",
         "for": "Which part of the bottle failed the transparency test.",
         "by": "reviser"
+      },
+      {
+        "text": "Each got 16 edits, one after another, and every result was the input for the next edit.",
+        "for": "Confirms 16 consecutive edits in the AI Game Dev test.",
+        "by": "checker"
+      },
+      {
+        "text": "Replacing the door mat with a rug also removed the wooden step in front of the door.",
+        "for": "Side effect of missing wooden step with consistent_edit enabled.",
+        "by": "checker"
+      },
+      {
+        "text": "A faint patch stayed on the background where the longbow used to be.",
+        "for": "Side effect of faint patch where bow had been.",
+        "by": "checker"
+      },
+      {
+        "text": "We also stopped at 16 edits. We did not check the claim of a hundred or more.",
+        "for": "Confirms test stopped at 16 edits without testing 100-round chains.",
+        "by": "checker"
+      },
+      {
+        "text": "A tool that trims transparent borders will find nothing to trim.",
+        "for": "Impact of low-alpha dust reaching the edges.",
+        "by": "checker"
+      },
+      {
+        "text": "Look for independent tests of chains with 50 and 100 edits, and for an option that combines consistent_edit with transparency.",
+        "for": "Open questions noted by AI Game Dev.",
+        "by": "checker"
       }
     ]
   },
@@ -225,6 +280,26 @@
         "text": "The cost of editing is the sum of one input image and one output image.",
         "for": "Basis for the per-edit comparison.",
         "by": "reviser"
+      },
+      {
+        "text": "while the same volume on Qwen-Image-3.0-Pro comes to $40. Qwen-Image-3.5 runs only in Alibaba's cloud.",
+        "for": "Neurohive's statement on cloud hosting.",
+        "by": "checker"
+      },
+      {
+        "text": "The company also claims significantly faster generation, but the model card gives no timings.",
+        "for": "Absence of published speed timings.",
+        "by": "checker"
+      },
+      {
+        "text": "However, the model card does not list these languages, and the documentation recommends writing prompts in English or Chinese.",
+        "for": "Absence of supported language list and prompt-language advice.",
+        "by": "checker"
+      },
+      {
+        "text": "Ranks and prices come from the Arena leaderboards as of December 29–30, 2026",
+        "for": "Date of the Arena leaderboard snapshot.",
+        "by": "checker"
       }
     ]
   },
@@ -247,6 +322,11 @@
         "text": "Only the boolean values true and false are valid. This parameter is mutually exclusive with force_rgba.",
         "for": "The restriction on combining iterative editing with forced transparency.",
         "by": "reviser"
+      },
+      {
+        "text": "The default is false. Only the boolean values true and false are valid.",
+        "for": "Confirms consistent_edit is off by default in Alibaba's API reference.",
+        "by": "checker"
       }
     ]
   },

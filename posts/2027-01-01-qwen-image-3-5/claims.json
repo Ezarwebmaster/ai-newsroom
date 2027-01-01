@@ -1,0 +1,485 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "Alibaba released Qwen-Image-3.5 as a hosted model claiming 100-step edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing."
+      },
+      {
+        "source": 1,
+        "quote": "preserving pixel-level consistency elsewhere for more than a hundred rounds"
+      },
+      {
+        "source": 3,
+        "quote": "this one cannot be downloaded and runs only on Alibaba’s cloud."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "In AI Game Dev's 16-edit test, measured areas stayed almost unchanged with consistent_edit on and showed visible noise by edit eight with it off.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "no pixel of the shelf and the lion changed in 16 edits. On the ranger, 98.95% of the pixels in the face area stayed identical."
+      },
+      {
+        "source": 4,
+        "quote": "Blocky noise and false colours are easy to see by the eighth edit."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "Alibaba introduced Qwen-Image-3.5 on December 30, 2026 for text-to-image, image-to-image, and editing.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "2026/12/30"
+      },
+      {
+        "source": 1,
+        "quote": "Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing."
+      },
+      {
+        "source": 2,
+        "quote": "Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "Alibaba claims pixel-level consistency for more than 100 rounds, with no published drift measurements.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "preserving pixel-level consistency elsewhere for more than a hundred rounds"
+      },
+      {
+        "source": 3,
+        "quote": "Alibaba has published no measurements to back the 100-edit claim"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "No downloadable weights; The Next Web and Neurohive say it runs only on Alibaba's cloud, matching Qwen4-Max in November 2026.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Unlike many Qwen models, this one cannot be downloaded and runs only on Alibaba’s cloud. The company made the same choice in November with Qwen4-Max, its flagship model, which launched without open weights."
+      },
+      {
+        "source": 5,
+        "quote": "Qwen-Image-3.5 runs only in Alibaba's cloud."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "Alibaba said earlier edits could alter faces or text after three to five edits, and showed demos of 500, 158, and 42 edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "In the past, three to five edits could be enough for the face on the cover to change or the lettering to blur."
+      },
+      {
+        "source": 1,
+        "quote": "The other goes through 500 wardrobe changes."
+      },
+      {
+        "source": 3,
+        "quote": "Its demos include 500 outfit changes for the Mona Lisa and a letter written over 158 edits."
+      },
+      {
+        "source": 1,
+        "quote": "In Sokoban, each instruction is a single arrow key."
+      }
+    ],
+    "note": "The exact 'Sokoban · 42 edits' label was verified on the rendered qwen.ai page; it is shorter than the 8-word quotation minimum."
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "Accepts up to 10 reference images per request, with region selection, masking, brush annotations, and four-channel RGBA output.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Qwen-Image-3.5 accepts up to 10 reference images in one request"
+      },
+      {
+        "source": 2,
+        "quote": "region selection, masking, and brush annotations."
+      },
+      {
+        "source": 2,
+        "quote": "Four-channel RGBA output with an alpha channel"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "line": 18,
+    "claim": "Alibaba says Qwen-Image-3.5 is faster than its predecessor, renders dozens of languages, and uses web-searching agent mode, with no published timing figures.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Compared with its predecessor, it generates images faster"
+      },
+      {
+        "source": 1,
+        "quote": "Render text in dozens of languages and adapt designs for different markets. Agent mode can also search the web for information relevant to a scene."
+      },
+      {
+        "source": 5,
+        "quote": "The company also claims significantly faster generation, but the model card gives no timings."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 22,
+    "claim": "On December 30, 2026, AI Game Dev tested Qwen-Image-3.5 via fal.ai across 16 consecutive 1K edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "December 30, 2026"
+      },
+      {
+        "source": 4,
+        "quote": "We called it directly through fal.ai for this test."
+      },
+      {
+        "source": 4,
+        "quote": "Each got 16 edits, one after another, and every result was the input for the next edit."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "line": 26,
+    "claim": "With opt-in consistent_edit on, 100% of measured shelf/lion pixels and 98.95% of ranger face pixels stayed identical after 16 edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "The setting that protects the rest of the picture is also off by default."
+      },
+      {
+        "source": 4,
+        "quote": "Qwen-Image-3.5 with consistent_edit: no pixel of the shelf and the lion changed in 16 edits. On the ranger, 98.95% of the pixels in the face area stayed identical."
+      },
+      {
+        "source": 6,
+        "quote": "The default is false."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "line": 27,
+    "claim": "By default, both images showed visible noise by edit eight and average color drift of 37.2 (room) and 35.0 (ranger) on a 0-to-255 scale.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Qwen-Image-3.5 by default: the average colour drift reached 37.2 on the room and 35.0 on the ranger, on a scale of 0 to 255. Blocky noise and false colours are easy to see by the eighth edit."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "line": 28,
+    "claim": "With consistent_edit on, side effects included a missing wooden step and faint bow patch; testing stopped at 16 edits.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Replacing the door mat with a rug also removed the wooden step in front of the door."
+      },
+      {
+        "source": 4,
+        "quote": "A faint patch stayed on the background where the longbow used to be."
+      },
+      {
+        "source": 4,
+        "quote": "We also stopped at 16 edits. We did not check the claim of a hundred or more."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 33,
+    "claim": "In a three-sprite test, Qwen-Image-3.5 painted the empty half of a glass bottle opaque blue and left 38 to 44% of pixels at alpha 1 to 8 out of 255.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "Qwen-Image-3.5 painted the empty half in solid light blue, fully opaque."
+      },
+      {
+        "source": 4,
+        "quote": "In the Qwen files, 38 to 44% of all pixels are almost invisible, with an alpha of 1 to 8 out of 255, and they reach the edges of the frame."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "line": 37,
+    "claim": "Alibaba's documentation states consistent_edit cannot be combined with force_rgba in one request.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Precise editing mode and transparent backgrounds do not work together in one request."
+      },
+      {
+        "source": 6,
+        "quote": "This parameter is mutually exclusive with force_rgba."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 44,
+    "claim": "Arena rankings reported on December 30, 2026: tied third of 68 in single-image editing (1,481, matching GPT-Image-2.6 Sunburst), fourth of 53 in multi-image, eighth of 91 in text-to-image.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Single-image editing. Third place among 68 models (1481 points). It is tied with GPT-Image-2.6 Sunburst"
+      },
+      {
+        "source": 5,
+        "quote": "Multi-image editing. Fourth place among 53 models (1476 points)."
+      },
+      {
+        "source": 5,
+        "quote": "Text-to-image generation. Eighth place among 91 models (1338 points)."
+      },
+      {
+        "source": 5,
+        "quote": "Ranks and prices come from the Arena leaderboards as of December 29–30, 2026"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 45,
+    "claim": "AI Game Dev reported Qwen-Image-3.5 ranked fifth on Artificial Analysis's image editing leaderboard on December 30, 2026 with Elo 1,197.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "2026/12/30"
+      },
+      {
+        "source": 4,
+        "quote": "For an independent view, the image editing leaderboard at Artificial Analysis had it in fifth place on release day, with an Elo of 1197."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 50,
+    "claim": "International tier bills $0.008 input, $0.012 per 1K output, $0.024 per 2K output, capped at 60 RPM and 10 concurrent async tasks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Deployment scope: International Output image resolution Input price Output price 1K $0.008/image $0.012/image 2K $0.024/image"
+      },
+      {
+        "source": 2,
+        "quote": "Deployment scope: International Parameter Value Requests per minute (RPM) 60 Concurrent asynchronous tasks 10"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 51,
+    "claim": "One input plus one 1K output totals $0.02 per edit, or $2 for 100 edits, versus $4.30 on Qwen-Image-3.0-Pro.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "1K $0.008/image $0.012/image"
+      },
+      {
+        "source": 5,
+        "quote": "A chain of 100 edits at 1K costs $2 (100 × $0.02) instead of $4.30 with the previous model (100 × $0.043)."
+      },
+      {
+        "source": 5,
+        "quote": "The cost of editing is the sum of one input image and one output image."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "line": 53,
+    "claim": "For 1K output alone, The Next Web puts Google's Nano Banana 3 at about $0.034 versus Alibaba's $0.012.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "1K $0.008/image $0.012/image"
+      },
+      {
+        "source": 3,
+        "quote": "Google charges about $0.034 for a 1K image from Nano Banana 3"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 56,
+    "claim": "Qwen-Image-2.1 is a self-hosted research/evaluation alternative requiring a separate license for commercial use.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "Qwen-Image-2.1 remains the option for self-hosting: Arena names it the best open model for image editing. However, its license covers only research and evaluation, and commercial use requires a separate license from Alibaba."
+      },
+      {
+        "source": 8,
+        "quote": "You shall not use the Materials for any commercial purpose without obtaining a separate commercial license from us."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "line": 61,
+    "claim": "No published Alibaba drift measurements behind 100-edit claim; AI Game Dev stopped at 16 edits without testing 50- or 100-step chains.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Alibaba has published no measurements to back the 100-edit claim"
+      },
+      {
+        "source": 4,
+        "quote": "We also stopped at 16 edits. We did not check the claim of a hundred or more."
+      },
+      {
+        "source": 4,
+        "quote": "Look for independent tests of chains with 50 and 100 edits"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 62,
+    "claim": "Model card gives no generation timings and does not list the dozens of claimed languages, while recommending English or Chinese prompts.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "The company also claims significantly faster generation, but the model card gives no timings."
+      },
+      {
+        "source": 5,
+        "quote": "However, the model card does not list these languages, and the documentation recommends writing prompts in English or Chinese."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 63,
+    "claim": "Alibaba has not stated whether a future update will combine consistent_edit with force_rgba or release downloadable weights.",
+    "status": "absence",
+    "note": "Read qwen.ai launch post, Alibaba Cloud model page, API reference, and press reports; none announce plans to combine both parameters or release weights."
+  },
+  {
+    "id": 24,
+    "line": 64,
+    "claim": "The Next Web and Neurohive say it runs only on Alibaba's cloud; fal.ai's edit API docs do not state where inference runs.",
+    "status": "absence",
+    "note": "Read the full fal.ai edit API documentation; it labels the model a Partner endpoint but does not state where inference executes."
+  },
+  {
+    "id": 25,
+    "line": 68,
+    "claim": "Key point 1: Launched December 30, 2026 as a cloud-hosted model claiming pixel-level consistency over 100 edits, no downloadable weights.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "2026/12/30"
+      },
+      {
+        "source": 1,
+        "quote": "preserving pixel-level consistency elsewhere for more than a hundred rounds"
+      },
+      {
+        "source": 3,
+        "quote": "this one cannot be downloaded and runs only on Alibaba’s cloud."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 69,
+    "claim": "Key point 2: In 16-edit test, consistent_edit preserved measured zones almost exactly while default degraded by edit eight; transparency mode cannot run with it.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "no pixel of the shelf and the lion changed in 16 edits. On the ranger, 98.95% of the pixels in the face area stayed identical."
+      },
+      {
+        "source": 4,
+        "quote": "Blocky noise and false colours are easy to see by the eighth edit."
+      },
+      {
+        "source": 6,
+        "quote": "This parameter is mutually exclusive with force_rgba."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 70,
+    "claim": "Key point 3: On December 30, 2026, tied for third in Arena single-image editing and bills $0.02 per 1K edit on International tier.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Deployment scope: International Output image resolution Input price Output price 1K $0.008/image $0.012/image"
+      },
+      {
+        "source": 5,
+        "quote": "Ranks and prices come from the Arena leaderboards as of December 29–30, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "Single-image editing. Third place among 68 models (1481 points)."
+      },
+      {
+        "source": 5,
+        "quote": "The cost of editing is the sum of one input image and one output image."
+      },
+      {
+        "source": 5,
+        "quote": "A chain of 100 edits at 1K costs $2 (100 × $0.02)"
+      }
+    ]
+  }
+]

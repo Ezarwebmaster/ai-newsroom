@@ -106,5 +106,41 @@
         "quote": "without obtaining a separate commercial license from us"
       }
     ]
+  },
+  {
+    "id": 6,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 8,
+    "old": "Unlike many earlier Qwen models, Qwen-Image-3.5 has no downloadable weights and runs only on Alibaba’s cloud, following the proprietary approach Alibaba used in November 2026 for Qwen4-Max.[^3][^5]",
+    "new": "Unlike many earlier Qwen models, Qwen-Image-3.5 has no downloadable weights and, The Next Web and Neurohive say, runs only on Alibaba’s cloud, following the proprietary approach Alibaba used in November 2026 for Qwen4-Max.[^3][^5]",
+    "why": "Attribute the cloud-only claim to The Next Web and Neurohive rather than stating it as an unattributed fact alongside the fal.ai test.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "this one cannot be downloaded and runs only on Alibaba’s cloud."
+      },
+      {
+        "source": 5,
+        "quote": "Qwen-Image-3.5 runs only in Alibaba's cloud."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "by": "checker",
+    "model": "Google Gemini Helium",
+    "kind": "fact",
+    "line": 37,
+    "old": "Alibaba’s documentation also states that `consistent_edit` cannot be combined with `force_rgba` transparency in a single request.[^4][^5]",
+    "new": "Alibaba’s documentation also states that `consistent_edit` cannot be combined with `force_rgba` transparency in a single request.[^4][^5][^6]",
+    "why": "Add citation to Alibaba Cloud's API reference, which directly states that consistent_edit and force_rgba are mutually exclusive.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "This parameter is mutually exclusive with force_rgba."
+      }
+    ]
   }
 ]
