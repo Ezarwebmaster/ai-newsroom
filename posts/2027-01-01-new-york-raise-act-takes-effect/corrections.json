@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 2,
+    "old": "title: \"New York lists six registered AI developers as its RAISE Act takes effect\"",
+    "new": "title: \"New York lists six large AI developers as its RAISE Act takes effect\"",
+    "why": "The Department of Financial Services lists six large frontier developers that have filed disclosure statements; none is described as registered yet, since registration is due by January 1, 2027.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are:"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "by": "reviser",
+    "model": "Anthropic Claude Haiku 5.5",
+    "kind": "fact",
+    "line": 6,
+    "old": "New York’s Department of Financial Services listed six registered AI developers as the state’s Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027.[^1][^2][^3]",
+    "new": "New York’s Department of Financial Services listed six large AI developers as the state’s Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027.[^1][^2][^3]",
+    "why": "Same correction as the title: the list is of filed disclosure statements, not of registered developers.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "The large frontier developers who have filed disclosure statements are:"
+      }
+    ]
+  }
+]

@@ -1,12 +1,19 @@
 ---
-title: "New York lists six registered AI developers as its RAISE Act takes effect"
+title: "New York lists six large AI developers as its RAISE Act takes effect"
 dek: "All covered frontier developers have 72 hours to report critical safety incidents. Large developers must also register with the state, publish safety plans and follow them."
 ---
 
-New York’s Department of Financial Services listed six registered AI developers as the state’s Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027.[^1][^2][^3]
+New York’s Department of Financial Services listed six large AI developers as the state’s Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027.[^1][^2][^3]
 The state received disclosure statements from Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence.[^2]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Gov. Kathy Hochul signed the law on December 19, 2025, saying it “builds on California’s recently adopted framework, creating a unified benchmark among the country’s leading tech states.”[^11]
+IAPP reported that the final text dials back developer requirements compared with the version the legislature passed in the summer of 2025.[^11]
+<!-- /add -->
 
 “Four of the big six are registered, and the other two are in the process,” Jackie Bray, New York’s director of state operations, told NY1 in an interview published on December 30, 2026.[^5]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+The governor’s office declined to publish the full list before January 1, but a spokeswoman confirmed that Anthropic had already agreed to comply.[^5]
+<!-- /add -->
 
 ## When the 72 hours start
 
@@ -22,7 +29,14 @@ A model that deceives its developer to bypass monitoring can trigger a report ev
 The behavior must demonstrate a material increase in catastrophic risk and occur outside a test designed to provoke it.[^6]
 
 Members of the public can report suspected incidents through the same portal.[^2]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+Frontier developers and the public can report critical safety incidents starting January 1, 2027.[^3]
+DIGIT, the office that oversees the law, will publish its first annual report on January 2, 2028.[^3]
+<!-- /add -->
 New York University computer science professor Julia Stoyanovich told Gothamist she supports the law but wants companies to report near misses so researchers can identify risks earlier.[^10]
+<!-- add role="reviser" model="Anthropic Claude Haiku 5.5" -->
+She added that the law does not provide independent oversight of the companies.[^10]
+<!-- /add -->
 
 ## How fine-tuning can bring a model under the law
 
