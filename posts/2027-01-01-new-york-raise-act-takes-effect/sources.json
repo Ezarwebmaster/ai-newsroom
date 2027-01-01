@@ -1,0 +1,309 @@
+[
+  {
+    "id": 1,
+    "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Text=Y",
+    "title": "S08828 — Responsible AI Safety and Education (RAISE) Act amendments",
+    "publisher": "New York State Assembly",
+    "kind": "primary",
+    "published": "2026-01-08",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "January 1, 2027.",
+        "for": "Effective date in section 3.",
+        "by": "writer",
+        "type": "date"
+      },
+      {
+        "text": "decision to deploy a frontier model or use it extensively internally;",
+        "for": "How risk assessments inform deployment and extensive internal use.",
+        "by": "writer"
+      },
+      {
+        "text": "or fails to comply with its own frontier AI framework.",
+        "for": "Failure to follow the published framework can trigger enforcement.",
+        "by": "writer"
+      },
+      {
+        "text": "seventy-two hours of the frontier developer learning facts sufficient to",
+        "for": "Facts available to a developer can trigger the reporting period.",
+        "by": "writer"
+      },
+      {
+        "text": "poses an imminent risk of death or serious physical injury",
+        "for": "The threshold for an urgent notice.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.dfs.ny.gov/digit/public-reporting",
+    "title": "AI Safety and Public Reporting",
+    "publisher": "New York State Department of Financial Services",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The large frontier developers who have filed disclosure statements are: Anthropic PBC Google LLC Meta Platforms, Inc. Microsoft Corporation OpenAI OpCo, LLC SpaceX Super Intelligence LLC",
+        "for": "The six entities the department lists as having filed disclosures.",
+        "by": "writer"
+      },
+      {
+        "text": "Members of the public can submit reports of suspected critical safety incidents through the RAISE Portal.",
+        "for": "Public access to incident reporting.",
+        "by": "writer"
+      },
+      {
+        "text": "These incidents are specifically defined under the RAISE Act and do not encompass all AI-related errors, malfunctions, or consumer complaints.",
+        "for": "Limits on which incidents qualify.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://www.dfs.ny.gov/digit",
+    "title": "Digital Safety and Technological Protections",
+    "publisher": "New York State Department of Financial Services",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Large frontier developers operating in New York must register by January 1, 2027.",
+        "for": "Registration deadline for large developers.",
+        "by": "writer"
+      },
+      {
+        "text": "All frontier developers will be required to report critical safety incidents and publish model transparency reports.",
+        "for": "Duties that apply regardless of revenue.",
+        "by": "writer"
+      },
+      {
+        "text": "DIGIT oversees implementation of the Responsible AI Safety and Education (RAISE) Act, which sets transparency, safety, and incident-reporting rules for frontier AI model developers operating in New York.",
+        "for": "DIGIT administers the law.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+    "title": "Information for Frontier Developers",
+    "publisher": "New York State Department of Financial Services",
+    "kind": "primary",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Report qualifying critical safety incidents to DIGIT through the RAISE Portal within 72 hours of a determination that a critical safety incident has occurred or learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+        "for": "Deadline and both triggers for reporting to the state.",
+        "by": "writer"
+      },
+      {
+        "text": "If a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer must disclose that incident within 24 hours to an appropriate authority, such as a law enforcement or public safety agency with jurisdiction.",
+        "for": "Separate urgent notification to an appropriate authority.",
+        "by": "writer"
+      },
+      {
+        "text": "Frontier developers may submit amended reports if additional relevant information becomes available following the initial report.",
+        "for": "Updates after an initial report.",
+        "by": "writer"
+      },
+      {
+        "text": "Pursuant to the RAISE Act, large frontier developers must maintain a current disclosure statement with DIGIT and pay applicable assessments to develop, deploy, or operate frontier models in New York.",
+        "for": "Registration and assessments for large developers.",
+        "by": "writer"
+      },
+      {
+        "text": "Large frontier developers must summarize for DIGIT their assessment of catastrophic risk resulting from internal use of their frontier models. These summaries must be submitted through the RAISE Portal within 30 days of the end of the calendar quarter.",
+        "for": "Quarterly reporting deadline for internal risk assessments.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://ny1.com/nyc/all-boroughs/politics/2027/12/30/new-laws-for-empire-state-to-look-out-for-in-2027",
+    "title": "New laws for New Yorkers to look out for in 2027",
+    "publisher": "Spectrum News NY1",
+    "kind": "press",
+    "published": "2026-12-30",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "“Four of the big six are registered, and the other two are in the process,\" New York's director of state operations, Jackie Bray, said in an interview with NY1.",
+        "for": "Registration progress as described by Jackie Bray to NY1.",
+        "by": "writer"
+      },
+      {
+        "text": "Dec. 30, 2026",
+        "for": "Interview publication date.",
+        "by": "writer",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+    "title": "General Business Law § 1420 — Definitions",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "\"Frontier model\" means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations.",
+        "for": "Training threshold and units.",
+        "by": "writer"
+      },
+      {
+        "text": "The quantity of computing power described in paragraph (a) of this subdivision shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.",
+        "for": "Subsequent training counts.",
+        "by": "writer"
+      },
+      {
+        "text": "\"Large frontier developer\" means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.",
+        "for": "Revenue, affiliates and measurement period.",
+        "by": "writer"
+      },
+      {
+        "text": "a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.",
+        "for": "Deceptive behavior that qualifies independently of injury.",
+        "by": "writer"
+      },
+      {
+        "text": "loss of control of a frontier model causing death or bodily injury; or",
+        "for": "Loss of control with physical harm.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences",
+    "title": "New York’s Frontier AI Law Gets a California Makeover – With Some Key Differences",
+    "publisher": "Cooley",
+    "kind": "other",
+    "published": "2026-04-01",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The RAISE Act is explicitly limited to frontier models “developed, deployed, or operating in whole or in part in New York state.”",
+        "for": "Scope in New York.",
+        "by": "writer"
+      },
+      {
+        "text": "For developers, the explicit inclusion of fine-tuning and reinforcement learning runs in the compute count means post-training modifications could push a model across the threshold even if the original pre-training run did not.",
+        "for": "How post-training can put a model over the threshold.",
+        "by": "writer"
+      },
+      {
+        "text": "The RAISE Act’s 72-hour baseline is significantly shorter than the TFAIA’s, which provides a longer baseline window of 15 days for critical safety incident reports.",
+        "for": "Comparison with California’s baseline reporting window.",
+        "by": "writer"
+      },
+      {
+        "text": "Before or concurrently with deploying a new frontier model or a substantially modified version of an existing one, frontier developers must publish a report disclosing the model’s release date, supported languages, output modalities, intended uses, and any restrictions on use.",
+        "for": "Timing and contents of model disclosures.",
+        "by": "writer"
+      },
+      {
+        "text": "Large frontier developers must additionally include summaries of catastrophic risk assessments and the extent of third-party evaluator involvement.",
+        "for": "Additional disclosures for large developers.",
+        "by": "writer"
+      },
+      {
+        "text": "The amended RAISE Act adds a requirement for large frontier developers to transmit summaries of catastrophic risk assessments from internal use of their frontier models to the regulator every three months or on another reasonable schedule agreed upon with the regulator.",
+        "for": "The regulator can agree to a different reporting schedule.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+    "title": "General Business Law § 1421 — Transparency requirements",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "A frontier developer that publishes the information described in paragraph (a) or (b) of this subdivision as part of a larger document, including a system card or model card, shall be deemed in compliance with the applicable paragraph.",
+        "for": "A model or system card can satisfy the publication requirement.",
+        "by": "writer"
+      },
+      {
+        "text": "A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer's frontier models",
+        "for": "The published safety framework binds the developer.",
+        "by": "writer"
+      },
+      {
+        "text": "cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties",
+        "for": "The plan must address security of model weights.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "url": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+    "title": "General Business Law § 1427 — Violations",
+    "publisher": "New York State Senate",
+    "kind": "primary",
+    "published": "2026-04-03",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation",
+        "for": "Enforcement authority, penalty caps and scope.",
+        "by": "writer"
+      },
+      {
+        "text": "fails to report an incident as required by section fourteen hundred twenty-two of this article, or fails to comply with its own frontier AI framework.",
+        "for": "Examples of violations.",
+        "by": "writer"
+      },
+      {
+        "text": "where a large frontier developer fails to publish or transmit a compliant document required to be published or transmitted under this article",
+        "for": "The penalty provision applies to large frontier developers.",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+    "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1",
+    "publisher": "Gothamist",
+    "kind": "press",
+    "published": "2026-12-26",
+    "retrieved": "2027-01-01",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Julia Stoyanovich, a professor of computer science and engineering at the NYU Tandon School of Engineering, said she supports the law",
+        "for": "The researcher’s affiliation and position.",
+        "by": "writer"
+      },
+      {
+        "text": "For us to actually understand what the risks are before they happen, we also need to know what some of the near misses are",
+        "for": "Why Stoyanovich wants broader reporting.",
+        "by": "writer"
+      }
+    ]
+  }
+]
