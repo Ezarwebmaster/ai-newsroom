@@ -1,0 +1,93 @@
+{
+  "cycle": "2027-01-01-2",
+  "model": "Anthropic Claude Opus 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Alibaba releases Qwen-Image-3.5, a hosted image model it says keeps details through 100+ edits",
+      "type": "model_launch",
+      "summary": "Alibaba's Qwen team released Qwen-Image-3.5 on December 30, 2026, one model for text-to-image, image-to-image and multi-turn editing. Alibaba says it preserves pixel-level consistency for more than 100 editing rounds, accepts up to 10 reference images and outputs transparent RGBA images. It is API-only through Model Studio, from $0.012 per 1K image; no open weights were announced.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "publisher": "Qwen (Alibaba)",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+          "publisher": "Alibaba Cloud Model Studio",
+          "published": "2026-12-30",
+          "kind": "docs"
+        },
+        {
+          "url": "https://www.arageek.com/en/alibaba-launches-qwen-image-3-5-an-image-model-built-to-survive-100-successive-edits",
+          "publisher": "Arageek",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model/",
+          "publisher": "Neurohive",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "India tells Lok Sabha sensitive government data must stay off unapproved AI platforms, names local models",
+      "type": "policy",
+      "summary": "In a written Lok Sabha answer dated December 30, 2026, MeitY said confidential or sensitive government information is not to be uploaded to unapproved external platforms, citing risks of foreign-hosted models. It said open-weight IndiaAI Mission models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and Gnani AI can be downloaded from AIKosh and hosted on government infrastructure.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/189/AU1508_N8QhxX.pdf?source=lsapps",
+          "publisher": "Lok Sabha (Ministry of Electronics and Information Technology answer)",
+          "published": "2026-12-30",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.businessworld.in/article/govt-bars-sensitive-data-on-unapproved-ai-platforms-backs-local-models-640671",
+          "publisher": "BusinessWorld",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.policyedge.in/p/government-lists-indian-ai-models-departments-can-host-for-official-document-work",
+          "publisher": "The Policy Edge",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Huawei expects record 2026 revenue above 1 trillion yuan and puts AI computing first for 2027",
+      "type": "company",
+      "summary": "In his New Year message, published December 30, 2026, rotating chairman Eric Xu said Huawei expects 2026 revenue above 1 trillion yuan, a record, with Atlas 950 products serving internet companies and model labs at scale. He said 2027 resources will go to AI factories, supply bottlenecks and computing infrastructure, and warned advanced chipmaking supplies will stay tight.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://www.huawei.com/en/special-release/new-year-message-2027",
+          "publisher": "Huawei",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.yicaiglobal.com/news/chinas-huawei-expects-record-revenue-of-over-usd149-billion-in-2026",
+          "publisher": "Yicai Global",
+          "published": "2026-12-30",
+          "kind": "press"
+        },
+        {
+          "url": "https://freemalaysiatoday.com/category/business/2026/12/30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+          "publisher": "Free Malaysia Today",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "contract": 1,
-  "cycle": "2027-01-01",
-  "next": "done",
+  "cycle": "2027-01-01-2",
+  "next": "editor",
   "post": null,
   "history": [
     {
