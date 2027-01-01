@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2027-01-01",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2027-01-01-new-york-raise-act-takes-effect",
   "history": [
     {
       "cycle": "2026-11-12",

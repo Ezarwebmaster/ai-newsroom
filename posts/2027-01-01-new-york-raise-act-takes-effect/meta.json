@@ -1,0 +1,20 @@
+{
+  "contract": 1,
+  "id": "2027-01-01-new-york-raise-act-takes-effect",
+  "cycle": "2027-01-01",
+  "kind": "story",
+  "type": "policy",
+  "category": "policy",
+  "tags": [
+    "regulation",
+    "safety"
+  ],
+  "primary_source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Text=Y",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}

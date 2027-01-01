@@ -1,0 +1,33 @@
+{
+  "cycle": "2027-01-01",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "picked": 1,
+  "why": "The bill text on the Assembly site sets the terms: a 72-hour incident clock, penalties of $1 million then $3 million, and a new office in the Department of Financial Services. It binds frontier developers from today, and several outlets reported it independently. No story in the last 14 days covers it. The company stories rest on one anonymous-source report.",
+  "trend": [
+    {
+      "url": "https://en.cryptonomist.ch/2026/12/31/new-york-ai-law/",
+      "publisher": "Cryptonomist",
+      "published": "2026-12-31"
+    },
+    {
+      "url": "https://i10x.ai/news/new-york-raise-act-frontier-ai-incident-reporting",
+      "publisher": "i10x",
+      "published": "2026-12-31"
+    },
+    {
+      "url": "https://blog.pebblous.ai/blog/new-york-raise-act-frontier-ai-registration/en/",
+      "publisher": "Pebblous",
+      "published": "2026-12-31"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Oracle's and Broadcom's filings show a $15.7 billion facility but name neither party nor the chips; the OpenAI link rests on The Information's unnamed sources."
+    },
+    {
+      "n": 3,
+      "why": "Hugging Face's model card gives the MIT license and the 2.44x to 3.27x speedups, but they are inclusionAI's own figures on a preview; no independent test yet."
+    }
+  ]
+}
