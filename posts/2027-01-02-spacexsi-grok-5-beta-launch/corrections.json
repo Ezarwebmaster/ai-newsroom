@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": 1,
+    "by": "reviser",
+    "model": "Google Gemini 4 Neon",
+    "kind": "style",
+    "line": 18,
+    "old": "Separately, evaluator Artificial Analysis reported on December 31 that Grok 5 high and max each scored 60 on its Intelligence Index, up 25 points from Grok 4.7 and in line with Gemini 4 Neon, behind the leading Anthropic and OpenAI models.[^3]",
+    "new": "Separately, evaluator Artificial Analysis reported on December 31, 2026 that Grok 5 high and max each scored 60 on its Intelligence Index, up 25 points from Grok 4.7 and in line with Gemini 4 Neon, behind the leading Anthropic and OpenAI models.[^3]",
+    "why": "Add the year to make the December 31 date absolute."
+  }
+]

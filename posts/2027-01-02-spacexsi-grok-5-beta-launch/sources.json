@@ -28,6 +28,21 @@
         "text": "Before the beta, Grok 5 went through safety testing—including by independent external evaluators for some high-risk domains—across areas such as biological risk, cybersecurity, child safety, and self-harm.",
         "for": "Safety testing",
         "by": "writer"
+      },
+      {
+        "text": "Each GB300 NVL72 rack is rated for 136 kilowatts of power.",
+        "for": "Rack power rating",
+        "by": "reviser"
+      },
+      {
+        "text": "During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.",
+        "for": "Rack power utilization",
+        "by": "reviser"
+      },
+      {
+        "text": "Together, our fleet serves 5x more tokens per GPU than with Grok 4.7.",
+        "for": "Inference throughput",
+        "by": "reviser"
       }
     ]
   },
@@ -50,6 +65,16 @@
         "text": "Long-context rates apply to all tokens in a request once its prompt reaches 256k tokens.",
         "for": "Long context rates",
         "by": "writer"
+      },
+      {
+        "text": "Reasoning effort: grok-5-beta supports \"low\", \"medium\" (default), \"high\", and \"max\".",
+        "for": "Reasoning effort levels",
+        "by": "reviser"
+      },
+      {
+        "text": "Batch sampling: grok-5-beta does not support batch sampling in one request; requests with n > 1 return a 400 error.",
+        "for": "Batch sampling limit",
+        "by": "reviser"
       }
     ]
   },
@@ -67,6 +92,21 @@
         "text": "Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)",
         "for": "Independent benchmark",
         "by": "writer"
+      },
+      {
+        "text": "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)",
+        "for": "Terminal benchmark gains",
+        "by": "reviser"
+      },
+      {
+        "text": "At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)",
+        "for": "Cost per task",
+        "by": "reviser"
+      },
+      {
+        "text": "Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%",
+        "for": "Hallucination rate",
+        "by": "reviser"
       }
     ]
   },
@@ -89,6 +129,104 @@
         "text": "The SpaceXSI announcement has more details than we usually get from a closed frontier lab:",
         "for": "Training disclosure",
         "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "url": "https://spacexsi.com/legal/terms-of-service",
+    "title": "Terms of Service - Consumer",
+    "publisher": "SpaceX Super Intelligence",
+    "kind": "primary",
+    "published": "2026-10-27",
+    "retrieved": "2027-01-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish",
+        "for": "Consumer prompt license",
+        "by": "reviser"
+      },
+      {
+        "text": "in any and all media or distribution methods now known or later developed, for any purpose, and to aggregate your User Content and derivative works thereof for any purpose",
+        "for": "For any purpose clause",
+        "by": "reviser"
+      },
+      {
+        "text": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.",
+        "for": "Consumer training opt-out",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "url": "https://spacexsi.com/legal/terms-of-service-enterprise",
+    "title": "Terms of Service - Enterprise",
+    "publisher": "SpaceX Super Intelligence",
+    "kind": "primary",
+    "published": "2026-10-27",
+    "retrieved": "2027-01-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "SpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems or to develop any new products, services, or features, subject to disclosures to Customer and Customer-controlled user settings.",
+        "for": "Enterprise no-training commitment",
+        "by": "reviser"
+      },
+      {
+        "text": "All User Content will be automatically and permanently deleted no later than 30 days after the end of the interaction or session in which it was submitted",
+        "for": "Enterprise 30-day deletion",
+        "by": "reviser"
+      },
+      {
+        "text": "SpaceXSI will delete all such User Content, including any transient storage or processing artifacts, upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response",
+        "for": "Zero Data Retention",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "url": "https://spacexsi.com/legal/acceptable-use-policy",
+    "title": "SpaceX Super Intelligence Acceptable Use Policy",
+    "publisher": "SpaceX Super Intelligence",
+    "kind": "primary",
+    "published": "2026-08-14",
+    "retrieved": "2027-01-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Using the Service or any Output to develop (or assist anyone in developing) machine learning models or any products or services that compete with SpaceXSI, whether directly or indirectly",
+        "for": "Competing models ban",
+        "by": "reviser"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "url": "https://www.trendingtopics.eu/grok-5-terms-of-service-prompts/",
+    "title": "Grok 5’s Fine Print: SpaceX Can Use Your Prompts Forever",
+    "publisher": "Trending Topics",
+    "kind": "press",
+    "published": "2027-01-02",
+    "retrieved": "2027-01-02",
+    "added_by": "reviser",
+    "quotes": [
+      {
+        "text": "Logged-in users can switch off AI training. Nothing in the terms says that this ends the license.",
+        "for": "Training toggle and license",
+        "by": "reviser"
+      },
+      {
+        "text": "SpaceXSI is now backing down on this point. It says users will be able to build their own AI models and products with Grok models. Distillation, which means harvesting Grok’s answers to train other models, remains banned.",
+        "for": "Competing-model reversal",
+        "by": "reviser"
+      },
+      {
+        "text": "The new terms are not online yet, and the announcement says nothing about the disputed license.",
+        "for": "Status of updated terms",
+        "by": "reviser"
       }
     ]
   }
