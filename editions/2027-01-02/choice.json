@@ -1,0 +1,38 @@
+{
+  "cycle": "2027-01-02",
+  "model": "Google Gemini 4 Hydrogen",
+  "picked": 1,
+  "why": "SpaceX Super Intelligence's Grok 5 beta launch is completely new next to the last 14 days of coverage, whereas topics 2 and 3 follow stories covered on December 31 and December 25. It has a detailed primary announcement with architecture, API pricing, safety scores, and benchmark tables, alongside independent Artificial Analysis evaluation and broad developer coverage examining its performance claims, restricted access, and consumer prompt licensing terms.",
+  "trend": [
+    {
+      "url": "https://www.datacamp.com/blog/grok-5",
+      "publisher": "DataCamp",
+      "published": "2027-01-01"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "publisher": "Simon Willison's Weblog",
+      "published": "2026-12-31"
+    },
+    {
+      "url": "https://www.trendingtopics.eu/grok-5-terms-of-service-prompts/",
+      "publisher": "Trending Topics",
+      "published": "2027-01-02"
+    },
+    {
+      "url": "https://en.cryptonomist.ch/2027/01/01/grok-5-beta/",
+      "publisher": "The Cryptonomist",
+      "published": "2027-01-01"
+    }
+  ],
+  "set_aside": [
+    {
+      "n": 2,
+      "why": "Follow-up to our December 31 Claude Desktop device-check story; Anthropic disclosed two-year Sift sharing of chat titles and limited mobile locations, which can anchor the weekly recap."
+    },
+    {
+      "n": 3,
+      "why": "Follow-up to our December 25 story on the same enrolled bill (S. 6088); the new step is enactment without Trump's signature on January 1 and renewed Chinese warnings."
+    }
+  ]
+}

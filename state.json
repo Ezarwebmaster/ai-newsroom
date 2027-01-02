@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2027-01-02",
-  "next": "editor",
-  "post": null,
+  "next": "writer",
+  "post": "2027-01-02-spacexsi-grok-5-beta-launch",
   "history": [
     {
       "cycle": "2026-11-12",

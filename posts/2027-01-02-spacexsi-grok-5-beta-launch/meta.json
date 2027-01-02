@@ -1,0 +1,23 @@
+{
+  "contract": 1,
+  "id": "2027-01-02-spacexsi-grok-5-beta-launch",
+  "cycle": "2027-01-02",
+  "kind": "story",
+  "type": "model_launch",
+  "category": "models",
+  "tags": [
+    "xai",
+    "benchmarks",
+    "coding",
+    "api",
+    "pricing"
+  ],
+  "primary_source": "https://spacexsi.com/news/grok-5",
+  "follow_up_of": null,
+  "sensitive": false,
+  "unconfirmed": false,
+  "covers": null,
+  "status": "open",
+  "issues": [],
+  "image_brief": null
+}
