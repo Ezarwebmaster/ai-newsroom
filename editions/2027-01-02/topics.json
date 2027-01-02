@@ -1,0 +1,75 @@
+{
+  "cycle": "2027-01-02",
+  "model": "Anthropic Claude Sonnet 5.5",
+  "topics": [
+    {
+      "n": 1,
+      "title": "SpaceX Super Intelligence launches Grok 5 in beta, with its own benchmark table placing it near the top",
+      "type": "model_launch",
+      "summary": "On December 31, 2026, SpaceX Super Intelligence introduced Grok 5 in beta, a model it describes as built for coding, engineering and knowledge work. Its announcement publishes benchmark scores against Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon, offers 50% off API pricing during the beta, and requires an application to join.",
+      "follow_up_of": null,
+      "sources": [
+        {
+          "url": "https://spacexsi.com/news/grok-5",
+          "publisher": "SpaceX Super Intelligence",
+          "published": "2026-12-31",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch",
+          "publisher": "The Verge",
+          "published": "2026-12-31",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Anthropic says it unintentionally sent Claude chat titles and some location data to fraud vendor Sift",
+      "type": "company",
+      "summary": "In a help-center notice updated on January 1, 2027, Anthropic said it unintentionally sent chat, project and artifact titles to Sift, a fraud-prevention vendor, and in limited cases mobile location data. It lists affected apps and periods, says full conversations were not shared, and says Sift is deleting the data.",
+      "follow_up_of": "2026-12-31-anthropic-claude-desktop-device-check",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "publisher": "Anthropic (Claude Help Center)",
+          "published": "2027-01-01",
+          "kind": "primary"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "publisher": "The Verge",
+          "published": "2027-01-01",
+          "kind": "press"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The U.S. chip export controls law takes effect without Trump's signature, and China warns of countermeasures",
+      "type": "policy",
+      "summary": "Reuters reported that the Export Controls Modernization Act of 2026 became law on January 1, 2027, after President Trump neither signed nor vetoed it. The law requires companies to track chips against smuggling and tightens limits on allies' exports of chipmaking equipment to China. Beijing says it will take countermeasures.",
+      "follow_up_of": "2026-12-25-trump-to-sign-chip-export-controls-bill",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+          "publisher": "U.S. Government Publishing Office (govinfo)",
+          "published": null,
+          "kind": "primary"
+        },
+        {
+          "url": "https://kelo.com/2027/01/01/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions/",
+          "publisher": "Reuters (via KELO)",
+          "published": "2027-01-01",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature",
+          "publisher": "Nakachi Eckhardt & Jacobson",
+          "published": "2026-12-30",
+          "kind": "press"
+        }
+      ]
+    }
+  ]
+}
