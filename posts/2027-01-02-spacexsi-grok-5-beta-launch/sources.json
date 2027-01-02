@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "url": "https://spacexsi.com/news/grok-5",
+    "title": "Introducing Grok 5",
+    "publisher": "SpaceX Super Intelligence",
+    "kind": "primary",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+        "for": "Launch",
+        "by": "writer"
+      },
+      {
+        "text": "During the beta, API pricing is 50% off and we have substantially higher usage limits.",
+        "for": "Beta discount",
+        "by": "writer"
+      },
+      {
+        "text": "Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.",
+        "for": "Architecture",
+        "by": "writer"
+      },
+      {
+        "text": "Before the beta, Grok 5 went through safety testing—including by independent external evaluators for some high-risk domains—across areas such as biological risk, cybersecurity, child safety, and self-harm.",
+        "for": "Safety testing",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://docs.grok.com/developers/grok-5-beta",
+    "title": "Grok 5 Beta",
+    "publisher": "SpaceXSI Docs",
+    "kind": "docs",
+    "published": null,
+    "retrieved": "2027-01-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model.",
+        "for": "API access",
+        "by": "writer"
+      },
+      {
+        "text": "Long-context rates apply to all tokens in a request once its prompt reaches 256k tokens.",
+        "for": "Long context rates",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "url": "https://artificialanalysis.ai/articles/grok-5",
+    "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index",
+    "publisher": "Artificial Analysis",
+    "kind": "data",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)",
+        "for": "Independent benchmark",
+        "by": "writer"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "title": "Grok 5 and River-1-Base",
+    "publisher": "Simon Willison’s Weblog",
+    "kind": "press",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-02",
+    "added_by": "writer",
+    "quotes": [
+      {
+        "text": "I got access to the Grok-5 beta in Grok Build.",
+        "for": "Firsthand access",
+        "by": "writer"
+      },
+      {
+        "text": "The SpaceXSI announcement has more details than we usually get from a closed frontier lab:",
+        "for": "Training disclosure",
+        "by": "writer"
+      }
+    ]
+  }
+]
