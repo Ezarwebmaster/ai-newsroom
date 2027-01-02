@@ -1,8 +1,8 @@
 {
   "contract": 1,
   "cycle": "2027-01-02",
-  "next": "checker",
-  "post": "2027-01-02-spacexsi-grok-5-beta-launch",
+  "next": "done",
+  "post": null,
   "history": [
     {
       "cycle": "2026-11-12",
@@ -577,6 +577,12 @@
     {
       "cycle": "2027-01-01-2",
       "post": "2027-01-01-qwen-image-3-5",
+      "kind": "story",
+      "status": "ready"
+    },
+    {
+      "cycle": "2027-01-02",
+      "post": "2027-01-02-spacexsi-grok-5-beta-launch",
       "kind": "story",
       "status": "ready"
     }

@@ -17,7 +17,10 @@
   "sensitive": false,
   "unconfirmed": false,
   "covers": null,
-  "status": "open",
-  "issues": [],
+  "status": "ready",
+  "issues": [
+    "SpaceXSI reported the internal engineering scores. The Artificial Analysis evaluation covers different tests.",
+    "The published acceptable use policy still shows the competing-model ban. The reported relaxation awaits revised terms."
+  ],
   "image_brief": null
 }

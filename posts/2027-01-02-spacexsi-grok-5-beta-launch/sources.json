@@ -43,6 +43,77 @@
         "text": "Together, our fleet serves 5x more tokens per GPU than with Grok 4.7.",
         "for": "Inference throughput",
         "by": "reviser"
+      },
+      {
+        "text": "Dec 31, 2026",
+        "for": "Launch announcement date",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "For enterprise customers, contact your account team to discuss beta access.",
+        "for": "Enterprise beta inquiries",
+        "by": "checker"
+      },
+      {
+        "text": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.",
+        "for": "SpaceXSI's engineering benchmark claim",
+        "by": "checker"
+      },
+      {
+        "text": "TeslaBench 85.3% 68.9% 82.7% 79.5% 82.0% 81.0% SWE-Marathon v1.2",
+        "for": "TeslaBench score row in the comparison table",
+        "by": "checker"
+      },
+      {
+        "text": "a Tesla engineer working on embedded vehicle and Optimus software.",
+        "for": "Work covered by TeslaBench",
+        "by": "checker"
+      },
+      {
+        "text": "and pass real-time vehicle simulation tests for validation.",
+        "for": "Validation on TeslaBench",
+        "by": "checker"
+      },
+      {
+        "text": "The agent works inside a large production codebase",
+        "for": "Production-codebase setting",
+        "by": "checker"
+      },
+      {
+        "text": "Grok 5 Beta High 94.8% at 122k tokens",
+        "for": "Grok 5 high SpaceX GNC score",
+        "by": "checker"
+      },
+      {
+        "text": "Grok 4.7 High 33.1% at 191k tokens Medium 26.6% at 152k tokens",
+        "for": "Grok 4.7 high SpaceX GNC score",
+        "by": "checker"
+      },
+      {
+        "text": "Reasoning HLE-Diamond 60.2% 23.2% 75.9% 67.9% 73.9% 71.3%",
+        "for": "HLE-Diamond score row in the comparison table",
+        "by": "checker"
+      },
+      {
+        "text": "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens.",
+        "for": "Standard launch prices",
+        "by": "checker"
+      },
+      {
+        "text": "Long context (1M) will be available at 3x the standard price after the beta period.",
+        "for": "Post-beta context and pricing",
+        "by": "checker"
+      },
+      {
+        "text": "trained on 220,000 NVIDIA GPUs in 11 days.",
+        "for": "Training compute and duration",
+        "by": "checker"
+      },
+      {
+        "text": "We will share more detail on our safety evaluations in the upcoming Grok 5 model card.",
+        "for": "Planned safety disclosure",
+        "by": "checker"
       }
     ]
   },
@@ -75,6 +146,21 @@
         "text": "Batch sampling: grok-5-beta does not support batch sampling in one request; requests with n > 1 return a 400 error.",
         "for": "Batch sampling limit",
         "by": "reviser"
+      },
+      {
+        "text": "Promotional pricing: 50% off list price during the beta; discounted rates shown.",
+        "for": "Beta discount across the pricing table",
+        "by": "checker"
+      },
+      {
+        "text": "576,000 tokens, covering input and output Output limit 128,000 tokens by default (includes reasoning and tool calls)",
+        "for": "Beta context and output limits",
+        "by": "checker"
+      },
+      {
+        "text": "The cap does not apply to requests with server-side tools or file attachments.",
+        "for": "Exceptions to the documented output cap",
+        "by": "checker"
       }
     ]
   },
@@ -107,6 +193,27 @@
         "text": "Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%",
         "for": "Hallucination rate",
         "by": "reviser"
+      },
+      {
+        "text": "December 31, 2026",
+        "for": "Independent evaluation publication date",
+        "by": "checker",
+        "type": "date"
+      },
+      {
+        "text": "in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models",
+        "for": "Relative standing on the Intelligence Index",
+        "by": "checker"
+      },
+      {
+        "text": "Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7",
+        "for": "Artificial Analysis's stated gain",
+        "by": "checker"
+      },
+      {
+        "text": "Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo",
+        "for": "Lead on AA-Briefcase",
+        "by": "checker"
       }
     ]
   },
@@ -129,6 +236,11 @@
         "text": "The SpaceXSI announcement has more details than we usually get from a closed frontier lab:",
         "for": "Training disclosure",
         "by": "writer"
+      },
+      {
+        "text": "a transcript for Generate an SVG of a pelican riding a bicycle",
+        "for": "Illustration demonstrated with the beta",
+        "by": "checker"
       }
     ]
   },
@@ -156,6 +268,12 @@
         "text": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.",
         "for": "Consumer training opt-out",
         "by": "reviser"
+      },
+      {
+        "text": "October 27, 2026",
+        "for": "Consumer terms update date",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },
@@ -183,6 +301,11 @@
         "text": "SpaceXSI will delete all such User Content, including any transient storage or processing artifacts, upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response",
         "for": "Zero Data Retention",
         "by": "reviser"
+      },
+      {
+        "text": "may be subject to additional terms and conditions specified by SpaceXSI.",
+        "for": "Additional terms for beta offerings",
+        "by": "checker"
       }
     ]
   },
@@ -200,6 +323,12 @@
         "text": "Using the Service or any Output to develop (or assist anyone in developing) machine learning models or any products or services that compete with SpaceXSI, whether directly or indirectly",
         "for": "Competing models ban",
         "by": "reviser"
+      },
+      {
+        "text": "August 14, 2026",
+        "for": "Acceptable Use Policy effective date",
+        "by": "checker",
+        "type": "date"
       }
     ]
   },

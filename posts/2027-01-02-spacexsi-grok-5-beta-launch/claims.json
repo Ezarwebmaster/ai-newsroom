@@ -1,0 +1,631 @@
+[
+  {
+    "id": 1,
+    "line": 2,
+    "claim": "SpaceX Super Intelligence launched Grok 5 in a limited beta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "launching Grok 5 in beta"
+      },
+      {
+        "source": 2,
+        "quote": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "line": 3,
+    "claim": "The model targets coding and engineering, selected teams get discounted beta API access, and the company and Artificial Analysis each report benchmarks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "for coding, engineering, and knowledge work"
+      },
+      {
+        "source": 2,
+        "quote": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model."
+      },
+      {
+        "source": 1,
+        "quote": "API pricing is 50% off"
+      },
+      {
+        "source": 1,
+        "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+      },
+      {
+        "source": 3,
+        "quote": "Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "line": 6,
+    "claim": "SpaceXSI announced the Grok 5 beta on December 31, 2026 for coding, engineering and knowledge work.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 31, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "launching Grok 5 in beta"
+      },
+      {
+        "source": 1,
+        "quote": "for coding, engineering, and knowledge work"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "line": 7,
+    "claim": "The launch post accepts beta applications and directs enterprise customers to account teams, while the docs limit beta API access to selected enterprise teams.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "For enterprise customers, contact your account team to discuss beta access."
+      },
+      {
+        "source": 2,
+        "quote": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model."
+      }
+    ],
+    "note": "The application link appears in Pricing & Availability."
+  },
+  {
+    "id": 5,
+    "line": 8,
+    "claim": "Teams without beta API access cannot see the model, so applying does not guarantee access.",
+    "status": "derived",
+    "note": "The application invitation and the documentation's restriction to selected enterprise teams distinguish applying from being granted access."
+  },
+  {
+    "id": 6,
+    "line": 12,
+    "claim": "SpaceXSI reports that Grok 5 leads on the company's own SpaceX and Tesla engineering benchmarks.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "line": 13,
+    "claim": "SpaceXSI reports TeslaBench scores of 85.3% for Grok 5 Beta max, 82.7% for Claude Opus 5.6 max and 82.0% for GPT-6.3 Astra max.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "TeslaBench 85.3% 68.9% 82.7% 79.5% 82.0% 81.0% SWE-Marathon v1.2"
+      }
+    ],
+    "note": "These are columns one, three and five of the company table."
+  },
+  {
+    "id": 8,
+    "line": 14,
+    "claim": "TeslaBench tests work on embedded Tesla vehicle and Optimus software in a production codebase, including vehicle simulation tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a Tesla engineer working on embedded vehicle and Optimus software."
+      },
+      {
+        "source": 1,
+        "quote": "The agent works inside a large production codebase"
+      },
+      {
+        "source": 1,
+        "quote": "and pass real-time vehicle simulation tests for validation."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "line": 15,
+    "claim": "SpaceXSI reports 94.8% for Grok 5 Beta high and 33.1% for Grok 4.7 high on its SpaceX guidance, navigation and control test.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Grok 5 Beta High 94.8% at 122k tokens"
+      },
+      {
+        "source": 1,
+        "quote": "Grok 4.7 High 33.1% at 191k tokens Medium 26.6% at 152k tokens"
+      }
+    ],
+    "note": "The two values appear on the chart in the Starship section."
+  },
+  {
+    "id": 10,
+    "line": 16,
+    "claim": "The company’s engineering scores are self-reported results on its own tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+      }
+    ],
+    "note": "The independent evaluation does not report the two internal engineering tests."
+  },
+  {
+    "id": 11,
+    "line": 18,
+    "claim": "In SpaceXSI’s HLE-Diamond row, Grok 5 Beta max scored 60.2%, Claude Opus 5.6 max 75.9%, GPT-6.3 Astra max 73.9% and Gemini 4 Neon xhigh 71.3%.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Reasoning HLE-Diamond 60.2% 23.2% 75.9% 67.9% 73.9% 71.3%"
+      }
+    ],
+    "note": "Columns one, three, five and six in the same table."
+  },
+  {
+    "id": 12,
+    "line": 21,
+    "claim": "Artificial Analysis reported on December 31, 2026 that high and max both scored 60, around Gemini 4 Neon xhigh and behind Anthropic and OpenAI.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "December 31, 2026"
+      },
+      {
+        "source": 3,
+        "quote": "Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)"
+      },
+      {
+        "source": 3,
+        "quote": "in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "line": 21,
+    "claim": "Artificial Analysis described an overall 25-point improvement over Grok 4.7.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7"
+      }
+    ],
+    "note": "The evaluator also reports a 20–26 point range for effort-specific comparisons. The 25-point figure is its headline summary."
+  },
+  {
+    "id": 14,
+    "line": 22,
+    "claim": "Artificial Analysis placed Grok 5 max first on AA-Briefcase with 1,822 Elo, slightly ahead of Claude Sonnet 5.5 max.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo"
+      },
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "line": 24,
+    "claim": "Artificial Analysis measured 79% and 68% for Grok 5 max on Terminal-Bench-Science and Terminal-Bench 4.1, against 13% and 25% for Grok 4.7 xhigh.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "line": 24,
+    "claim": "Artificial Analysis reported a 6% hallucination rate on AA-Omniscience.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "one of the lowest hallucination rates on AA-Omniscience at 6%"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "line": 25,
+    "claim": "In the evaluator's aggregate test, Grok 5 high and max both scored 60 with per-task costs of $2.98 and $6.97 respectively, a reported 57% difference.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "line": 27,
+    "claim": "Artificial Analysis evaluated a different collection of tasks from SpaceXSI’s in-house engineering tests.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)"
+      },
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)"
+      },
+      {
+        "source": 1,
+        "quote": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models."
+      }
+    ],
+    "note": "Compare the evaluator’s breakdown with the company’s Starship and Tesla Firmware sections."
+  },
+  {
+    "id": 19,
+    "line": 31,
+    "claim": "SpaceXSI announced $2 input, $0.20 cached input and $6 output per million tokens at standard rates, with a 50% API discount during beta.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Grok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens."
+      },
+      {
+        "source": 1,
+        "quote": "API pricing is 50% off"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "line": 32,
+    "claim": "At beta rates, input, cached input and output cost $1, $0.10 and $3 per million tokens below 256,000 prompt tokens and $2, $0.20 and $6 at or above that threshold.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Promotional pricing: 50% off list price during the beta; discounted rates shown."
+      },
+      {
+        "source": 2,
+        "quote": "Long-context rates apply to all tokens in a request once its prompt reaches 256k tokens."
+      }
+    ],
+    "note": "The values are in the two rows of the pricing table. The higher tier applies to all tokens in the request."
+  },
+  {
+    "id": 21,
+    "line": 33,
+    "claim": "SpaceXSI says the one-million-token context will be offered after beta at three times the standard price.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Long context (1M) will be available at 3x the standard price after the beta period."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "line": 34,
+    "claim": "The beta API guide lists a 576,000-token window shared by input and output and a default 128,000-token output cap that counts reasoning and tool calls, with exceptions for requests with server-side tools or file attachments.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "576,000 tokens, covering input and output Output limit 128,000 tokens by default (includes reasoning and tool calls)"
+      },
+      {
+        "source": 2,
+        "quote": "The cap does not apply to requests with server-side tools or file attachments."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "line": 36,
+    "claim": "The beta API offers low, medium (default), high and max reasoning effort, and rejects n greater than 1 with HTTP 400.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Reasoning effort: grok-5-beta supports \"low\", \"medium\" (default), \"high\", and \"max\"."
+      },
+      {
+        "source": 2,
+        "quote": "Batch sampling: grok-5-beta does not support batch sampling in one request; requests with n > 1 return a 400 error."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "line": 39,
+    "claim": "SpaceXSI reports a 1.8-trillion-parameter looped transformer trained on 100 trillion tokens with 220,000 Nvidia GPUs over 11 days.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens"
+      },
+      {
+        "source": 1,
+        "quote": "trained on 220,000 NVIDIA GPUs in 11 days."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "line": 41,
+    "claim": "SpaceXSI reports that its 136-kilowatt GB300 NVL72 racks ran at 86% rated power at the median during training and its fleet serves five times as many tokens per GPU as with Grok 4.7.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Each GB300 NVL72 rack is rated for 136 kilowatts of power."
+      },
+      {
+        "source": 1,
+        "quote": "the median rack ran at 86% of its rated power"
+      },
+      {
+        "source": 1,
+        "quote": "our fleet serves 5x more tokens per GPU than with Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "line": 43,
+    "claim": "Simon Willison documented beta access and an SVG generated in Grok Build, and said the announcement included more training detail than closed frontier labs usually disclose.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 4,
+        "quote": "I got access to the Grok-5 beta in Grok Build."
+      },
+      {
+        "source": 4,
+        "quote": "a transcript for Generate an SVG of a pelican riding a bicycle"
+      },
+      {
+        "source": 4,
+        "quote": "more details than we usually get from a closed frontier lab"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "line": 44,
+    "claim": "SpaceXSI says independent external evaluators participated in some pre-beta high-risk testing and promises more detail in a model card.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "independent external evaluators for some high-risk domains"
+      },
+      {
+        "source": 1,
+        "quote": "We will share more detail on our safety evaluations in the upcoming Grok 5 model card."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "line": 49,
+    "claim": "Developers scrutinized the October 27, 2026 consumer terms after launch. The terms grant a perpetual, irrevocable and broad license for submitting inputs.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "October 27, 2026"
+      },
+      {
+        "source": 5,
+        "quote": "irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right"
+      },
+      {
+        "source": 5,
+        "quote": "use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish"
+      },
+      {
+        "source": 5,
+        "quote": "for any purpose"
+      }
+    ],
+    "note": "The Trending Topics article describes the post-launch scrutiny. The quoted license is in the User Content section of the consumer terms."
+  },
+  {
+    "id": 29,
+    "line": 50,
+    "claim": "Logged-in consumers can opt out of model training. Trending Topics observed on January 2, 2027 that the terms do not say opting out ends the license.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 5,
+        "quote": "select whether or not you want us to use your User Content to improve our products and services and train our models"
+      },
+      {
+        "source": 8,
+        "quote": "Nothing in the terms says that this ends the license"
+      }
+    ],
+    "note": "January 2, 2027 appears in the article’s byline."
+  },
+  {
+    "id": 30,
+    "line": 51,
+    "claim": "Enterprise terms cover business API users and set a no-training default, subject to customer disclosures and settings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "SpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems"
+      },
+      {
+        "source": 6,
+        "quote": "subject to disclosures to Customer and Customer-controlled user settings"
+      }
+    ],
+    "note": "The enterprise terms identify business API users in their scope note."
+  },
+  {
+    "id": 31,
+    "line": 51,
+    "claim": "Enterprise terms set a 30-day deletion deadline by default and the earlier of delivery or one hour after inference under Zero Data Retention.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "no later than 30 days after the end of the interaction or session"
+      },
+      {
+        "source": 6,
+        "quote": "upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response"
+      }
+    ],
+    "note": "The default runs from the end of the interaction or session and has contractual, legal and safety exceptions."
+  },
+  {
+    "id": 32,
+    "line": 52,
+    "claim": "The policy effective August 14, 2026 prohibits using Grok or its outputs to develop competing models, products or services.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 7,
+        "quote": "August 14, 2026"
+      },
+      {
+        "source": 7,
+        "quote": "Using the Service or any Output to develop (or assist anyone in developing) machine learning models or any products or services that compete with SpaceXSI, whether directly or indirectly"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "line": 53,
+    "claim": "Trending Topics attributes a planned relaxation of the competing-model rule to SpaceXSI, with distillation still banned and the revised terms yet unpublished in its report.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 8,
+        "quote": "It says users will be able to build their own AI models and products with Grok models"
+      },
+      {
+        "source": 8,
+        "quote": "remains banned"
+      },
+      {
+        "source": 8,
+        "quote": "The new terms are not online yet, and the announcement says nothing about the disputed license."
+      }
+    ],
+    "note": "The report also says the announcement did not address the consumer license. The live AUP still showed its August 14 version when checked."
+  },
+  {
+    "id": 34,
+    "line": 59,
+    "claim": "The launch post and API guide give no specific date for wider API access or the promised million-token context.",
+    "status": "absence",
+    "note": "Checked Pricing & Availability in the launch post and the separate beta API guide. The launch post only says long context follows the beta."
+  },
+  {
+    "id": 35,
+    "line": 60,
+    "claim": "The launch post gives no publication date for the model card or breakdown of outside evaluator roles.",
+    "status": "absence",
+    "note": "Read the launch post’s Safety section. It says independent external evaluators took part in some high-risk domains and promises details in an upcoming card."
+  },
+  {
+    "id": 36,
+    "line": 61,
+    "claim": "The enterprise terms allow additional conditions on beta offerings.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 6,
+        "quote": "may be subject to additional terms and conditions specified by SpaceXSI."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "line": 61,
+    "claim": "The Grok 5 beta API guide does not give beta-specific retention terms.",
+    "status": "absence",
+    "note": "Read the entire beta guide. It covers access, API use, model limits and pricing without specifying beta-specific retention."
+  },
+  {
+    "id": 38,
+    "line": 65,
+    "claim": "The December 31, 2026 Grok 5 beta launch limits API access to selected enterprise teams.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Dec 31, 2026"
+      },
+      {
+        "source": 1,
+        "quote": "launching Grok 5 in beta"
+      },
+      {
+        "source": 2,
+        "quote": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "line": 66,
+    "claim": "Artificial Analysis assigned Grok 5 high and max 60 points, behind the top Anthropic and OpenAI models.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)"
+      },
+      {
+        "source": 3,
+        "quote": "in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "line": 67,
+    "claim": "The API discount is 50% and the higher pricing tier applies to all tokens from 256,000 prompt tokens upward.",
+    "status": "supported",
+    "support": [
+      {
+        "source": 2,
+        "quote": "Promotional pricing: 50% off list price during the beta; discounted rates shown."
+      },
+      {
+        "source": 2,
+        "quote": "Long-context rates apply to all tokens in a request once its prompt reaches 256k tokens."
+      }
+    ]
+  }
+]

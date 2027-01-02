@@ -8,5 +8,97 @@
     "old": "Separately, evaluator Artificial Analysis reported on December 31 that Grok 5 high and max each scored 60 on its Intelligence Index, up 25 points from Grok 4.7 and in line with Gemini 4 Neon, behind the leading Anthropic and OpenAI models.[^3]",
     "new": "Separately, evaluator Artificial Analysis reported on December 31, 2026 that Grok 5 high and max each scored 60 on its Intelligence Index, up 25 points from Grok 4.7 and in line with Gemini 4 Neon, behind the leading Anthropic and OpenAI models.[^3]",
     "why": "Add the year to make the December 31 date absolute."
+  },
+  {
+    "id": 2,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 24,
+    "old": "Artificial Analysis found the biggest gains in terminal use—79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% for Grok 4.7 xhigh—alongside a 6% hallucination rate on AA-Omniscience.[^3]",
+    "new": "Artificial Analysis found the biggest gains in terminal use, with Grok 5 max scoring 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% for Grok 4.7 xhigh, and reported a 6% hallucination rate on AA-Omniscience.[^3]",
+    "why": "Identify max as the Grok 5 effort level for the terminal results and keep the hallucination rate tied to its benchmark.",
+    "support": [
+      {
+        "source": 3,
+        "quote": "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)"
+      },
+      {
+        "source": 3,
+        "quote": "one of the lowest hallucination rates on AA-Omniscience at 6%"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 34,
+    "old": "The current developer documentation instead lists a 576,000-token window covering input and output and a default output limit of 128,000 tokens, including reasoning and tool calls.[^2]",
+    "new": "For the beta, the developer documentation lists a 576,000-token window covering input and output and a 128,000-token default output limit that includes reasoning and tool calls, with exceptions for requests with server-side tools or file attachments.[^2]",
+    "why": "The documentation describes beta access and specifies exceptions to the default output limit.",
+    "support": [
+      {
+        "source": 2,
+        "quote": "576,000 tokens, covering input and output Output limit 128,000 tokens by default (includes reasoning and tool calls)"
+      },
+      {
+        "source": 2,
+        "quote": "The cap does not apply to requests with server-side tools or file attachments."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 41,
+    "old": "SpaceX says its new C++ stack ran Nvidia GB300 NVL72 racks at a median 86% of their 136-kilowatt power rating, while its new inference engine serves five times more tokens per GPU than Grok 4.7.[^1]",
+    "new": "SpaceX says its Nvidia GB300 NVL72 racks ran at a median 86% of their 136-kilowatt power rating during training and its fleet serves five times more tokens per GPU than with Grok 4.7.[^1]",
+    "why": "The company reports measured power during training and attributes the throughput figure to the fleet as a whole.",
+    "support": [
+      {
+        "source": 1,
+        "quote": "Each GB300 NVL72 rack is rated for 136 kilowatts of power."
+      },
+      {
+        "source": 1,
+        "quote": "the median rack ran at 86% of its rated power"
+      },
+      {
+        "source": 1,
+        "quote": "our fleet serves 5x more tokens per GPU than with Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "by": "checker",
+    "model": "OpenAI GPT-6.2 Sol",
+    "kind": "fact",
+    "line": 51,
+    "old": "Enterprise and API accounts fall under separate enterprise terms, which bar training on customer content and delete it within 30 days by default, or upon delivery and at most one hour after inference under Zero Data Retention.[^6]",
+    "new": "The enterprise and API terms say SpaceXSI generally excludes customer content from model training, sets a 30-day default deletion deadline and, with Zero Data Retention, deletes content at delivery or one hour after inference, whichever comes first.[^6]",
+    "why": "The training commitment is subject to customer disclosures and settings, and the two Zero Data Retention deadlines are alternatives.",
+    "support": [
+      {
+        "source": 6,
+        "quote": "SpaceXSI will not use any User Content to train any foundation models, large language models, or other artificial intelligence systems"
+      },
+      {
+        "source": 6,
+        "quote": "subject to disclosures to Customer and Customer-controlled user settings"
+      },
+      {
+        "source": 6,
+        "quote": "no later than 30 days after the end of the interaction or session"
+      },
+      {
+        "source": 6,
+        "quote": "upon the earlier of (a) one hour after completion of the applicable inference request; or (b) delivery of the response"
+      }
+    ]
   }
 ]
